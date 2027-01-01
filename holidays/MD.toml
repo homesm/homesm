@@ -1,0 +1,125 @@
+# The holidays of Moldova, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Moldova
+# - https://archive.org/details/httpswww.legis.mdcautaregetresultsdoc_id133686langro
+
+format = 1
+country = "MD"
+updated = 2026-12-30
+languages = ["ro"]
+source = "https://archive.org/details/httpswww.legis.mdcautaregetresultsdoc_id133686langro"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MD"
+name = { ro = "Republica Moldova", en = "Moldova" }
+since = 1991-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { ro = "Anul Nou", en = "New Year's Day" }
+
+[[day]]
+id = "christmas"
+rule = "01-07"
+kind = "public"
+name = { ro = "Nașterea lui Iisus Hristos (Crăciunul)", en = "Christmas Day" }
+until = 2013-12-31
+
+[[day]]
+id = "christmas_day_by_old_style"
+rule = "01-07"
+kind = "public"
+name = { ro = "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)", en = "Christmas Day (by old style)" }
+since = 2014-01-01
+
+[[day]]
+id = "christmas_2"
+rule = "01-08"
+kind = "public"
+name = { ro = "Nașterea lui Iisus Hristos (Crăciunul)", en = "Christmas Day" }
+until = 2013-12-31
+
+[[day]]
+id = "christmas_day_by_old_style_2"
+rule = "01-08"
+kind = "public"
+name = { ro = "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)", en = "Christmas Day (by old style)" }
+since = 2014-01-01
+
+[[day]]
+id = "international_womens_day"
+rule = "03-08"
+kind = "public"
+name = { ro = "Ziua internațională a femeii", en = "International Women's Day" }
+
+[[day]]
+id = "international_workers_solidarity_day"
+rule = "05-01"
+kind = "public"
+name = { ro = "Ziua internațională a solidarității oamenilor muncii", en = "International Workers' Solidarity Day" }
+
+[[day]]
+id = "easter"
+rule = "orthodox"
+kind = "public"
+name = { ro = "Paștele", en = "Easter" }
+
+[[day]]
+id = "easter_2"
+rule = "orthodox +1"
+kind = "public"
+name = { ro = "Paștele", en = "Easter" }
+
+[[day]]
+id = "europe_day"
+rule = "05-09"
+kind = "public"
+name = { ro = "Ziua Europei", en = "Europe Day" }
+since = 2017-01-01
+
+[[day]]
+id = "victory_day_and_commemoration_of_the_heroes"
+rule = "05-09"
+kind = "public"
+name = { ro = "Ziua Victoriei și a comemorării eroilor căzuți pentru Independența Patriei", en = "Victory Day and Commemoration of the heroes fallen for Independence of Fatherland" }
+
+[[day]]
+id = "day_of_rejoicing"
+rule = "orthodox +8"
+kind = "public"
+name = { ro = "Paștele blajinilor", en = "Day of Rejoicing" }
+
+[[day]]
+id = "international_childrens_day"
+rule = "06-01"
+kind = "public"
+name = { ro = "Ziua Ocrotirii Copilului", en = "International Children's Day" }
+since = 2016-01-01
+
+[[day]]
+id = "republic_of_moldova_independence_day"
+rule = "08-27"
+kind = "public"
+name = { ro = "Ziua independenței Republicii Moldova", en = "Republic of Moldova Independence Day" }
+
+[[day]]
+id = "national_language_day"
+rule = "08-31"
+kind = "public"
+name = { ro = "Limba noastră", en = "National Language Day" }
+
+[[day]]
+id = "christmas_day_by_new_style"
+rule = "12-25"
+kind = "public"
+name = { ro = "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)", en = "Christmas Day (by new style)" }
+since = 2013-01-01

@@ -1,0 +1,42 @@
+[package]
+name = "homesm-unifi"
+description = "HomeSM: the UniFi module (UniFi Network and UniFi Protect consoles: clients as presence, access points, switches and their PoE ports, cameras, doorbells, sensors and lights)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+# The module kit, with HTTP to machines on the home network (`local`, pinned TLS) and
+# Protect's still pictures, served on this machine for 10 minutes.
+homesm-modkit = { workspace = true, features = ["https", "pictures"] }
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+tracing.workspace = true
+bytes.workspace = true
+futures-util.workspace = true
+# The consoles' event WebSockets (Network's JSON, Protect's binary updates).
+tokio-tungstenite.workspace = true
+# Protect's updates are deflated.
+miniz_oxide.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# The end-to-end tests act as the core and as the console.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+hyper = { workspace = true, features = ["server"] }
+hyper-util.workspace = true
+http-body-util.workspace = true
+homesm-tls.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+
+[lints]
+workspace = true

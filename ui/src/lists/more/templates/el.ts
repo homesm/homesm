@@ -1,0 +1,61 @@
+// The UI's own templates in Greek (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Βαλίτσα για ταξίδι",
+    kind: "todo",
+    items: [
+      { text: "Διαβατήριο ή ταυτότητα", important: true, tags: ["χαρτιά"] },
+      { text: "Εισιτήρια και κρατήσεις", important: true, tags: ["χαρτιά"] },
+      { text: "Φορτιστής κινητού", tags: ["τεχνολογία"] },
+      { text: "Αντάπτορας πρίζας", tags: ["τεχνολογία"] },
+      { text: "Ακουστικά", tags: ["τεχνολογία"] },
+      { text: "Φάρμακα", tags: ["υγεία"] },
+      { text: "Οδοντόβουρτσα και οδοντόκρεμα", tags: ["μπάνιο"] },
+      { text: "Σαμπουάν και σαπούνι", tags: ["μπάνιο"] },
+      { text: "Αντηλιακό", tags: ["μπάνιο"] },
+      { text: "Εσώρουχα και κάλτσες", tags: ["ρούχα"] },
+      { text: "Πιτζάμες", tags: ["ρούχα"] },
+      { text: "Μπουφάν", tags: ["ρούχα"] },
+      { text: "Άνετα παπούτσια", tags: ["ρούχα"] },
+      { text: "Γυαλιά ηλίου" },
+      { text: "Βιβλίο ή e-reader" },
+      { text: "Μπουκάλι νερού" },
+      { text: "Κλειδιά", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Εβδομαδιαία καθαριότητα",
+    kind: "chores",
+    items: [
+      { text: "Σκούπισμα με ηλεκτρική", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Καθάρισμα του μπάνιου", icon: "🧽", stars: 3 },
+      { text: "Αλλαγή σεντονιών", icon: "🛏️", stars: 2 },
+      { text: "Πότισμα των φυτών", icon: "🪴", stars: 1 },
+      { text: "Κατέβασμα των σκουπιδιών", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Άδειασμα του πλυντηρίου πιάτων", icon: "🍽️", stars: 1 },
+      { text: "Πλύσιμο των ρούχων", icon: "🧺", stars: 2 },
+      { text: "Τακτοποίηση δωματίου", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Πάρτι",
+    kind: "shopping",
+    items: [
+      { text: "Πατατάκια", section: "sweets" },
+      { text: "Ξηροί καρποί", section: "pantry" },
+      { text: "Ψωμί", section: "bakery" },
+      { text: "Τυρί", section: "dairy" },
+      { text: "Φρούτα", section: "produce" },
+      { text: "Χυμός", section: "drinks" },
+      { text: "Ανθρακούχο νερό", section: "drinks" },
+      { text: "Παγάκια", section: "frozen" },
+      { text: "Χαρτοπετσέτες", section: "household" },
+      { text: "Κεριά", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

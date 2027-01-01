@@ -1,0 +1,25 @@
+# A Zigbee lamp that uses only standard clusters: the description says what
+# it is and its limits; the Zigbee module knows how to read and command it.
+format: 1
+id: ikea.tradfri_bulb_e27_ws_opal_980lm
+maker: IKEA
+model: TRADFRI bulb E27 WS opal 980lm
+title: TRÅDFRI LED bulb E27, white spectrum, opal, 980 lm
+protocol: zigbee
+kind: light
+match:
+  - {zigbee_manufacturer: IKEA of Sweden, zigbee_model: TRADFRI bulb E27 WS opal 980lm}
+  - {zigbee_manufacturer: IKEA of Sweden, zigbee_model: TRADFRI bulb E27 WS globe 1055lm}
+parts:
+  - id: main
+    zigbee_endpoint: 1
+    capabilities:
+      - capability: onoff
+      - capability: level
+        features: [transition]
+      - capability: color_temperature
+        limits:
+          kelvin: {min: 2200, max: 4000}
+      - capability: identify
+      - capability: signal
+notes: To pair, switch the bulb off and on six times, then leave it on.

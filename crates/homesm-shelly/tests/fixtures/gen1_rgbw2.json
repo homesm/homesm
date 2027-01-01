@@ -1,0 +1,279 @@
+{
+ "shelly": {
+  "type": "SHRGBW2",
+  "mac": "E868E7A0B1C2",
+  "auth": false,
+  "fw": "20230913-112531/v1.14.0-gcb84623",
+  "longid": 1,
+  "num_outputs": 4,
+  "num_meters": 4
+ },
+ "settings": {
+  "device": {
+   "type": "SHRGBW2",
+   "mac": "E868E7A0B1C2",
+   "hostname": "shellyrgbw2-E868E7A0B1C2"
+  },
+  "name": "Shelf",
+  "mode": "color",
+  "login": {
+   "enabled": false,
+   "unprotected": false,
+   "username": "admin"
+  },
+  "coiot": {
+   "enabled": true,
+   "update_period": 15,
+   "peer": ""
+  },
+  "lights": [
+   {
+    "name": null,
+    "ison": true,
+    "red": 255,
+    "green": 0,
+    "blue": 64,
+    "white": 0,
+    "gain": 80,
+    "effect": 0,
+    "default_state": "last",
+    "btn_type": "toggle"
+   }
+  ]
+ },
+ "status": {
+  "mode": "color",
+  "input": 0,
+  "lights": [
+   {
+    "ison": true,
+    "source": "http",
+    "has_timer": false,
+    "mode": "color",
+    "red": 255,
+    "green": 0,
+    "blue": 64,
+    "white": 0,
+    "gain": 80,
+    "effect": 0,
+    "transition": 0,
+    "power": 3.2,
+    "overpower": false
+   }
+  ],
+  "meters": [
+   {
+    "power": 3.2,
+    "is_valid": true,
+    "total": 300
+   }
+  ],
+  "inputs": [
+   {
+    "input": 0,
+    "event": "",
+    "event_cnt": 0
+   }
+  ]
+ },
+ "cit_d": {
+  "blk": [
+   {
+    "I": 1,
+    "D": "light_0"
+   },
+   {
+    "I": 2,
+    "D": "device"
+   }
+  ],
+  "sen": [
+   {
+    "I": 9103,
+    "T": "EVC",
+    "D": "cfgChanged",
+    "R": "U16",
+    "L": 2
+   },
+   {
+    "I": 1101,
+    "T": "S",
+    "D": "output",
+    "R": "0/1",
+    "L": 1
+   },
+   {
+    "I": 5105,
+    "T": "S",
+    "D": "red",
+    "R": "0/255",
+    "L": 1
+   },
+   {
+    "I": 5106,
+    "T": "S",
+    "D": "green",
+    "R": "0/255",
+    "L": 1
+   },
+   {
+    "I": 5107,
+    "T": "S",
+    "D": "blue",
+    "R": "0/255",
+    "L": 1
+   },
+   {
+    "I": 5108,
+    "T": "S",
+    "D": "white",
+    "R": "0/255",
+    "L": 1
+   },
+   {
+    "I": 5102,
+    "T": "S",
+    "D": "gain",
+    "R": "0/100",
+    "L": 1
+   },
+   {
+    "I": 4101,
+    "T": "P",
+    "D": "power",
+    "U": "W",
+    "R": [
+     "0/288",
+     "-1"
+    ],
+    "L": 1
+   },
+   {
+    "I": 4103,
+    "T": "E",
+    "D": "energy",
+    "U": "Wmin",
+    "R": [
+     "U32",
+     "-1"
+    ],
+    "L": 1
+   },
+   {
+    "I": 6102,
+    "T": "A",
+    "D": "overpower",
+    "R": [
+     "0/1",
+     "-1"
+    ],
+    "L": 1
+   },
+   {
+    "I": 2101,
+    "T": "S",
+    "D": "input",
+    "R": "0/1",
+    "L": 2
+   },
+   {
+    "I": 2102,
+    "T": "EV",
+    "D": "inputEvent",
+    "R": [
+     "S/L",
+     ""
+    ],
+    "L": 2
+   },
+   {
+    "I": 2103,
+    "T": "EVC",
+    "D": "inputEventCnt",
+    "R": "U16",
+    "L": 2
+   },
+   {
+    "I": 9101,
+    "T": "S",
+    "D": "mode",
+    "R": "color/white",
+    "L": 2
+   }
+  ]
+ },
+ "cit_s": {
+  "G": [
+   [
+    0,
+    9103,
+    0
+   ],
+   [
+    0,
+    1101,
+    1
+   ],
+   [
+    0,
+    5105,
+    255
+   ],
+   [
+    0,
+    5106,
+    0
+   ],
+   [
+    0,
+    5107,
+    64
+   ],
+   [
+    0,
+    5108,
+    0
+   ],
+   [
+    0,
+    5102,
+    80
+   ],
+   [
+    0,
+    4101,
+    3.2
+   ],
+   [
+    0,
+    4103,
+    301
+   ],
+   [
+    0,
+    6102,
+    0
+   ],
+   [
+    0,
+    2101,
+    0
+   ],
+   [
+    0,
+    2102,
+    ""
+   ],
+   [
+    0,
+    2103,
+    0
+   ],
+   [
+    0,
+    9101,
+    "color"
+   ]
+  ]
+ }
+}

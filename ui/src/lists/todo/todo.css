@@ -1,0 +1,103 @@
+/* To-do lists and chores (lists/todo/): Important marked by a flag and a
+   bar as well as its colour, an item's icon or emoji, its due date, repeat
+   and note under its text, the shares of several people as avatars, the
+   groups by part of the day, large targets for chores, each person's
+   progress, Today and Mine, "Who did it?", the celebration. The rows
+   themselves are pages.css's `.list-*`. */
+.todo-item.is-important { box-shadow: inset 3px 0 0 var(--warn); }
+.todo-important { display: inline-flex; color: var(--warn); margin-inline-end: var(--s-1); vertical-align: -2px; }
+.todo-title { display: inline; }
+.todo-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--s-3); }
+.todo-meta:empty { display: none; }
+.todo-meta > span { display: inline-flex; align-items: center; gap: 4px; }
+.todo-due.is-today { color: var(--accent-text); font-weight: var(--fw-medium); }
+.todo-icon { flex: none; font-size: 1.35rem; line-height: 1; inline-size: 1.6rem; text-align: center; }
+/* A dark sign (paws, a spider) keeps an edge of light on a dark page. */
+:where(:root[data-mode='dark']) .todo-icon { filter: drop-shadow(0 0 1px rgb(255 255 255 / 0.55)); }
+.todo-person { flex: none; display: inline-flex; margin-inline-end: var(--s-1); }
+
+/* Several people's shares: each person's avatar, a tick on those done. */
+.todo-shares { flex: none; display: inline-flex; gap: 2px; margin: 4px 6px 4px 4px; }
+.todo-share { position: relative; display: grid; place-items: center; inline-size: 36px; block-size: 36px; padding: 0; border: 2px dashed var(--border-strong); border-radius: var(--r-full); background: none; cursor: pointer; }
+.todo-share:disabled { cursor: default; }
+.todo-share.is-done { border: 2px solid var(--ok); }
+.todo-share:not(.is-done) .avatar { opacity: 0.55; }
+.todo-share-tick { position: absolute; inset-block-end: -3px; inset-inline-end: -3px; display: grid; place-items: center; inline-size: 16px; block-size: 16px; border-radius: var(--r-full); background: var(--ok); color: var(--text-on-accent); }
+.todo-shares.is-big .todo-share { inline-size: 48px; block-size: 48px; }
+.todo-shares.is-big .todo-share-tick { inline-size: 20px; block-size: 20px; }
+
+/* Chores: by part of the day, large to tap. */
+.todo-group { display: grid; gap: var(--s-1); }
+.todo-group-title { margin: var(--s-2) 0 0; }
+.list-chores .todo-item { min-block-size: 60px; }
+.list-chores .todo-text { font-size: var(--fs-lg); }
+.list-chores .todo-icon { font-size: 1.9rem; inline-size: 2.4rem; }
+.todo-check-big { inline-size: 30px; block-size: 30px; margin: 9px; }
+.todo-later > summary { cursor: pointer; padding-block: var(--s-2); }
+
+/* Each person's progress through today's chores. */
+.todo-folks { list-style: none; margin: 0 0 var(--s-2); padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s-2); }
+.todo-folk { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 2px var(--s-2); padding: var(--s-2); border-radius: var(--r-md); background: var(--surface-2); }
+.todo-folk-text { display: grid; min-inline-size: 0; }
+.todo-folk-name { font-weight: var(--fw-semibold); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.todo-folk-bar { grid-column: 1 / -1; block-size: 6px; border-radius: var(--r-full); background: var(--surface-3); overflow: hidden; }
+.todo-folk-bar > span { display: block; block-size: 100%; background: var(--accent); border-radius: inherit; transition: inline-size var(--t-med) var(--ease-out); }
+.todo-folk.is-done { background: var(--ok-soft); }
+.todo-folk.is-done .todo-folk-bar > span { background: var(--ok); }
+
+/* The sheet: emoji to pick, weekdays, people, links. */
+.todo-icons { display: flex; flex-wrap: wrap; gap: 4px; }
+.todo-icon-pick { display: grid; place-items: center; inline-size: 40px; block-size: 40px; padding: 0; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); font-size: 1.3rem; cursor: pointer; color: var(--text-3); }
+.todo-icon-pick.is-on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); background: var(--accent-soft); }
+.todo-icon-own { margin-block-start: var(--s-2); max-inline-size: 14rem; }
+.todo-every { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-2); margin-block-start: var(--s-2); }
+.todo-repeat-field .chips { margin-block-start: var(--s-2); }
+.todo-repeat-words { display: flex; align-items: center; gap: var(--s-1); color: var(--text-2); }
+.todo-people { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-block-start: var(--s-2); }
+.todo-pick { display: inline-flex; align-items: center; gap: var(--s-2); min-block-size: var(--tap); padding: 4px var(--s-3) 4px 4px; border: 1px solid var(--border); border-radius: var(--r-full); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.todo-pick.is-on { border-color: var(--accent); background: var(--accent-soft); font-weight: var(--fw-semibold); }
+.todo-note { resize: vertical; min-block-size: 5rem; }
+.todo-links { list-style: none; margin: var(--s-1) 0 0; padding: 0; display: grid; gap: 4px; }
+.todo-links a { display: inline-flex; align-items: center; gap: var(--s-1); overflow-wrap: anywhere; }
+
+/* Today and Mine on the Lists page. */
+.todo-days { display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-block: var(--s-3) var(--s-2); }
+.todo-day { display: grid; gap: var(--s-2); align-content: start; }
+.todo-day .lists-kind-title { margin: 0; }
+
+/* "Who did it?": the household's avatars, large. */
+.todo-who-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: var(--s-3); }
+.todo-who { display: grid; justify-items: center; gap: var(--s-2); padding: var(--s-3) var(--s-2); border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); color: var(--text); font: inherit; font-weight: var(--fw-semibold); cursor: pointer; }
+.todo-who:hover, .todo-who:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+.todo-who .avatar-lg { inline-size: 64px; block-size: 64px; font-size: 1.4rem; }
+
+/* The celebration: a burst and the words, a moment over the page. */
+.todo-cheer { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; pointer-events: auto; background: rgb(0 0 0 / 0.12); animation: todo-fade 2.8s var(--ease) forwards; }
+.todo-cheer-text { position: relative; padding: var(--s-4) var(--s-6); border-radius: var(--r-xl); background: var(--surface); color: var(--text); box-shadow: var(--shadow-3); font-size: var(--fs-xl); font-weight: var(--fw-bold); text-align: center; max-inline-size: calc(100vw - 32px); animation: todo-pop 0.5s var(--ease-out); }
+.todo-cheer-burst { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.todo-cheer-bit { position: absolute; font-size: 2rem; animation: todo-fly 1.4s var(--ease-out) forwards; }
+.todo-cheer-bit.b0 { --x: -140px; --y: -120px; }
+.todo-cheer-bit.b1 { --x: 150px; --y: -110px; }
+.todo-cheer-bit.b2 { --x: -170px; --y: 40px; }
+.todo-cheer-bit.b3 { --x: 170px; --y: 60px; }
+.todo-cheer-bit.b4 { --x: -40px; --y: -170px; }
+.todo-cheer-bit.b5 { --x: 50px; --y: 150px; }
+@keyframes todo-fly { from { transform: translate(0, 0) scale(0.4); opacity: 1; } to { transform: translate(var(--x), var(--y)) scale(1.2) rotate(25deg); opacity: 0; } }
+@keyframes todo-pop { from { transform: scale(0.7); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes todo-fade { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .todo-cheer, .todo-cheer-text { animation: none; }
+  .todo-cheer-burst { display: none; }
+}
+a.todo-text, a.todo-text:hover { color: inherit; text-decoration: none; }
+a.todo-text:hover .todo-words { text-decoration: underline; }
+
+/* The home screen's Today and chores cards (home/cards/lists.tsx). */
+.card .card-body.todo-card-folks { list-style: none; margin: 0; padding: 0 var(--s-3) var(--s-2); flex-flow: row wrap; gap: var(--s-1) var(--s-2); }
+.todo-card-folk { display: inline-flex; align-items: center; gap: 4px; padding: 2px var(--s-2) 2px 2px; border-radius: var(--r-full); background: var(--surface-2); font-weight: var(--fw-semibold); }
+.todo-card-folk.is-done { background: var(--ok-soft); color: var(--ok-text); }
+.todo-card-item .todo-icon { font-size: 1.15rem; inline-size: 1.4rem; }
+.todo-card-text { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.todo-card-chores .card-item { min-block-size: 44px; }
+.todo-card-chores .list-check { inline-size: 26px; block-size: 26px; }
+.todo-card-chores .todo-shares { margin: 0; }

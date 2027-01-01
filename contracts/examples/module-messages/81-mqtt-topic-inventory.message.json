@@ -1,0 +1,52 @@
+{
+  "jsonrpc": "2.0",
+  "id": 42,
+  "result": {
+    "cursor": { "session": "5e0a7c", "seq": 3 },
+    "devices": [
+      {
+        "device": "dev_k3w8q0z2mf",
+        "identifiers": [{ "scheme": "vendor", "value": "mqtt:garage/door" }],
+        "maker": "MQTT",
+        "model": "Topic",
+        "kind": "message_topic",
+        "suggested_name": "garage/door",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "message_topic",
+                "features": ["publish"],
+                "values": ["dropped", "number"],
+                "limits": { "text": { "max": 1000 } }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "dev_r7c1v9t4hn",
+        "identifiers": [{ "scheme": "vendor", "value": "mqtt:home/+/temperature" }],
+        "maker": "MQTT",
+        "model": "Topic",
+        "kind": "message_topic",
+        "suggested_name": "home/+/temperature",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "message_topic",
+                "values": ["dropped", "number"],
+                "limits": { "text": { "max": 1000 } }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

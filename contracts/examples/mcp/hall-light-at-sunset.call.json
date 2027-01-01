@@ -1,0 +1,32 @@
+{
+  "name": "draft_automation",
+  "arguments": {
+    "why": "Turns the hall lights on 15 minutes before sunset when someone is home, and off four hours later, as you asked.",
+    "document": {
+      "format": 1,
+      "type": "rule",
+      "id": "hall_light_at_sunset",
+      "name": "Hall light at sunset",
+      "when": [{ "id": "sunset", "kind": "sun", "event": "sunset", "offset": "-PT15M" }],
+      "if": { "fn": "anyone_home" },
+      "then": [
+        {
+          "id": "on",
+          "do": "command",
+          "target": { "place": "p_hall", "kind": "light" },
+          "capability": "level",
+          "command": "set_level",
+          "args": { "level": { "number": 60, "unit": "percent" } }
+        },
+        { "id": "wait", "do": "delay", "for": { "duration": "PT4H" } },
+        {
+          "id": "off",
+          "do": "command",
+          "target": { "place": "p_hall", "kind": "light" },
+          "capability": "onoff",
+          "command": "turn_off"
+        }
+      ]
+    }
+  }
+}

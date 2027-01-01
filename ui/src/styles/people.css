@@ -1,0 +1,308 @@
+/* The people's screens: the sheet "Who is home", the People page, a person's page. */
+
+.who-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.who-group + .who-group {
+  margin-block-start: var(--s-3);
+}
+.person-row {
+  min-block-size: 52px;
+}
+.person-row .avatar {
+  inline-size: 36px;
+  block-size: 36px;
+}
+.people-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-3);
+}
+@media (min-width: 700px) {
+  .people-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+.person-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  color: inherit;
+  text-decoration: none;
+}
+a.person-card:hover .person-name {
+  color: var(--accent-text);
+}
+.person-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+/* A child's four wishes (People › a child): the picture, then the words. */
+.wish-row {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--s-2);
+}
+.wish-icon {
+  inline-size: 3.2em;
+  min-block-size: 44px;
+  font-size: 1.4rem;
+  text-align: center;
+}
+.person-titles {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.person-name {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+}
+.person-state {
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+.person-state.is-home {
+  color: var(--accent-text);
+}
+.source-row .row-icon.is-here {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.colours {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.colour-pick {
+  padding: 2px;
+  border: 2px solid transparent;
+  border-radius: var(--r-full);
+  background: none;
+  cursor: pointer;
+}
+.colour-pick[aria-checked='true'] {
+  border-color: var(--text);
+}
+.colour-pick .avatar {
+  inline-size: 36px;
+  block-size: 36px;
+}
+/* A day of presence history: home, away and asleep as a band over 24 hours */
+.days {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.day {
+  display: grid;
+  grid-template-columns: 5.5em minmax(0, 1fr);
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--fs-sm);
+}
+.day-band {
+  display: flex;
+  block-size: 14px;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.day-band span {
+  block-size: 100%;
+}
+.band-home {
+  background: var(--accent);
+}
+.band-asleep {
+  background: #4a4fc4;
+}
+.band-away {
+  background: var(--border-strong);
+}
+.band-unknown {
+  background: repeating-linear-gradient(45deg, var(--surface-3), var(--surface-3) 3px, var(--border) 3px, var(--border) 6px);
+}
+.band-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  font-size: var(--fs-xs);
+  color: var(--text-2);
+}
+.band-key span::before {
+  content: '';
+  display: inline-block;
+  inline-size: 10px;
+  block-size: 10px;
+  margin-inline-end: 4px;
+  border-radius: 2px;
+  vertical-align: -1px;
+  background: var(--surface-3);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.band-key .k-home::before {
+  background: var(--accent);
+}
+.band-key .k-asleep::before {
+  background: #4a4fc4;
+}
+.band-key .k-away::before {
+  background: var(--border-strong);
+}
+.band-key .k-unknown::before {
+  background: repeating-linear-gradient(45deg, var(--surface-3), var(--surface-3) 2px, var(--border) 2px, var(--border) 4px);
+}
+.source-add {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--s-2);
+}
+.source-add > :first-child {
+  flex: 1;
+  min-inline-size: 0;
+}
+
+/* The person's page: their avatar opens the picture editor */
+.avatar-change { position: relative; padding: 0; border: 0; background: none; border-radius: var(--r-full); cursor: pointer; }
+.avatar-change:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* The pencil sits at the top, so that the dot for using HomeSM now stays seen at the bottom */
+.avatar-change-mark { position: absolute; inset-inline-end: -2px; inset-block-start: -2px; display: grid; place-items: center; inline-size: 22px; block-size: 22px; border-radius: var(--r-full); background: var(--surface); color: var(--text-2); box-shadow: var(--shadow-1); border: 1px solid var(--border); }
+.avatar-change:hover .avatar-change-mark { color: var(--accent-text); }
+/* The picture editor */
+.pic-start { display: grid; gap: var(--s-3); }
+.pic-edit { display: grid; gap: var(--s-3); justify-items: center; }
+.pic-frame { position: relative; max-inline-size: 100%; border-radius: var(--r-md); overflow: hidden; background: var(--surface-3); touch-action: none; }
+.pic-canvas { display: block; cursor: grab; touch-action: none; }
+.pic-canvas:active { cursor: grabbing; }
+.pic-ring { position: absolute; inset: 0; pointer-events: none; border-radius: var(--r-md); background: radial-gradient(circle at center, transparent 0, transparent calc(50% - 1px), rgba(0, 0, 0, 0.45) 50%); }
+.pic-ring::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.9); }
+.pic-controls { display: grid; gap: var(--s-2); inline-size: min(100%, 320px); }
+.pic-range { display: grid; gap: 2px; }
+.pic-range-label { display: flex; justify-content: space-between; font-size: var(--fs-sm); }
+.pic-range input { inline-size: 100%; accent-color: var(--accent); }
+
+/* Groups inside groups (GroupTree.tsx): a tree, opened and closed; a search; each level's colour */
+.gtree-tools { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; margin-block: var(--s-2) var(--s-1); }
+.gtree-search { flex: 1 1 220px; display: flex; align-items: center; gap: var(--s-2); padding: 0 var(--s-3); min-block-size: 36px; border: 1px solid var(--border); border-radius: var(--r-full); background: var(--surface); color: var(--text-3); }
+.gtree-search input { flex: 1; border: 0; background: none; font: inherit; color: var(--text); outline: none; min-inline-size: 0; }
+.gtree-search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.gtree-buttons { display: flex; gap: var(--s-1); }
+.gtree { list-style: none; margin: 0; padding: 0; }
+.gtree .gtree { margin-inline-start: 13px; padding-inline-start: 14px; border-inline-start: 1.5px solid var(--border); }
+.gtree-node { position: relative; }
+.gtree .gtree > .gtree-node::before { content: ''; position: absolute; inset-inline-start: -14px; inset-block-start: 26px; inline-size: 12px; border-block-start: 1.5px solid var(--border); }
+.gtree-row { display: flex; align-items: center; gap: var(--s-1); border-radius: var(--r-md); }
+.gtree-row.is-top { margin-block-start: var(--s-2); }
+.gtree-toggle { flex: none; display: grid; place-items: center; inline-size: 26px; block-size: 26px; border: 0; border-radius: var(--r-full); background: none; color: var(--text-2); cursor: pointer; transition: transform var(--t-fast) var(--ease), background var(--t-fast); }
+.gtree-toggle:hover { background: var(--surface-2); }
+.gtree-toggle.is-open { transform: rotate(90deg); }
+.gtree-toggle.is-leaf { cursor: default; }
+.gtree-toggle.is-leaf:hover { background: none; }
+.gtree-link { flex: 1; min-inline-size: 0; display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2); border-radius: var(--r-md); color: inherit; text-decoration: none; }
+.gtree-link:hover { background: var(--surface-2); }
+.gtree-link:hover .row-title { color: var(--accent-text); }
+.gtree-link .row-title { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); }
+.gtree-row.is-top .gtree-link .row-title { font-weight: var(--fw-semibold); color: var(--text); }
+.gtree-link .row-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* On a phone what a group may do goes on in a second line, and its icon stays by the tree's branch. */
+@media (max-width: 599.98px) {
+  .gtree-link .row-sub { white-space: normal; }
+  .gtree-link .row-icon { align-self: flex-start; }
+  .gtree-row > .gtree-toggle { align-self: flex-start; margin-block-start: 13px; }
+}
+.gtree-faces { display: flex; flex: none; }
+.gtree-faces .avatar + .avatar { margin-inline-start: -6px; }
+.gtree-faces .avatar { box-shadow: 0 0 0 2px var(--surface); }
+@media (max-width: 560px) { .gtree-faces { display: none; } }
+.row-icon.gtree-level-0 { background: var(--accent-soft); color: var(--accent-text); }
+.row-icon.gtree-level-1 { background: var(--info-soft); color: var(--info-text); }
+.row-icon.gtree-level-2 { background: var(--warn-soft); color: var(--warn-text); }
+.row-icon.gtree-level-3 { background: var(--neutral-soft); color: var(--text-2); }
+.gtree-crumbs { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.gtree-crumbs a { color: inherit; }
+.gtree mark, .list mark { background: var(--warn-soft); color: inherit; border-radius: 3px; padding: 0 1px; }
+/* What each level adds, outermost first */
+.gtree-layers { list-style: none; margin: var(--s-2) 0; padding: 0; display: grid; gap: 6px; }
+.gtree-layer { display: grid; gap: 2px; padding: var(--s-2) var(--s-3); border-radius: var(--r-md); background: var(--surface-2); border-inline-start: 4px solid var(--border-strong); }
+.gtree-layer.gtree-level-0 { border-color: var(--accent); }
+.gtree-layer.gtree-level-1 { border-color: var(--info); margin-inline-start: 14px; }
+.gtree-layer.gtree-level-2 { border-color: var(--warn); margin-inline-start: 28px; }
+.gtree-layer.gtree-level-3 { border-color: var(--text-3); margin-inline-start: 42px; }
+.gtree-layer.is-this { background: var(--accent-soft); }
+.gtree-layer-from { font-size: var(--fs-xs); color: var(--text-2); text-transform: uppercase; letter-spacing: 0.04em; }
+.gtree-layer-from a { color: inherit; }
+.gtree-layer-what { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+.gtree-limit { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-sm); color: var(--warn-text); }
+.gtree-together { margin: var(--s-2) 0 0; }
+.gtree-sub { font-size: var(--fs-sm); font-weight: var(--fw-semibold); color: var(--text-2); margin: var(--s-3) 0 var(--s-1); }
+.gtree-through .row-title { color: var(--text-2); }
+/* A person's groups, a box each, those around one of theirs ticked through it */
+.gtree-checks .gtree-row { padding-block: 2px; }
+.gtree-check { flex: 1; min-inline-size: 0; display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2); border-radius: var(--r-md); cursor: pointer; }
+.gtree-check:hover { background: var(--surface-2); }
+.gtree-check input { inline-size: 18px; block-size: 18px; accent-color: var(--accent); flex: none; }
+.gtree-row.is-on .gtree-check { background: var(--accent-soft); }
+.gtree-row.is-on .row-title { font-weight: var(--fw-semibold); }
+.gtree-row.is-through .row-sub { color: var(--accent-text); }
+.gtree-row.is-through .gtree-check { cursor: default; }
+.gtree-open { flex: none; display: grid; place-items: center; inline-size: 32px; block-size: 32px; border-radius: var(--r-full); color: var(--text-3); }
+.gtree-open:hover { background: var(--surface-2); color: var(--accent-text); }
+.gtree-why .row-sub a { color: inherit; }
+
+/* The home's mode (ModeSheet.tsx): four choices, two by two on a phone */
+.mode-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-2);
+  margin-block-end: var(--s-3);
+}
+@media (min-width: 560px) {
+  .mode-choices {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.mode-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-block-size: 88px;
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.mode-choice:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+.mode-choice.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.mode-choice:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.mode-choice.is-on:disabled {
+  opacity: 1;
+}
+.mode-choice-name {
+  font-weight: var(--fw-semibold);
+}
+.mode-choice-text {
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+}
+.mode-choice.is-on .mode-choice-text {
+  color: inherit;
+}

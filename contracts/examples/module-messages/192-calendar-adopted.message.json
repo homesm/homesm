@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 31,
+  "result": {
+    "devices": [
+      { "entry": "calendar_7hd2ma", "device": "link_7hd2ma" }
+    ]
+  }
+}

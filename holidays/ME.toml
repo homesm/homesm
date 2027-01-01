@@ -1,0 +1,424 @@
+# The holidays of Montenegro, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Montenegro
+# - https://web.archive.org/web/20241227132503/https://wapi.gov.me/download-preview/927f23a3-db4e-4f65-9f29-ce3c9dde0c90?version=1.0
+# - https://web.archive.org/web/20250427181807/https://wapi.gov.me/download-preview/4f0b05a4-c85b-4eb2-bc29-0ad8363a9ba3?version=1.0
+
+format = 1
+country = "ME"
+updated = 2026-12-30
+languages = ["cnr"]
+source = "https://web.archive.org/web/20241227132503/https://wapi.gov.me/download-preview/927f23a3-db4e-4f65-9f29-ce3c9dde0c90?version=1.0"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "ME"
+name = { cnr = "Crna Gora", en = "Montenegro" }
+since = 2007-01-01
+
+[[area]]
+id = "ME:catholic"
+name = { cnr = "Crna Gora: katolici", en = "Montenegro: Catholic community" }
+group = true
+since = 2007-01-01
+
+[[area]]
+id = "ME:hebrew"
+name = { cnr = "Crna Gora: Jevreji", en = "Montenegro: Jewish community" }
+group = true
+since = 2007-01-01
+
+[[area]]
+id = "ME:islamic"
+name = { cnr = "Crna Gora: muslimani", en = "Montenegro: Muslim community" }
+group = true
+since = 2007-01-01
+
+[[area]]
+id = "ME:orthodox"
+name = { cnr = "Crna Gora: pravoslavci", en = "Montenegro: Orthodox community" }
+group = true
+since = 2007-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { cnr = "Nova godina", en = "New Year's Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "01-02"
+kind = "public"
+name = { cnr = "Nova godina", en = "New Year's Day" }
+
+[[day]]
+id = "christmas_eve_2"
+rule = "01-06"
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Badnji dan", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas_3"
+rule = "01-07"
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Božić", en = "Christmas" }
+
+[[day]]
+id = "christmas_4"
+rule = "01-08"
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Božić", en = "Christmas" }
+
+[[day]]
+id = "eid_al_fitr"
+rule = "table"
+dates = { 2007 = "10-13", 2008 = "10-01", 2009 = "09-20", 2010 = "09-10", 2011 = "08-30", 2012 = "08-19", 2013 = "08-08", 2014 = "07-29", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-04", 2020 = "05-24", 2021 = "05-13", 2022 = "05-02", 2023 = "04-21", 2024 = "04-10", 2025 = "03-30", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2007, 2008, 2009, 2010, 2011, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Ramazanski bajram", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_2"
+rule = "table"
+dates = { 2007 = "10-14", 2008 = "10-02", 2009 = "09-21", 2010 = "09-11", 2011 = "08-31", 2012 = "08-20", 2013 = "08-09", 2014 = "07-30", 2015 = "07-19", 2016 = "07-08", 2017 = "06-27", 2018 = "06-16", 2019 = "06-05", 2020 = "05-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "04-11", 2025 = "03-31", 2026 = "03-21", 2027 = "03-10", 2028 = "02-27", 2029 = "02-15", 2030 = "02-05", 2031 = "01-25", 2032 = "01-15", 2033 = "01-03", 2034 = "12-13", 2035 = "12-02", 2036 = "11-20", 2037 = "11-09", 2038 = "10-30", 2039 = "10-20", 2040 = "10-08", 2041 = "09-27", 2042 = "09-16", 2043 = "09-05", 2044 = "08-25", 2045 = "08-15", 2046 = "08-04", 2047 = "07-25", 2048 = "07-13", 2049 = "07-02", 2050 = "06-21" }
+estimated = [2007, 2008, 2009, 2010, 2011, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Ramazanski bajram", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_3"
+rule = "table"
+dates = { 2007 = "10-15", 2008 = "10-03", 2009 = "09-22", 2010 = "09-12", 2011 = "09-01", 2012 = "08-21", 2013 = "08-10", 2014 = "07-31", 2015 = "07-20", 2016 = "07-09", 2017 = "06-28", 2018 = "06-17", 2019 = "06-06", 2020 = "05-26", 2021 = "05-15", 2022 = "05-04", 2023 = "04-23", 2024 = "04-12", 2025 = "04-01", 2026 = "03-22", 2027 = "03-11", 2028 = "02-28", 2029 = "02-16", 2030 = "02-06", 2031 = "01-26", 2032 = "01-16", 2033 = "01-04", 2034 = "12-14", 2035 = "12-03", 2036 = "11-21", 2037 = "11-10", 2038 = "10-31", 2039 = "10-21", 2040 = "10-09", 2041 = "09-28", 2042 = "09-17", 2043 = "09-06", 2044 = "08-26", 2045 = "08-16", 2046 = "08-05", 2047 = "07-26", 2048 = "07-14", 2049 = "07-03", 2050 = "06-22" }
+estimated = [2007, 2008, 2009, 2010, 2011, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Ramazanski bajram", en = "Eid al-Fitr" }
+
+[[day]]
+id = "good_friday_2"
+rule = "easter -2"
+dates = { 2014 = false, 2017 = false, 2025 = false, 2028 = false, 2031 = false, 2034 = false, 2037 = false, 2038 = false, 2041 = false, 2045 = false, 2048 = false }
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Veliki petak", en = "Good Friday" }
+since = 2012-01-01
+until = 2094-12-31
+
+[[day]]
+id = "easter_2"
+rule = "easter +1"
+dates = { 2014 = false, 2017 = false, 2025 = false, 2028 = false, 2031 = false, 2034 = false, 2037 = false, 2038 = false, 2041 = false, 2045 = false, 2048 = false }
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Uskrs", en = "Easter" }
+since = 2012-01-01
+until = 2094-12-31
+
+[[day]]
+id = "pesach"
+rule = "table"
+dates = { 2007 = "04-03", 2008 = "04-20", 2009 = "04-09", 2010 = "03-30", 2011 = "04-19", 2012 = "04-07", 2013 = "03-26", 2014 = "04-15", 2015 = "04-04", 2016 = "04-23", 2017 = "04-11", 2018 = "03-31", 2019 = "04-20", 2020 = "04-09", 2021 = "03-28", 2022 = "04-16", 2023 = "04-06", 2024 = "04-23", 2025 = "04-13", 2026 = "04-02", 2027 = "04-22", 2028 = "04-11", 2029 = "03-31", 2030 = "04-18", 2031 = "04-08", 2032 = "03-27", 2033 = "04-14", 2034 = "04-04", 2035 = "04-24", 2036 = "04-12", 2037 = "03-31", 2038 = "04-20", 2039 = "04-09", 2040 = "03-29", 2041 = "04-16", 2042 = "04-05", 2043 = "04-25", 2044 = "04-12", 2045 = "04-02", 2046 = "04-21", 2047 = "04-11", 2048 = "03-29", 2049 = "04-17", 2050 = "04-07" }
+kind = "public"
+areas = ["ME:hebrew"]
+name = { cnr = "Pasha", en = "Pesach" }
+
+[[day]]
+id = "pesach_2"
+rule = "table"
+dates = { 2007 = "04-04", 2008 = "04-21", 2009 = "04-10", 2010 = "03-31", 2011 = "04-20", 2012 = "04-08", 2013 = "03-27", 2014 = "04-16", 2015 = "04-05", 2016 = "04-24", 2017 = "04-12", 2018 = "04-01", 2019 = "04-21", 2020 = "04-10", 2021 = "03-29", 2022 = "04-17", 2023 = "04-07", 2024 = "04-24", 2025 = "04-14", 2026 = "04-03", 2027 = "04-23", 2028 = "04-12", 2029 = "04-01", 2030 = "04-19", 2031 = "04-09", 2032 = "03-28", 2033 = "04-15", 2034 = "04-05", 2035 = "04-25", 2036 = "04-13", 2037 = "04-01", 2038 = "04-21", 2039 = "04-10", 2040 = "03-30", 2041 = "04-17", 2042 = "04-06", 2043 = "04-26", 2044 = "04-13", 2045 = "04-03", 2046 = "04-22", 2047 = "04-12", 2048 = "03-30", 2049 = "04-18", 2050 = "04-08" }
+kind = "public"
+areas = ["ME:hebrew"]
+name = { cnr = "Pasha", en = "Pesach" }
+
+[[day]]
+id = "good_friday_4"
+rule = "orthodox -2"
+dates = { 2014 = false, 2017 = false, 2025 = false, 2028 = false, 2031 = false, 2034 = false, 2037 = false, 2038 = false, 2041 = false, 2045 = false, 2048 = false }
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Veliki petak", en = "Good Friday" }
+since = 2012-01-01
+until = 2094-12-31
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { cnr = "Praznik rada", en = "Labour Day" }
+
+[[day]]
+id = "labour_day_2"
+rule = "05-02"
+kind = "public"
+name = { cnr = "Praznik rada", en = "Labour Day" }
+
+[[day]]
+id = "easter_4"
+rule = "orthodox +1"
+dates = { 2014 = false, 2017 = false, 2025 = false, 2028 = false, 2031 = false, 2034 = false, 2037 = false, 2038 = false, 2041 = false, 2045 = false, 2048 = false }
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Uskrs", en = "Easter" }
+since = 2012-01-01
+until = 2094-12-31
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { cnr = "Praznik rada (neradni dan)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "eid_al_adha"
+rule = "table"
+dates = { 2007 = "01-01", 2008 = "12-08", 2009 = "11-27", 2010 = "11-16", 2011 = "11-06", 2012 = "10-26", 2013 = "10-15", 2014 = "10-05", 2015 = "09-24", 2016 = "09-13", 2017 = "09-02", 2018 = "08-22", 2019 = "08-11", 2020 = "07-31", 2021 = "07-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2007, 2008, 2009, 2010, 2011, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Kurbanski bajram", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_adha_2"
+rule = "table"
+dates = { 2007 = "01-02", 2008 = "12-09", 2009 = "11-28", 2010 = "11-17", 2011 = "11-07", 2012 = "10-27", 2013 = "10-16", 2014 = "10-06", 2015 = "09-25", 2016 = "09-14", 2017 = "09-03", 2018 = "08-23", 2019 = "08-12", 2020 = "08-01", 2021 = "07-21", 2022 = "07-10", 2023 = "06-29", 2024 = "06-17", 2025 = "06-07", 2026 = "05-28", 2027 = "05-17", 2028 = "05-06", 2029 = "04-25", 2030 = "04-14", 2031 = "04-03", 2032 = "03-23", 2033 = "03-12", 2034 = "03-02", 2035 = "02-19", 2036 = "02-08", 2037 = "01-27", 2038 = "01-17", 2039 = "01-06", 2040 = "12-15", 2041 = "12-05", 2042 = "11-24", 2043 = "11-13", 2044 = "11-01", 2045 = "10-22", 2046 = "10-11", 2047 = "10-01", 2048 = "09-20", 2049 = "09-09", 2050 = "08-29" }
+estimated = [2007, 2008, 2009, 2010, 2011, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Kurbanski bajram", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_adha_3"
+rule = "table"
+dates = { 2007 = "12-20", 2008 = "12-10", 2009 = "11-29", 2010 = "11-18", 2011 = "11-08", 2012 = "10-28", 2013 = "10-17", 2014 = "10-07", 2015 = "09-26", 2016 = "09-15", 2017 = "09-04", 2018 = "08-24", 2019 = "08-13", 2020 = "08-02", 2021 = "07-22", 2022 = "07-11", 2023 = "06-30", 2024 = "06-18", 2025 = "06-08", 2026 = "05-29", 2027 = "05-18", 2028 = "05-07", 2029 = "04-26", 2030 = "04-15", 2031 = "04-04", 2032 = "03-24", 2033 = "03-13", 2034 = "03-03", 2035 = "02-20", 2036 = "02-09", 2037 = "01-28", 2038 = "01-18", 2039 = "01-07", 2040 = "12-16", 2041 = "12-06", 2042 = "11-25", 2043 = "11-14", 2044 = "11-02", 2045 = "10-23", 2046 = "10-12", 2047 = "10-02", 2048 = "09-21", 2049 = "09-10", 2050 = "08-30" }
+estimated = [2007, 2008, 2009, 2010, 2011, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Kurbanski bajram", en = "Eid al-Adha" }
+
+[[day]]
+id = "independence_day"
+rule = "05-21"
+kind = "public"
+name = { cnr = "Dan nezavisnosti", en = "Independence Day" }
+
+[[day]]
+id = "independence_day_2"
+rule = "05-22"
+kind = "public"
+name = { cnr = "Dan nezavisnosti", en = "Independence Day" }
+
+[[day]]
+id = "statehood_day"
+rule = "07-13"
+kind = "public"
+name = { cnr = "Dan državnosti", en = "Statehood Day" }
+
+[[day]]
+id = "statehood_day_2"
+rule = "07-14"
+kind = "public"
+name = { cnr = "Dan državnosti", en = "Statehood Day" }
+
+[[day]]
+id = "yom_kippur"
+rule = "table"
+dates = { 2007 = "09-22", 2008 = "10-09", 2009 = "09-28", 2010 = "09-18", 2011 = "10-08", 2012 = "09-26", 2013 = "09-14", 2014 = "10-04", 2015 = "09-23", 2016 = "10-12", 2017 = "09-30", 2018 = "09-19", 2019 = "10-09", 2020 = "09-28", 2021 = "09-16", 2022 = "10-05", 2023 = "09-25", 2024 = "10-12", 2025 = "10-02", 2026 = "09-21", 2027 = "10-11", 2028 = "09-30", 2029 = "09-19", 2030 = "10-07", 2031 = "09-27", 2032 = "09-15", 2033 = "10-03", 2034 = "09-23", 2035 = "10-13", 2036 = "10-01", 2037 = "09-19", 2038 = "10-09", 2039 = "09-28", 2040 = "09-17", 2041 = "10-05", 2042 = "09-24", 2043 = "10-14", 2044 = "10-01", 2045 = "09-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-17", 2049 = "10-06", 2050 = "09-26" }
+kind = "public"
+areas = ["ME:hebrew"]
+name = { cnr = "Jom Kipur", en = "Yom Kippur" }
+
+[[day]]
+id = "yom_kippur_2"
+rule = "table"
+dates = { 2007 = "09-23", 2008 = "10-10", 2009 = "09-29", 2010 = "09-19", 2011 = "10-09", 2012 = "09-27", 2013 = "09-15", 2014 = "10-05", 2015 = "09-24", 2016 = "10-13", 2017 = "10-01", 2018 = "09-20", 2019 = "10-10", 2020 = "09-29", 2021 = "09-17", 2022 = "10-06", 2023 = "09-26", 2024 = "10-13", 2025 = "10-03", 2026 = "09-22", 2027 = "10-12", 2028 = "10-01", 2029 = "09-20", 2030 = "10-08", 2031 = "09-28", 2032 = "09-16", 2033 = "10-04", 2034 = "09-24", 2035 = "10-14", 2036 = "10-02", 2037 = "09-20", 2038 = "10-10", 2039 = "09-29", 2040 = "09-18", 2041 = "10-06", 2042 = "09-25", 2043 = "10-15", 2044 = "10-02", 2045 = "09-22", 2046 = "10-11", 2047 = "10-01", 2048 = "09-18", 2049 = "10-07", 2050 = "09-27" }
+kind = "public"
+areas = ["ME:hebrew"]
+name = { cnr = "Jom Kipur", en = "Yom Kippur" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Svi Sveti", en = "All Saints' Day" }
+
+[[day]]
+id = "njegos_day"
+rule = "11-13"
+kind = "public"
+name = { cnr = "Njegošev dan", en = "Njegos Day" }
+since = 2022-01-01
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Badnji dan", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Božić", en = "Christmas" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Božić", en = "Christmas" }
+
+[[day]]
+id = "easter"
+rule = "table"
+dates = { 2007 = "04-09", 2010 = "04-05", 2011 = "04-25", 2014 = "04-21", 2017 = "04-17", 2025 = "04-21", 2028 = "04-17", 2031 = "04-14", 2034 = "04-10", 2037 = "04-06", 2038 = "04-26", 2041 = "04-22", 2045 = "04-10", 2048 = "04-06" }
+kind = "public"
+areas = ["ME:catholic", "ME:orthodox"]
+name = { cnr = "Uskrs", en = "Easter" }
+
+[[day]]
+id = "easter_3"
+rule = "table"
+dates = { 2008 = "03-24", 2009 = "04-13" }
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Uskrs", en = "Easter" }
+
+[[day]]
+id = "easter_5"
+rule = "table"
+dates = { 2008 = "04-28", 2009 = "04-20" }
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Uskrs", en = "Easter" }
+
+[[day]]
+id = "eid_al_adha_4"
+rule = "table"
+dates = { 2007 = "12-21", 2039 = "12-26" }
+estimated = [2007, 2039]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Kurbanski bajram", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_adha_5"
+rule = "table"
+dates = { 2007 = "12-22", 2039 = "12-27" }
+estimated = [2007, 2039]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Kurbanski bajram", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_adha_6"
+rule = "table"
+dates = { 2039 = "12-28" }
+estimated = [2039]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Kurbanski bajram", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_fitr_4"
+rule = "table"
+dates = { 2033 = "12-23" }
+estimated = [2033]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Ramazanski bajram", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_5"
+rule = "table"
+dates = { 2033 = "12-24" }
+estimated = [2033]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Ramazanski bajram", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_6"
+rule = "table"
+dates = { 2033 = "12-25" }
+estimated = [2033]
+kind = "public"
+areas = ["ME:islamic"]
+name = { cnr = "Ramazanski bajram", en = "Eid al-Fitr" }
+
+[[day]]
+id = "good_friday"
+rule = "table"
+dates = { 2007 = "04-06", 2010 = "04-02", 2011 = "04-22", 2014 = "04-18", 2017 = "04-14", 2025 = "04-18", 2028 = "04-14", 2031 = "04-11", 2034 = "04-07", 2037 = "04-03", 2038 = "04-23", 2041 = "04-19", 2045 = "04-07", 2048 = "04-03" }
+kind = "public"
+areas = ["ME:catholic", "ME:orthodox"]
+name = { cnr = "Veliki petak", en = "Good Friday" }
+
+[[day]]
+id = "good_friday_3"
+rule = "table"
+dates = { 2008 = "03-21", 2009 = "04-10" }
+kind = "public"
+areas = ["ME:catholic"]
+name = { cnr = "Veliki petak", en = "Good Friday" }
+
+[[day]]
+id = "good_friday_5"
+rule = "table"
+dates = { 2008 = "04-25", 2009 = "04-17" }
+kind = "public"
+areas = ["ME:orthodox"]
+name = { cnr = "Veliki petak", en = "Good Friday" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "05-23; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { cnr = "Dan nezavisnosti (neradni dan)", en = "Independence Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { cnr = "Nova godina (neradni dan)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "njegos_day_2"
+rule = "table"
+dates = { 2024 = "11-14" }
+kind = "public"
+name = { cnr = "Njegošev dan", en = "Njegos Day" }
+
+[[day]]
+id = "njegos_day_observed"
+rule = "11-14; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { cnr = "Njegošev dan (neradni dan)", en = "Njegos Day (observed)" }
+since = 2022-01-01
+
+[[day]]
+id = "statehood_day_observed"
+rule = "07-15; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { cnr = "Dan državnosti (neradni dan)", en = "Statehood Day (observed)" }
+
+[[day]]
+id = "ecological_state_day"
+rule = "09-20"
+kind = "observance"
+name = { cnr = "Dan Ekološke države", en = "Ecological State Day" }
+since = 2022-01-01

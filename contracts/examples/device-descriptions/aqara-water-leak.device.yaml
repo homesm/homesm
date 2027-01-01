@@ -1,0 +1,23 @@
+# A Zigbee leak sensor. Its alarm comes through the IAS Zone cluster, the same
+# cluster a door sensor uses; the description declares the kind, so it is
+# shown, named and grouped as a leak sensor.
+format: 1
+id: aqara.water_leak_sensor_sjcgq11lm
+maker: Aqara
+model: SJCGQ11LM
+title: Aqara water leak sensor
+protocol: zigbee
+kind: leak_sensor
+match:
+  - {zigbee_manufacturer: LUMI, zigbee_model: lumi.sensor_wleak.aq1}
+parts:
+  - id: main
+    zigbee_endpoint: 1
+    capabilities:
+      - capability: water_leak
+        reports_every: PT1H10M
+        values:
+          leak:
+            zigbee: {cluster: 0x0500, attribute: 0x0002, bit: 0}
+      - capability: signal
+notes: Hold the button for five seconds until the light blinks to pair it.

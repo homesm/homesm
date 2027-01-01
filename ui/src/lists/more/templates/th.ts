@@ -1,0 +1,61 @@
+// The UI's own templates in Thai (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "จัดกระเป๋าเดินทาง",
+    kind: "todo",
+    items: [
+      { text: "พาสปอร์ตหรือบัตรประชาชน", important: true, tags: ["เอกสาร"] },
+      { text: "ตั๋วและใบจอง", important: true, tags: ["เอกสาร"] },
+      { text: "ที่ชาร์จโทรศัพท์", tags: ["ไอที"] },
+      { text: "หัวแปลงปลั๊ก", tags: ["ไอที"] },
+      { text: "หูฟัง", tags: ["ไอที"] },
+      { text: "ยา", tags: ["สุขภาพ"] },
+      { text: "แปรงสีฟันและยาสีฟัน", tags: ["อาบน้ำ"] },
+      { text: "แชมพูและสบู่", tags: ["อาบน้ำ"] },
+      { text: "ครีมกันแดด", tags: ["อาบน้ำ"] },
+      { text: "ชุดชั้นในและถุงเท้า", tags: ["เสื้อผ้า"] },
+      { text: "ชุดนอน", tags: ["เสื้อผ้า"] },
+      { text: "เสื้อแจ็กเก็ต", tags: ["เสื้อผ้า"] },
+      { text: "รองเท้าที่ใส่สบาย", tags: ["เสื้อผ้า"] },
+      { text: "แว่นกันแดด" },
+      { text: "หนังสือหรือเครื่องอ่านอีบุ๊ก" },
+      { text: "ขวดน้ำ" },
+      { text: "กุญแจ", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "ทำความสะอาดประจำสัปดาห์",
+    kind: "chores",
+    items: [
+      { text: "ดูดฝุ่น", icon: "🧹", part: "morning", stars: 2 },
+      { text: "ล้างห้องน้ำ", icon: "🧽", stars: 3 },
+      { text: "เปลี่ยนผ้าปูที่นอน", icon: "🛏️", stars: 2 },
+      { text: "รดน้ำต้นไม้", icon: "🪴", stars: 1 },
+      { text: "เอาขยะไปทิ้ง", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "เก็บจานออกจากเครื่องล้างจาน", icon: "🍽️", stars: 1 },
+      { text: "ซักผ้า", icon: "🧺", stars: 2 },
+      { text: "เก็บห้องของตัวเอง", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "ปาร์ตี้",
+    kind: "shopping",
+    items: [
+      { text: "มันฝรั่งทอด", section: "sweets" },
+      { text: "ถั่ว", section: "pantry" },
+      { text: "ขนมปัง", section: "bakery" },
+      { text: "ชีส", section: "dairy" },
+      { text: "ผลไม้", section: "produce" },
+      { text: "น้ำผลไม้", section: "drinks" },
+      { text: "น้ำแร่อัดแก๊ส", section: "drinks" },
+      { text: "น้ำแข็ง", section: "frozen" },
+      { text: "กระดาษเช็ดปาก", section: "household" },
+      { text: "เทียน", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

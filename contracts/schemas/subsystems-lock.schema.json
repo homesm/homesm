@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/subsystems-lock.schema.json",
+  "title": "The lock file of the subsystems, format 1",
+  "description": "subsystems.lock at the repository's root: for every subsystem program a package of HomeSM bundles (zeesm, zwsm, mtsm, thsm, tssm), the repository it lives in, its released version, the commit that was built from, and the SHA-256 of each program. tools/subsystems.mjs writes and checks it; packaging/dist.sh bundles a program only when it is the one named here. See docs/development/ci.md, \"The lock file of the subsystems\".",
+  "type": "object",
+  "required": ["format", "subsystems"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": 1 },
+    "subsystems": {
+      "description": "One entry per subsystem, under the short name of its program. At most 16.",
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 16,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9]{1,15}$" },
+      "additionalProperties": { "$ref": "#/$defs/subsystem" }
+    }
+  },
+  "$defs": {
+    "subsystem": {
+      "type": "object",
+      "required": ["repository", "commit", "programs"],
+      "additionalProperties": false,
+      "properties": {
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$",
+          "description": "The repository the subsystem lives in, as owner/name on GitHub: homesm/zeesm."
+        },
+        "dev_until_beta": {
+          "const": true,
+          "description": "The subsystem has no beta yet: until its first one HomeSM takes its newest dev build. The first beta or stable version the entry names takes this field away. Without it a package takes betas and stable versions only."
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,8})(\\.(0|[1-9][0-9]{0,8})){2}(-(dev|beta)\\.[1-9][0-9]{0,8})?$",
+          "description": "The released version the programs are from, as in the release's tag v<version>: 0.9.0-beta.1 is a beta, 0.9.0 a stable version, and 0.9.0-dev.3 the build of a merge, which a package takes only with dev_until_beta. An entry without it names a build made from a checkout, which no release holds: GitHub builds no package with it."
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$",
+          "description": "The commit of that repository the programs were built from: all 40 digits, as the build records them in out/<name>/SOURCE. A shortened commit is not one."
+        },
+        "profile": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,31}$",
+          "description": "The Cargo profile of the build, from out/<name>/SOURCE. Packages people install take only module, which an entry without it stands for."
+        },
+        "programs": {
+          "description": "Every program of this subsystem a package bundles, under its file name in out/<name>/: <name>.riscv64 for an SMHUB and RISC-V Linux, <name>.x86_64 for x86-64 Linux, <name>.exe for Windows, <name>.aarch64 and <name>.armv7 for ARM Linux, <name>.android_aarch64 and <name>.android_armv7 for Android, <name>.macos_aarch64 and <name>.macos_x86_64 for macOS; and beside them <name>.licences, the licence texts of its libraries, which every package takes. Packages people install are built only when there is one for each of them, and the licence texts. At most 12.",
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 12,
+          "propertyNames": { "pattern": "^[a-z][a-z0-9]{1,15}\\.[a-z0-9_]{1,15}$" },
+          "additionalProperties": { "$ref": "#/$defs/program" }
+        }
+      }
+    },
+    "program": {
+      "type": "object",
+      "required": ["sha256"],
+      "additionalProperties": false,
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "The SHA-256 of the program's file, in lower-case hexadecimal."
+        }
+      }
+    }
+  }
+}

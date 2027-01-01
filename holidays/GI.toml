@@ -1,0 +1,276 @@
+# The holidays of Gibraltar, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Gibraltar
+# - https://web.archive.org/web/20250714134510/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/1999s073.pdf
+# - https://web.archive.org/web/20250714134609/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2000s041.pdf
+# - https://web.archive.org/web/20250713064759/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2002s094.pdf
+# - https://web.archive.org/web/20250713065008/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2003s105.pdf
+# - https://web.archive.org/web/20250713071914/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2004s069.pdf
+# - https://web.archive.org/web/20250713072021/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2005s111.pdf
+# - https://web.archive.org/web/20250713072021/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2006s122.pdf
+# - https://web.archive.org/web/20250713072026/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2007s113.pdf
+# - https://web.archive.org/web/20250713072221/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2008s073.pdf
+# - https://web.archive.org/web/20250713072222/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2009s049.pdf
+# - https://web.archive.org/web/20250713072228/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2010s149.pdf
+# - https://web.archive.org/web/20250713073334/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2011s189.pdf
+# - https://web.archive.org/web/20250713162959/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2012s146.pdf
+# - https://web.archive.org/web/20250713103345/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2013s149.pdf
+# - https://web.archive.org/web/20250713163521/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2014s203.pdf
+# - https://web.archive.org/web/20250713164519/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2015s196.pdf
+# - https://web.archive.org/web/20250713073752/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2016s217.pdf
+# - https://web.archive.org/web/20250714135250/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2017s224.pdf
+# - https://web.archive.org/web/20250713071343/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2018s229.pdf
+# - https://web.archive.org/web/20250714135425/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/2019s217.pdf
+# - https://web.archive.org/web/20250421063152/https://www.gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2020-5593/download
+# - https://web.archive.org/web/20250414134257/https://www.gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2021-6286/version/21-10-2021/download
+# - https://web.archive.org/web/20240831014104/https://www.gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2022-6735/version/22-02-2023/download
+# - https://web.archive.org/web/20250502030403/https://www.gibraltarlaws.gov.gi/legislations/bank-and-public-holidays-order-2023-7215/version/06-11-2023/download
+
+format = 1
+country = "GI"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250714134510/https://www.gibraltarlaws.gov.gi/uploads/legislations/banking-and-financial-dealings/B&P%20Holidays/1999s073.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GI"
+name = { en = "Gibraltar" }
+since = 2000-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "winter_midterm_bank_holiday"
+rule = "3rd mon in feb"
+kind = "public"
+name = { en = "Winter Midterm Bank Holiday" }
+since = 2025-01-01
+
+[[day]]
+id = "commonwealth_day"
+rule = "2nd mon in mar"
+kind = "public"
+name = { en = "Commonwealth Day" }
+until = 2020-12-31
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "workers_memorial_day"
+rule = "04-28"
+kind = "public"
+name = { en = "Workers' Memorial Day" }
+since = 2016-01-01
+
+[[day]]
+id = "may_day"
+rule = "05-01"
+dates = { 2007 = "05-07", 2008 = "05-05", 2009 = "05-04" }
+kind = "public"
+name = { en = "May Day" }
+
+[[day]]
+id = "may_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { en = "May Day (observed)" }
+
+[[day]]
+id = "spring_bank_holiday"
+rule = "last mon in may"
+dates = { 2012 = "06-04", 2022 = "06-02" }
+kind = "public"
+name = { en = "Spring Bank Holiday" }
+
+[[day]]
+id = "kings_birthday"
+rule = "mon >= 06-10"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2025-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "mon >= 06-13"
+dates = { 2002 = "06-10", 2018 = "06-11" }
+kind = "public"
+name = { en = "Queen's Birthday" }
+until = 2022-12-31
+
+[[day]]
+id = "late_summer_bank_holiday"
+rule = "last mon in aug"
+kind = "public"
+name = { en = "Late Summer Bank Holiday" }
+since = 2008-01-01
+
+[[day]]
+id = "summer_bank_holiday"
+rule = "last mon in aug"
+kind = "public"
+name = { en = "Summer Bank Holiday" }
+since = 2002-01-01
+until = 2007-12-31
+
+[[day]]
+id = "gibraltar_national_day"
+rule = "09-10"
+dates = { 2016 = "09-05", 2017 = "09-04" }
+kind = "public"
+name = { en = "Gibraltar National Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "bank_holiday"
+rule = "table"
+dates = { 2009 = "01-12" }
+kind = "public"
+name = { en = "Bank Holiday" }
+
+[[day]]
+id = "commonwealth_day_2"
+rule = "table"
+dates = { 2021 = "02-15", 2022 = "02-21" }
+kind = "public"
+name = { en = "Commonwealth Day" }
+
+[[day]]
+id = "day_75th_anniversary_of_ve_day"
+rule = "table"
+dates = { 2020 = "05-08" }
+kind = "public"
+name = { en = "75th Anniversary of VE Day" }
+
+[[day]]
+id = "evacuation_commemoration_day"
+rule = "table"
+dates = { 2015 = "09-07" }
+kind = "public"
+name = { en = "Evacuation Commemoration Day" }
+
+[[day]]
+id = "gibraltar_national_day_observed"
+rule = "09-10; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+dates = { 2016 = false, 2017 = false }
+kind = "public"
+name = { en = "Gibraltar National Day (observed)" }
+
+[[day]]
+id = "kings_birthday_2"
+rule = "table"
+dates = { 2023 = "06-19", 2024 = "06-17" }
+kind = "public"
+name = { en = "King's Birthday" }
+
+[[day]]
+id = "late_summer_bank_holiday_2"
+rule = "table"
+dates = { 2000 = "08-28", 2001 = "08-27" }
+kind = "public"
+name = { en = "Late Summer Bank Holiday" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "platinum_jubilee"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Platinum Jubilee" }
+
+[[day]]
+id = "queens_diamond_jubilee"
+rule = "table"
+dates = { 2012 = "06-05" }
+kind = "public"
+name = { en = "Queen's Diamond Jubilee" }
+
+[[day]]
+id = "special_kings_coronation_bank_holiday"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "public"
+name = { en = "Special King's Coronation Bank Holiday" }
+
+[[day]]
+id = "tercentenary_holiday"
+rule = "table"
+dates = { 2004 = "08-04" }
+kind = "public"
+name = { en = "Tercentenary Holiday" }
+
+[[day]]
+id = "winter_midterm_bank_holiday_2"
+rule = "table"
+dates = { 2023 = "02-20", 2024 = "02-12" }
+kind = "public"
+name = { en = "Winter Midterm Bank Holiday" }
+
+[[day]]
+id = "workers_memorial_day_2"
+rule = "table"
+dates = { 2013 = "04-26", 2014 = "04-28", 2015 = "04-27" }
+kind = "public"
+name = { en = "Workers' Memorial Day" }
+
+[[day]]
+id = "workers_memorial_day_observed"
+rule = "04-26; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { en = "Workers' Memorial Day (observed)" }
+since = 2018-01-01
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

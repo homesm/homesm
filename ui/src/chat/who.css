@@ -1,0 +1,49 @@
+/* "Who reads this" (Who.tsx). */
+.chat-who {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-block-end: var(--s-4);
+}
+.chat-who p {
+  margin: 0;
+}
+.chat-who-title {
+  font-size: var(--fs-md);
+  margin: var(--s-2) 0 0;
+}
+.chat-who-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.chat-who-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: var(--tap);
+}
+.chat-who-name {
+  flex: 1;
+  min-inline-size: 0;
+}
+.chat-who-add {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.chat-who-more {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.chat-who-name-form {
+  display: flex;
+  gap: var(--s-2);
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.chat-who-name-form .field {
+  flex: 1;
+  min-inline-size: 12rem;
+}

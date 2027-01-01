@@ -1,0 +1,87 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "e36a10", "seq": 0 },
+    "devices": [
+      {
+        "device": "garage_battery",
+        "identifiers": [ { "scheme": "vendor", "value": "homesm.sim:garage_battery" } ],
+        "maker": "homesm",
+        "model": "Simulated home battery",
+        "model_id": "sim.home_battery",
+        "kind": "home_battery",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main", "label": "Garage battery",
+            "capabilities": [
+              { "capability": "energy_storage", "values": ["capacity", "reserve", "mode"] },
+              { "capability": "energy_meter", "values": ["exported"] },
+              { "capability": "power_measurement" }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "roof_inverter",
+        "identifiers": [ { "scheme": "vendor", "value": "homesm.sim:roof_inverter" } ],
+        "maker": "homesm",
+        "model": "Simulated solar inverter",
+        "model_id": "sim.solar_inverter",
+        "kind": "solar_inverter",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main", "label": "Roof inverter",
+            "capabilities": [
+              { "capability": "energy_meter", "values": ["exported"] },
+              { "capability": "power_measurement" }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "gas_meter",
+        "identifiers": [ { "scheme": "vendor", "value": "homesm.sim:gas_meter" } ],
+        "maker": "homesm",
+        "model": "Simulated gas meter",
+        "model_id": "sim.gas_meter",
+        "kind": "gas_meter",
+        "availability": "online",
+        "parts": [
+          { "part": "main", "label": "Gas", "capabilities": [ { "capability": "gas_meter", "values": ["flow"] } ] }
+        ]
+      },
+      {
+        "device": "water_meter",
+        "identifiers": [ { "scheme": "vendor", "value": "homesm.sim:water_meter" } ],
+        "maker": "homesm",
+        "model": "Simulated water meter",
+        "model_id": "sim.water_meter",
+        "kind": "water_meter",
+        "availability": "online",
+        "parts": [
+          { "part": "main", "label": "Water", "capabilities": [ { "capability": "water_meter", "values": ["flow", "temperature"] } ] }
+        ]
+      },
+      {
+        "device": "district_heat",
+        "identifiers": [ { "scheme": "vendor", "value": "homesm.sim:district_heat" } ],
+        "maker": "homesm",
+        "model": "Simulated heat meter",
+        "model_id": "sim.heat_meter",
+        "kind": "heat_meter",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main", "label": "District heating",
+            "capabilities": [
+              { "capability": "heat_meter", "values": ["power", "volume", "supply_temperature", "return_temperature", "flow"] }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

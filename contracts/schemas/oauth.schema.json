@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/oauth.schema.json",
+  "title": "OAuth for AI assistants that connect from away",
+  "description": "What a home serves and takes as the OAuth 2.1 resource server and authorization server of its MCP endpoint: the two metadata documents, a client's registration and the answer to it, a client's own document, the token endpoint's answer, and an error of the token, registration or revocation endpoint. See docs/contracts/mcp.md, \"From anywhere\".",
+  "oneOf": [
+    { "$ref": "#/$defs/resource_metadata" },
+    { "$ref": "#/$defs/server_metadata" },
+    { "$ref": "#/$defs/registration" },
+    { "$ref": "#/$defs/registered" },
+    { "$ref": "#/$defs/client_document" },
+    { "$ref": "#/$defs/tokens" },
+    { "$ref": "#/$defs/error" }
+  ],
+  "$defs": {
+    "address": {
+      "description": "The home's address: https and a host, or http and this machine itself.",
+      "type": "string",
+      "pattern": "^(https://[a-z0-9]([a-z0-9.-]{0,251}[a-z0-9])?(:[0-9]{1,5})?|http://(127\\.0\\.0\\.1|localhost)(:[0-9]{1,5})?)$"
+    },
+    "scope": { "type": "string", "enum": ["see", "control"] },
+    "redirect": {
+      "description": "A redirect address: https, or http to the client's own machine; no fragment.",
+      "type": "string",
+      "maxLength": 2000,
+      "pattern": "^(https://[^#\\s]+|http://(localhost|127\\.0\\.0\\.1|\\[::1\\])(:[0-9]{1,5})?(/[^#\\s]*)?)$"
+    },
+    "secret": {
+      "description": "A code or token: the home's name at Remote Link and a dot when it has one, g and a dot when it is a token of a connection made for the connector gateway's address, then letters, digits, - and _. To be passed on as it is.",
+      "type": "string",
+      "pattern": "^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)?(g\\.)?[A-Za-z0-9_-]{43,128}$"
+    },
+    "resource_metadata": {
+      "description": "GET /.well-known/oauth-protected-resource/mcp/v1 (RFC 9728).",
+      "type": "object",
+      "required": ["resource", "authorization_servers", "scopes_supported", "bearer_methods_supported"],
+      "additionalProperties": false,
+      "properties": {
+        "resource": { "type": "string", "pattern": "^https?://[^/]+/mcp/v1$", "description": "The home's address and /mcp/v1." },
+        "authorization_servers": { "type": "array", "items": { "$ref": "#/$defs/address" }, "minItems": 1, "maxItems": 1 },
+        "scopes_supported": { "type": "array", "items": { "$ref": "#/$defs/scope" }, "uniqueItems": true },
+        "bearer_methods_supported": { "type": "array", "items": { "const": "header" }, "minItems": 1, "maxItems": 1 },
+        "resource_name": { "type": "string", "maxLength": 60 }
+      }
+    },
+    "server_metadata": {
+      "description": "GET /.well-known/oauth-authorization-server (RFC 8414).",
+      "type": "object",
+      "required": [
+        "issuer",
+        "authorization_endpoint",
+        "token_endpoint",
+        "registration_endpoint",
+        "revocation_endpoint",
+        "scopes_supported",
+        "response_types_supported",
+        "response_modes_supported",
+        "grant_types_supported",
+        "token_endpoint_auth_methods_supported",
+        "revocation_endpoint_auth_methods_supported",
+        "code_challenge_methods_supported",
+        "client_id_metadata_document_supported",
+        "authorization_response_iss_parameter_supported"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "issuer": { "$ref": "#/$defs/address" },
+        "authorization_endpoint": { "type": "string", "pattern": "^https?://[^/]+/oauth/authorize$" },
+        "token_endpoint": { "type": "string", "pattern": "^https?://[^/]+/oauth/token$" },
+        "registration_endpoint": { "type": "string", "pattern": "^https?://[^/]+/oauth/register$" },
+        "revocation_endpoint": { "type": "string", "pattern": "^https?://[^/]+/oauth/revoke$" },
+        "scopes_supported": { "type": "array", "items": { "$ref": "#/$defs/scope" }, "uniqueItems": true },
+        "response_types_supported": { "type": "array", "items": { "const": "code" }, "minItems": 1, "maxItems": 1 },
+        "response_modes_supported": { "type": "array", "items": { "const": "query" }, "minItems": 1, "maxItems": 1 },
+        "grant_types_supported": { "type": "array", "items": { "enum": ["authorization_code", "refresh_token"] }, "minItems": 2, "uniqueItems": true },
+        "token_endpoint_auth_methods_supported": { "type": "array", "items": { "const": "none" }, "minItems": 1, "maxItems": 1 },
+        "revocation_endpoint_auth_methods_supported": { "type": "array", "items": { "const": "none" }, "minItems": 1, "maxItems": 1 },
+        "code_challenge_methods_supported": { "type": "array", "items": { "const": "S256" }, "minItems": 1, "maxItems": 1 },
+        "client_id_metadata_document_supported": { "const": true },
+        "authorization_response_iss_parameter_supported": { "const": true }
+      }
+    },
+    "registration": {
+      "description": "The body of POST /oauth/register (RFC 7591). Fields the home does not name are passed over.",
+      "type": "object",
+      "required": ["redirect_uris"],
+      "not": { "required": ["client_id"] },
+      "properties": {
+        "redirect_uris": { "type": "array", "items": { "$ref": "#/$defs/redirect" }, "minItems": 1, "maxItems": 10 },
+        "client_name": { "type": "string", "description": "Shown to the person, its first 60 characters." },
+        "client_uri": { "type": "string" }
+      }
+    },
+    "registered": {
+      "description": "The answer to a registration, status 201.",
+      "type": "object",
+      "required": ["client_id", "client_id_issued_at", "client_name", "redirect_uris", "token_endpoint_auth_method", "grant_types", "response_types"],
+      "additionalProperties": false,
+      "properties": {
+        "client_id": { "type": "string", "pattern": "^oc_[a-z0-9]{16}$" },
+        "client_id_issued_at": { "type": "integer", "minimum": 0, "description": "Seconds since 1970." },
+        "client_name": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "redirect_uris": { "type": "array", "items": { "$ref": "#/$defs/redirect" }, "minItems": 1, "maxItems": 10 },
+        "token_endpoint_auth_method": { "const": "none" },
+        "grant_types": { "type": "array", "items": { "enum": ["authorization_code", "refresh_token"] }, "minItems": 2, "uniqueItems": true },
+        "response_types": { "type": "array", "items": { "const": "code" }, "minItems": 1, "maxItems": 1 }
+      }
+    },
+    "client_document": {
+      "description": "A client's own document at the https address that is its client_id (a Client ID Metadata Document), as the home takes it. Its other fields are passed over.",
+      "type": "object",
+      "required": ["client_id", "client_name", "redirect_uris"],
+      "not": { "required": ["client_secret"] },
+      "properties": {
+        "client_id": { "type": "string", "pattern": "^https://[^/?#@\\s]+/[^#\\s]+$", "maxLength": 2000 },
+        "client_name": { "type": "string", "minLength": 1 },
+        "redirect_uris": { "type": "array", "items": { "$ref": "#/$defs/redirect" }, "minItems": 1, "maxItems": 10 },
+        "token_endpoint_auth_method": { "const": "none" }
+      }
+    },
+    "tokens": {
+      "description": "The answer of POST /oauth/token, status 200.",
+      "type": "object",
+      "required": ["access_token", "token_type", "expires_in", "refresh_token", "scope"],
+      "additionalProperties": false,
+      "properties": {
+        "access_token": { "$ref": "#/$defs/secret" },
+        "token_type": { "const": "Bearer" },
+        "expires_in": { "type": "integer", "minimum": 1, "maximum": 3600, "description": "Seconds the access token still lives." },
+        "refresh_token": { "$ref": "#/$defs/secret" },
+        "scope": { "enum": ["see", "see control"] }
+      }
+    },
+    "error": {
+      "description": "An error of the token, registration or revocation endpoint: status 400; for temporarily_unavailable 429 with Retry-After (too many requests) or 503 (the home could not keep a renewal, or has no room for a registration).",
+      "type": "object",
+      "required": ["error", "error_description"],
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "enum": [
+            "invalid_request",
+            "invalid_grant",
+            "invalid_client",
+            "unsupported_grant_type",
+            "invalid_scope",
+            "invalid_target",
+            "invalid_redirect_uri",
+            "invalid_client_metadata",
+            "temporarily_unavailable"
+          ]
+        },
+        "error_description": { "type": "string", "description": "English, for the client's developer." }
+      }
+    }
+  }
+}

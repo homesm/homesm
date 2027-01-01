@@ -1,0 +1,12 @@
+chat-bench bus on 9f57599d349b, 2026-11-25T20:24:50.142Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit a165a90 with changes; the chat build /target/chat-bench/bin/homesm-chat-p3, the build before /target/chat-bench/bin/homesm-base-p1
+== the event bus: 100 people, all in Family, a page each; 6 of them write 120 messages a minute for 120 s while the simulated module's 500 sensors report every 10 s
+  bus: 501 devices, 100 pages; load 0.49 of 24 processors
+  bus: 241 messages in 122 s; 5.896 ms of processor time a message (less idle), 7735 B read a message; load 0.34 of 24 processors
+  bus: frames to a writer's page: changed values:p_home 12322, changed chats 241, changed chat:<cv> 241, changed chat_count 1; to another page: changed chat:<cv> 241, changed chats 241, changed chat_count 1
+  bus: values to a writer's page: 101.0, 101.0, 101.0, 101.0, 101.0, 101.0 a second (99.8 in the idle 20 s before)
+  bus: changes of Family each page got: min 241, max 241; reloads 0, states after the first 0, closed 0
+  FIGURE the event bus: 100 members, 6 writing, 500 sensors reporting every 10 s: pages that loaded again: 0 of 100 (each page got 241 to 241 of the 241 messages as changes; the writers' pages 101.0 values a second) | target none: no reload, no state after the first, every message a change | meets | load 0.34 of 24 processors
+== figures
+  meets    the event bus: 100 members, 6 writing, 500 sensors reporting every 10 s: pages that loaded again: 0 of 100 (each page got 241 to 241 of the 241 messages as changes; the writers' pages 101.0 values a second) (target none: no reload, no state after the first, every message a change) [load 0.34 of 24 processors]

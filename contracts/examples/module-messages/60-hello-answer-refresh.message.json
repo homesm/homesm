@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocol": 1,
+    "module": {
+      "id": "zigbee",
+      "name": "Zigbee",
+      "version": "0.5.0",
+      "offers": ["setup", "pairing", "remove", "interview", "diagnostics", "refresh"],
+      "setup": [
+        { "id": "network", "title": "Set up the Zigbee network", "purpose": "network" }
+      ],
+      "connects": ["zigbee"]
+    }
+  }
+}

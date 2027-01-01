@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 120,
+  "result": {
+    "flow_id": "f_9c1d",
+    "step": {
+      "kind": "progress",
+      "title": "Waiting for “E22x4”",
+      "text": "The Zigbee network is open for it for 4 minutes. Switch it off at the wall and on again. If it does not come back, reset it: hold its button for 5 seconds until its light blinks."
+    }
+  }
+}

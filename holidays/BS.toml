@@ -1,0 +1,180 @@
+# The holidays of Bahamas, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Bahamas
+# - https://web.archive.org/web/20250421024112/http://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1938/1938-0015/PublicHolidaysAct_1.pdf
+# - https://archive.org/details/majority-rule-public-holiday-act-2013
+# - https://archive.org/details/randol-fawkes-labour-day-act-2013
+# - https://web.archive.org/web/20210922210604/http://www.tribune242.com/news/2013/oct/12/national-heroes-day-formally-established/
+# - https://web.archive.org/web/20190905051207/http://eleutheranews.com/?p=3594
+# - https://web.archive.org/web/20250218064125/https://www.bahamashclondon.net/consular-information/public-holidays/
+# - https://web.archive.org/web/20250427182357/https://bisxbahamas.com/wp-content/uploads/2020/12/Trading-Calendar-2021.pdf
+# - https://web.archive.org/web/20231210053149/https://publicholidays.la/the-bahamas/2022-dates/
+
+format = 1
+country = "BS"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250421024112/http://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1938/1938-0015/PublicHolidaysAct_1.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "BS"
+name = { en = "Bahamas" }
+since = 1974-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "majority_rule_day"
+rule = "01-10"
+kind = "public"
+name = { en = "Majority Rule Day" }
+since = 2014-01-01
+
+[[day]]
+id = "majority_rule_day_observed"
+rule = "01-12; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { en = "Majority Rule Day (observed)" }
+since = 2015-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "1st fri in jun"
+kind = "public"
+name = { en = "Labour Day" }
+until = 2012-12-31
+
+[[day]]
+id = "randol_fawkes_labour_day"
+rule = "1st fri in jun"
+kind = "public"
+name = { en = "Randol Fawkes Labour Day" }
+since = 2013-01-01
+
+[[day]]
+id = "independence_day"
+rule = "07-10"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-17; if mon,tue,wed,thu,fri then none; if sun,sat then previous mon"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "emancipation_day"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "Emancipation Day" }
+
+[[day]]
+id = "discovery_day_observed"
+rule = "10-15; if mon,thu then none; if tue,wed,fri then previous mon; if sun,sat then previous fri"
+kind = "public"
+name = { en = "Discovery Day (observed)" }
+until = 2011-12-31
+
+[[day]]
+id = "national_heroes_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "National Heroes Day" }
+since = 2013-01-01
+
+[[day]]
+id = "discovery_day"
+rule = "10-12"
+kind = "public"
+name = { en = "Discovery Day" }
+until = 2012-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+since = 1978-01-01
+
+[[day]]
+id = "new_years_day_observed_2"
+rule = "01-02; if mon,tue,sat then none; if sun,thu then +1; if wed then -2"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+since = 1975-01-01
+until = 2011-12-31
+
+[[day]]
+id = "state_funeral_of_queen_elizabeth_ii"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+name = { en = "State Funeral of Queen Elizabeth II" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

@@ -1,0 +1,18 @@
+[package]
+name = "homesm-rules"
+description = "HomeSM: rule, routine, scene and recipe documents; their check; the engine that runs them"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+# The codes a recipe is refused with when it is shared, which the module and the core use too.
+homesm-lists.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

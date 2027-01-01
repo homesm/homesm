@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 91,
+  "method": "command",
+  "params": {
+    "op": "op_p4c7w2e9xa",
+    "device": "reolink_ec71db3a5c10",
+    "part": "main",
+    "capability": "camera",
+    "command": "snapshot",
+    "args": {},
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "someone_at_the_door", "parent": "a_01JCB2Q7M4" }
+  }
+}

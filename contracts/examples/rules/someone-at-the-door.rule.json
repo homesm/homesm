@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "someone_at_the_door",
+  "name": "Someone at the front door",
+  "description": "When the doorbell's camera sees a person, or someone rings, everyone is told, with a picture from the camera; after dark the porch light goes on until the camera has seen no motion for two minutes.",
+  "enabled": true,
+  "mode": { "kind": "restart" },
+  "when": [
+    {
+      "id": "person",
+      "kind": "value_changes",
+      "value": { "device": "d_front_door", "part": "main", "capability": "camera", "value": "person" },
+      "to": { "bool": true }
+    },
+    {
+      "id": "rang",
+      "kind": "event",
+      "target": { "device": "d_front_door", "part": "doorbell" },
+      "capability": "button",
+      "event": "pressed"
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone",
+      "title": [ { "text": "Front door" } ],
+      "message": [ { "text": "Someone is at the front door." } ],
+      "picture": { "device": "d_front_door", "part": "main" }
+    },
+    {
+      "id": "dark",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "not", "args": [ { "fn": "sun_is_up" } ] },
+          "then": [
+            { "id": "on", "do": "command", "target": { "device": "d_porch_light", "part": "main" }, "capability": "onoff", "command": "turn_on" },
+            {
+              "id": "quiet",
+              "do": "wait_until",
+              "expr": {
+                "op": "eq",
+                "args": [
+                  { "value": { "device": "d_front_door", "part": "main", "capability": "camera", "value": "motion" } },
+                  { "bool": false }
+                ]
+              },
+              "for": "PT2M",
+              "timeout": "PT30M"
+            },
+            { "id": "off", "do": "command", "target": { "device": "d_porch_light", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+          ]
+        }
+      ]
+    }
+  ]
+}

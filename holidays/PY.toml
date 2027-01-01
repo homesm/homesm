@@ -1,0 +1,205 @@
+# The holidays of Paraguay, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250427173904/https://www.bacn.gov.py/leyes-paraguayas/2358/ley-n-8--por-la-cual-se-determinan-los-feriados-de-la-republica
+# - https://web.archive.org/web/20250427174040/https://www.bacn.gov.py/leyes-paraguayas/792/ley-n-715--amplia-la-ley-no-0890-
+# - https://web.archive.org/web/20250427173847/https://www.bacn.gov.py/leyes-paraguayas/1677/ley-n-1601--modifica-el-articulo-1-de-la-ley-no-71595-que-amplia-la-ley-n-0890-por-la-cual-se-determinan-los-feriados-de-la-republica
+# - https://web.archive.org/web/20250427173914/https://www.bacn.gov.py/leyes-paraguayas/634/ley-n-1723--autoriza-al-poder-ejecutivo-a-trasladar-los-feriados-nacionales-al-dia-lunes
+# - https://web.archive.org/web/20250420210317/https://www.bacn.gov.py/leyes-paraguayas/3831/ley-n-4531-restablece-el-dia-14-de-mayo-de-cada-ano-como-feriado-nacional
+# - https://web.archive.org/web/20260725180630/https://www.bacn.gov.py/leyes-paraguayas/12908/ley-n-75442025--que-determina-los-feriados-nacionales-de-la-repblica-del-paraguay-se-establecen-los-feriados-mviles-y-se-faculta-al-poder-ejecutivo-a-instituir-otros-feriados-en-situaciones-especiales
+# - https://web.archive.org/web/20260725180052/https://irunvillamayor.com.py/wp-content/uploads/2026/06/DECRETO6215.pdf
+# - https://es.wikipedia.org/wiki/Anexo:Días_festivos_en_Paraguay
+# - https://web.archive.org/web/20131212214628/https://www.abc.com.py/nacionales/feriados-de-2013-se-trasladaran-al-dia-lunes-494705.html
+# - https://web.archive.org/web/20241207131557/https://www.ultimahora.com/establecen-traslados-feriados-el-2017-n1042098
+# - https://web.archive.org/web/20250913135012/https://foco.lanacion.com.py/2025/01/01/feriados-2025-paraguay-tendra-6-fines-de-semana-largos/
+
+format = 1
+country = "PY"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20250427173904/https://www.bacn.gov.py/leyes-paraguayas/2358/ley-n-8--por-la-cual-se-determinan-los-feriados-de-la-republica"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "PY"
+name = { es = "Paraguay", en = "Paraguay" }
+since = 1991-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "patriots_day"
+rule = "03-01"
+dates = { 2013 = "03-04", 2016 = "02-29", 2017 = "02-27", 2018 = "02-26", 2019 = "03-04", 2022 = "02-28", 2023 = "02-27", 2025 = "03-03" }
+kind = "public"
+name = { es = "Día de los Héroes de la Patria", en = "Patriots Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { es = "Jueves Santo", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { es = "Domingo de Resurrección", en = "Easter Sunday" }
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día de los Trabajadores", en = "Workers' Day" }
+
+[[day]]
+id = "national_holiday"
+rule = "05-14"
+kind = "public"
+name = { es = "Feriado Nacional", en = "National Holiday" }
+since = 2012-01-01
+
+[[day]]
+id = "national_independence_day"
+rule = "05-15"
+kind = "public"
+name = { es = "Día de la Independencia Nacional", en = "National Independence Day" }
+
+[[day]]
+id = "chaco_armistice_day"
+rule = "06-12"
+dates = { 2013 = "06-10", 2014 = "06-16", 2018 = "06-11", 2019 = "06-17", 2024 = "06-10", 2025 = "06-16" }
+kind = "public"
+name = { es = "Día de la Paz del Chaco", en = "Chaco Armistice Day" }
+
+[[day]]
+id = "constitution_oath_day"
+rule = "06-20"
+kind = "public"
+name = { es = "Día de la Jura de la Constitución Nacional", en = "Constitution Oath Day" }
+since = 2027-01-01
+
+[[day]]
+id = "asuncion_foundations_day"
+rule = "08-15"
+dates = { 2017 = "08-14" }
+kind = "public"
+name = { es = "Día de la Fundación de Asunción", en = "Asuncion Foundation's Day" }
+
+[[day]]
+id = "boqueron_battle_day"
+rule = "09-29"
+dates = { 2015 = "09-28", 2016 = "10-03", 2017 = "10-02", 2021 = "09-27", 2022 = "10-03", 2024 = "09-30" }
+kind = "public"
+name = { es = "Día de la Batalla de Boquerón", en = "Boqueron Battle Day" }
+since = 1995-01-01
+
+[[day]]
+id = "caacupe_virgin_day"
+rule = "12-08"
+kind = "public"
+name = { es = "Día de la Virgen de Caacupé", en = "Caacupe Virgin Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Día de la Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "constitution_oath_day_2"
+rule = "table"
+dates = { 2026 = "06-22" }
+kind = "public"
+name = { es = "Día de la Jura de la Constitución Nacional", en = "Constitution Oath Day" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2007 = "01-29", 2009 = "09-10", 2010 = "06-14", 2011 = "04-19", 2013 = "08-14", 2015 = "07-10" }
+kind = "public"
+name = { es = "Asueto adicional", en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_2"
+rule = "table"
+dates = { 2011 = "05-14", 2015 = "07-11" }
+kind = "public"
+name = { es = "Asueto adicional", en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_3"
+rule = "table"
+dates = { 2011 = "05-16" }
+kind = "public"
+name = { es = "Asueto adicional", en = "Public Holiday" }
+
+[[day]]
+id = "public_sector_holiday"
+rule = "easter -4"
+dates = { 2017 = "03-28", 2018 = false, 2021 = false }
+kind = "government"
+name = { es = "Asueto de la Administración Pública", en = "Public sector holiday" }
+since = 2011-01-01
+until = 2025-12-31
+
+[[day]]
+id = "mothers_day"
+rule = "05-15"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { es = "Día del Padre", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "public_sector_holiday_3"
+rule = "12-23; if wed,sat then none; if sun,mon,tue,thu then +1"
+dates = { 2016 = false }
+kind = "government"
+name = { es = "Asueto de la Administración Pública", en = "Public sector holiday" }
+since = 2010-01-01
+until = 2024-12-31
+
+[[day]]
+id = "public_sector_holiday_2"
+rule = "12-30; if wed,sat then none; if sun,mon,tue,thu then +1"
+dates = { 2016 = false }
+kind = "government"
+name = { es = "Asueto de la Administración Pública", en = "Public sector holiday" }
+since = 2010-01-01
+until = 2024-12-31
+
+[[day]]
+id = "public_sector_holiday_4"
+rule = "table"
+dates = { 2015 = "12-24", 2022 = "05-02", 2023 = "12-07" }
+kind = "government"
+name = { es = "Asueto de la Administración Pública", en = "Public sector holiday" }
+
+[[day]]
+id = "public_sector_holiday_5"
+rule = "table"
+dates = { 2015 = "12-31" }
+kind = "government"
+name = { es = "Asueto de la Administración Pública", en = "Public sector holiday" }

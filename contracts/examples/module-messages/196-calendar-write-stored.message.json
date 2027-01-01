@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_c4w7r2k9xe",
+    "state": "stored",
+    "at": 1795514460000,
+    "evidence": "kept to be saved in the Google calendar"
+  }
+}

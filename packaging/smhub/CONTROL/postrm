@@ -1,0 +1,6 @@
+#!/bin/sh
+# The data folder /opt/homesm/data stays: removing the program never removes a home.
+rm -f /etc/runlevels/default/homesm /etc/init.d/homesm
+rm -f /etc/runlevels/default/homesm-phones /etc/init.d/homesm-phones
+rm -f /etc/runlevels/default/homesm-thread /etc/init.d/homesm-thread
+exit 0

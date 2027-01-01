@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 14,
+  "result": {
+    "flow_id": "f_5d81",
+    "step": {
+      "kind": "form",
+      "title": "Paste the configuration from your server",
+      "text": "Open the configuration file your server made for this machine and paste all of it here.",
+      "form": {
+        "type": "object",
+        "required": ["config"],
+        "order": ["config"],
+        "properties": {
+          "config": {
+            "type": "string",
+            "title": "Configuration",
+            "description": "The text of the .conf file, from [Interface] to the end.",
+            "format": "multiline",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        }
+      }
+    }
+  }
+}

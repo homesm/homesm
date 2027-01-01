@@ -1,0 +1,107 @@
+/* A TV's remote: the keys as on the TV's own remote, then apps and inputs. */
+.rc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.rc-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s-2);
+}
+.rc-media {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.rc-colours .rc-key:nth-child(1) {
+  border-block-end: 4px solid #d92b2b;
+}
+.rc-colours .rc-key:nth-child(2) {
+  border-block-end: 4px solid #22a447;
+}
+.rc-colours .rc-key:nth-child(3) {
+  border-block-end: 4px solid #e8c217;
+}
+.rc-colours .rc-key:nth-child(4) {
+  border-block-end: 4px solid #2a6fdb;
+}
+.rc-key {
+  display: grid;
+  place-items: center;
+  min-block-size: 48px;
+  min-inline-size: 48px;
+  padding: var(--s-1) var(--s-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.rc-key:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.rc-key:active:not(:disabled) {
+  transform: scale(0.96);
+}
+.rc-key:disabled {
+  opacity: 0.45;
+}
+.rc-middle {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--s-3);
+}
+.rc-rocker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-2);
+}
+.rc-word {
+  font-size: var(--fs-xs);
+  color: var(--text-2);
+}
+.rc-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-1);
+  justify-self: center;
+  max-inline-size: 220px;
+  inline-size: 100%;
+}
+.rc-ok {
+  border-radius: var(--r-full);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.rc-digits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-2);
+  padding-block-start: var(--s-2);
+}
+.rc-digit span {
+  font-size: var(--fs-md);
+}
+.rc-more summary {
+  cursor: pointer;
+  color: var(--text-2);
+  font-weight: var(--fw-medium);
+}
+.rc-note {
+  font-size: var(--fs-xs);
+  text-align: center;
+}
+.rc-title {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-2);
+  margin-block-end: var(--s-2);
+}

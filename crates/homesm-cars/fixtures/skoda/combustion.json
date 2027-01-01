@@ -1,0 +1,18 @@
+{
+  "vehicle": {
+    "vin": "TMBJR7NX0MY000002",
+    "info": {"specification": {"model": "Octavia", "modelYear": "2021"}},
+    "status": {
+      "overall": {"doors": "OPEN", "windows": "UNKNOWN", "locked": "NO"},
+      "carCapturedTimestamp": "2026-11-10T18:02:00Z"
+    },
+    "fuelStatus": {
+      "totalRangeInKm": 640,
+      "primaryEngineRange": {"engineType": "GASOLINE", "currentFuelLevelInPercent": 71, "remainingRangeInKm": 640},
+      "carCapturedTimestamp": "2026-11-10T18:02:00Z"
+    },
+    "odometer": {"mileageInKm": 81240},
+    "parkingPosition": {"state": "IN_MOTION"}
+  },
+  "errors": [{"type": "airConditioning", "description": "Not available for this vehicle"}]
+}

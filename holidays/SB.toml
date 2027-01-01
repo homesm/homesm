@@ -1,0 +1,348 @@
+# The holidays of Solomon Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250615054807/https://www.paclii.org/sb/legis/consol_act_1996/pha163.pdf
+# - https://web.archive.org/web/20250530230724/https://mehrd.gov.sb/documents?view=download&format=raw&fileId=4377
+# - https://web.archive.org/web/20240908025223/https://solomons.gov.sb/national-and-provincial-public-holidays-2020/
+# - https://web.archive.org/web/20241004035112/https://solomons.gov.sb/wp-content/uploads/2021/03/Gaz-No.-54-Sup-No.-50-Wednesday-10th-March-2021.pdf
+# - https://web.archive.org/web/20240727185307/https://solomons.gov.sb/wp-content/uploads/2021/10/Gaz-No.-246-Tuesday-19th-October-2021-.pdf
+# - https://web.archive.org/web/20240810050725/https://solomons.gov.sb/wp-content/uploads/2022/12/Gaz-No.-324-Wednesday-21st-December-2022-1.pdf
+# - https://web.archive.org/web/20240727124555/https://solomons.gov.sb/wp-content/uploads/2024/02/Gaz-No.-15-Monday-12th-FEBRUARY-2024.pdf
+# - https://web.archive.org/web/20250615054517/https://solomons.gov.sb/wp-content/uploads/2024/11/Gaz-No.-178-Monday-25th-November-2024.pdf
+# - https://web.archive.org/web/20260430042841/https://solomons.gov.sb/wp-content/uploads/2025/11/Gaz-No.-157-Wednesday-5th-November-2025.pdf
+# - https://web.archive.org/web/20261223182330/https://solomons.gov.sb/wp-content/uploads/2026/08/Gaz-No.-114-Monday-10th-August-2026.pdf
+# - https://web.archive.org/web/20240727184251/https://solomons.gov.sb/wp-content/uploads/2022/05/Gaz-No.-171-Friday-27th-May-2022.pdf
+# - https://web.archive.org/web/20250615054519/https://solomons.gov.sb/wp-content/uploads/2025/04/Gaz-No.-33-Wednesday-9th-April-2025.pdf
+# - https://web.archive.org/web/20261223182653/https://solomons.gov.sb/wp-content/uploads/2026/06/Kings-Birthday-Prgram-2026-Booklet-Final.pdf
+
+format = 1
+country = "SB"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250615054807/https://www.paclii.org/sb/legis/consol_act_1996/pha163.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "SB"
+name = { en = "Solomon Islands" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-CE"
+name = { en = "Central" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-CH"
+name = { en = "Choiseul" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-CT"
+name = { en = "Honiara" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-GU"
+name = { en = "Guadalcanal" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-IS"
+name = { en = "Isabel" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-MK"
+name = { en = "Makira-Ulawa" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-ML"
+name = { en = "Malaita" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-RB"
+name = { en = "Rennell and Bellona" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-TE"
+name = { en = "Temotu" }
+since = 1979-01-01
+
+[[area]]
+id = "SB-WE"
+name = { en = "Western" }
+since = 1979-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "ch_choiseul_province_day"
+rule = "02-25"
+kind = "public"
+areas = ["SB-CH"]
+name = { en = "Choiseul Province Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "holy_saturday"
+rule = "easter -1"
+kind = "public"
+name = { en = "Holy Saturday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "is_isabel_province_day"
+rule = "06-02"
+kind = "public"
+areas = ["SB-IS"]
+name = { en = "Isabel Province Day" }
+
+[[day]]
+id = "te_temotu_province_day"
+rule = "06-08"
+kind = "public"
+areas = ["SB-TE"]
+name = { en = "Temotu Province Day" }
+
+[[day]]
+id = "kings_birthday"
+rule = "fri >= 06-07"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2025-01-01
+
+[[day]]
+id = "queens_birthday_observed"
+rule = "fri >= 06-07"
+kind = "public"
+name = { en = "Queen's Birthday (observed)" }
+until = 2021-12-31
+
+[[day]]
+id = "queens_birthday"
+rule = "2nd sat in jun"
+kind = "public"
+name = { en = "Queen's Birthday" }
+until = 2021-12-31
+
+[[day]]
+id = "ce_central_province_day"
+rule = "06-29"
+kind = "public"
+areas = ["SB-CE"]
+name = { en = "Central Province Day" }
+
+[[day]]
+id = "independence_day"
+rule = "07-07"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "rb_rennell_and_bellona_province_day"
+rule = "07-20"
+kind = "public"
+areas = ["SB-RB"]
+name = { en = "Rennell and Bellona Province Day" }
+
+[[day]]
+id = "gu_guadalcanal_province_day"
+rule = "08-01"
+kind = "public"
+areas = ["SB-GU"]
+name = { en = "Guadalcanal Province Day" }
+
+[[day]]
+id = "gu_guadalcanal_province_day_observed"
+rule = "07-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["SB-GU"]
+name = { en = "Guadalcanal Province Day (observed)" }
+
+[[day]]
+id = "mk_makira_ulawa_province_day"
+rule = "08-03"
+kind = "public"
+areas = ["SB-MK"]
+name = { en = "Makira-Ulawa Province Day" }
+
+[[day]]
+id = "ml_malaita_province_day"
+rule = "08-15"
+dates = { 2026 = false }
+kind = "public"
+areas = ["SB-ML"]
+name = { en = "Malaita Province Day" }
+
+[[day]]
+id = "ml_malaita_province_day_observed"
+rule = "08-14; if sun,mon,tue,wed,thu then none; if sat then +2"
+dates = { 2026 = false }
+kind = "public"
+areas = ["SB-ML"]
+name = { en = "Malaita Province Day (observed)" }
+
+[[day]]
+id = "we_western_province_day"
+rule = "12-07"
+kind = "public"
+areas = ["SB-WE"]
+name = { en = "Western Province Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "national_day_of_thanksgiving"
+rule = "12-26"
+kind = "public"
+name = { en = "National Day of Thanksgiving" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "national_day_of_thanksgiving_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "National Day of Thanksgiving (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "ce_central_province_day_observed"
+rule = "06-30; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["SB-CE"]
+name = { en = "Central Province Day (observed)" }
+
+[[day]]
+id = "ch_choiseul_province_day_observed"
+rule = "02-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["SB-CH"]
+name = { en = "Choiseul Province Day (observed)" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-06; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "is_isabel_province_day_observed"
+rule = "06-01; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["SB-IS"]
+name = { en = "Isabel Province Day (observed)" }
+
+[[day]]
+id = "kings_birthday_2"
+rule = "table"
+dates = { 2023 = "06-16", 2024 = "06-15" }
+kind = "public"
+name = { en = "King's Birthday" }
+
+[[day]]
+id = "kings_birthday_observed"
+rule = "table"
+dates = { 2024 = "06-14" }
+kind = "public"
+name = { en = "King's Birthday (observed)" }
+
+[[day]]
+id = "mk_makira_ulawa_province_day_observed"
+rule = "08-04; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["SB-MK"]
+name = { en = "Makira-Ulawa Province Day (observed)" }
+
+[[day]]
+id = "ml_malaita_province_day_2"
+rule = "table"
+dates = { 2026 = "11-18" }
+kind = "public"
+areas = ["SB-ML"]
+name = { en = "Malaita Province Day" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2022 = "09-12", 2024 = "04-17" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_2"
+rule = "table"
+dates = { 2020 = "11-18" }
+kind = "public"
+areas = ["SB-CH", "SB-GU"]
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "queens_birthday_2"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Queen's Birthday" }
+
+[[day]]
+id = "rb_rennell_and_bellona_province_day_observed"
+rule = "07-19; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["SB-RB"]
+name = { en = "Rennell and Bellona Province Day (observed)" }
+
+[[day]]
+id = "te_temotu_province_day_observed"
+rule = "06-07; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["SB-TE"]
+name = { en = "Temotu Province Day (observed)" }
+
+[[day]]
+id = "we_western_province_day_observed"
+rule = "12-06; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["SB-WE"]
+name = { en = "Western Province Day (observed)" }

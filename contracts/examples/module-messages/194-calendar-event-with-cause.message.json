@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "9c41de", "seq": 7 },
+    "events": [
+      { "device": "google_amy_7k2m", "part": "main", "capability": "calendar", "event": "added", "data": { "text": "Swimming gala", "event": "e2z6r4" }, "at": 1795514400000, "cause": { "by": "rule", "id": "school_events", "parent": "op_run_51ab" } }
+    ]
+  }
+}

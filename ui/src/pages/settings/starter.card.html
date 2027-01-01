@@ -1,0 +1,83 @@
+<!doctype html>
+<!--
+  A starter card for HomeSM. It works as it is: Settings, Marketplace,
+  "Add a card from a file", then on the home screen Edit, Add a card, Made by
+  others. Change it and add it again: it takes the place of this one.
+
+  What a card can do, in full: docs/contracts/cards.md of HomeSM
+  (https://home-sm.com/docs/contracts/cards/).
+  Everything the card draws with is in this one file, at most 60 KiB. It can
+  load nothing and send nothing.
+-->
+
+<!-- What the card is. Give it an id and a name of its own. -->
+<script type="application/json" id="card">
+{
+  "format": 1,
+  "interface": 1,
+  "id": "my_first_card",
+  "name": "My first card",
+  "summary": "A temperature and a lamp to switch.",
+  "sizes": ["wide", "large", "full"],
+  "devices": [
+    { "id": "room", "name": "Temperature from", "capability": "temperature_measurement" },
+    { "id": "lamp", "name": "Lamp to switch", "capability": "onoff", "optional": true }
+  ],
+  "controls": true,
+  "settings": [
+    { "id": "words", "name": "Words above", "type": "text", "default": "Right now" },
+    { "id": "bar", "name": "Colour of the bar", "type": "colour", "default": "#1769b5" }
+  ]
+}
+</script>
+
+<!-- How it looks. The variables are the colours of whoever looks, light or dark. -->
+<style>
+  body { display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 14px; }
+  .words { color: var(--text-2); font-size: 14px; }
+  .now { font-size: 30px; font-weight: 650; line-height: 1.1; }
+  .old { opacity: 0.5; }
+  .track { height: 8px; border-radius: 4px; background: var(--surface-3); overflow: hidden; }
+  .bar { height: 100%; border-radius: 4px; transition: width 0.3s; }
+  button { align-self: start; min-height: 44px; padding: 0 16px; border: 0; border-radius: 12px; font: inherit; background: var(--surface-3); color: var(--text); }
+  button.on { background: var(--on-soft); color: var(--on-text); }
+</style>
+
+<!-- What it draws into. -->
+<div class="words" id="words"></div>
+<div class="now" id="now"></div>
+<div class="track"><div class="bar" id="bar"></div></div>
+<button id="lamp" hidden></button>
+
+<script>
+  const el = (id) => document.getElementById(id);
+  let lamp;
+
+  // HomeSM calls this with everything there is to draw, now and at every change.
+  homesm.show((state) => {
+    el('words').textContent = state.settings.words;
+
+    const t = state.devices.room?.values.temperature_measurement.temperature;
+    // `text` is in the person's language and units; `data` is always in °C.
+    el('now').textContent = t?.text ?? '—';
+    el('now').classList.toggle('old', !t?.fresh);
+    const share = t?.data == null ? 0 : Math.min(100, Math.max(0, ((t.data - 10) / 20) * 100));
+    el('bar').style.width = `${share}%`;
+    el('bar').style.background = state.settings.bar;
+
+    lamp = state.devices.lamp;
+    const on = lamp?.values.onoff.on.data === true;
+    el('lamp').hidden = !lamp;
+    el('lamp').textContent = lamp ? `${lamp.name}: ${lamp.values.onoff.on.text ?? '—'}` : '';
+    el('lamp').classList.toggle('on', on);
+    el('lamp').setAttribute('aria-pressed', on);
+
+    // At the whole width the card says how high it wants to be.
+    homesm.height(lamp ? 170 : 110);
+  });
+
+  // A command to a device the card was given. It goes with the rights of whoever touched it.
+  el('lamp').addEventListener('click', () => {
+    homesm.command(lamp, 'onoff', 'toggle').catch((why) => console.warn(why.message));
+  });
+</script>

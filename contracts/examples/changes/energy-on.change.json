@@ -1,0 +1,11 @@
+{
+  "id": "c_912",
+  "at": "2026-12-13T19:00:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "energy.on",
+  "subject": { "kind": "energy", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": { "format": 1, "on": false },
+  "after": { "format": 1, "on": true }
+}

@@ -1,0 +1,30 @@
+{
+  "system": {
+    "get_sysinfo": {
+      "sw_ver": "1.5.7 Build 180912 Rel.104837",
+      "hw_ver": "1.0",
+      "model": "HS220(US)",
+      "deviceId": "8006D2C9A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6",
+      "oemId": "3B13224B2807E0D48A9DD06EBD344CD6",
+      "hwId": "84DCCF37225C9E55319617F7D5C095BD",
+      "rssi": -62,
+      "longitude_i": 0,
+      "latitude_i": 0,
+      "alias": "Hall",
+      "status": "new",
+      "mic_type": "IOT.SMARTPLUGSWITCH",
+      "feature": "TIM",
+      "mac": "50:C7:BF:00:00:02",
+      "updating": 0,
+      "led_off": 0,
+      "relay_state": 1,
+      "brightness": 70,
+      "on_time": 3215,
+      "active_mode": "none",
+      "icon_hash": "",
+      "dev_name": "Wi-Fi Smart Dimmer",
+      "next_action": {"type": -1},
+      "err_code": 0
+    }
+  }
+}

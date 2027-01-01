@@ -1,0 +1,218 @@
+/*
+ * Design tokens. Every colour, size, radius, shadow and timing the UI uses is
+ * one of these custom properties. They follow the SMHUB's own UI: its green,
+ * system fonts, an 8 px grid. Dark is data-mode='dark' on the page, which
+ * state/look.ts sets before the first paint; a theme or an accent colour sets
+ * some of them on the page (state/look-colours.ts). Every text colour on its
+ * background keeps a contrast of at least 4.5:1.
+ */
+
+:root {
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Segoe UI Mono', 'Roboto Mono', Menlo, Consolas, monospace;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-md: 0.9375rem;
+  --fs-lg: 1.0625rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 1.875rem;
+  --lh-tight: 1.2;
+  --lh: 1.5;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+  --r-full: 999px;
+
+  --t-fast: 150ms;
+  --t-med: 200ms;
+  --t-slow: 260ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --sidebar-w: 240px;
+  --content-max: 1180px;
+  --bottom-nav-h: 64px;
+  --topbar-h: 56px;
+  --tap: 44px;
+
+  --brand: #19764a;
+
+  --bg: #f3f5f4;
+  --surface: #ffffff;
+  --surface-2: #f7f9f8;
+  --surface-3: #edf1ef;
+  --overlay: rgb(12 20 16 / 0.42);
+  --border: #e0e6e3;
+  --border-strong: #c6d0cb;
+  --text: #15201a;
+  --text-2: #46534c;
+  --text-3: #5f6c65;
+  --text-on-accent: #ffffff;
+
+  --accent: #19764a;
+  --accent-hover: #136039;
+  --accent-soft: #e2f1e9;
+  --accent-soft-2: #cfe8db;
+  --accent-text: #11603a;
+  --focus: #19764a;
+
+  --ok: #19764a;
+  --ok-soft: #e2f1e9;
+  --ok-text: #11603a;
+  --warn: #b26b00;
+  --warn-soft: #fff1d6;
+  --warn-text: #7a4a00;
+  --danger: #c4321f;
+  --danger-soft: #fde7e3;
+  --danger-text: #a12614;
+  --info: #2160c4;
+  --info-soft: #e5eefc;
+  --info-text: #1b4f9f;
+  --neutral-soft: #edf1ef;
+
+  /* A device that is on: a warm light tone, as a lamp looks. */
+  --on: #f2b632;
+  --on-soft: #fff4d6;
+  --on-text: #6b4800;
+
+  --chart-1: #19764a;
+  --chart-1-fill: rgb(25 118 74 / 0.14);
+  --chart-2: #2160c4;
+  --chart-3: #b05a00;
+  --chart-4: #7a46c2;
+
+  --shadow-1: 0 1px 2px rgb(16 28 22 / 0.05), 0 1px 3px rgb(16 28 22 / 0.07);
+  --shadow-2: 0 2px 4px rgb(16 28 22 / 0.04), 0 6px 16px rgb(16 28 22 / 0.08);
+  --shadow-3: 0 12px 28px rgb(16 28 22 / 0.14), 0 4px 10px rgb(16 28 22 / 0.06);
+  --card-border: 1px solid transparent;
+
+  color-scheme: light;
+}
+
+/*
+ * Languages with letters of their own: the same Chinese character is drawn one way in Japan, another in
+ * China and Korea, so each names its fonts (Apple's, Windows', Google's) before one that may hold them all.
+ */
+:root:lang(ja, ko, th, zh) {
+  --font: -apple-system, 'Segoe UI', Roboto, var(--font-own), system-ui, sans-serif;
+}
+:root:lang(ja) {
+  --font-own: 'Hiragino Sans', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', 'Noto Sans CJK JP';
+}
+:root:lang(ko) {
+  --font-own: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR';
+}
+:root:lang(zh) {
+  --font-own: 'PingFang SC', 'Microsoft YaHei UI', 'Noto Sans SC', 'Noto Sans CJK SC';
+}
+/* Thai marks stand above and below its letters. */
+:root:lang(th) {
+  --font-own: Thonburi, 'Leelawadee UI', 'Noto Sans Thai';
+  --lh-tight: 1.4;
+  --lh: 1.6;
+}
+
+:root[data-mode='dark'] {
+  --bg: #0d1210;
+  --surface: #141a17;
+  --surface-2: #19211d;
+  --surface-3: #1f2924;
+  --overlay: rgb(0 0 0 / 0.6);
+  --border: #25302a;
+  --border-strong: #34413a;
+  --text: #e6ede9;
+  --text-2: #b3c0b9;
+  --text-3: #93a19a;
+  --text-on-accent: #04140b;
+
+  --accent: #4cc38a;
+  --accent-hover: #62d09b;
+  --accent-soft: rgb(76 195 138 / 0.14);
+  --accent-soft-2: rgb(76 195 138 / 0.24);
+  --accent-text: #74d4a6;
+  --focus: #6fd3a2;
+
+  --ok: #4cc38a;
+  --ok-soft: rgb(76 195 138 / 0.14);
+  --ok-text: #74d4a6;
+  --warn: #f0b429;
+  --warn-soft: rgb(240 180 41 / 0.14);
+  --warn-text: #f5c75a;
+  --danger: #ff7b6b;
+  --danger-soft: rgb(255 123 107 / 0.14);
+  --danger-text: #ff988b;
+  --info: #7aa7ff;
+  --info-soft: rgb(122 167 255 / 0.14);
+  --info-text: #9dbcff;
+  --neutral-soft: rgb(142 156 149 / 0.14);
+
+  --on: #f5c451;
+  --on-soft: rgb(245 196 81 / 0.16);
+  --on-text: #f7d27a;
+
+  --chart-1: #4cc38a;
+  --chart-1-fill: rgb(76 195 138 / 0.16);
+  --chart-2: #7aa7ff;
+  --chart-3: #f0a65c;
+  --chart-4: #c3a2f5;
+
+  --shadow-1: none;
+  --shadow-2: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-3: 0 12px 28px rgb(0 0 0 / 0.45);
+  --card-border: 1px solid var(--border);
+
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t-med: 0ms;
+    --t-slow: 0ms;
+  }
+}
+
+/* The map's colours (ui/src/map/paint.ts reads them for its canvas). */
+:root {
+  --map-land: #f2efe9;
+  --map-water: #aad3df;
+  --map-green: #d8ebcf;
+  --map-wood: #c5dfb8;
+  --map-building: #e0d9d0;
+  --map-road: #ffffff;
+  --map-road-major: #fcd6a4;
+  --map-road-casing: #d6cfc4;
+  --map-rail: #9ca3a0;
+  --map-boundary: #9e7fb0;
+  --map-label: #2d3a33;
+  --map-label-halo: #ffffff;
+}
+
+:root[data-mode='dark'] {
+  --map-land: #1a201d;
+  --map-water: #1d3540;
+  --map-green: #1f2e23;
+  --map-wood: #22352a;
+  --map-building: #2b322e;
+  --map-road: #3b4440;
+  --map-road-major: #5c4f35;
+  --map-road-casing: #262d29;
+  --map-rail: #56605b;
+  --map-boundary: #7e6a8c;
+  --map-label: #d7e0db;
+  --map-label-halo: #111613;
+}

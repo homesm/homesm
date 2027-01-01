@@ -1,0 +1,36 @@
+{
+  "jsonrpc": "2.0",
+  "id": 41,
+  "result": {
+    "flow_id": "f_q2m8x0c4ve",
+    "step": {
+      "kind": "form",
+      "title": "Add an MQTT topic",
+      "text": "HomeSM listens to a topic on the MQTT broker and can publish to it. The topic becomes a device, with a name and a room like any other, for screens and rules.",
+      "form": {
+        "type": "object",
+        "required": ["listen"],
+        "properties": {
+          "listen": {
+            "type": "string",
+            "title": "Topic to listen to",
+            "maxLength": 256,
+            "description": "Its messages become the device's last message, and a number when they are one, and the event Message received for rules. + stands for any one level and # for every level below, as in home/+/state or zigbee2mqtt/#; the first level is written out."
+          },
+          "publish": {
+            "type": "string",
+            "title": "Topic to publish to",
+            "maxLength": 256,
+            "description": "Where Publish sends a message. Leave it empty to publish to the topic listened to; a topic with + or # needs one written out here, or the device only listens."
+          },
+          "retain": {
+            "type": "boolean",
+            "title": "Retain what is published",
+            "default": false,
+            "description": "The broker keeps the last message published and hands it to everyone who starts listening later."
+          }
+        }
+      }
+    }
+  }
+}

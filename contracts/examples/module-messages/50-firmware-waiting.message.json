@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_fw_10",
+    "state": "queued",
+    "evidence": "Waiting for the sensor to wake up; it fetches the update then.",
+    "at": 1794380900000
+  }
+}

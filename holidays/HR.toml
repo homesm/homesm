@@ -1,0 +1,149 @@
+# The public holidays of Croatia, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# laws' dates: from 15 November 2001 (NN 96/2001) Statehood Day on 25 June in
+# place of 30 May, Independence Day on 8 October and Corpus Christi, and no
+# Epiphany until NN 13/2002 brought it back after 6 January 2002; Easter Sunday
+# a holiday from 16 May 2008 (NN 55/2008); from 2020 (NN 110/2019) Statehood
+# Day on 30 May again, Remembrance Day, and no more Independence Day.
+
+format = 1
+country = "HR"
+updated = 2026-12-30
+languages = ["hr"]
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html"
+
+[[area]]
+id = "HR"
+name = { en = "Croatia", hr = "Hrvatska" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { hr = "Nova godina", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { hr = "Bogojavljenje ili Sveta tri kralja", en = "Epiphany" }
+dates = { 2002 = false }
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_11_96_1614.html"
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { hr = "Uskrs", en = "Easter Sunday" }
+since = 2008-05-16
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2008_05_55_1911.html"
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { hr = "Uskrsni ponedjeljak", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { hr = "Praznik rada", en = "Labour Day" }
+
+[[day]]
+id = "statehood_day"
+rule = "05-30"
+kind = "public"
+name = { hr = "Dan državnosti", en = "Statehood Day" }
+since = 2020-01-01
+
+[[day]]
+id = "statehood_day_1996"
+rule = "05-30"
+kind = "public"
+name = { hr = "Dan državnosti", en = "Statehood Day" }
+until = 2001-11-14
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_11_96_1614.html"
+
+[[day]]
+id = "statehood_day_2"
+rule = "06-25"
+kind = "public"
+name = { hr = "Dan državnosti", en = "Statehood Day" }
+since = 2001-11-15
+until = 2019-12-31
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_11_96_1614.html"
+
+[[day]]
+id = "independence_day"
+rule = "10-08"
+kind = "public"
+name = { hr = "Dan neovisnosti", en = "Independence Day" }
+since = 2001-11-15
+until = 2019-12-31
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_11_96_1614.html"
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { hr = "Tijelovo", en = "Corpus Christi" }
+since = 2001-11-15
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2001_11_96_1614.html"
+
+[[day]]
+id = "antifascist_day"
+rule = "06-22"
+kind = "public"
+name = { hr = "Dan antifašističke borbe", en = "Anti-Fascist Struggle Day" }
+
+[[day]]
+id = "victory_day"
+rule = "08-05"
+kind = "public"
+name = { hr = "Dan pobjede i domovinske zahvalnosti i Dan hrvatskih branitelja", en = "Victory and Homeland Thanksgiving Day and the Day of Croatian Defenders" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { hr = "Velika Gospa", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { hr = "Svi sveti", en = "All Saints’ Day" }
+
+[[day]]
+id = "remembrance_day"
+rule = "11-18"
+kind = "public"
+name = { hr = "Dan sjećanja na žrtve Domovinskog rata", en = "Remembrance Day for the Victims of the Homeland War" }
+since = 2020-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { hr = "Božić", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { hr = "Sveti Stjepan", en = "St Stephen’s Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { hr = "Dan očeva", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { hr = "Majčin dan", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

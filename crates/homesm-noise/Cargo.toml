@@ -1,0 +1,25 @@
+[package]
+name = "homesm-noise"
+description = "HomeSM: the Noise pattern NNpsk0 with X25519, ChaCha20-Poly1305 and SHA-256 or SHA-512 (the ESPHome module's encrypted connection, the app's link)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+sha2.workspace = true
+hmac.workspace = true
+x25519-dalek.workspace = true
+chacha20poly1305.workspace = true
+# Keys, chaining keys and pre-shared keys are wiped when they are dropped.
+zeroize.workspace = true
+
+[dev-dependencies]
+# A second implementation of the Noise Protocol Framework, which the SHA-512
+# protocol is tested against (docs/development/dependencies.md).
+snow.workspace = true
+getrandom.workspace = true
+
+[lints]
+workspace = true

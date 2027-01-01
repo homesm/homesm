@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/release.schema.json",
+  "title": "A release document",
+  "description": "The release tool's record of one build: every file that was made, with its checksum. Promotion checks a channel document against it. A home never reads it. See docs/contracts/update-files.md.",
+  "type": "object",
+  "required": ["kind", "version", "build", "made", "notes", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "kind": { "const": "release" },
+    "version": { "$ref": "channel.schema.json#/$defs/version" },
+    "build": { "$ref": "channel.schema.json#/$defs/build" },
+    "made": { "$ref": "channel.schema.json#/$defs/seconds", "description": "When the release was made. Every channel document of the build carries this time as its made." },
+    "notes": { "$ref": "channel.schema.json#/$defs/address" },
+    "files": {
+      "description": "Every file of the release, sorted by name. A file a platform installs names the platform; a platform is named once.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "required": ["name", "url", "sha512", "size"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "description": "The file's name, as in SHA512SUMS.", "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.+-]{0,199}$" },
+          "platform": { "$ref": "channel.schema.json#/$defs/platform" },
+          "url": { "$ref": "channel.schema.json#/$defs/address" },
+          "sha512": { "$ref": "channel.schema.json#/$defs/sha512" },
+          "size": { "type": "integer", "minimum": 1, "maximum": 1073741824 }
+        }
+      }
+    }
+  }
+}

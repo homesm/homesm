@@ -1,0 +1,36 @@
+[package]
+name = "homesm-phones"
+description = "HomeSM: the phones module (phones on the home network reported as presence)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program; the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+tracing.workspace = true
+
+# The kernel's neighbour table over rtnetlink, the ARP arrival listener's
+# packet socket, and reading this process's own capabilities: Linux only.
+[target.'cfg(target_os = "linux")'.dependencies]
+nix = { workspace = true, features = ["net"] }
+# An AF_PACKET socket for the chosen ethertype (ETH_P_ARP): socket2's "all"
+# feature unlocks Domain::PACKET. The frames are read through nix (no unsafe).
+socket2 = { workspace = true, features = ["all"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# The end-to-end test acts as the core: a WebSocket client on the module's endpoint.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+
+[lints]
+workspace = true

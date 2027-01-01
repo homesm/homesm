@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 102,
+  "error": {
+    "code": 1008,
+    "message": "50 questions were asked today, the most this AI model sends in a day; it asks again from midnight"
+  }
+}

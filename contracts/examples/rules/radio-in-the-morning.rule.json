@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "radio_in_the_morning",
+  "name": "Radio in the kitchen in the morning",
+  "enabled": true,
+  "mode": { "kind": "ignore" },
+  "when": [{ "id": "seven", "kind": "time", "at": "07:00", "days": ["mon", "tue", "wed", "thu", "fri"] }],
+  "if": { "fn": "anyone_home" },
+  "then": [
+    {
+      "id": "volume",
+      "do": "command",
+      "target": { "device": "d_kitchen_speaker", "part": "main" },
+      "capability": "volume",
+      "command": "set_volume",
+      "args": { "volume": { "number": 20, "unit": "percent" } }
+    },
+    {
+      "id": "tune",
+      "do": "command",
+      "target": { "device": "d_radio", "part": "s_abcdef012345467889abcdef" },
+      "capability": "radio_station",
+      "command": "tune"
+    },
+    {
+      "id": "play",
+      "do": "command",
+      "target": { "device": "d_kitchen_speaker", "part": "main" },
+      "capability": "media_playback",
+      "command": "play_url",
+      "args": {
+        "url": { "value": { "device": "d_radio", "part": "s_abcdef012345467889abcdef", "capability": "radio_station", "value": "url" } }
+      }
+    }
+  ]
+}

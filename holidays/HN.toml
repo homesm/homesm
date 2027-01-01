@@ -1,0 +1,118 @@
+# The holidays of Honduras, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20240201202118/http://ilo.org/dyn/natlex/docs/WEBTEXT/29076/64849/S59HND01.htm
+# - https://web.archive.org/web/20250414065149/https://www.tsc.gob.hn/web/leyes/Decreto_78-2015_Traslado_de_Feriados_Octubre.pdf
+
+format = 1
+country = "HN"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20240201202118/http://ilo.org/dyn/natlex/docs/WEBTEXT/29076/64849/S59HND01.htm"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "HN"
+name = { es = "Honduras", en = "Honduras" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { es = "Jueves Santo", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "holy_saturday"
+rule = "easter -1"
+kind = "public"
+name = { es = "Sábado de Gloria", en = "Holy Saturday" }
+
+[[day]]
+id = "panamerican_day"
+rule = "04-14"
+kind = "public"
+name = { es = "Día de las Américas", en = "Panamerican Day" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "independence_day"
+rule = "09-15"
+kind = "public"
+name = { es = "Día de la Independencia", en = "Independence Day" }
+
+[[day]]
+id = "morazans_day"
+rule = "10-03"
+kind = "public"
+name = { es = "Día de Morazán", en = "Morazan's Day" }
+until = 2014-12-31
+
+[[day]]
+id = "morazan_weekend"
+rule = "1st wed in oct"
+kind = "public"
+name = { es = "Semana Morazánica", en = "Morazan Weekend" }
+since = 2015-01-01
+
+[[day]]
+id = "morazan_weekend_3"
+rule = "thu >= 10-02"
+kind = "public"
+name = { es = "Semana Morazánica", en = "Morazan Weekend" }
+since = 2015-01-01
+
+[[day]]
+id = "morazan_weekend_2"
+rule = "fri <= 10-09"
+kind = "public"
+name = { es = "Semana Morazánica", en = "Morazan Weekend" }
+since = 2015-01-01
+
+[[day]]
+id = "columbus_day"
+rule = "10-12"
+kind = "public"
+name = { es = "Día de la Raza", en = "Columbus Day" }
+until = 2014-12-31
+
+[[day]]
+id = "army_day"
+rule = "10-21"
+kind = "public"
+name = { es = "Día de las Fuerzas Armadas", en = "Army Day" }
+until = 2014-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

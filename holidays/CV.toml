@@ -1,0 +1,420 @@
+# The holidays of Cape Verde, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Cape_Verde
+# - https://web.archive.org/web/20180820172827/http://www.interface.gov.cv/index.php?option=com_docman&task=doc_download&gid=12&Itemid=314
+# - https://web.archive.org/web/20250629042854/https://www.bcv.cv/pt/SistemadePagamentos/feriados_bancarios/Paginas/FeriadosBancarios.aspx
+# - https://web.archive.org/web/20250419201823/https://feelcaboverde.com/feriados-publicos/
+# - https://web.archive.org/web/20250419202739/https://feelcaboverde.com/en/public-holidays-cape-verde/
+# - https://web.archive.org/web/20250420093850/https://cmsv.cv/dia-da-liberdade-e-democracia-de-cabo-verde/
+
+format = 1
+country = "CV"
+updated = 2026-12-30
+languages = ["pt"]
+source = "https://web.archive.org/web/20180820172827/http://www.interface.gov.cv/index.php?option=com_docman&task=doc_download&gid=12&Itemid=314"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "CV"
+name = { pt = "Cabo Verde", en = "Cape Verde" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-BR"
+name = { pt = "Brava", en = "Brava" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-BV"
+name = { pt = "Boa Vista", en = "Boa Vista" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-CA"
+name = { pt = "Santa Catarina", en = "Santa Catarina" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-CF"
+name = { pt = "Santa Catarina do Fogo", en = "Santa Catarina do Fogo" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-CR"
+name = { pt = "Santa Cruz", en = "Santa Cruz" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-MA"
+name = { pt = "Maio", en = "Maio" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-MO"
+name = { pt = "Mosteiros", en = "Mosteiros" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-PA"
+name = { pt = "Paul", en = "Paul" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-PN"
+name = { pt = "Porto Novo", en = "Porto Novo" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-PR"
+name = { pt = "Praia", en = "Praia" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-RB"
+name = { pt = "Ribeira Brava", en = "Ribeira Brava" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-RG"
+name = { pt = "Ribeira Grande", en = "Ribeira Grande" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-RS"
+name = { pt = "Ribeira Grande de Santiago", en = "Ribeira Grande de Santiago" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SD"
+name = { pt = "São Domingos", en = "São Domingos" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SF"
+name = { pt = "São Filipe (concelho de Cabo Verde)", en = "São Filipe" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SL"
+name = { pt = "Sal", en = "Sal" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SM"
+name = { pt = "São Miguel", en = "São Miguel" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SO"
+name = { pt = "São Lourenço dos Órgãos", en = "São Lourenço dos Órgãos" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SS"
+name = { pt = "São Salvador do Mundo", en = "São Salvador do Mundo" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-SV"
+name = { pt = "São Vicente", en = "São Vicente" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-TA"
+name = { pt = "Tarrafal", en = "Tarrafal" }
+since = 1976-01-01
+
+[[area]]
+id = "CV-TS"
+name = { pt = "Tarrafal de São Nicolau", en = "Tarrafal de São Nicolau" }
+since = 1976-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { pt = "Ano Novo", en = "New Year's Day" }
+
+[[day]]
+id = "democracy_and_freedom_day"
+rule = "01-13"
+kind = "public"
+name = { pt = "Dia da Liberdade e da Democracia", en = "Democracy and Freedom Day" }
+since = 2000-01-01
+
+[[day]]
+id = "ta_tarrafal_de_santiago_municipality_day"
+rule = "01-15"
+kind = "public"
+areas = ["CV-TA"]
+name = { pt = "Dia do Município do Tarrafal de Santiago", en = "Tarrafal de Santiago Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "santo_antao_island_day"
+rule = "01-17"
+kind = "public"
+areas = ["CV-PA", "CV-PN", "CV-RG"]
+name = { pt = "Dia da Ilha de Santo Antão", en = "Santo Antão Island Day" }
+since = 1983-01-01
+
+[[day]]
+id = "national_heroes_day"
+rule = "01-20"
+kind = "public"
+name = { pt = "Dia da Nacionalidade e dos Heróis Nacionais", en = "National Heroes Day" }
+
+[[day]]
+id = "sv_sao_vicente_municipality_day"
+rule = "01-22"
+kind = "public"
+areas = ["CV-SV"]
+name = { pt = "Dia do Município de São Vicente", en = "São Vicente Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "rs_ribeira_grande_de_santiago_municipality_d"
+rule = "01-31"
+kind = "public"
+areas = ["CV-RS"]
+name = { pt = "Dia do Município de Ribeira Grande de Santiago", en = "Ribeira Grande de Santiago Municipality Day" }
+since = 2006-01-01
+
+[[day]]
+id = "sv_carnival_tuesday"
+rule = "easter -47"
+kind = "public"
+areas = ["CV-SV"]
+name = { pt = "Terça-feira de Carnaval", en = "Carnival Tuesday" }
+since = 1983-01-01
+
+[[day]]
+id = "ash_wednesday"
+rule = "easter -46"
+kind = "public"
+name = { pt = "Quarta-feira de Cinzas", en = "Ash Wednesday" }
+
+[[day]]
+id = "sd_sao_domingos_municipality_day"
+rule = "03-13"
+kind = "public"
+areas = ["CV-SD"]
+name = { pt = "Dia do Município de São Domingos", en = "São Domingos Municipality Day" }
+since = 1994-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { pt = "Sexta-feira Santa", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { pt = "Páscoa", en = "Easter Sunday" }
+
+[[day]]
+id = "sf_sao_filipe_municipality_day"
+rule = "05-01"
+kind = "public"
+areas = ["CV-SF"]
+name = { pt = "Dia do Município de São Filipe", en = "São Filipe Municipality Day" }
+since = 1992-01-01
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { pt = "Dia do Trabalhador", en = "Worker's Day" }
+
+[[day]]
+id = "rg_ribeira_grande_municipality_day"
+rule = "05-07"
+kind = "public"
+areas = ["CV-RG"]
+name = { pt = "Dia do Município de Ribeira Grande", en = "Ribeira Grande Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "so_sao_lourenco_dos_orgaos_municipality_day"
+rule = "05-09"
+kind = "public"
+areas = ["CV-SO"]
+name = { pt = "Dia do Município de São Lourenço dos Órgãos", en = "São Lourenço dos Órgãos Municipality Day" }
+since = 2005-01-01
+
+[[day]]
+id = "pr_praia_municipality_day"
+rule = "05-19"
+kind = "public"
+areas = ["CV-PR"]
+name = { pt = "Dia do Município da Praia", en = "Praia Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "international_childrens_day"
+rule = "06-01"
+kind = "public"
+name = { pt = "Dia Mundial da Criança", en = "International Children's Day" }
+since = 2005-01-01
+
+[[day]]
+id = "pa_paul_municipality_day"
+rule = "06-13"
+kind = "public"
+areas = ["CV-PA"]
+name = { pt = "Dia do Município do Paúl", en = "Paúl Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "br_brava_municipality_day"
+rule = "06-24"
+kind = "public"
+areas = ["CV-BR"]
+name = { pt = "Dia do Município da Brava", en = "Brava Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "bv_boa_vista_municipality_day"
+rule = "07-04"
+kind = "public"
+areas = ["CV-BV"]
+name = { pt = "Dia do Município da Boa Vista", en = "Boa Vista Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "national_independence_day"
+rule = "07-05"
+kind = "public"
+name = { pt = "Dia da Independência Nacional", en = "National Independence Day" }
+
+[[day]]
+id = "ss_sao_salvador_do_mundo_municipality_day"
+rule = "07-19"
+kind = "public"
+areas = ["CV-SS"]
+name = { pt = "Dia do Município de São Salvador do Mundo", en = "São Salvador do Mundo Municipality Day" }
+since = 2005-01-01
+
+[[day]]
+id = "cr_santa_cruz_municipality_day"
+rule = "07-25"
+kind = "public"
+areas = ["CV-CR"]
+name = { pt = "Dia do Município de Santa Cruz", en = "Santa Cruz Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "ts_tarrafal_de_sao_nicolau_municipality_day"
+rule = "08-02"
+kind = "public"
+areas = ["CV-TS"]
+name = { pt = "Dia do Município do Tarrafal de São Nicolau", en = "Tarrafal de São Nicolau Municipality Day" }
+since = 2005-01-01
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { pt = "Dia da Assunção", en = "Assumption Day" }
+
+[[day]]
+id = "mo_mosteiros_municipality_day"
+rule = "08-15"
+kind = "public"
+areas = ["CV-MO"]
+name = { pt = "Dia do Município dos Mosteiros", en = "Mosteiros Municipality Day" }
+since = 1992-01-01
+
+[[day]]
+id = "pn_porto_novo_municipality_day"
+rule = "09-02"
+kind = "public"
+areas = ["CV-PN"]
+name = { pt = "Dia do Município do Porto Novo", en = "Porto Novo Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "ma_maio_municipality_day"
+rule = "09-08"
+kind = "public"
+areas = ["CV-MA"]
+name = { pt = "Dia do Município do Maio", en = "Maio Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "sl_sal_municipality_day"
+rule = "09-15"
+kind = "public"
+areas = ["CV-SL"]
+name = { pt = "Dia do Município do Sal", en = "Sal Municipality Day" }
+since = 1983-01-01
+
+[[day]]
+id = "sm_sao_miguel_municipality_day"
+rule = "09-29"
+kind = "public"
+areas = ["CV-SM"]
+name = { pt = "Dia do Município de São Miguel", en = "São Miguel Municipality Day" }
+since = 1997-01-01
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { pt = "Dia de Todos os Santos", en = "All Saints' Day" }
+
+[[day]]
+id = "ca_santa_catarina_de_santiago_municipality_d"
+rule = "11-25"
+kind = "public"
+areas = ["CV-CA"]
+name = { pt = "Dia do Município de Santa Catarina de Santiago", en = "Santa Catarina de Santiago Municipality Day" }
+since = 1982-01-01
+
+[[day]]
+id = "cf_santa_catarina_do_fogo_municipality_day"
+rule = "11-25"
+kind = "public"
+areas = ["CV-CF"]
+name = { pt = "Dia do Município de Santa Catarina do Fogo", en = "Santa Catarina do Fogo Municipality Day" }
+since = 2005-01-01
+
+[[day]]
+id = "rb_ribeira_brava_municipality_day"
+rule = "12-06"
+kind = "public"
+areas = ["CV-RB"]
+name = { pt = "Dia do Município de Ribeira Brava", en = "Ribeira Brava Municipality Day" }
+since = 2005-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { pt = "Dia do Natal", en = "Christmas Day" }
+
+[[day]]
+id = "holy_thursday"
+rule = "easter -3"
+kind = "optional"
+name = { pt = "Quinta-Feira Santa", en = "Holy Thursday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "optional"
+name = { pt = "Dia das Mães", en = "Mother's Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "optional"
+name = { pt = "Dia dos Pais", en = "Father's Day" }

@@ -1,0 +1,297 @@
+NOTE (2026-11-27, 15:27 to 16:11 UTC): the hub's reading of the allocator: mimalloc as the global allocator
+against musl's own, with the RISC-V programs (riscv64gc-unknown-linux-musl, release) taken out of the build
+cache homesm-target-2's /target/chat-bench/bin (read only), in turn, driven from the PC over Tailscale with
+hub.sh (README.md, "On a hub"):
+  - homesm-chat-2dc59b84: main at 2dc59b84, before frames made once for readers alike (the reference;
+    sha256 c8807ec4...6c961, the program of 2026-11-26-smhub.log, still in the scratch folder);
+  - homesm-chat-px1: 624f5588, each chat update made once for readers alike, musl's allocator (now in main;
+    sha256 df5e5987...41cfa);
+  - homesm-chat-jy2: 23024b0e on wave33/chat-perf, px1 with mimalloc, the modules the core starts with
+    MIMALLOC_PAGE_COMMIT_ON_DEMAND=1 (sha256 704821a3...8579d);
+  - homesm-base: ee098f36, the build before chat, musl's allocator, for never on (sha256 e2d251d8...98eb2).
+The hub: up since a boot at about 15:17 UTC, which had started its core, its phones' service and its Thread
+service (under their names from before HomeSM): stopped at 15:27 UTC, Tailscale, sshd and the network left
+running; hub.sh check found neither port answering and nothing of /opt/chat-bench running. The scratch folder
+/opt/chat-bench (f2fs, mmcblk0p7) of 2026-11-26, the two programs above added, every program's sha256 and
+core.sh's checked on the hub against the PC's. The script is a copy of this commit's bench.mjs and hub.sh,
+kept outside the repository, with four options of its own so that the run fits about 40 minutes: --quick 1
+ends load after its messages alone (no readers' marks, no delay from a POST to another page, no overview);
+--no-floor 1 takes no floor beside load's and wide's messages (so no figure in floors); --quiet-s 60 makes
+wide's idle reference 60 s (not --wide-s, 150 s); --never-builds chat takes never of the chat build alone
+(px1 and jy2: the build before was read once, in 2dc59b84's block). Options: --rounds 1 --starts 1 --idle 10
+--settle 20 --load-s 300 --marks-s 60 (load's idle reference) --quiet-s 60 --high-load 99 --quick 1
+--no-floor 1. One round each, one program's block after the other (never, load, wide): 2dc59b84 15:28 to
+15:43, px1 15:43 to 15:56, jy2 15:56 to 16:09 UTC. The hub's state held, so the programs were not taken in
+turn again: 2dc59b84 read within 2 % of its own figures of 2026-11-26 (27.192 and 83.370 ms), and each
+program's minutes in load lie within 0.6 ms of each other but for one of 2dc59b84's (27.5). The hub's
+address, its login user and the PC's folders are not written here.
+
+  1. Processor time a message (the core's, less idle), and messages a minute through:
+       program     load (200 ch, 12 conn.)  wide (4,000 ch, 64 conn.)  wide, a minute  load, a minute
+       2dc59b84    26.667 ms                82.985 ms                  109.2           113.4
+       px1         22.681 ms                73.297 ms                  109.2           113.4
+       jy2         18.912 ms                64.359 ms                  109.2           114.0
+     Against 2dc59b84: px1 -14.9 % (load) and -11.7 % (wide); jy2 -29.1 % and -22.4 %.
+     jy2 against px1, mimalloc's own share: -16.6 % (load) and -12.2 % (wide).
+     Minute by minute, load: 26.5 to 27.5, 22.5 to 23.1, 18.7 to 19.1; wide: 84.6 / 86.3, 74.0 / 76.1,
+     66.1 / 66.7. Messages a minute are the bench's own pace in all three (load 567, 567 and 570 messages in
+     300 s; wide 273 in 150 s, of 120 a minute offered): every connection got the same frames (wide: 554 to
+     793), none closed. The processor at a message's cost alone would carry 723, 819 and 932 of wide's a
+     minute.
+  2. RssAnon of the core, KiB (px1 / jy2 / jy2 less px1; 2dc59b84 beside them):
+       never on, the core alone 2 s after its start   3,780 / 4,556 / +776   (2dc59b84 3,772; build before 3,716)
+       never on, 6 connections                        3,828 / 4,616 / +788   (3,836; 4,528)
+       never on, 12 connections                       3,900 / 4,656 / +756   (3,904; 5,372)
+       load: before the messages, 12 conn., file open 4,356 / 5,260 / +904   (4,360)
+       load: at the end / at its highest              4,460 / 5,164 / +704;  4,480 / 5,192 / +712   (4,420; 4,420)
+       wide, 64 connections, before / after           5,044 / 5,808 / +764;  6,028 / 6,772 / +744   (5,028; 6,020)
+     Never on against the build before chat, the core alone: 2dc59b84 +56, px1 +64, jy2 +840 KiB; the build
+     before uses musl's allocator, so jy2's figure counts mimalloc's own room as chat's (README.md, "The
+     allocator"). Threads 2 and open files 34 in all; VmSwap 0 throughout.
+  3. Every module of the program that the hub's own home runs (seven the core starts: bluetooth, esphome,
+     hub, messages, printer, wled and the maker's own devices; and the phones' service), each started on its
+     own as the core starts it (its input a pipe, --memory-mib 64, MIMALLOC_PAGE_COMMIT_ON_DEMAND=1), px1's
+     and jy2's at the same time, idle, read 15 s after the start (below, "== modules idle"): 148 to 168 KiB
+     more RssAnon a module with mimalloc, 156.5 on average, 1,252 KiB for the eight (7,716 against 8,968);
+     VmData, what a module's cap counts, about 6.1 MiB more a module (about 9.0 to 11.4 against 3.0 to 5.1
+     MiB). The home's other modules (Matter, Tailscale, Zigbee, Z-Wave, Thread) are programs of their own and
+     keep their allocator.
+  4. mimalloc's cost on this hub: the core's 0.74 MiB (12 connections, never on) to 0.88 MiB (chat in use)
+     and 1.22 MiB for its eight modules, about 2.0 MiB RssAnon in all (1,960 to 2,108 KiB), 0.4 % of the
+     hub's 488 MB; and about 49 MiB more VmData over the eight modules, held against each one's cap.
+  5. Against the rule (keep mimalloc only if its processor gain on the hub is well past a fifth less and its
+     memory cost is small): its gain is 16.6 % and 12.2 %, not past a fifth; its memory, about 2 MiB, is
+     small. The reading says leave it out.
+
+# 2dc59b84's block: /opt/chat-bench/homesm-chat is homesm-chat-2dc59b84, /opt/chat-bench/homesm-base is ee098f36
+chat-bench never load wide, driven from win32 x64, 2026-11-27T15:28:56.266Z; core at the address given with --url (not written here), port 18390; starts 1, settle 20 s, idle 10 s
+  the machine: thead,c906, 1 processors, 489 MiB, Linux 6.18.17-patch21; 0 % busy in the 5 s before; load 0.80 of 1 processors, clock not readable here
+  this script from commit 0efdd2a2 with changes; the chat build /opt/chat-bench/homesm-chat, the build before /opt/chat-bench/homesm-base
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  the round trip to the core: 7.5 ms, the median of 20 GET /api/v1/health (6.3 to 45.3 ms)
+  base ready ms: 3340 (median 3340.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 3716 (median 3716.0)
+  base RssAnon KiB: 4528 (median 4528.0)
+  base RssAnon KiB with more connections: 5372 (median 5372.0)
+  base VmSwap KiB (own memory in swap): 0 (median 0.0)
+  base open files: 34 (median 34.0)
+  base chat files open: 0 (median 0.0)
+  base threads: 2 (median 2.0)
+  base wake-ups in 10 s idle: 0 (median 0.0)
+  base processor ms in 10 s idle: 0 (median 0.0)
+  base bytes written in 10 s idle: not kept by this kernel (median not measured here)
+  base bytes written in 10 s idle to the flash that holds the data (mmcblk0p7), every process: 0 (median 0.0)
+  base the machine's 1-minute load average at the readings (1 processors): 0.61 (median 0.6)
+  base the processor's clock at the readings: clock not readable here
+  base threads that woke: 
+  base own memory by mapping, kB (the last start, 12 connections): not kept by this kernel
+  chat ready ms: 1670 (median 1670.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 3772 (median 3772.0)
+  chat RssAnon KiB: 3836 (median 3836.0)
+  chat RssAnon KiB with more connections: 3904 (median 3904.0)
+  chat VmSwap KiB (own memory in swap): 0 (median 0.0)
+  chat open files: 34 (median 34.0)
+  chat chat files open: 0 (median 0.0)
+  chat threads: 2 (median 2.0)
+  chat wake-ups in 10 s idle: 9 (median 9.0)
+  chat processor ms in 10 s idle: 0 (median 0.0)
+  chat bytes written in 10 s idle: not kept by this kernel (median not measured here)
+  chat bytes written in 10 s idle to the flash that holds the data (mmcblk0p7), every process: 0 (median 0.0)
+  chat the machine's 1-minute load average at the readings (1 processors): 0.63 (median 0.6)
+  chat the processor's clock at the readings: clock not readable here
+  chat threads that woke: homesm-chat:9
+  chat own memory by mapping, kB (the last start, 12 connections): not kept by this kernel
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 56.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): -692.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon difference with 12 connections: -1468.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 34 / 34 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 10 s, chat build / before (medians): 9 / 0 | target no more than the same build (within 2 a minute) | MISSES
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure never, every process's writes to it (/proc/diskstats): 8852.0 KiB in 160 s; the disk it is a part of, mmcblk0, 8852.0 KiB
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone); 1 round, each on a home of its own; the floor (a person's colour changed at the same pace, 60 s) beside each stretch of messages
+  load: round 1 of 1
+  the round trip to the core: 16.5 ms, the median of 20 GET /api/v1/health (15.2 to 32.2 ms)
+  load: before, 12 connections: RssAnon 4360 KiB, chat files 1; load 0.71 of 1 processors, clock not readable here
+  load: idle 60 s: seconds=60.0 wakeups=47 threads_ended=0 cpu_ms=30 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=163840 load1=0.27 load5=0.46 load15=0.29 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here
+  load: 567 messages of 200 characters in 300.0 s: seconds=300.0 wakeups=24534 threads_ended=0 cpu_ms=15270 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=16654336 load1=0.57 load5=0.50 load15=0.34 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here
+  load: processor ms a message, minute by minute: 26.7, 26.6, 26.6, 27.5, 26.5
+  load: per message: wake-ups 42.9, writes and reads (syscw, syscr, rchar) not measured here: not kept by this kernel; frames to a page: changed chat:<cv> 567, changed chats 567, chat_alert 472, changed chat_count 1; to a phone: changed chats 567, chat_alert 472, changed chat_count 1
+  load: processor time a message 26.667 ms (load 0.52 of 1 processors, clock not readable here), not measured here floors; written a message: by the process not measured here; to the device that holds the data (mmcblk0p7), every process, less idle, 27928 B; the writer's answer median 65.2 ms (48.6 ms less the round trip of 16.5 ms) / 95 in 100 74.1 ms (57.5 ms less the round trip of 16.5 ms)
+  load: RssAnon at the end 4420 KiB, at its highest 4420 KiB; chat files open 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 26.667 ms | target at most 2 ms | MISSES | load 0.52 of 1 processors, clock not readable here
+  FIGURE written for one message (567 messages, less an idle run), no read marks: 27928 B, by the device that holds the data (mmcblk0p7), less idle: every process's writes to it, with the home's services stopped (README.md, "On a hub"), an upper bound for the core's own; the process's own count is not kept by this kernel | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median: 65.2 ms; 48.6 ms less the round trip (16.5 ms) | load 0.52 of 1 processors, clock not readable here
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 516.0 KiB (4420 KiB at the highest; never on 3904 KiB) | target at most 0.5 MiB (512 KiB) more | MISSES | load 0.52 of 1 processors, clock not readable here
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure load, every process's writes to it (/proc/diskstats): 23020.0 KiB in 418 s; the disk it is a part of, mmcblk0, 23020.0 KiB
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  the round trip to the core: 10.6 ms, the median of 20 GET /api/v1/health (8.3 to 30.4 ms)
+  wide: 273 messages in 150.0 s: seconds=150.0 wakeups=39475 threads_ended=0 cpu_ms=22830 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=13684736 load1=1.55 load5=0.98 load15=0.57 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 84.6, 86.3
+  wide: per message: wake-ups 143.6, writes and reads (syscw, syscr, rchar) not measured here: not kept by this kernel; written a message: by the process not measured here; to the device that holds the data (mmcblk0p7), every process, less idle, 48814 B; frames to a connection: changed chat:<cv> 273, changed chats 273, chat_alert 238, changed chat_count 1
+  wide: 64 connections; RssAnon before 5028 KiB, after 6020 KiB; idle 70 ms in 60.0 s
+  wide: frames each connection got: min 554, max 793; any closed: false
+  wide: processor time a message 82.985 ms (load 1.50 of 1 processors, clock not readable here), not measured here floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (273 messages, less idle): 82.985 ms | target at most 8 ms | MISSES | load 1.50 of 1 processors, clock not readable here
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure wide, every process's writes to it (/proc/diskstats): 18992.0 KiB in 279 s; the disk it is a part of, mmcblk0, 18992.0 KiB
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  MISSES   never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 56.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): -692.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon difference with 12 connections: -1468.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  meets    never turned on: open files, chat build / before: 34 / 34 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  MISSES   never turned on: wake-ups in an idle 10 s, chat build / before (medians): 9 / 0 (target no more than the same build (within 2 a minute))
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure never, every process's writes to it (/proc/diskstats): 8852.0 KiB in 160 s; the disk it is a part of, mmcblk0, 8852.0 KiB
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 26.667 ms (target at most 2 ms) [load 0.52 of 1 processors, clock not readable here]
+           written for one message (567 messages, less an idle run), no read marks: 27928 B, by the device that holds the data (mmcblk0p7), less idle: every process's writes to it, with the home's services stopped (README.md, "On a hub"), an upper bound for the core's own; the process's own count is not kept by this kernel (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median: 65.2 ms; 48.6 ms less the round trip (16.5 ms) [load 0.52 of 1 processors, clock not readable here]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 516.0 KiB (4420 KiB at the highest; never on 3904 KiB) (target at most 0.5 MiB (512 KiB) more) [load 0.52 of 1 processors, clock not readable here]
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure load, every process's writes to it (/proc/diskstats): 23020.0 KiB in 418 s; the disk it is a part of, mmcblk0, 23020.0 KiB
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (273 messages, less idle): 82.985 ms (target at most 8 ms) [load 1.50 of 1 processors, clock not readable here]
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure wide, every process's writes to it (/proc/diskstats): 18992.0 KiB in 279 s; the disk it is a part of, mmcblk0, 18992.0 KiB
+
+# px1's block
+chat-bench never load wide, driven from win32 x64, 2026-11-27T15:43:34.620Z; core at the address given with --url (not written here), port 18390; starts 1, settle 20 s, idle 10 s
+  the machine: thead,c906, 1 processors, 489 MiB, Linux 6.18.17-patch21; 1 % busy in the 5 s before; load 1.14 of 1 processors, clock not readable here
+  this script from commit 0efdd2a2 with changes; the chat build /opt/chat-bench/homesm-chat-px1, the build before /opt/chat-bench/homesm-base
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  the round trip to the core: 7.8 ms, the median of 20 GET /api/v1/health (6.8 to 50.5 ms)
+  chat ready ms: 1740 (median 1740.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 3780 (median 3780.0)
+  chat RssAnon KiB: 3828 (median 3828.0)
+  chat RssAnon KiB with more connections: 3900 (median 3900.0)
+  chat VmSwap KiB (own memory in swap): 0 (median 0.0)
+  chat open files: 34 (median 34.0)
+  chat chat files open: 0 (median 0.0)
+  chat threads: 2 (median 2.0)
+  chat wake-ups in 10 s idle: 7 (median 7.0)
+  chat processor ms in 10 s idle: 0 (median 0.0)
+  chat bytes written in 10 s idle: not kept by this kernel (median not measured here)
+  chat bytes written in 10 s idle to the flash that holds the data (mmcblk0p7), every process: 0 (median 0.0)
+  chat the machine's 1-minute load average at the readings (1 processors): 1 (median 1.0)
+  chat the processor's clock at the readings: clock not readable here
+  chat threads that woke: homesm-chat-px1:7
+  chat own memory by mapping, kB (the last start, 12 connections): not kept by this kernel
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure never, every process's writes to it (/proc/diskstats): 4340.0 KiB in 81 s; the disk it is a part of, mmcblk0, 4340.0 KiB
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone); 1 round, each on a home of its own; the floor (a person's colour changed at the same pace, 60 s) beside each stretch of messages
+  load: round 1 of 1
+  the round trip to the core: 22.4 ms, the median of 20 GET /api/v1/health (17.9 to 30.2 ms)
+  load: before, 12 connections: RssAnon 4356 KiB, chat files 1; load 0.63 of 1 processors, clock not readable here
+  load: idle 60 s: seconds=60.0 wakeups=34 threads_ended=0 cpu_ms=20 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=126976 load1=0.23 load5=0.67 load15=0.53 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here
+  load: 567 messages of 200 characters in 300.0 s: seconds=300.0 wakeups=21751 threads_ended=0 cpu_ms=12960 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=16310272 load1=0.13 load5=0.33 load15=0.42 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here
+  load: processor ms a message, minute by minute: 22.5, 23.1, 22.9, 22.7, 22.7
+  load: per message: wake-ups 38.1, writes and reads (syscw, syscr, rchar) not measured here: not kept by this kernel; frames to a page: changed chat:<cv> 567, changed chats 567, chat_alert 472, changed chat_count 1; to a phone: changed chats 567, chat_alert 472, changed chat_count 1
+  load: processor time a message 22.681 ms (load 0.23 of 1 processors, clock not readable here), not measured here floors; written a message: by the process not measured here; to the device that holds the data (mmcblk0p7), every process, less idle, 27646 B; the writer's answer median 58.7 ms (36.4 ms less the round trip of 22.4 ms) / 95 in 100 65.4 ms (43.0 ms less the round trip of 22.4 ms)
+  load: RssAnon at the end 4460 KiB, at its highest 4480 KiB; chat files open 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 22.681 ms | target at most 2 ms | MISSES | load 0.23 of 1 processors, clock not readable here
+  FIGURE written for one message (567 messages, less an idle run), no read marks: 27646 B, by the device that holds the data (mmcblk0p7), less idle: every process's writes to it, with the home's services stopped (README.md, "On a hub"), an upper bound for the core's own; the process's own count is not kept by this kernel | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median: 58.7 ms; 36.4 ms less the round trip (22.4 ms) | load 0.23 of 1 processors, clock not readable here
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 580.0 KiB (4480 KiB at the highest; never on 3900 KiB) | target at most 0.5 MiB (512 KiB) more | MISSES | load 0.23 of 1 processors, clock not readable here
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure load, every process's writes to it (/proc/diskstats): 22752.0 KiB in 419 s; the disk it is a part of, mmcblk0, 22752.0 KiB
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  the round trip to the core: 7.4 ms, the median of 20 GET /api/v1/health (5.5 to 20.3 ms)
+  wide: 273 messages in 150.0 s: seconds=150.0 wakeups=37472 threads_ended=0 cpu_ms=20160 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=13611008 load1=1.39 load5=0.90 load15=0.62 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 74.0, 76.1
+  wide: per message: wake-ups 136.1, writes and reads (syscw, syscr, rchar) not measured here: not kept by this kernel; written a message: by the process not measured here; to the device that holds the data (mmcblk0p7), every process, less idle, 48507 B; frames to a connection: changed chat:<cv> 273, changed chats 273, chat_alert 238, changed chat_count 1
+  wide: 64 connections; RssAnon before 5044 KiB, after 6028 KiB; idle 60 ms in 60.0 s
+  wide: frames each connection got: min 554, max 793; any closed: false
+  wide: processor time a message 73.297 ms (load 1.35 of 1 processors, clock not readable here), not measured here floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (273 messages, less idle): 73.297 ms | target at most 8 ms | MISSES | load 1.35 of 1 processors, clock not readable here
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure wide, every process's writes to it (/proc/diskstats): 18992.0 KiB in 275 s; the disk it is a part of, mmcblk0, 18992.0 KiB
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure never, every process's writes to it (/proc/diskstats): 4340.0 KiB in 81 s; the disk it is a part of, mmcblk0, 4340.0 KiB
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 22.681 ms (target at most 2 ms) [load 0.23 of 1 processors, clock not readable here]
+           written for one message (567 messages, less an idle run), no read marks: 27646 B, by the device that holds the data (mmcblk0p7), less idle: every process's writes to it, with the home's services stopped (README.md, "On a hub"), an upper bound for the core's own; the process's own count is not kept by this kernel (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median: 58.7 ms; 36.4 ms less the round trip (22.4 ms) [load 0.23 of 1 processors, clock not readable here]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 580.0 KiB (4480 KiB at the highest; never on 3900 KiB) (target at most 0.5 MiB (512 KiB) more) [load 0.23 of 1 processors, clock not readable here]
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure load, every process's writes to it (/proc/diskstats): 22752.0 KiB in 419 s; the disk it is a part of, mmcblk0, 22752.0 KiB
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (273 messages, less idle): 73.297 ms (target at most 8 ms) [load 1.35 of 1 processors, clock not readable here]
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure wide, every process's writes to it (/proc/diskstats): 18992.0 KiB in 275 s; the disk it is a part of, mmcblk0, 18992.0 KiB
+
+# jy2's block
+chat-bench never load wide, driven from win32 x64, 2026-11-27T15:56:42.418Z; core at the address given with --url (not written here), port 18390; starts 1, settle 20 s, idle 10 s
+  the machine: thead,c906, 1 processors, 489 MiB, Linux 6.18.17-patch21; 1 % busy in the 5 s before; load 1.05 of 1 processors, clock not readable here
+  this script from commit 0efdd2a2 with changes; the chat build /opt/chat-bench/homesm-chat-jy2, the build before /opt/chat-bench/homesm-base
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  the round trip to the core: 6.7 ms, the median of 20 GET /api/v1/health (5.2 to 38.7 ms)
+  chat ready ms: 1530 (median 1530.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 4556 (median 4556.0)
+  chat RssAnon KiB: 4616 (median 4616.0)
+  chat RssAnon KiB with more connections: 4656 (median 4656.0)
+  chat VmSwap KiB (own memory in swap): 0 (median 0.0)
+  chat open files: 34 (median 34.0)
+  chat chat files open: 0 (median 0.0)
+  chat threads: 2 (median 2.0)
+  chat wake-ups in 10 s idle: 9 (median 9.0)
+  chat processor ms in 10 s idle: 0 (median 0.0)
+  chat bytes written in 10 s idle: not kept by this kernel (median not measured here)
+  chat bytes written in 10 s idle to the flash that holds the data (mmcblk0p7), every process: 0 (median 0.0)
+  chat the machine's 1-minute load average at the readings (1 processors): 1.04 (median 1.0)
+  chat the processor's clock at the readings: clock not readable here
+  chat threads that woke: homesm-chat-jy2:9
+  chat own memory by mapping, kB (the last start, 12 connections): not kept by this kernel
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure never, every process's writes to it (/proc/diskstats): 4468.0 KiB in 80 s; the disk it is a part of, mmcblk0, 4468.0 KiB
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone); 1 round, each on a home of its own; the floor (a person's colour changed at the same pace, 60 s) beside each stretch of messages
+  load: round 1 of 1
+  the round trip to the core: 14.9 ms, the median of 20 GET /api/v1/health (13.7 to 19.4 ms)
+  load: before, 12 connections: RssAnon 5260 KiB, chat files 1; load 0.75 of 1 processors, clock not readable here
+  load: idle 60 s: seconds=60.0 wakeups=45 threads_ended=0 cpu_ms=30 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=131072 load1=0.49 load5=0.72 load15=0.61 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here
+  load: 570 messages of 200 characters in 300.0 s: seconds=300.0 wakeups=20364 threads_ended=0 cpu_ms=10930 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=18284544 load1=0.84 load5=0.67 load15=0.61 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here
+  load: processor ms a message, minute by minute: 18.7, 19.0, 19.0, 19.0, 19.1
+  load: per message: wake-ups 35.3, writes and reads (syscw, syscr, rchar) not measured here: not kept by this kernel; frames to a page: changed chats 570, changed chat:<cv> 570, chat_alert 475, changed chat_count 1; to a phone: changed chats 570, chat_alert 475, changed chat_count 1
+  load: processor time a message 18.912 ms (load 0.85 of 1 processors, clock not readable here), not measured here floors; written a message: by the process not measured here; to the device that holds the data (mmcblk0p7), every process, less idle, 30928 B; the writer's answer median 54.1 ms (39.2 ms less the round trip of 14.9 ms) / 95 in 100 62.3 ms (47.4 ms less the round trip of 14.9 ms)
+  load: RssAnon at the end 5164 KiB, at its highest 5192 KiB; chat files open 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 18.912 ms | target at most 2 ms | MISSES | load 0.85 of 1 processors, clock not readable here
+  FIGURE written for one message (570 messages, less an idle run), no read marks: 30928 B, by the device that holds the data (mmcblk0p7), less idle: every process's writes to it, with the home's services stopped (README.md, "On a hub"), an upper bound for the core's own; the process's own count is not kept by this kernel | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median: 54.1 ms; 39.2 ms less the round trip (14.9 ms) | load 0.85 of 1 processors, clock not readable here
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 536.0 KiB (5192 KiB at the highest; never on 4656 KiB) | target at most 0.5 MiB (512 KiB) more | MISSES | load 0.85 of 1 processors, clock not readable here
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure load, every process's writes to it (/proc/diskstats): 24660.0 KiB in 416 s; the disk it is a part of, mmcblk0, 24660.0 KiB
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  the round trip to the core: 6.6 ms, the median of 20 GET /api/v1/health (5.4 to 20.4 ms)
+  wide: 273 messages in 150.0 s: seconds=150.0 wakeups=35715 threads_ended=0 cpu_ms=17720 write_bytes=not kept by this kernel cancelled_write_bytes=not kept by this kernel syscw=not kept by this kernel syscr=not kept by this kernel rchar=not kept by this kernel threads=2 disk=mmcblk0p7 disk_written=13639680 load1=1.50 load5=1.04 load15=0.76 cpus=1 clock_cpuinfo_mhz=not readable here clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 66.1, 66.7
+  wide: per message: wake-ups 129.8, writes and reads (syscw, syscr, rchar) not measured here: not kept by this kernel; written a message: by the process not measured here; to the device that holds the data (mmcblk0p7), every process, less idle, 47899 B; frames to a connection: changed chat:<cv> 273, changed chats 273, chat_alert 238, changed chat_count 1
+  wide: 64 connections; RssAnon before 5808 KiB, after 6772 KiB; idle 60 ms in 60.0 s
+  wide: frames each connection got: min 554, max 793; any closed: false
+  wide: processor time a message 64.359 ms (load 1.46 of 1 processors, clock not readable here), not measured here floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (273 messages, less idle): 64.359 ms | target at most 8 ms | MISSES | load 1.46 of 1 processors, clock not readable here
+  FIGURE the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure wide, every process's writes to it (/proc/diskstats): 18996.0 KiB in 275 s; the disk it is a part of, mmcblk0, 18996.0 KiB
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure never, every process's writes to it (/proc/diskstats): 4468.0 KiB in 80 s; the disk it is a part of, mmcblk0, 4468.0 KiB
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 18.912 ms (target at most 2 ms) [load 0.85 of 1 processors, clock not readable here]
+           written for one message (570 messages, less an idle run), no read marks: 30928 B, by the device that holds the data (mmcblk0p7), less idle: every process's writes to it, with the home's services stopped (README.md, "On a hub"), an upper bound for the core's own; the process's own count is not kept by this kernel (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median: 54.1 ms; 39.2 ms less the round trip (14.9 ms) [load 0.85 of 1 processors, clock not readable here]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 536.0 KiB (5192 KiB at the highest; never on 4656 KiB) (target at most 0.5 MiB (512 KiB) more) [load 0.85 of 1 processors, clock not readable here]
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure load, every process's writes to it (/proc/diskstats): 24660.0 KiB in 416 s; the disk it is a part of, mmcblk0, 24660.0 KiB
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (273 messages, less idle): 64.359 ms (target at most 8 ms) [load 1.46 of 1 processors, clock not readable here]
+           the device that holds the data (/opt/chat-bench: mmcblk0p7) during the figure wide, every process's writes to it (/proc/diskstats): 18996.0 KiB in 275 s; the disk it is a part of, mmcblk0, 18996.0 KiB
+
+== modules idle (16:10 UTC): every module of the program that the hub's own home runs, started on its own as the core starts it (`<program> module <role> --endpoint <socket> --data <folder> --memory-mib 64`, its input a pipe, MIMALLOC_PAGE_COMMIT_ON_DEMAND=1 for both), px1's and jy2's at the same time, each with a socket and data folder of its own under /opt/chat-bench/chat-bench-mods-<build>, read 15 s after the start: RssAnon KiB and VmData KiB (what the cap counts); then each ended by its pid
+  bluetooth          px1 RssAnon=1072 VmData=3128  jy2 RssAnon=1228 VmData=9772   +156
+  esphome            px1 RssAnon=932  VmData=2996  jy2 RssAnon=1084 VmData=9004   +152
+  hub                px1 RssAnon=960  VmData=5072  jy2 RssAnon=1128 VmData=11384  +168
+  messages           px1 RssAnon=952  VmData=3008  jy2 RssAnon=1112 VmData=9260   +160
+  phones             px1 RssAnon=976  VmData=3024  jy2 RssAnon=1132 VmData=9260   +156
+  printer            px1 RssAnon=932  VmData=3004  jy2 RssAnon=1092 VmData=9132   +160
+  the maker's own    px1 RssAnon=948  VmData=3028  jy2 RssAnon=1100 VmData=9260   +152
+  wled               px1 RssAnon=944  VmData=3012  jy2 RssAnon=1092 VmData=9068   +148
+  the eight: RssAnon 7716 against 8968 KiB (+1252, 156.5 a module); VmData 26272 against 76140 KiB (+49868, 6.1 MiB a module); threads the same (2, the hub module 3)
+  each module said it listened on its socket and found no device; none left running after the end
+
+NOTE (2026-11-27, 16:11 UTC): the run ends here. The module reading's folders were removed; the scratch folder
+/opt/chat-bench is left in place with its programs (px1 and jy2 added), as after 2026-11-26's run. The hub's
+phones' service, its Thread service and its core were started again at 16:11 UTC, its core answering on its
+port; no program of /opt/chat-bench and no reading of core.sh runs on the hub.

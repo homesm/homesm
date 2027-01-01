@@ -1,0 +1,61 @@
+// The UI's own templates in Simplified Chinese (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "旅行打包",
+    kind: "todo",
+    items: [
+      { text: "护照或身份证", important: true, tags: ["证件"] },
+      { text: "车票、机票和预订单", important: true, tags: ["证件"] },
+      { text: "手机充电器", tags: ["电子"] },
+      { text: "转换插头", tags: ["电子"] },
+      { text: "耳机", tags: ["电子"] },
+      { text: "药品", tags: ["健康"] },
+      { text: "牙刷和牙膏", tags: ["洗漱"] },
+      { text: "洗发水和香皂", tags: ["洗漱"] },
+      { text: "防晒霜", tags: ["洗漱"] },
+      { text: "内衣和袜子", tags: ["衣物"] },
+      { text: "睡衣", tags: ["衣物"] },
+      { text: "外套", tags: ["衣物"] },
+      { text: "舒适的鞋子", tags: ["衣物"] },
+      { text: "太阳镜" },
+      { text: "书或电子阅读器" },
+      { text: "水杯" },
+      { text: "钥匙", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "每周大扫除",
+    kind: "chores",
+    items: [
+      { text: "吸尘", icon: "🧹", part: "morning", stars: 2 },
+      { text: "打扫浴室", icon: "🧽", stars: 3 },
+      { text: "换床单", icon: "🛏️", stars: 2 },
+      { text: "给植物浇水", icon: "🪴", stars: 1 },
+      { text: "倒垃圾", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "清空洗碗机", icon: "🍽️", stars: 1 },
+      { text: "洗衣服", icon: "🧺", stars: 2 },
+      { text: "整理自己的房间", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "聚会",
+    kind: "shopping",
+    items: [
+      { text: "薯片", section: "sweets" },
+      { text: "坚果", section: "pantry" },
+      { text: "面包", section: "bakery" },
+      { text: "奶酪", section: "dairy" },
+      { text: "水果", section: "produce" },
+      { text: "果汁", section: "drinks" },
+      { text: "气泡水", section: "drinks" },
+      { text: "冰块", section: "frozen" },
+      { text: "餐巾纸", section: "household" },
+      { text: "蜡烛", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

@@ -1,0 +1,776 @@
+NOTE (2026-11-26 23:22 to 2026-11-27 00:45 UTC): mimalloc (its version 3, the settings of .cargo/config.toml)
+as the musl builds' allocator, against the build before it with musl's own allocator, both builds side by
+side, each in a container of its own at the same time, and judged by their ratio, as
+2026-11-26-pc-frame-once.log does. Release programs for x86-64 as "On a PC" in the README makes them:
+homesm-chat-jy1 (wave33/chat-perf at f3085d28), homesm-chat-jy2 (23024b0e: the same core, with the modules'
+allocator option) and homesm-chat-px1 (624f5588, musl's allocator); the probes probe-chat-jy2 (08a15c78) and
+probe-chat-px1. The script is the copy of bench.mjs at 2dc59b84 with the figures allocs and allocswide that
+2026-11-26-pc-frame-once.log names, kept outside the repository. never, idle and load ran in one container a
+build (never with homesm-chat-px1 as the build before in both: the container of px1 reads the same build
+against itself), the first floor and wide beside them, the second floor and wide while the RISC-V program
+was built; another chain's builds ran on the PC throughout.
+  1. never, the core alone / 6 / 12 connections (RssAnon, medians of 3 starts): px1 against px1 +12 / -4 /
+     +12 KiB; jy1 against px1 +732 / +664 / +652 KiB (3,788 against 3,056 alone). Threads 2 / 2, open files
+     34 / 34; wake-ups in an idle 60 s 27 against 24 (px1 against itself 22 against 23).
+  2. idle: the file open 4,476 against 3,488 KiB (+988), after it closed 4,280 against 3,252 (+1,028); the
+     file closed at 357.9 and 357.8 s; wake-ups the same against each build's own never on.
+  3. load, one round: 200 characters to 12 connections 1.672 against 2.090 ms (0.80; minute by minute 2.0
+     / 2.7 to 1.6 / 1.8, 0.72 to 0.92), 1.42 against 1.94 floors; RssAnon at its highest 4,684 against
+     3,764 KiB (+920), before the messages 4,428 against 3,616.
+  4. floor (5 stretches of messages): 7.793 against 8.897 ms (0.88; stretch by stretch 1.06, 0.98, 0.85,
+     0.73, 0.77), the PC in its slow state; again with jy2: 3.931 against 4.621 ms (0.85; 0.71, 0.80, 0.85,
+     0.65, 0.65), 1.96 against 2.81 floors. The floor itself 3.181 against 3.336 and 1.905 against 2.074 ms.
+  5. wide (4,000 characters to 64 connections, 2 rounds): 10.811 against 18.226 ms (0.59; 12.466 / 18.953
+     and 9.155 / 17.500); again with jy2: 7.753 against 9.696 ms (0.80; 2.872 / 3.818 and 12.635 / 15.574).
+     RssAnon at 64 connections before / after the messages: 5,108 / 6,168 against 4,340 / 5,460 KiB, and
+     5,104 / 6,168 against 4,372 / 5,500. Frames to each connection the same in both; none closed.
+  6. allocs and allocswide, the probes (both count over musl's allocator): 2,797.2 against 2,799.6 blocks a
+     message at 12 connections, 4,199.3 against 4,195.2 at 64.
+  7. The memory a module's cap counts (VmData, the API check's simulated module at its cap of 64 MiB, 5 s
+     after its start): px1 4,012 KiB (RssAnon 1,276); jy1 15,572 KiB (RssAnon 1,488), the pages of larger
+     blocks committed whole; jy2, whose core starts it with MIMALLOC_PAGE_COMMIT_ON_DEMAND=1, 8,592 KiB
+     (RssAnon 1,476). The core on an empty data folder, 4 s after its start: px1 VmData 8,312 KiB, RssAnon
+     3,424; jy1 20,308 and 4,124; jy1 with the option 13,652 and 4,136. The API check: 1,349 checks, OK, with
+     px1, jy1 and jy2.
+  8. The core on an empty data folder, RssAnon 2 s / 20 s after its start: px1 3,432 / 3,448 KiB; jy1 4,124 /
+     4,060; with MIMALLOC_PURGE_DELAY=0 3,980 / 3,976; with MIMALLOC_PAGE_FULL_RETAIN=0 4,136 / 4,072.
+  9. size, RISC-V: homesm-chat-jy2.riscv64 42,609,696 B against homesm-chat-px1.riscv64 42,477,720 B (+128.9
+     KiB) and the build before chat (ee098f36) 40,059,032 B (+2,490.9 KiB, the cap 1 MiB); x86-64 47,907,720
+     against 47,719,424 B.
+
+== mem-jma: px1
+# the PC before 2026-11-26T23:22:19Z, homesm-chat-px1 and homesm-chat-jy1 side by side (never idle load): load 3.36 1.60 1.65 (1, 5, 15 min, 24 processors); other containers running
+chat-bench never idle load, driven from linux x64, 2026-11-26T23:22:19.818Z; core at http://127.0.0.1:18390; starts 3, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 97 % busy in the 5 s before; load 5.01 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-px1, the build before /target/chat-bench/bin/homesm-chat-px1
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  the round trip to the core: 0.9 ms, the median of 20 GET /api/v1/health (0.5 to 36.8 ms)
+  base ready ms: 110, 110, 120 (median 110.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 3080, 3040, 3064 (median 3064.0)
+  base RssAnon KiB: 3160, 3120, 3160 (median 3160.0)
+  base RssAnon KiB with more connections: 3236, 3224, 3232 (median 3232.0)
+  base VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  base open files: 34, 34, 34 (median 34.0)
+  base chat files open: 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 22, 26, 23 (median 23.0)
+  base processor ms in 60 s idle: 0, 0, 10 (median 0.0)
+  base bytes written in 60 s idle: 36864, 53248, 36864 (median 36864.0)
+  base bytes written in 60 s idle to the flash that holds the data (sdd), every process: 363978752, 30945280, 15343616 (median 30945280.0)
+  base the machine's 1-minute load average at the readings (24 processors): 4.33, 1.69, 1.17 (median 1.7)
+  base the processor's clock at the readings: clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo
+  base threads that woke: homesm-chat-px1:21 homesm-db:1 | homesm-chat-px1:25 homesm-db:1 | homesm-chat-px1:22 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): homesm-chat-px1:36 [heap]:36 anonymous:3048 [stack]:112
+  chat ready ms: 120, 110, 110 (median 110.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 3084, 3048, 3076 (median 3076.0)
+  chat RssAnon KiB: 3160, 3128, 3156 (median 3156.0)
+  chat RssAnon KiB with more connections: 3244, 3244, 3240 (median 3244.0)
+  chat VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  chat open files: 34, 34, 34 (median 34.0)
+  chat chat files open: 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 22, 18, 24 (median 22.0)
+  chat processor ms in 60 s idle: 0, 0, 20 (median 0.0)
+  chat bytes written in 60 s idle: 36864, 53248, 36864 (median 36864.0)
+  chat bytes written in 60 s idle to the flash that holds the data (sdd), every process: 29249536, 7282688, 140582912 (median 29249536.0)
+  chat the machine's 1-minute load average at the readings (24 processors): 1.03, 1.08, 1.09 (median 1.1)
+  chat the processor's clock at the readings: clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo
+  chat threads that woke: homesm-chat-px1:21 homesm-db:1 | homesm-chat-px1:17 homesm-db:1 | homesm-chat-px1:23 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): homesm-chat-px1:36 [heap]:32 anonymous:3060 [stack]:112
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 12.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): -4.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon difference with 12 connections: 12.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 34 / 34 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 22 / 23 | target no more than the same build (within 2 a minute) | meets
+  FIGURE the device that holds the data (/target/chat-bench/data-jma: sdd) during the figure never, every process's writes to it (/proc/diskstats): 1048060.0 KiB in 620 s
+== on and idle: 6 people, their 6 connections, 30 conversations
+  the round trip to the core: 0.6 ms, the median of 20 GET /api/v1/health (0.4 to 1.5 ms)
+  idle ready ms: 130, 110, 140 (median 130.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 3244, 3220, 3212 (median 3220.0)
+  idle RssAnon KiB: 3488, 3488, 3472 (median 3488.0)
+  idle VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  idle open files: 38, 38, 38 (median 38.0)
+  idle chat files open: 1, 1, 1 (median 1.0)
+  idle threads: 2, 2, 2 (median 2.0)
+  idle wake-ups in 60 s idle: 24, 22, 22 (median 22.0)
+  idle processor ms in 60 s idle: 20, 10, 10 (median 10.0)
+  idle bytes written in 60 s idle: 36864, 53248, 36864 (median 36864.0)
+  idle bytes written in 60 s idle to the flash that holds the data (sdd), every process: 15724544, 27152384, 37847040 (median 27152384.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 1.11, 0.57, 0.21 (median 0.6)
+  idle the processor's clock at the readings: clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo
+  idle threads that woke: homesm-chat-px1:22 homesm-db:2 | homesm-chat-px1:20 homesm-db:2 | homesm-chat-px1:20 homesm-db:2
+  idle: after the file closed: RssAnon 3252 KiB, chat files open 0; the connections closed too: 3252 KiB (never on, the core alone: 3076 KiB)
+  idle: the file open, 180.0 s: wake-ups 69 (homesm-chat-px1:63 homesm-db:6); the file closed, 120.0 s: wake-ups 19 (homesm-chat-px1:17 homesm-db:2)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 357.8 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+  FIGURE on and idle: RssAnon held, file open, less never on (medians, 6 connections): 332.0 KiB | target at most 32 KiB held and 96 KiB for the open file (128 KiB) | MISSES
+  FIGURE on and idle: RssAnon held after the file closed, less never on: 96.0 KiB | target at most 32 KiB | MISSES
+  FIGURE on and idle: wake-ups in an idle 60 s, the file open, / never on (medians): 22 / 22 | target no more than the same build (within 2 a minute), but for what rides the minute's tick while a file is open (up to 3 a minute) | meets
+  FIGURE on and idle: wake-ups a minute, the file open (180 s) / never on: 23.0 / 22.0 | target no more than the same build (within 2 a minute), but for the tick's call to the writer (up to 3 a minute) | meets
+  FIGURE on and idle: wake-ups a minute, the file closed (120 s) / never on: 9.5 / 22.0 | target no more than the same build (within 2 a minute) | meets
+  FIGURE on and idle: threads / never on: 2 / 2 | target no task of its own | meets
+  FIGURE the device that holds the data (/target/chat-bench/data-jma: sdd) during the figure idle, every process's writes to it (/proc/diskstats): 303188.0 KiB in 654 s
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone); 1 round, each on a home of its own; the floor (a person's colour changed at the same pace, 60 s) beside each stretch of messages
+  load: round 1 of 1
+  the round trip to the core: 0.6 ms, the median of 20 GET /api/v1/health (0.4 to 1.1 ms)
+  load: before, 12 connections: RssAnon 3616 KiB, chat files 1; load 0.32 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  load: idle 300 s: seconds=300.0 wakeups=140 threads_ended=0 cpu_ms=50 write_bytes=184320 cancelled_write_bytes=0 syscw=37 syscr=245 rchar=59033 threads=2 disk=sdd disk_written=105992192 load1=0.76 load5=0.45 load15=0.72 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8300 threads_ended=0 cpu_ms=2600 write_bytes=31301632 cancelled_write_bytes=0 syscw=29771 syscr=4413 rchar=15178725 threads=2 disk=sdd disk_written=413507584 load1=1.06 load5=1.02 load15=0.93 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  load: processor ms a message, minute by minute: 2.7, 1.8, 1.7, 2.8, 2.3, 2.4, 1.7, 1.8, 1.8, 1.8
+  load: per message: wake-ups 6.7, 24.8 writes (syscw), 3.3 reads (syscr) of 12593 B (rchar minute by minute 7110 B, 10027 B, 11665 B, 12587 B, 13611 B, 12860 B, 15953 B, 15181 B, 14362 B, 14222 B); frames to a page: changed chats 1196, changed chat:<cv> 1196, chat_alert 996, changed chat_count 2; to a phone: changed chats 1196, chat_alert 996, changed chat_count 2
+  load: the floor before: 1.552 ms a change (116 changes in 60.0 s, the answer's median 5.5 ms (4.9 ms less the round trip of 0.6 ms); load 1.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  load: the floor after: 0.598 ms a change (117 changes in 60.0 s, the answer's median 3.4 ms (2.9 ms less the round trip of 0.6 ms); load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  load: processor time a message 2.090 ms (load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 1.94 floors; written a message: by the process 25864 B; to the device that holds the data (sdd), every process, less idle, 168498 B; the writer's answer median 4.7 ms (4.1 ms less the round trip of 0.6 ms) / 95 in 100 12.9 ms (12.3 ms less the round trip of 0.6 ms)
+  load: RssAnon at the end 3756 KiB, at its highest 3764 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=6008 threads_ended=0 cpu_ms=1840 write_bytes=16891904 cancelled_write_bytes=0 syscw=21610 syscr=2953 rchar=11151028 threads=2 disk=sdd disk_written=318754816 load1=1.23 load5=1.13 load15=1.03 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  load with marks: the floor after: 0.603 ms a change (116 changes in 60.0 s, the answer's median 4.1 ms (3.6 ms less the round trip of 0.6 ms); load 1.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none); 3.003 ms a message, 5.00 floors (of the floors after the messages alone and after these)
+  load: from the POST to another page, load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo: median of 21 5.7 ms (5.2 ms less the round trip of 0.6 ms), 95 of 100 16.0 ms (15.4 ms less the round trip of 0.6 ms) (max 25.6 ms); the writer's answer alone median 5.7 ms (5.1 ms less the round trip of 0.6 ms)
+  load: a person's overview, the first after a start 3.5 ms (3.0 ms less the round trip of 0.6 ms) (5.8, 3.5, 2.3; load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo), asked again 1.5 ms (0.9 ms less the round trip of 0.6 ms) (load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo)
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 2.090 ms | target at most 2 ms | MISSES | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the floor beside it: a person's colour changed (PATCH /people/<id>, which never reaches chat), 120 a minute, 60 s before and after the messages, the same 12 connections: processor time a change, the mean of the two: 1.075 ms (before / after: 1.552 / 0.598) | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 200 characters to 12 connections, in floors: its processor time over the floor beside it (told, not held to a target): 1.94 floors | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE written for one message (1196 messages, less an idle run), no read marks: 25864 B; the device that holds the data (sdd), every process's writes, less idle: 168498 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median: 4.7 ms; 4.1 ms less the round trip (0.6 ms) | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 520.0 KiB (3764 KiB at the highest; never on 3244 KiB) | target at most 0.5 MiB (512 KiB) more | MISSES | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28033 B; the device that holds the data (sdd), every process's writes, less idle: 356984 B
+  FIGURE processor time for one message with its readers' marks: 3.003 ms | load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same in floors: over the floors after the messages alone and after these (told, not held to a target): 5.00 floors | load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE from the writer's POST to another person's page: median of 21: 5.7 ms; 5.2 ms less the round trip (0.6 ms) | target at most 50 ms | meets | load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same, 95 of 100 within: 16.0 ms; 15.4 ms less the round trip (0.6 ms) | target 200 ms | meets | load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 5.7 ms; 5.1 ms less the round trip (0.6 ms) | load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 3: 3.5 ms; 3.0 ms less the round trip (0.6 ms) | target at most 100 ms | meets | load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same, asked again: median of 21: 1.5 ms; 0.9 ms less the round trip (0.6 ms) | target at most 100 ms | meets | load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jma: sdd) during the figure load, every process's writes to it (/proc/diskstats): 4352640.0 KiB in 1588 s
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  meets    never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 12.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): -4.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon difference with 12 connections: 12.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  meets    never turned on: open files, chat build / before: 34 / 34 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  meets    never turned on: wake-ups in an idle 60 s, chat build / before (medians): 22 / 23 (target no more than the same build (within 2 a minute))
+           the device that holds the data (/target/chat-bench/data-jma: sdd) during the figure never, every process's writes to it (/proc/diskstats): 1048060.0 KiB in 620 s
+  meets    on and idle: the chat file closed, seconds after its last use: 357.8 (target at the first minute's tick after 300 s (300 to 360 s))
+  MISSES   on and idle: RssAnon held, file open, less never on (medians, 6 connections): 332.0 KiB (target at most 32 KiB held and 96 KiB for the open file (128 KiB))
+  MISSES   on and idle: RssAnon held after the file closed, less never on: 96.0 KiB (target at most 32 KiB)
+  meets    on and idle: wake-ups in an idle 60 s, the file open, / never on (medians): 22 / 22 (target no more than the same build (within 2 a minute), but for what rides the minute's tick while a file is open (up to 3 a minute))
+  meets    on and idle: wake-ups a minute, the file open (180 s) / never on: 23.0 / 22.0 (target no more than the same build (within 2 a minute), but for the tick's call to the writer (up to 3 a minute))
+  meets    on and idle: wake-ups a minute, the file closed (120 s) / never on: 9.5 / 22.0 (target no more than the same build (within 2 a minute))
+  meets    on and idle: threads / never on: 2 / 2 (target no task of its own)
+           the device that holds the data (/target/chat-bench/data-jma: sdd) during the figure idle, every process's writes to it (/proc/diskstats): 303188.0 KiB in 654 s
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 2.090 ms (target at most 2 ms) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the floor beside it: a person's colour changed (PATCH /people/<id>, which never reaches chat), 120 a minute, 60 s before and after the messages, the same 12 connections: processor time a change, the mean of the two: 1.075 ms (before / after: 1.552 / 0.598) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 200 characters to 12 connections, in floors: its processor time over the floor beside it (told, not held to a target): 1.94 floors [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           written for one message (1196 messages, less an idle run), no read marks: 25864 B; the device that holds the data (sdd), every process's writes, less idle: 168498 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median: 4.7 ms; 4.1 ms less the round trip (0.6 ms) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 520.0 KiB (3764 KiB at the highest; never on 3244 KiB) (target at most 0.5 MiB (512 KiB) more) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28033 B; the device that holds the data (sdd), every process's writes, less idle: 356984 B
+           processor time for one message with its readers' marks: 3.003 ms [load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the same in floors: over the floors after the messages alone and after these (told, not held to a target): 5.00 floors [load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    from the writer's POST to another person's page: median of 21: 5.7 ms; 5.2 ms less the round trip (0.6 ms) (target at most 50 ms) [load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    the same, 95 of 100 within: 16.0 ms; 15.4 ms less the round trip (0.6 ms) (target 200 ms) [load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 5.7 ms; 5.1 ms less the round trip (0.6 ms) [load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 3: 3.5 ms; 3.0 ms less the round trip (0.6 ms) (target at most 100 ms) [load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    the same, asked again: median of 21: 1.5 ms; 0.9 ms less the round trip (0.6 ms) (target at most 100 ms) [load 5.48 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jma: sdd) during the figure load, every process's writes to it (/proc/diskstats): 4352640.0 KiB in 1588 s
+
+== mem-jmb: jy1
+# the PC before 2026-11-26T23:22:19Z, homesm-chat-px1 and homesm-chat-jy1 side by side (never idle load): load 3.36 1.60 1.65 (1, 5, 15 min, 24 processors); other containers running
+chat-bench never idle load, driven from linux x64, 2026-11-26T23:22:21.861Z; core at http://127.0.0.1:18390; starts 3, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 84 % busy in the 5 s before; load 5.01 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-jy1, the build before /target/chat-bench/bin/homesm-chat-px1
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  the round trip to the core: 0.7 ms, the median of 20 GET /api/v1/health (0.4 to 18.1 ms)
+  base ready ms: 110, 120, 110 (median 110.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 3052, 3060, 3056 (median 3056.0)
+  base RssAnon KiB: 3128, 3140, 3160 (median 3140.0)
+  base RssAnon KiB with more connections: 3212, 3268, 3228 (median 3228.0)
+  base VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  base open files: 34, 34, 34 (median 34.0)
+  base chat files open: 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 15, 27, 24 (median 24.0)
+  base processor ms in 60 s idle: 0, 10, 0 (median 0.0)
+  base bytes written in 60 s idle: 36864, 57344, 36864 (median 36864.0)
+  base bytes written in 60 s idle to the flash that holds the data (sdd), every process: 70492160, 27295744, 11415552 (median 27295744.0)
+  base the machine's 1-minute load average at the readings (24 processors): 4.06, 1.69, 1.17 (median 1.7)
+  base the processor's clock at the readings: clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo
+  base threads that woke: homesm-chat-px1:14 homesm-db:1 | homesm-chat-px1:26 homesm-db:1 | homesm-chat-px1:23 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): homesm-chat-px1:36 [heap]:36 anonymous:3044 [stack]:112
+  chat ready ms: 110, 120, 120 (median 120.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 3844, 3780, 3788 (median 3788.0)
+  chat RssAnon KiB: 3852, 3796, 3804 (median 3804.0)
+  chat RssAnon KiB with more connections: 3924, 3880, 3860 (median 3880.0)
+  chat VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  chat open files: 34, 34, 34 (median 34.0)
+  chat chat files open: 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 27, 21, 28 (median 27.0)
+  chat processor ms in 60 s idle: 0, 0, 10 (median 0.0)
+  chat bytes written in 60 s idle: 36864, 53248, 36864 (median 36864.0)
+  chat bytes written in 60 s idle to the flash that holds the data (sdd), every process: 24322048, 7163904, 140951552 (median 24322048.0)
+  chat the machine's 1-minute load average at the readings (24 processors): 1.11, 1.08, 1.09 (median 1.1)
+  chat the processor's clock at the readings: clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo
+  chat threads that woke: homesm-chat-jy1:26 homesm-db:1 | homesm-chat-jy1:20 homesm-db:1 | homesm-chat-jy1:27 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): homesm-chat-jy1:52 [heap]:12 anonymous:3684 [stack]:112
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 732.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 664.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon difference with 12 connections: 652.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 34 / 34 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 27 / 24 | target no more than the same build (within 2 a minute) | MISSES
+  FIGURE the device that holds the data (/target/chat-bench/data-jmb: sdd) during the figure never, every process's writes to it (/proc/diskstats): 884488.0 KiB in 620 s
+== on and idle: 6 people, their 6 connections, 30 conversations
+  the round trip to the core: 0.7 ms, the median of 20 GET /api/v1/health (0.5 to 3.2 ms)
+  idle ready ms: 140, 120, 140 (median 140.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 4056, 4000, 4000 (median 4000.0)
+  idle RssAnon KiB: 4540, 4476, 4476 (median 4476.0)
+  idle VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  idle open files: 38, 38, 38 (median 38.0)
+  idle chat files open: 1, 1, 1 (median 1.0)
+  idle threads: 2, 2, 2 (median 2.0)
+  idle wake-ups in 60 s idle: 25, 25, 26 (median 25.0)
+  idle processor ms in 60 s idle: 20, 10, 10 (median 10.0)
+  idle bytes written in 60 s idle: 36864, 53248, 36864 (median 36864.0)
+  idle bytes written in 60 s idle to the flash that holds the data (sdd), every process: 16142336, 27860992, 37519360 (median 27860992.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 1.11, 0.52, 0.21 (median 0.5)
+  idle the processor's clock at the readings: clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo | clock 3686 MHz by /proc/cpuinfo
+  idle threads that woke: homesm-chat-jy1:23 homesm-db:2 | homesm-chat-jy1:23 homesm-db:2 | homesm-chat-jy1:24 homesm-db:2
+  idle: after the file closed: RssAnon 4280 KiB, chat files open 0; the connections closed too: 4280 KiB (never on, the core alone: 3788 KiB)
+  idle: the file open, 180.0 s: wake-ups 77 (homesm-chat-jy1:71 homesm-db:6); the file closed, 120.0 s: wake-ups 18 (homesm-chat-jy1:16 homesm-db:2)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 357.9 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+  FIGURE on and idle: RssAnon held, file open, less never on (medians, 6 connections): 672.0 KiB | target at most 32 KiB held and 96 KiB for the open file (128 KiB) | MISSES
+  FIGURE on and idle: RssAnon held after the file closed, less never on: 476.0 KiB | target at most 32 KiB | MISSES
+  FIGURE on and idle: wake-ups in an idle 60 s, the file open, / never on (medians): 25 / 27 | target no more than the same build (within 2 a minute), but for what rides the minute's tick while a file is open (up to 3 a minute) | meets
+  FIGURE on and idle: wake-ups a minute, the file open (180 s) / never on: 25.7 / 27.0 | target no more than the same build (within 2 a minute), but for the tick's call to the writer (up to 3 a minute) | meets
+  FIGURE on and idle: wake-ups a minute, the file closed (120 s) / never on: 9.0 / 27.0 | target no more than the same build (within 2 a minute) | meets
+  FIGURE on and idle: threads / never on: 2 / 2 | target no task of its own | meets
+  FIGURE the device that holds the data (/target/chat-bench/data-jmb: sdd) during the figure idle, every process's writes to it (/proc/diskstats): 303972.0 KiB in 654 s
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone); 1 round, each on a home of its own; the floor (a person's colour changed at the same pace, 60 s) beside each stretch of messages
+  load: round 1 of 1
+  the round trip to the core: 0.5 ms, the median of 20 GET /api/v1/health (0.4 to 1.1 ms)
+  load: before, 12 connections: RssAnon 4428 KiB, chat files 1; load 0.32 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  load: idle 300 s: seconds=300.0 wakeups=137 threads_ended=0 cpu_ms=40 write_bytes=184320 cancelled_write_bytes=0 syscw=38 syscr=272 rchar=64682 threads=2 disk=sdd disk_written=105631744 load1=0.76 load5=0.45 load15=0.72 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8367 threads_ended=0 cpu_ms=2080 write_bytes=30052352 cancelled_write_bytes=0 syscw=29173 syscr=4245 rchar=14490593 threads=2 disk=sdd disk_written=536936448 load1=1.06 load5=1.02 load15=0.93 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  load: processor ms a message, minute by minute: 2.0, 1.4, 1.3, 2.2, 1.8, 2.2, 1.4, 1.4, 1.3, 1.6
+  load: per message: wake-ups 6.8, 24.3 writes (syscw), 3.1 reads (syscr) of 12008 B (rchar minute by minute 2928 B, 9174 B, 11426 B, 11973 B, 17896 B, 12382 B, 13325 B, 12724 B, 15761 B, 14257 B); frames to a page: changed chat:<cv> 1196, changed chats 1196, chat_alert 996, changed chat_count 2; to a phone: changed chats 1196, chat_alert 996, changed chat_count 2
+  load: the floor before: 1.655 ms a change (116 changes in 60.0 s, the answer's median 7.3 ms (6.8 ms less the round trip of 0.5 ms); load 1.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  load: the floor after: 0.701 ms a change (117 changes in 60.0 s, the answer's median 4.2 ms (3.7 ms less the round trip of 0.5 ms); load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  load: processor time a message 1.672 ms (load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 1.42 floors; written a message: by the process 24819 B; to the device that holds the data (sdd), every process, less idle, 272302 B; the writer's answer median 4.9 ms (4.4 ms less the round trip of 0.5 ms) / 95 in 100 14.0 ms (13.5 ms less the round trip of 0.5 ms)
+  load: RssAnon at the end 4664 KiB, at its highest 4684 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=5759 threads_ended=0 cpu_ms=1400 write_bytes=16252928 cancelled_write_bytes=0 syscw=20979 syscr=2742 rchar=10181832 threads=2 disk=sdd disk_written=319627264 load1=1.23 load5=1.13 load15=1.03 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  load with marks: the floor after: 0.530 ms a change (117 changes in 60.0 s, the answer's median 3.6 ms (3.1 ms less the round trip of 0.5 ms); load 1.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none); 2.282 ms a message, 3.71 floors (of the floors after the messages alone and after these)
+  load: from the POST to another page, load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo: median of 21 5.0 ms (4.5 ms less the round trip of 0.5 ms), 95 of 100 13.6 ms (13.1 ms less the round trip of 0.5 ms) (max 23.3 ms); the writer's answer alone median 5.4 ms (4.9 ms less the round trip of 0.5 ms)
+  load: a person's overview, the first after a start 3.1 ms (2.5 ms less the round trip of 0.5 ms) (6.6, 3.1, 2.3; load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo), asked again 0.9 ms (0.4 ms less the round trip of 0.5 ms) (load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo)
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 1.672 ms | target at most 2 ms | meets | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the floor beside it: a person's colour changed (PATCH /people/<id>, which never reaches chat), 120 a minute, 60 s before and after the messages, the same 12 connections: processor time a change, the mean of the two: 1.178 ms (before / after: 1.655 / 0.701) | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 200 characters to 12 connections, in floors: its processor time over the floor beside it (told, not held to a target): 1.42 floors | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE written for one message (1196 messages, less an idle run), no read marks: 24819 B; the device that holds the data (sdd), every process's writes, less idle: 272302 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median: 4.9 ms; 4.4 ms less the round trip (0.5 ms) | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 804.0 KiB (4684 KiB at the highest; never on 3880 KiB) | target at most 0.5 MiB (512 KiB) more | MISSES | load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 26961 B; the device that holds the data (sdd), every process's writes, less idle: 359053 B
+  FIGURE processor time for one message with its readers' marks: 2.282 ms | load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same in floors: over the floors after the messages alone and after these (told, not held to a target): 3.71 floors | load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE from the writer's POST to another person's page: median of 21: 5.0 ms; 4.5 ms less the round trip (0.5 ms) | target at most 50 ms | meets | load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same, 95 of 100 within: 13.6 ms; 13.1 ms less the round trip (0.5 ms) | target 200 ms | meets | load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 5.4 ms; 4.9 ms less the round trip (0.5 ms) | load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 3: 3.1 ms; 2.5 ms less the round trip (0.5 ms) | target at most 100 ms | meets | load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same, asked again: median of 21: 0.9 ms; 0.4 ms less the round trip (0.5 ms) | target at most 100 ms | meets | load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jmb: sdd) during the figure load, every process's writes to it (/proc/diskstats): 4412132.0 KiB in 1587 s
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  MISSES   never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 732.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 664.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon difference with 12 connections: 652.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  meets    never turned on: open files, chat build / before: 34 / 34 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  MISSES   never turned on: wake-ups in an idle 60 s, chat build / before (medians): 27 / 24 (target no more than the same build (within 2 a minute))
+           the device that holds the data (/target/chat-bench/data-jmb: sdd) during the figure never, every process's writes to it (/proc/diskstats): 884488.0 KiB in 620 s
+  meets    on and idle: the chat file closed, seconds after its last use: 357.9 (target at the first minute's tick after 300 s (300 to 360 s))
+  MISSES   on and idle: RssAnon held, file open, less never on (medians, 6 connections): 672.0 KiB (target at most 32 KiB held and 96 KiB for the open file (128 KiB))
+  MISSES   on and idle: RssAnon held after the file closed, less never on: 476.0 KiB (target at most 32 KiB)
+  meets    on and idle: wake-ups in an idle 60 s, the file open, / never on (medians): 25 / 27 (target no more than the same build (within 2 a minute), but for what rides the minute's tick while a file is open (up to 3 a minute))
+  meets    on and idle: wake-ups a minute, the file open (180 s) / never on: 25.7 / 27.0 (target no more than the same build (within 2 a minute), but for the tick's call to the writer (up to 3 a minute))
+  meets    on and idle: wake-ups a minute, the file closed (120 s) / never on: 9.0 / 27.0 (target no more than the same build (within 2 a minute))
+  meets    on and idle: threads / never on: 2 / 2 (target no task of its own)
+           the device that holds the data (/target/chat-bench/data-jmb: sdd) during the figure idle, every process's writes to it (/proc/diskstats): 303972.0 KiB in 654 s
+  meets    a message of 200 characters to 12 connections: processor time of the core (less idle): 1.672 ms (target at most 2 ms) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the floor beside it: a person's colour changed (PATCH /people/<id>, which never reaches chat), 120 a minute, 60 s before and after the messages, the same 12 connections: processor time a change, the mean of the two: 1.178 ms (before / after: 1.655 / 0.701) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 200 characters to 12 connections, in floors: its processor time over the floor beside it (told, not held to a target): 1.42 floors [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           written for one message (1196 messages, less an idle run), no read marks: 24819 B; the device that holds the data (sdd), every process's writes, less idle: 272302 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median: 4.9 ms; 4.4 ms less the round trip (0.5 ms) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 804.0 KiB (4684 KiB at the highest; never on 3880 KiB) (target at most 0.5 MiB (512 KiB) more) [load 1.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 26961 B; the device that holds the data (sdd), every process's writes, less idle: 359053 B
+           processor time for one message with its readers' marks: 2.282 ms [load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the same in floors: over the floors after the messages alone and after these (told, not held to a target): 3.71 floors [load 1.23 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    from the writer's POST to another person's page: median of 21: 5.0 ms; 4.5 ms less the round trip (0.5 ms) (target at most 50 ms) [load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    the same, 95 of 100 within: 13.6 ms; 13.1 ms less the round trip (0.5 ms) (target 200 ms) [load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 5.4 ms; 4.9 ms less the round trip (0.5 ms) [load 6.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 3: 3.1 ms; 2.5 ms less the round trip (0.5 ms) (target at most 100 ms) [load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+  meets    the same, asked again: median of 21: 0.9 ms; 0.4 ms less the round trip (0.5 ms) (target at most 100 ms) [load 5.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jmb: sdd) during the figure load, every process's writes to it (/proc/diskstats): 4412132.0 KiB in 1587 s
+
+== floor-jfa: px1
+# the PC before 2026-11-26T23:29:10Z, homesm-chat-px1 and homesm-chat-jy1 side by side (floor): load 1.03 1.30 1.52 (1, 5, 15 min, 24 processors); other containers running
+chat-bench floor, driven from linux x64, 2026-11-26T23:29:10.899Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 5 % busy in the 5 s before; load 1.03 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-px1, the build before -
+== the floor: a person's colour changed (PATCH /people/<id>, a write of home.db that never reaches chat) at load's pace, 120 a minute, in stretches of 60 s alternating with 5 stretches of load's messages (200 characters, 6 writers, 120 a minute) in the home of load, the same process and the same 12 connections
+  the round trip to the core: 0.7 ms, the median of 20 GET /api/v1/health (0.4 to 21.4 ms)
+  floor: idle 300 s: seconds=300.0 wakeups=143 threads_ended=0 cpu_ms=40 write_bytes=184320 cancelled_write_bytes=0 syscw=85 syscr=245 rchar=58952 threads=2 disk=sdd disk_written=215150592 load1=0.52 load5=0.99 load15=1.33 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  floor: stretch 1: 1.483 ms a change (116 changes in 60.0 s, the answer's median 7.8 ms (7.2 ms less the round trip of 0.7 ms); load 0.19 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: messages 1: 7.776 ms a message (116 messages in 60.0 s; load 0.26 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 3.32 floors of the stretches beside it
+  floor: messages 1 counts a message: wake-ups 6.7, 23.2 writes (syscw), 3.3 reads (syscr) of 5452 B; answer median 17.4 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96, changed chat_count 2
+  floor: stretch 2: 3.207 ms a change (116 changes in 60.0 s, the answer's median 16.5 ms (15.8 ms less the round trip of 0.7 ms); load 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 2 counts a change: wake-ups 7.2, 8.3 writes (syscw), 0.2 reads (syscr) of 490 B
+  floor: messages 2: 8.034 ms a message (116 messages in 60.0 s; load 0.11 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.26 floors of the stretches beside it
+  floor: messages 2 counts a message: wake-ups 6.3, 23.5 writes (syscw), 2.2 reads (syscr) of 8682 B; answer median 17.2 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 3: 3.897 ms a change (116 changes in 60.0 s, the answer's median 19.3 ms (18.6 ms less the round trip of 0.7 ms); load 0.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 3 counts a change: wake-ups 7.0, 8.4 writes (syscw), 0.2 reads (syscr) of 525 B
+  floor: messages 3: 8.897 ms a message (116 messages in 60.0 s; load 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.45 floors of the stretches beside it
+  floor: messages 3 counts a message: wake-ups 6.9, 24.1 writes (syscw), 2.7 reads (syscr) of 11012 B; answer median 19.9 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 4: 3.379 ms a change (116 changes in 60.0 s, the answer's median 18.1 ms (17.5 ms less the round trip of 0.7 ms); load 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 4 counts a change: wake-ups 7.1, 8.5 writes (syscw), 0.3 reads (syscr) of 949 B
+  floor: messages 4: 10.707 ms a message (116 messages in 60.0 s; load 0.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 3.21 floors of the stretches beside it
+  floor: messages 4 counts a message: wake-ups 6.2, 24.0 writes (syscw), 2.7 reads (syscr) of 10942 B; answer median 22.1 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 5: 3.293 ms a change (116 changes in 60.0 s, the answer's median 17.1 ms (16.5 ms less the round trip of 0.7 ms); load 0.35 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 5 counts a change: wake-ups 7.1, 8.3 writes (syscw), 0.2 reads (syscr) of 561 B
+  floor: messages 5: 9.845 ms a message (116 messages in 60.0 s; load 0.39 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.64 floors of the stretches beside it
+  floor: messages 5 counts a message: wake-ups 6.2, 24.4 writes (syscw), 3.2 reads (syscr) of 13025 B; answer median 21.9 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 6: 4.155 ms a change (116 changes in 60.0 s, the answer's median 20.4 ms (19.7 ms less the round trip of 0.7 ms); load 0.27 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 6 counts a change: wake-ups 7.1, 8.6 writes (syscw), 0.3 reads (syscr) of 1020 B
+  FIGURE the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 3.336 ms (by stretch 1.483, 3.207, 3.897, 3.379, 3.293, 4.155; from 1.483 to 4.155) | loads 0.06 to 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 8.897 ms (by stretch 7.776, 8.034, 8.897, 10.707, 9.845) | loads 0.11 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 2.64 floors, the median (by stretch 3.32, 2.26, 2.45, 3.21, 2.64; from 2.26 to 3.32) | loads 0.11 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jfa: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 609012.0 KiB in 987 s
+== figures
+           the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 3.336 ms (by stretch 1.483, 3.207, 3.897, 3.379, 3.293, 4.155; from 1.483 to 4.155) [loads 0.06 to 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 8.897 ms (by stretch 7.776, 8.034, 8.897, 10.707, 9.845) [loads 0.11 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 2.64 floors, the median (by stretch 3.32, 2.26, 2.45, 3.21, 2.64; from 2.26 to 3.32) [loads 0.11 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jfa: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 609012.0 KiB in 987 s
+
+== floor-jfb: jy1
+# the PC before 2026-11-26T23:29:10Z, homesm-chat-px1 and homesm-chat-jy1 side by side (floor): load 1.03 1.30 1.52 (1, 5, 15 min, 24 processors); other containers running
+chat-bench floor, driven from linux x64, 2026-11-26T23:29:12.972Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 5 % busy in the 5 s before; load 1.03 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-jy1, the build before -
+== the floor: a person's colour changed (PATCH /people/<id>, a write of home.db that never reaches chat) at load's pace, 120 a minute, in stretches of 60 s alternating with 5 stretches of load's messages (200 characters, 6 writers, 120 a minute) in the home of load, the same process and the same 12 connections
+  the round trip to the core: 0.5 ms, the median of 20 GET /api/v1/health (0.3 to 17.1 ms)
+  floor: idle 300 s: seconds=300.0 wakeups=140 threads_ended=0 cpu_ms=30 write_bytes=184320 cancelled_write_bytes=0 syscw=85 syscr=245 rchar=58951 threads=2 disk=sdd disk_written=216121344 load1=0.48 load5=0.97 load15=1.33 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  floor: stretch 1: 1.414 ms a change (116 changes in 60.0 s, the answer's median 8.7 ms (8.3 ms less the round trip of 0.5 ms); load 0.17 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: messages 1: 8.224 ms a message (116 messages in 60.0 s; load 0.24 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 3.48 floors of the stretches beside it
+  floor: messages 1 counts a message: wake-ups 6.5, 24.8 writes (syscw), 0.7 reads (syscr) of 2538 B; answer median 21.5 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96, changed chat_count 2
+  floor: stretch 2: 3.310 ms a change (116 changes in 60.0 s, the answer's median 20.0 ms (19.5 ms less the round trip of 0.5 ms); load 0.27 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 2 counts a change: wake-ups 7.1, 8.3 writes (syscw), 0.2 reads (syscr) of 455 B
+  floor: messages 2: 7.879 ms a message (116 messages in 60.0 s; load 0.18 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.29 floors of the stretches beside it
+  floor: messages 2 counts a message: wake-ups 6.1, 25.1 writes (syscw), 2.6 reads (syscr) of 10447 B; answer median 21.2 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 3: 3.569 ms a change (116 changes in 60.0 s, the answer's median 19.9 ms (19.4 ms less the round trip of 0.5 ms); load 0.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 3 counts a change: wake-ups 7.0, 8.4 writes (syscw), 0.2 reads (syscr) of 490 B
+  floor: messages 3: 7.534 ms a message (116 messages in 60.0 s; load 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.28 floors of the stretches beside it
+  floor: messages 3 counts a message: wake-ups 6.2, 24.8 writes (syscw), 5.6 reads (syscr) of 15057 B; answer median 20.9 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 4: 3.052 ms a change (116 changes in 60.0 s, the answer's median 18.0 ms (17.5 ms less the round trip of 0.5 ms); load 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 4 counts a change: wake-ups 7.2, 8.4 writes (syscw), 0.3 reads (syscr) of 984 B
+  floor: messages 4: 7.793 ms a message (116 messages in 60.0 s; load 0.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.67 floors of the stretches beside it
+  floor: messages 4 counts a message: wake-ups 6.2, 25.0 writes (syscw), 3.1 reads (syscr) of 12425 B; answer median 19.2 ms; frames to a page: changed chat:<cv> 116, changed chats 116, chat_alert 96
+  floor: stretch 5: 2.793 ms a change (116 changes in 60.0 s, the answer's median 15.6 ms (15.1 ms less the round trip of 0.5 ms); load 0.35 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 5 counts a change: wake-ups 7.0, 8.3 writes (syscw), 0.2 reads (syscr) of 561 B
+  floor: messages 5: 7.621 ms a message (116 messages in 60.0 s; load 0.39 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.30 floors of the stretches beside it
+  floor: messages 5 counts a message: wake-ups 6.3, 25.5 writes (syscw), 3.3 reads (syscr) of 13272 B; answer median 19.8 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 6: 3.828 ms a change (116 changes in 60.0 s, the answer's median 20.0 ms (19.5 ms less the round trip of 0.5 ms); load 0.27 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 6 counts a change: wake-ups 7.0, 8.5 writes (syscw), 0.3 reads (syscr) of 984 B
+  FIGURE the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 3.181 ms (by stretch 1.414, 3.310, 3.569, 3.052, 2.793, 3.828; from 1.414 to 3.828) | loads 0.06 to 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 7.793 ms (by stretch 8.224, 7.879, 7.534, 7.793, 7.621) | loads 0.14 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 2.30 floors, the median (by stretch 3.48, 2.29, 2.28, 2.67, 2.30; from 2.28 to 3.48) | loads 0.14 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jfb: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 595916.0 KiB in 986 s
+== figures
+           the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 3.181 ms (by stretch 1.414, 3.310, 3.569, 3.052, 2.793, 3.828; from 1.414 to 3.828) [loads 0.06 to 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 7.793 ms (by stretch 8.224, 7.879, 7.534, 7.793, 7.621) [loads 0.14 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 2.30 floors, the median (by stretch 3.48, 2.29, 2.28, 2.67, 2.30; from 2.28 to 3.48) [loads 0.14 to 0.50 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jfb: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 595916.0 KiB in 986 s
+
+== floor2-jga: px1
+# the PC before 2026-11-27T00:00:01Z, homesm-chat-px1 and homesm-chat-jy2 side by side (floor): load 1.06 1.02 0.93 (1, 5, 15 min, 24 processors); other containers running
+chat-bench floor, driven from linux x64, 2026-11-27T00:00:02.150Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 6 % busy in the 5 s before; load 1.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-px1, the build before -
+== the floor: a person's colour changed (PATCH /people/<id>, a write of home.db that never reaches chat) at load's pace, 120 a minute, in stretches of 60 s alternating with 5 stretches of load's messages (200 characters, 6 writers, 120 a minute) in the home of load, the same process and the same 12 connections
+  the round trip to the core: 0.6 ms, the median of 20 GET /api/v1/health (0.3 to 21.0 ms)
+  floor: idle 300 s: seconds=300.0 wakeups=148 threads_ended=0 cpu_ms=20 write_bytes=184320 cancelled_write_bytes=0 syscw=84 syscr=218 rchar=53312 threads=2 disk=sdd disk_written=277069824 load1=1.23 load5=1.10 load15=1.01 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  floor: stretch 1: 0.655 ms a change (116 changes in 60.0 s, the answer's median 4.5 ms (3.9 ms less the round trip of 0.6 ms); load 1.21 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: messages 1: 1.761 ms a message (117 messages in 60.0 s; load 1.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.70 floors of the stretches beside it
+  floor: messages 1 counts a message: wake-ups 7.4, 24.1 writes (syscw), 0.8 reads (syscr) of 2841 B; answer median 4.5 ms; frames to a page: changed chats 117, changed chat:<cv> 117, chat_alert 97, changed chat_count 2
+  floor: stretch 2: 0.650 ms a change (117 changes in 60.0 s, the answer's median 3.9 ms (3.3 ms less the round trip of 0.6 ms); load 1.13 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 2 counts a change: wake-ups 7.0, 8.3 writes (syscw), 2.8 reads (syscr) of 4177 B
+  floor: messages 2: 2.638 ms a message (116 messages in 60.0 s; load 8.60 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 3.81 floors of the stretches beside it
+  floor: messages 2 counts a message: wake-ups 8.0, 24.5 writes (syscw), 2.5 reads (syscr) of 9680 B; answer median 5.2 ms; frames to a page: changed chat:<cv> 116, changed chats 116, chat_alert 96
+  floor: stretch 3: 0.735 ms a change (117 changes in 60.0 s, the answer's median 4.4 ms (3.8 ms less the round trip of 0.6 ms); load 5.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 3 counts a change: wake-ups 7.0, 8.4 writes (syscw), 0.2 reads (syscr) of 530 B
+  floor: messages 3: 4.621 ms a message (116 messages in 60.0 s; load 6.98 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.23 floors of the stretches beside it
+  floor: messages 3 counts a message: wake-ups 8.6, 24.7 writes (syscw), 2.5 reads (syscr) of 10797 B; answer median 8.6 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 4: 3.414 ms a change (116 changes in 60.0 s, the answer's median 19.0 ms (18.4 ms less the round trip of 0.6 ms); load 2.46 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 4 counts a change: wake-ups 7.1, 8.5 writes (syscw), 0.3 reads (syscr) of 994 B
+  floor: messages 4: 9.793 ms a message (116 messages in 60.0 s; load 0.95 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.87 floors of the stretches beside it
+  floor: messages 4 counts a message: wake-ups 6.2, 24.8 writes (syscw), 3.1 reads (syscr) of 13198 B; answer median 23.9 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 5: 3.414 ms a change (116 changes in 60.0 s, the answer's median 19.1 ms (18.5 ms less the round trip of 0.6 ms); load 0.56 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 5 counts a change: wake-ups 6.9, 8.3 writes (syscw), -0.0 reads (syscr) of 522 B
+  floor: messages 5: 9.966 ms a message (116 messages in 60.0 s; load 0.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.81 floors of the stretches beside it
+  floor: messages 5 counts a message: wake-ups 6.2, 25.2 writes (syscw), 3.3 reads (syscr) of 14151 B; answer median 21.8 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 6: 3.672 ms a change (116 changes in 60.0 s, the answer's median 19.4 ms (18.7 ms less the round trip of 0.6 ms); load 0.15 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 6 counts a change: wake-ups 7.0, 8.5 writes (syscw), 0.3 reads (syscr) of 923 B
+  FIGURE the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 2.074 ms (by stretch 0.655, 0.650, 0.735, 3.414, 3.414, 3.672; from 0.650 to 3.672) | loads 0.15 to 5.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 4.621 ms (by stretch 1.761, 2.638, 4.621, 9.793, 9.966) | loads 0.20 to 8.60 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 2.81 floors, the median (by stretch 2.70, 3.81, 2.23, 2.87, 2.81; from 2.23 to 3.81) | loads 0.20 to 8.60 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jga: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 3749112.0 KiB in 986 s
+== figures
+           the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 2.074 ms (by stretch 0.655, 0.650, 0.735, 3.414, 3.414, 3.672; from 0.650 to 3.672) [loads 0.15 to 5.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 4.621 ms (by stretch 1.761, 2.638, 4.621, 9.793, 9.966) [loads 0.20 to 8.60 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 2.81 floors, the median (by stretch 2.70, 3.81, 2.23, 2.87, 2.81; from 2.23 to 3.81) [loads 0.20 to 8.60 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jga: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 3749112.0 KiB in 986 s
+
+== floor2-jgb: jy2
+# the PC before 2026-11-27T00:00:01Z, homesm-chat-px1 and homesm-chat-jy2 side by side (floor): load 1.06 1.02 0.93 (1, 5, 15 min, 24 processors); other containers running
+chat-bench floor, driven from linux x64, 2026-11-27T00:00:04.310Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 6 % busy in the 5 s before; load 1.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-jy2, the build before -
+== the floor: a person's colour changed (PATCH /people/<id>, a write of home.db that never reaches chat) at load's pace, 120 a minute, in stretches of 60 s alternating with 5 stretches of load's messages (200 characters, 6 writers, 120 a minute) in the home of load, the same process and the same 12 connections
+  the round trip to the core: 0.9 ms, the median of 20 GET /api/v1/health (0.4 to 26.4 ms)
+  floor: idle 300 s: seconds=300.0 wakeups=137 threads_ended=0 cpu_ms=20 write_bytes=188416 cancelled_write_bytes=0 syscw=89 syscr=574 rchar=503490 threads=2 disk=sdd disk_written=277991424 load1=1.21 load5=1.10 load15=1.01 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  floor: stretch 1: 0.735 ms a change (117 changes in 60.0 s, the answer's median 3.9 ms (3.0 ms less the round trip of 0.9 ms); load 1.19 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: messages 1: 1.259 ms a message (116 messages in 60.0 s; load 1.34 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 1.61 floors of the stretches beside it
+  floor: messages 1 counts a message: wake-ups 7.0, 23.2 writes (syscw), -0.1 reads (syscr) of 1101 B; answer median 4.1 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96, changed chat_count 2
+  floor: stretch 2: 0.828 ms a change (116 changes in 60.0 s, the answer's median 4.1 ms (3.2 ms less the round trip of 0.9 ms); load 1.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 2 counts a change: wake-ups 6.9, 8.3 writes (syscw), -0.4 reads (syscr) of -312 B
+  floor: messages 2: 2.121 ms a message (116 messages in 60.0 s; load 7.99 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.70 floors of the stretches beside it
+  floor: messages 2 counts a message: wake-ups 7.0, 23.8 writes (syscw), 1.7 reads (syscr) of 8198 B; answer median 6.2 ms; frames to a page: changed chat:<cv> 116, changed chats 116, chat_alert 96
+  floor: stretch 3: 0.741 ms a change (116 changes in 60.0 s, the answer's median 5.2 ms (4.4 ms less the round trip of 0.9 ms); load 4.82 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 3 counts a change: wake-ups 7.0, 8.4 writes (syscw), -0.6 reads (syscr) of -290 B
+  floor: messages 3: 3.931 ms a message (116 messages in 60.0 s; load 6.42 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 1.93 floors of the stretches beside it
+  floor: messages 3 counts a message: wake-ups 9.1, 24.4 writes (syscw), 1.8 reads (syscr) of 9597 B; answer median 9.7 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 4: 3.328 ms a change (116 changes in 60.0 s, the answer's median 18.1 ms (17.3 ms less the round trip of 0.9 ms); load 2.46 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 4 counts a change: wake-ups 7.0, 8.4 writes (syscw), -0.5 reads (syscr) of 134 B
+  floor: messages 4: 6.345 ms a message (116 messages in 60.0 s; load 0.95 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.01 floors of the stretches beside it
+  floor: messages 4 counts a message: wake-ups 6.4, 24.1 writes (syscw), 2.0 reads (syscr) of 10656 B; answer median 17.9 ms; frames to a page: changed chats 116, changed chat:<cv> 116, chat_alert 96
+  floor: stretch 5: 2.983 ms a change (116 changes in 60.0 s, the answer's median 15.9 ms (15.1 ms less the round trip of 0.9 ms); load 0.56 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 5 counts a change: wake-ups 7.0, 8.3 writes (syscw), -0.4 reads (syscr) of -206 B
+  floor: messages 5: 6.431 ms a message (116 messages in 60.0 s; load 0.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 1.96 floors of the stretches beside it
+  floor: messages 5 counts a message: wake-ups 6.3, 24.4 writes (syscw), 2.7 reads (syscr) of 12329 B; answer median 18.8 ms; frames to a page: changed chat:<cv> 116, changed chats 116, chat_alert 96
+  floor: stretch 6: 3.586 ms a change (116 changes in 60.0 s, the answer's median 19.8 ms (19.0 ms less the round trip of 0.9 ms); load 0.15 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  floor: stretch 6 counts a change: wake-ups 7.0, 8.5 writes (syscw), -0.3 reads (syscr) of 218 B
+  FIGURE the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 1.905 ms (by stretch 0.735, 0.828, 0.741, 3.328, 2.983, 3.586; from 0.735 to 3.586) | loads 0.15 to 4.82 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 3.931 ms (by stretch 1.259, 2.121, 3.931, 6.345, 6.431) | loads 0.20 to 7.99 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 1.96 floors, the median (by stretch 1.61, 2.70, 1.93, 2.01, 1.96; from 1.61 to 2.70) | loads 0.20 to 7.99 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jgb: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 3735008.0 KiB in 986 s
+== figures
+           the floor: a person's colour changed, 120 a minute, the 12 connections of load, 6 stretches of 60 s: processor time a change (less idle), the median: 1.905 ms (by stretch 0.735, 0.828, 0.741, 3.328, 2.983, 3.586; from 0.735 to 3.586) [loads 0.15 to 4.82 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 200 characters to 12 connections between them, 5 stretches: processor time a message (less idle), the median: 3.931 ms (by stretch 1.259, 2.121, 3.931, 6.345, 6.431) [loads 0.20 to 7.99 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the same in floors: each stretch of messages over the mean of the two floors beside it (told, not held to a target): 1.96 floors, the median (by stretch 1.61, 2.70, 1.93, 2.01, 1.96; from 1.61 to 2.70) [loads 0.20 to 7.99 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jgb: sdd) during the figure floor, every process's writes to it (/proc/diskstats): 3735008.0 KiB in 986 s
+
+== wide-jwa: px1
+# the PC before 2026-11-26T23:29:11Z, homesm-chat-px1 and homesm-chat-jy1 side by side (wide): load 1.03 1.30 1.52 (1, 5, 15 min, 24 processors); other containers running
+chat-bench wide, driven from linux x64, 2026-11-26T23:29:11.927Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 5 % busy in the 5 s before; load 1.03 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-px1, the build before -
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 2 rounds, each on a home of its own
+  wide: round 1 of 2
+  the round trip to the core: 0.6 ms, the median of 20 GET /api/v1/health (0.4 to 18.8 ms)
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2186 threads_ended=0 cpu_ms=5610 write_bytes=13271040 cancelled_write_bytes=0 syscw=25040 syscr=7645 rchar=30113835 threads=2 disk=sdd disk_written=57274368 load1=0.17 load5=0.79 load15=1.24 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 19.8, 18.3
+  wide: per message: wake-ups 7.0, 84.1 writes (syscw), 25.3 reads (syscr) of 101608 B; written a message: by the process 44544 B; to the device that holds the data (sdd), every process, less idle, 160339 B; frames to a connection: changed chats 296, changed chat:<cv> 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 3.017 ms a change (116 changes in 60.0 s, the answer's median 16.0 ms (15.5 ms less the round trip of 0.6 ms); load 0.94 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 4.138 ms a change (116 changes in 60.0 s, the answer's median 19.1 ms (18.5 ms less the round trip of 0.6 ms); load 0.24 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 4340 KiB, after 5460 KiB; idle 0 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 18.953 ms (load 1.04 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 5.30 floors
+  wide: round 2 of 2
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2112 threads_ended=0 cpu_ms=5230 write_bytes=13266944 cancelled_write_bytes=0 syscw=24936 syscr=7711 rchar=30182596 threads=2 disk=sdd disk_written=85889024 load1=0.10 load5=0.34 load15=0.85 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 16.7, 18.7
+  wide: per message: wake-ups 6.8, 84.2 writes (syscw), 25.7 reads (syscr) of 101892 B; written a message: by the process 44586 B; to the device that holds the data (sdd), every process, less idle, 176197 B; frames to a connection: changed chats 296, changed chat:<cv> 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 3.621 ms a change (116 changes in 60.0 s, the answer's median 21.3 ms (20.7 ms less the round trip of 0.6 ms); load 0.59 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 3.707 ms a change (116 changes in 60.0 s, the answer's median 18.7 ms (18.2 ms less the round trip of 0.6 ms); load 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 4356 KiB, after 5472 KiB; idle 50 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 17.500 ms (load 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 4.78 floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 18.226 ms, the median of 18.953, 17.500 | target at most 8 ms | MISSES | loads 1.04, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 3.621 ms, the median of 3.578, 3.664 (before / after: 3.017 / 4.138; 3.621 / 3.707) | loads 0.24, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 5.04 floors, the median of 5.30, 4.78 | loads 1.04, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jwa: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 524128.0 KiB in 888 s
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 18.226 ms, the median of 18.953, 17.500 (target at most 8 ms) [loads 1.04, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 3.621 ms, the median of 3.578, 3.664 (before / after: 3.017 / 4.138; 3.621 / 3.707) [loads 0.24, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 5.04 floors, the median of 5.30, 4.78 [loads 1.04, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jwa: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 524128.0 KiB in 888 s
+
+== wide-jwb: jy1
+# the PC before 2026-11-26T23:29:11Z, homesm-chat-px1 and homesm-chat-jy1 side by side (wide): load 1.03 1.30 1.52 (1, 5, 15 min, 24 processors); other containers running
+chat-bench wide, driven from linux x64, 2026-11-26T23:29:14.038Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 5 % busy in the 5 s before; load 1.11 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-jy1, the build before -
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 2 rounds, each on a home of its own
+  wide: round 1 of 2
+  the round trip to the core: 0.6 ms, the median of 20 GET /api/v1/health (0.4 to 20.4 ms)
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2024 threads_ended=0 cpu_ms=3700 write_bytes=13312000 cancelled_write_bytes=0 syscw=24974 syscr=7634 rchar=30062461 threads=2 disk=sdd disk_written=57708544 load1=0.17 load5=0.79 load15=1.24 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 14.4, 11.0
+  wide: per message: wake-ups 6.6, 83.9 writes (syscw), 25.4 reads (syscr) of 101472 B; written a message: by the process 44682 B; to the device that holds the data (sdd), every process, less idle, 160989 B; frames to a connection: changed chat:<cv> 296, changed chats 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 3.155 ms a change (116 changes in 60.0 s, the answer's median 17.1 ms (16.5 ms less the round trip of 0.6 ms); load 1.11 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 4.190 ms a change (116 changes in 60.0 s, the answer's median 19.1 ms (18.5 ms less the round trip of 0.6 ms); load 0.24 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 5108 KiB, after 6168 KiB; idle 10 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 12.466 ms (load 1.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 3.39 floors
+  wide: round 2 of 2
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2019 threads_ended=0 cpu_ms=2750 write_bytes=13262848 cancelled_write_bytes=0 syscw=24882 syscr=7721 rchar=30225360 threads=2 disk=sdd disk_written=85823488 load1=0.25 load5=0.37 load15=0.85 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 9.8, 8.3
+  wide: per message: wake-ups 6.4, 84.0 writes (syscw), 25.7 reads (syscr) of 102036 B; written a message: by the process 44572 B; to the device that holds the data (sdd), every process, less idle, 175893 B; frames to a connection: changed chats 296, changed chat:<cv> 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 3.741 ms a change (116 changes in 60.0 s, the answer's median 20.1 ms (19.5 ms less the round trip of 0.6 ms); load 0.54 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 4.086 ms a change (116 changes in 60.0 s, the answer's median 18.3 ms (17.7 ms less the round trip of 0.6 ms); load 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 5124 KiB, after 6176 KiB; idle 40 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 9.155 ms (load 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.34 floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 10.811 ms, the median of 12.466, 9.155 | target at most 8 ms | MISSES | loads 1.20, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 3.793 ms, the median of 3.672, 3.914 (before / after: 3.155 / 4.190; 3.741 / 4.086) | loads 0.24, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 2.87 floors, the median of 3.39, 2.34 | loads 1.20, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jwb: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 512276.0 KiB in 888 s
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 10.811 ms, the median of 12.466, 9.155 (target at most 8 ms) [loads 1.20, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 3.793 ms, the median of 3.672, 3.914 (before / after: 3.155 / 4.190; 3.741 / 4.086) [loads 0.24, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 2.87 floors, the median of 3.39, 2.34 [loads 1.20, 0.30 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jwb: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 512276.0 KiB in 888 s
+
+== wide2-jha: px1
+# the PC before 2026-11-27T00:00:02Z, homesm-chat-px1 and homesm-chat-jy2 side by side (wide): load 1.06 1.02 0.93 (1, 5, 15 min, 24 processors); other containers running
+chat-bench wide, driven from linux x64, 2026-11-27T00:00:03.172Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 5 % busy in the 5 s before; load 1.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-px1, the build before -
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 2 rounds, each on a home of its own
+  wide: round 1 of 2
+  the round trip to the core: 0.7 ms, the median of 20 GET /api/v1/health (0.4 to 23.0 ms)
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2231 threads_ended=0 cpu_ms=1140 write_bytes=13389824 cancelled_write_bytes=0 syscw=24958 syscr=7607 rchar=29955946 threads=2 disk=sdd disk_written=79265792 load1=1.19 load5=1.11 load15=1.02 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 4.3, 3.5
+  wide: per message: wake-ups 7.1, 83.9 writes (syscw), 25.5 reads (syscr) of 101164 B; written a message: by the process 45001 B; to the device that holds the data (sdd), every process, less idle, 162304 B; frames to a connection: changed chat:<cv> 296, changed chats 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 1.172 ms a change (116 changes in 60.0 s, the answer's median 5.8 ms (5.1 ms less the round trip of 0.7 ms); load 1.08 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 0.821 ms a change (117 changes in 60.0 s, the answer's median 4.6 ms (3.9 ms less the round trip of 0.7 ms); load 1.34 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 4372 KiB, after 5500 KiB; idle 10 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 3.818 ms (load 1.34 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 3.83 floors
+  wide: round 2 of 2
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2141 threads_ended=0 cpu_ms=4630 write_bytes=13336576 cancelled_write_bytes=0 syscw=25032 syscr=7590 rchar=29977652 threads=2 disk=sdd disk_written=72347648 load1=0.91 load5=2.69 load15=1.97 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 16.7, 14.3
+  wide: per message: wake-ups 6.8, 84.5 writes (syscw), 24.1 reads (syscr) of 99679 B; written a message: by the process 44807 B; to the device that holds the data (sdd), every process, less idle, -6486390 B; frames to a connection: changed chat:<cv> 296, changed chats 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 1.741 ms a change (116 changes in 60.0 s, the answer's median 10.1 ms (9.4 ms less the round trip of 0.7 ms); load 7.59 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 3.724 ms a change (116 changes in 60.0 s, the answer's median 20.2 ms (19.5 ms less the round trip of 0.7 ms); load 0.40 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 4348 KiB, after 5480 KiB; idle 20 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 15.574 ms (load 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 5.70 floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 9.696 ms, the median of 3.818, 15.574 | target at most 8 ms | MISSES | loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 1.865 ms, the median of 0.996, 2.733 (before / after: 1.172 / 0.821; 1.741 / 3.724) | loads 1.34, 0.40 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 4.77 floors, the median of 3.83, 5.70 | loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jha: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 3719724.0 KiB in 887 s
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 9.696 ms, the median of 3.818, 15.574 (target at most 8 ms) [loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 1.865 ms, the median of 0.996, 2.733 (before / after: 1.172 / 0.821; 1.741 / 3.724) [loads 1.34, 0.40 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 4.77 floors, the median of 3.83, 5.70 [loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jha: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 3719724.0 KiB in 887 s
+
+== wide2-jhb: jy2
+# the PC before 2026-11-27T00:00:02Z, homesm-chat-px1 and homesm-chat-jy2 side by side (wide): load 1.06 1.02 0.93 (1, 5, 15 min, 24 processors); other containers running
+chat-bench wide, driven from linux x64, 2026-11-27T00:00:05.254Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 6 % busy in the 5 s before; load 1.05 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-jy2, the build before -
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 2 rounds, each on a home of its own
+  wide: round 1 of 2
+  the round trip to the core: 0.9 ms, the median of 20 GET /api/v1/health (0.4 to 25.1 ms)
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2167 threads_ended=0 cpu_ms=850 write_bytes=13385728 cancelled_write_bytes=0 syscw=24943 syscr=7579 rchar=29924863 threads=2 disk=sdd disk_written=79515648 load1=1.19 load5=1.11 load15=1.02 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 3.0, 2.8
+  wide: per message: wake-ups 6.8, 83.8 writes (syscw), 25.2 reads (syscr) of 101021 B; written a message: by the process 44987 B; to the device that holds the data (sdd), every process, less idle, 162055 B; frames to a connection: changed chats 296, changed chat:<cv> 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 1.293 ms a change (116 changes in 60.0 s, the answer's median 6.4 ms (5.5 ms less the round trip of 0.9 ms); load 1.08 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 0.769 ms a change (117 changes in 60.0 s, the answer's median 3.9 ms (3.0 ms less the round trip of 0.9 ms); load 1.34 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 5104 KiB, after 6168 KiB; idle 0 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 2.872 ms (load 1.34 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 2.78 floors
+  wide: round 2 of 2
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2008 threads_ended=0 cpu_ms=3750 write_bytes=13275136 cancelled_write_bytes=0 syscw=24950 syscr=7574 rchar=30038550 threads=2 disk=sdd disk_written=72241152 load1=0.91 load5=2.67 load15=1.97 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here; processor ms a message, minute by minute: 12.6, 12.4
+  wide: per message: wake-ups 6.2, 84.2 writes (syscw), 25.1 reads (syscr) of 101386 B; written a message: by the process 44613 B; to the device that holds the data (sdd), every process, less idle, -6487386 B; frames to a connection: changed chats 296, changed chat:<cv> 296, chat_alert 259, changed chat_count 1
+  wide: the floor before: 1.776 ms a change (116 changes in 60.0 s, the answer's median 10.1 ms (9.3 ms less the round trip of 0.9 ms); load 7.59 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: the floor after: 3.931 ms a change (116 changes in 60.0 s, the answer's median 18.5 ms (17.6 ms less the round trip of 0.9 ms); load 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo; frames to a page meanwhile: none)
+  wide: 64 connections; RssAnon before 5104 KiB, after 6168 KiB; idle 10 ms in 150.0 s
+  wide: frames each connection got: min 600, max 860; any closed: false
+  wide: processor time a message 12.635 ms (load 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo), 4.43 floors
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 7.753 ms, the median of 2.872, 12.635 | target at most 8 ms | meets | loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 1.942 ms, the median of 1.031, 2.853 (before / after: 1.293 / 0.769; 1.776 / 3.931) | loads 1.34, 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 3.61 floors, the median of 2.78, 4.43 | loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE the device that holds the data (/target/chat-bench/data-jhb: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 3705096.0 KiB in 887 s
+== figures
+  meets    a message of 4,000 characters to 64 connections: processor time of the core (296, 296 messages, less idle): 7.753 ms, the median of 2.872, 12.635 (target at most 8 ms) [loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the floor beside it: a person's colour changed, 120 a minute, 60 s before and after the messages, the same 64 connections: processor time a change, the mean of the two: 1.942 ms, the median of 1.031, 2.853 (before / after: 1.293 / 0.769; 1.776 / 3.931) [loads 1.34, 0.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           a message of 4,000 characters to 64 connections, in floors: its processor time over the floor beside it (told, not held to a target): 3.61 floors, the median of 2.78, 4.43 [loads 1.34, 5.07 of 24 processors, clock 3686 MHz by /proc/cpuinfo]
+           the device that holds the data (/target/chat-bench/data-jhb: sdd) during the figure wide, every process's writes to it (/proc/diskstats): 3705096.0 KiB in 887 s
+
+== allocs-jpa: probe-px1
+# the PC before 2026-11-27T00:16:58Z, probe-chat-px1 and probe-chat-jy2 side by side (allocs): load 0.47 1.58 1.66 (1, 5, 15 min, 24 processors); other containers running
+chat-bench allocs, driven from linux x64, 2026-11-27T00:16:58.710Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 1 % busy in the 5 s before; load 0.59 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/probe-chat-px1, the build before -
+== allocations taken (a probe's count of every block Rust took): a change of the floor and a message of 200 characters to 12 connections, 60 s stretches
+  the round trip to the core: 1.0 ms, the median of 20 GET /api/v1/health (0.6 to 46.9 ms)
+  allocs: idle 300 s: 32.0 blocks a second; seconds=300.0 wakeups=135 threads_ended=0 cpu_ms=20 write_bytes=184320 cancelled_write_bytes=0 syscw=86 syscr=271 rchar=60494 threads=3 disk=sdd disk_written=6988992512 load1=4.23 load5=5.16 load15=3.27 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  allocs: floor 1: 335.6 blocks taken each (116 in 60.3 s); 1.603 ms processor time each; wake-ups 7.2, 8.8 writes (syscw), 0.6 reads (syscr) of 2641 B; load 2.41 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 1: 2828.8 blocks taken each (116 in 60.4 s); 3.759 ms processor time each; wake-ups 6.7, 23.1 writes (syscw), 0.3 reads (syscr) of 2028 B; load 1.67 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 2: 355.6 blocks taken each (116 in 60.5 s); 2.983 ms processor time each; wake-ups 7.2, 8.4 writes (syscw), 2.9 reads (syscr) of 4249 B; load 0.76 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 2: 2799.6 blocks taken each (116 in 60.5 s); 9.534 ms processor time each; wake-ups 6.1, 23.6 writes (syscw), 2.1 reads (syscr) of 8679 B; load 0.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 3: 336.0 blocks taken each (116 in 60.5 s); 3.672 ms processor time each; wake-ups 7.0, 8.4 writes (syscw), 0.1 reads (syscr) of 523 B; load 0.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 3: 2799.5 blocks taken each (116 in 60.5 s); 10.741 ms processor time each; wake-ups 6.2, 24.0 writes (syscw), 2.7 reads (syscr) of 11010 B; load 0.05 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 4: 336.0 blocks taken each (116 in 60.5 s); 3.328 ms processor time each; wake-ups 7.4, 8.5 writes (syscw), 0.2 reads (syscr) of 1017 B; load 0.13 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 4: 2799.6 blocks taken each (116 in 60.5 s); 8.845 ms processor time each; wake-ups 6.7, 24.0 writes (syscw), 2.6 reads (syscr) of 10692 B; load 0.04 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 5: 335.9 blocks taken each (116 in 60.5 s); 4.448 ms processor time each; wake-ups 7.6, 8.4 writes (syscw), 0.1 reads (syscr) of 558 B; load 0.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 5: 2791.9 blocks taken each (116 in 60.4 s); 11.086 ms processor time each; wake-ups 6.2, 24.2 writes (syscw), 2.7 reads (syscr) of 11844 B; load 0.57 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 6: 336.0 blocks taken each (116 in 60.5 s); 4.017 ms processor time each; wake-ups 7.1, 8.5 writes (syscw), 0.2 reads (syscr) of 911 B; load 0.87 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE allocations a change of the floor, the median: 336.0 blocks (by stretch 335.6, 355.6, 336.0, 336.0, 335.9, 336.0)
+  FIGURE allocations a message of 200 characters to 12 connections, the median: 2799.6 blocks (by stretch 2828.8, 2799.6, 2799.5, 2799.6, 2791.9)
+  FIGURE the device that holds the data (/target/chat-bench/data-jpa: sdd) during the figure allocs, every process's writes to it (/proc/diskstats): 13189164.0 KiB in 987 s
+== figures
+           allocations a change of the floor, the median: 336.0 blocks (by stretch 335.6, 355.6, 336.0, 336.0, 335.9, 336.0)
+           allocations a message of 200 characters to 12 connections, the median: 2799.6 blocks (by stretch 2828.8, 2799.6, 2799.5, 2799.6, 2791.9)
+           the device that holds the data (/target/chat-bench/data-jpa: sdd) during the figure allocs, every process's writes to it (/proc/diskstats): 13189164.0 KiB in 987 s
+
+== allocs-jpb: probe-jy2
+# the PC before 2026-11-27T00:16:58Z, probe-chat-px1 and probe-chat-jy2 side by side (allocs): load 0.47 1.58 1.66 (1, 5, 15 min, 24 processors); other containers running
+chat-bench allocs, driven from linux x64, 2026-11-27T00:17:00.807Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 2 % busy in the 5 s before; load 0.62 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/probe-chat-jy2, the build before -
+== allocations taken (a probe's count of every block Rust took): a change of the floor and a message of 200 characters to 12 connections, 60 s stretches
+  the round trip to the core: 1.2 ms, the median of 20 GET /api/v1/health (0.6 to 35.9 ms)
+  allocs: idle 300 s: 36.7 blocks a second; seconds=300.0 wakeups=165 threads_ended=0 cpu_ms=20 write_bytes=188416 cancelled_write_bytes=0 syscw=88 syscr=574 rchar=503489 threads=3 disk=sdd disk_written=6995640320 load1=3.97 load5=5.09 load15=3.26 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  allocs: floor 1: 333.2 blocks taken each (116 in 60.4 s); 1.345 ms processor time each; wake-ups 7.1, 8.8 writes (syscw), 0.1 reads (syscr) of 1877 B; load 2.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 1: 2826.4 blocks taken each (116 in 60.4 s); 3.845 ms processor time each; wake-ups 6.9, 24.4 writes (syscw), -0.2 reads (syscr) of 1582 B; load 1.67 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 2: 333.8 blocks taken each (116 in 60.4 s); 3.414 ms processor time each; wake-ups 7.0, 8.3 writes (syscw), -0.4 reads (syscr) of -241 B; load 0.76 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 2: 2797.1 blocks taken each (116 in 60.3 s); 5.397 ms processor time each; wake-ups 6.3, 25.1 writes (syscw), 2.0 reads (syscr) of 9469 B; load 0.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 3: 333.6 blocks taken each (116 in 60.3 s); 4.017 ms processor time each; wake-ups 6.9, 8.4 writes (syscw), -0.4 reads (syscr) of -276 B; load 0.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 3: 2797.2 blocks taken each (116 in 60.4 s); 8.500 ms processor time each; wake-ups 6.6, 25.1 writes (syscw), 2.4 reads (syscr) of 11270 B; load 0.05 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 4: 333.5 blocks taken each (116 in 60.5 s); 4.190 ms processor time each; wake-ups 7.0, 8.4 writes (syscw), -0.3 reads (syscr) of 183 B; load 0.13 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 4: 2797.3 blocks taken each (116 in 60.5 s); 10.138 ms processor time each; wake-ups 6.1, 25.1 writes (syscw), 2.5 reads (syscr) of 11729 B; load 0.04 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 5: 333.6 blocks taken each (116 in 60.5 s); 4.103 ms processor time each; wake-ups 7.0, 8.3 writes (syscw), -0.4 reads (syscr) of -241 B; load 0.06 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: messages 5: 2797.2 blocks taken each (116 in 60.5 s); 6.690 ms processor time each; wake-ups 6.3, 25.3 writes (syscw), 2.7 reads (syscr) of 12259 B; load 0.52 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocs: floor 6: 333.6 blocks taken each (116 in 60.4 s); 3.414 ms processor time each; wake-ups 7.0, 8.5 writes (syscw), -0.3 reads (syscr) of 218 B; load 1.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  FIGURE allocations a change of the floor, the median: 333.6 blocks (by stretch 333.2, 333.8, 333.6, 333.5, 333.6, 333.6)
+  FIGURE allocations a message of 200 characters to 12 connections, the median: 2797.2 blocks (by stretch 2826.4, 2797.1, 2797.2, 2797.3, 2797.2)
+  FIGURE the device that holds the data (/target/chat-bench/data-jpb: sdd) during the figure allocs, every process's writes to it (/proc/diskstats): 13175568.0 KiB in 987 s
+== figures
+           allocations a change of the floor, the median: 333.6 blocks (by stretch 333.2, 333.8, 333.6, 333.5, 333.6, 333.6)
+           allocations a message of 200 characters to 12 connections, the median: 2797.2 blocks (by stretch 2826.4, 2797.1, 2797.2, 2797.3, 2797.2)
+           the device that holds the data (/target/chat-bench/data-jpb: sdd) during the figure allocs, every process's writes to it (/proc/diskstats): 13175568.0 KiB in 987 s
+
+== allocswide-jqa: probe-px1
+# the PC before 2026-11-27T00:16:59Z, probe-chat-px1 and probe-chat-jy2 side by side (allocswide): load 0.47 1.58 1.66 (1, 5, 15 min, 24 processors); other containers running
+chat-bench allocswide, driven from linux x64, 2026-11-27T00:16:59.733Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 2 % busy in the 5 s before; load 0.59 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/probe-chat-px1, the build before -
+== allocations taken (a probe's count of every block Rust took): a change of the floor and a message of 4,000 characters to 64 connections, 60 s stretches
+  the round trip to the core: 1.1 ms, the median of 20 GET /api/v1/health (0.6 to 35.2 ms)
+  allocswide: idle 300 s: 43.3 blocks a second; seconds=300.0 wakeups=307 threads_ended=0 cpu_ms=60 write_bytes=188416 cancelled_write_bytes=0 syscw=285 syscr=600 rchar=505042 threads=3 disk=sdd disk_written=6989512704 load1=3.97 load5=5.09 load15=3.26 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  allocswide: floor 1: 331.5 blocks taken each (116 in 60.5 s); 1.793 ms processor time each; wake-ups 6.9, 8.6 writes (syscw), 0.2 reads (syscr) of 2475 B; load 2.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 1: 4197.5 blocks taken each (116 in 60.7 s); 7.914 ms processor time each; wake-ups 6.7, 81.8 writes (syscw), 15.5 reads (syscr) of 64844 B; load 1.67 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 2: 323.3 blocks taken each (116 in 60.8 s); 3.862 ms processor time each; wake-ups 6.9, 9.2 writes (syscw), 2.1 reads (syscr) of 11027 B; load 0.76 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 2: 4195.3 blocks taken each (116 in 60.7 s); 17.397 ms processor time each; wake-ups 6.3, 82.8 writes (syscw), 26.2 reads (syscr) of 105642 B; load 0.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 3: 331.9 blocks taken each (116 in 60.5 s); 4.293 ms processor time each; wake-ups 6.9, 8.9 writes (syscw), 2.7 reads (syscr) of 12720 B; load 0.14 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 3: 4195.1 blocks taken each (116 in 60.7 s); 15.931 ms processor time each; wake-ups 6.4, 84.2 writes (syscw), 31.9 reads (syscr) of 128516 B; load 0.05 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 4: 331.8 blocks taken each (116 in 60.8 s); 4.724 ms processor time each; wake-ups 6.8, 8.8 writes (syscw), 3.5 reads (syscr) of 15997 B; load 0.13 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 4: 4195.2 blocks taken each (116 in 60.8 s); 13.259 ms processor time each; wake-ups 6.7, 83.5 writes (syscw), 30.8 reads (syscr) of 123144 B; load 0.04 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 5: 323.3 blocks taken each (116 in 60.8 s); 4.810 ms processor time each; wake-ups 7.8, 8.9 writes (syscw), 4.1 reads (syscr) of 19126 B; load 0.22 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 5: 4186.6 blocks taken each (116 in 60.9 s); 17.224 ms processor time each; wake-ups 6.3, 83.9 writes (syscw), 33.1 reads (syscr) of 134043 B; load 0.52 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 6: 331.9 blocks taken each (116 in 60.5 s); 4.638 ms processor time each; wake-ups 6.9, 9.8 writes (syscw), 6.4 reads (syscr) of 27578 B; load 1.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: frames each connection got: min 1169, max 1679; any closed: false
+  FIGURE allocations a change of the floor at 64 connections, the median: 331.6 blocks (by stretch 331.5, 323.3, 331.9, 331.8, 323.3, 331.9)
+  FIGURE allocations a message of 4,000 characters to 64 connections, the median: 4195.2 blocks (by stretch 4197.5, 4195.3, 4195.1, 4195.2, 4186.6)
+  FIGURE the device that holds the data (/target/chat-bench/data-jqa: sdd) during the figure allocswide, every process's writes to it (/proc/diskstats): 13184028.0 KiB in 990 s
+== figures
+           allocations a change of the floor at 64 connections, the median: 331.6 blocks (by stretch 331.5, 323.3, 331.9, 331.8, 323.3, 331.9)
+           allocations a message of 4,000 characters to 64 connections, the median: 4195.2 blocks (by stretch 4197.5, 4195.3, 4195.1, 4195.2, 4186.6)
+           the device that holds the data (/target/chat-bench/data-jqa: sdd) during the figure allocswide, every process's writes to it (/proc/diskstats): 13184028.0 KiB in 990 s
+
+== allocswide-jqb: probe-jy2
+# the PC before 2026-11-27T00:16:59Z, probe-chat-px1 and probe-chat-jy2 side by side (allocswide): load 0.47 1.58 1.66 (1, 5, 15 min, 24 processors); other containers running
+chat-bench allocswide, driven from linux x64, 2026-11-27T00:17:01.935Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 2 % busy in the 5 s before; load 0.62 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/probe-chat-jy2, the build before -
+== allocations taken (a probe's count of every block Rust took): a change of the floor and a message of 4,000 characters to 64 connections, 60 s stretches
+  the round trip to the core: 1.0 ms, the median of 20 GET /api/v1/health (0.5 to 35.3 ms)
+  allocswide: idle 300 s: 35.6 blocks a second; seconds=300.0 wakeups=173 threads_ended=0 cpu_ms=20 write_bytes=184320 cancelled_write_bytes=0 syscw=282 syscr=271 rchar=60504 threads=3 disk=sdd disk_written=7006916608 load1=3.97 load5=5.09 load15=3.26 cpus=24 clock_cpuinfo_mhz=3686 clock_cpufreq_mhz=not readable here
+  allocswide: floor 1: 335.5 blocks taken each (116 in 60.5 s); 1.690 ms processor time each; wake-ups 7.5, 8.6 writes (syscw), 0.8 reads (syscr) of 3241 B; load 2.37 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 1: 4221.1 blocks taken each (116 in 60.6 s); 9.448 ms processor time each; wake-ups 7.2, 81.5 writes (syscw), 18.9 reads (syscr) of 69442 B; load 1.67 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 2: 327.4 blocks taken each (116 in 60.8 s); 4.017 ms processor time each; wake-ups 7.0, 9.2 writes (syscw), 2.7 reads (syscr) of 11793 B; load 0.76 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 2: 4199.3 blocks taken each (116 in 60.8 s); 11.345 ms processor time each; wake-ups 6.5, 82.8 writes (syscw), 26.9 reads (syscr) of 107055 B; load 0.28 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 3: 335.8 blocks taken each (116 in 60.8 s); 4.621 ms processor time each; wake-ups 7.1, 9.0 writes (syscw), 3.3 reads (syscr) of 13487 B; load 0.13 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 3: 4190.7 blocks taken each (116 in 60.8 s); 13.241 ms processor time each; wake-ups 6.9, 84.1 writes (syscw), 32.1 reads (syscr) of 128722 B; load 0.04 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 4: 335.9 blocks taken each (116 in 60.5 s); 4.448 ms processor time each; wake-ups 7.2, 8.8 writes (syscw), 4.1 reads (syscr) of 16763 B; load 0.12 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 4: 4199.3 blocks taken each (116 in 60.7 s); 16.086 ms processor time each; wake-ups 6.8, 83.2 writes (syscw), 30.6 reads (syscr) of 120816 B; load 0.04 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 5: 335.8 blocks taken each (116 in 60.8 s); 4.534 ms processor time each; wake-ups 7.0, 8.9 writes (syscw), 4.9 reads (syscr) of 19906 B; load 0.22 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: messages 5: 4199.3 blocks taken each (116 in 60.8 s); 18.500 ms processor time each; wake-ups 6.8, 83.5 writes (syscw), 33.7 reads (syscr) of 133994 B; load 0.52 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: floor 6: 335.8 blocks taken each (116 in 60.8 s); 4.534 ms processor time each; wake-ups 7.1, 9.8 writes (syscw), 6.9 reads (syscr) of 28380 B; load 1.20 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  allocswide: frames each connection got: min 1169, max 1679; any closed: false
+  FIGURE allocations a change of the floor at 64 connections, the median: 335.8 blocks (by stretch 335.5, 327.4, 335.8, 335.9, 335.8, 335.8)
+  FIGURE allocations a message of 4,000 characters to 64 connections, the median: 4199.3 blocks (by stretch 4221.1, 4199.3, 4190.7, 4199.3, 4199.3)
+  FIGURE the device that holds the data (/target/chat-bench/data-jqb: sdd) during the figure allocswide, every process's writes to it (/proc/diskstats): 13169960.0 KiB in 990 s
+== figures
+           allocations a change of the floor at 64 connections, the median: 335.8 blocks (by stretch 335.5, 327.4, 335.8, 335.9, 335.8, 335.8)
+           allocations a message of 4,000 characters to 64 connections, the median: 4199.3 blocks (by stretch 4221.1, 4199.3, 4190.7, 4199.3, 4199.3)
+           the device that holds the data (/target/chat-bench/data-jqb: sdd) during the figure allocswide, every process's writes to it (/proc/diskstats): 13169960.0 KiB in 990 s
+
+== size
+chat-bench size, driven from linux x64, 2026-11-27T00:17:24.835Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 8 % busy in the 5 s before; load 2.65 of 24 processors, clock 3686 MHz by /proc/cpuinfo
+  this script from commit unknown; the chat build /target/chat-bench/bin/homesm-chat-jy2.riscv64, the build before /target/chat-bench/bin/homesm-base-ee098f36.riscv64
+== the program
+  size /target/chat-bench/bin/homesm-base-ee098f36.riscv64: 40059032 B, RISC-V
+  size /target/chat-bench/bin/homesm-chat-jy2.riscv64: 42609696 B, RISC-V
+  size /target/chat-bench/bin/homesm-chat-px1.riscv64: 42477720 B, RISC-V
+  FIGURE the program, RISC-V: added by chat (homesm-chat-jy2.riscv64 against homesm-base-ee098f36.riscv64): 2490.9 KiB (40059032 B before, 42609696 B with chat) | target at most 1 MiB (1,024 KiB) | MISSES
+  FIGURE the program, RISC-V: added by chat (homesm-chat-jy2.riscv64 against homesm-chat-px1.riscv64): 128.9 KiB (42477720 B before, 42609696 B with chat) | target at most 1 MiB (1,024 KiB) | meets
+== figures
+  MISSES   the program, RISC-V: added by chat (homesm-chat-jy2.riscv64 against homesm-base-ee098f36.riscv64): 2490.9 KiB (40059032 B before, 42609696 B with chat) (target at most 1 MiB (1,024 KiB))
+  meets    the program, RISC-V: added by chat (homesm-chat-jy2.riscv64 against homesm-chat-px1.riscv64): 128.9 KiB (42477720 B before, 42609696 B with chat) (target at most 1 MiB (1,024 KiB))
+
+== modules idle (the checker, 2026-11-27): every role of the program started on its own as the core starts it (its input a pipe, --memory-mib 64), with musl's allocator (homesm-chat-px1) and with mimalloc (homesm-chat-jy2, MIMALLOC_PAGE_COMMIT_ON_DEMAND=1), all at the same time, read 9 s after the start: VmData KiB (what the cap counts) and RssAnon KiB
+  sim px1 VmData=3004 RssAnon=236 jy2 VmData=7056 RssAnon=388
+  wled px1 VmData=2988 RssAnon=200 jy2 VmData=6992 RssAnon=348
+  shelly px1 VmData=2992 RssAnon=200 jy2 VmData=6992 RssAnon=344
+  esphome px1 VmData=2980 RssAnon=188 jy2 VmData=6864 RssAnon=324
+  described px1 VmData=3532 RssAnon=796 jy2 VmData=8080 RssAnon=916
+  hub px1 VmData=2984 RssAnon=212 jy2 VmData=7184 RssAnon=352
+  hue px1 VmData=2988 RssAnon=192 jy2 VmData=7248 RssAnon=356
+  upnp px1 VmData=2976 RssAnon=200 jy2 VmData=7120 RssAnon=348
+  online px1 VmData=3032 RssAnon=220 jy2 VmData=7184 RssAnon=356
+  cast px1 VmData=2988 RssAnon=196 jy2 VmData=7120 RssAnon=352
+  bluetooth px1 VmData=2996 RssAnon=212 jy2 VmData=7248 RssAnon=364
+  tv px1 VmData=2996 RssAnon=204 jy2 VmData=6928 RssAnon=336
+  messages px1 VmData=2996 RssAnon=204 jy2 VmData=7120 RssAnon=348
+  tuya px1 VmData=3016 RssAnon=256 jy2 VmData=7248 RssAnon=404
+  camera px1 VmData=2988 RssAnon=188 jy2 VmData=6992 RssAnon=336
+  tasmota px1 VmData=2980 RssAnon=192 jy2 VmData=7056 RssAnon=344
+  mqtt px1 VmData=2980 RssAnon=184 jy2 VmData=6928 RssAnon=332
+  printer px1 VmData=2980 RssAnon=188 jy2 VmData=6992 RssAnon=336
+  homes px1 VmData=2980 RssAnon=192 jy2 VmData=6928 RssAnon=328
+  phones px1 VmData=3004 RssAnon=224 jy2 VmData=7184 RssAnon=376
+  smlight px1 VmData=3004 RssAnon=212 jy2 VmData=7184 RssAnon=360
+  commands px1 VmData=2988 RssAnon=196 jy2 VmData=7056 RssAnon=336
+  influxdb px1 VmData=2980 RssAnon=188 jy2 VmData=6992 RssAnon=332
+  unifi px1 VmData=2980 RssAnon=196 jy2 VmData=6992 RssAnon=344
+  fritz px1 VmData=2976 RssAnon=192 jy2 VmData=7056 RssAnon=340
+  servers px1 VmData=2988 RssAnon=192 jy2 VmData=6992 RssAnon=332
+  nettools px1 VmData=2972 RssAnon=188 jy2 VmData=7056 RssAnon=336
+  charging px1 VmData=2988 RssAnon=204 jy2 VmData=7184 RssAnon=356
+  mqttsm px1 VmData=5044 RssAnon=204 jy2 VmData=7056 RssAnon=348
+  smartthings px1 VmData=2992 RssAnon=204 jy2 VmData=7184 RssAnon=356
+  homeconnect px1 VmData=2984 RssAnon=204 jy2 VmData=7120 RssAnon=352
+  thinq px1 VmData=2980 RssAnon=224 jy2 VmData=7120 RssAnon=372
+  ring px1 VmData=2980 RssAnon=196 jy2 VmData=7056 RssAnon=344
+  roborock px1 VmData=3000 RssAnon=208 jy2 VmData=7248 RssAnon=360
+  alexa px1 VmData=3012 RssAnon=196 jy2 VmData=6992 RssAnon=344
+  spotify px1 VmData=3016 RssAnon=204 jy2 VmData=6992 RssAnon=348
+  tplink px1 VmData=2976 RssAnon=188 jy2 VmData=7120 RssAnon=344
+  broadlink px1 VmData=2984 RssAnon=188 jy2 VmData=7120 RssAnon=344
+  cars px1 VmData=3012 RssAnon=220 jy2 VmData=7184 RssAnon=368
+  ddns px1 VmData=2988 RssAnon=192 jy2 VmData=7184 RssAnon=344
+  mimalloc's options varied on sim, online, phones and hub (MIMALLOC_PURGE_DELAY=0, then also MIMALLOC_PAGE_FULL_RETAIN=0): RssAnon within 4 KiB and VmData the same as with the option alone

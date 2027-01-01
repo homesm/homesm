@@ -1,0 +1,189 @@
+# The holidays of Panama, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Panama
+# - https://web.archive.org/web/20250429081529/https://docs.panama.justia.com/federales/leyes/67-de-1947-nov-26-1947.pdf
+# - https://web.archive.org/web/20250429081519/https://docs.panama.justia.com/federales/decretos-de-gabinete/decreto-de-gabinete-347-de-1969-nov-14-1969.pdf
+# - https://web.archive.org/web/20240420050417/https://www.mitradel.gob.pa/wp-content/uploads/2016/12/código-detrabajo.pdf
+# - https://web.archive.org/web/20250429081538/https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/1990/1990/LEY/Administrador%20Legispan_21570_1990_7_2_ASAMBLEA%20LEGISLATIVA_4.pdf
+# - https://web.archive.org/web/20230401210617/https://docs.panama.justia.com/federales/leyes/55-de-2001-nov-14-2001.pdf
+
+format = 1
+country = "PA"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20250429081529/https://docs.panama.justia.com/federales/leyes/67-de-1947-nov-26-1947.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "PA"
+name = { es = "Panamá", en = "Panama" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "martyrs_day"
+rule = "01-09"
+kind = "public"
+name = { es = "Día de los Mártires", en = "Martyrs' Day" }
+since = 1972-01-01
+
+[[day]]
+id = "carnival_tuesday"
+rule = "easter -47"
+kind = "public"
+name = { es = "Martes de Carnaval", en = "Carnival Tuesday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "separation_day"
+rule = "11-03"
+kind = "public"
+name = { es = "Separación de Panamá de Colombia", en = "Separation Day" }
+
+[[day]]
+id = "colon_day"
+rule = "11-05"
+kind = "public"
+name = { es = "Día de Colón", en = "Colon Day" }
+since = 2002-01-01
+
+[[day]]
+id = "los_santos_uprising_day"
+rule = "11-10"
+kind = "public"
+name = { es = "Primer Grito de Independencia", en = "Los Santos Uprising Day" }
+
+[[day]]
+id = "independence_day"
+rule = "11-28"
+kind = "public"
+name = { es = "Independencia de Panamá de España", en = "Independence Day" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "11-29; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Independencia de Panamá de España (puente)", en = "Independence Day (observed)" }
+since = 1976-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "12-08"
+kind = "public"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+
+[[day]]
+id = "national_mourning_day"
+rule = "12-20"
+kind = "public"
+name = { es = "Día de Duelo Nacional", en = "National Mourning Day" }
+since = 2022-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Navidad (puente)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "colon_day_observed"
+rule = "11-06; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de Colón (puente)", en = "Colon Day (observed)" }
+since = 2006-01-01
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día del Trabajo (puente)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "los_santos_uprising_day_observed"
+rule = "11-11; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Primer Grito de Independencia (puente)", en = "Los Santos Uprising Day (observed)" }
+
+[[day]]
+id = "martyrs_day_observed"
+rule = "01-10; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de los Mártires (puente)", en = "Martyrs' Day (observed)" }
+
+[[day]]
+id = "mothers_day_observed"
+rule = "12-09; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de la Madre (puente)", en = "Mother's Day (observed)" }
+
+[[day]]
+id = "national_mourning_day_observed"
+rule = "12-21; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de Duelo Nacional (puente)", en = "National Mourning Day (observed)" }
+since = 2026-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Año Nuevo (puente)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "presidential_inauguration_day"
+rule = "table"
+dates = { 2014 = "07-01", 2019 = "07-01", 2024 = "07-01" }
+kind = "public"
+name = { es = "Toma posesión del Presidente de la república", en = "Presidential Inauguration Day" }
+
+[[day]]
+id = "separation_day_observed"
+rule = "11-04; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Separación de Panamá de Colombia (puente)", en = "Separation Day (observed)" }
+
+[[day]]
+id = "carnival_monday"
+rule = "easter -48"
+kind = "bank"
+name = { es = "Lunes de Carnaval", en = "Carnival Monday" }
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { es = "Día del Padre", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "national_symbols_day"
+rule = "11-04"
+kind = "bank"
+name = { es = "Día de los Símbolos Patrios", en = "National Symbols Day" }

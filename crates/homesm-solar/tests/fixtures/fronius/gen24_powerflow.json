@@ -1,0 +1,45 @@
+{
+  "Body": {
+    "Data": {
+      "Inverters": {
+        "1": {
+          "Battery_Mode": "disabled",
+          "DT": 1,
+          "E_Day": null,
+          "E_Total": 1530193.42,
+          "E_Year": null,
+          "P": 37.32044982910156,
+          "SOC": 0.0
+        }
+      },
+      "Site": {
+        "BackupMode": false,
+        "BatteryStandby": false,
+        "E_Day": null,
+        "E_Total": 1530193.42,
+        "E_Year": null,
+        "Meter_Location": "grid",
+        "Mode": "meter",
+        "P_Akku": null,
+        "P_Grid": 658.4,
+        "P_Load": -695.6827491760254,
+        "P_PV": 62.94814872741699,
+        "rel_Autonomy": 5.3591596485874495,
+        "rel_SelfConsumption": 100.0
+      },
+      "Smartloads": {
+        "Ohmpilots": {}
+      },
+      "Version": "12"
+    }
+  },
+  "Head": {
+    "RequestArguments": {},
+    "Status": {
+      "Code": 0,
+      "Reason": "",
+      "UserMessage": ""
+    },
+    "Timestamp": "2021-11-28T13:12:59+01:00"
+  }
+}

@@ -1,0 +1,209 @@
+# The holidays of Belize, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Belize
+# - https://web.archive.org/web/20250427131247/https://www.belizelaw.org/web/lawadmin/PDF%20files/cap289.pdf
+# - https://web.archive.org/web/20250421081044/https://www.pressoffice.gov.bz/public-and-bank-holidays-2022-updated
+# - https://web.archive.org/web/20250318103939/https://www.pressoffice.gov.bz/government-of-belize-establishes-new-public-and-bank-holidays/
+
+format = 1
+country = "BZ"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250427131247/https://www.belizelaw.org/web/lawadmin/PDF%20files/cap289.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "BZ"
+name = { en = "Belize" }
+since = 1982-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01; if sun then none"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "george_price_day"
+rule = "01-15; if sun then none"
+kind = "public"
+name = { en = "George Price Day" }
+since = 2021-01-01
+
+[[day]]
+id = "national_heroes_and_benefactors_day_observed"
+rule = "03-06; if wed,fri then none; if sun,tue,thu,sat then next mon"
+kind = "public"
+name = { en = "National Heroes and Benefactors Day (observed)" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "holy_saturday"
+rule = "easter -1"
+kind = "public"
+name = { en = "Holy Saturday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01; if sun then none"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "commonwealth_day"
+rule = "05-24; if sun,tue,wed,thu,fri then none"
+kind = "public"
+name = { en = "Commonwealth Day" }
+until = 2021-12-31
+
+[[day]]
+id = "emancipation_day_observed"
+rule = "07-29; if wed,fri then none; if sun,tue,thu,sat then next mon"
+kind = "public"
+name = { en = "Emancipation Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "saint_georges_caye_day"
+rule = "09-10; if sun then none"
+kind = "public"
+name = { en = "Saint George's Caye Day" }
+
+[[day]]
+id = "independence_day"
+rule = "09-21; if sun then none"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "indigenous_peoples_resistance_day_observed"
+rule = "10-09; if wed,fri then none; if sun,tue,thu,sat then next mon"
+kind = "public"
+name = { en = "Indigenous Peoples' Resistance Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "pan_american_day_observed"
+rule = "10-09; if wed,fri then none; if sun,tue,thu,sat then next mon"
+kind = "public"
+name = { en = "Pan American Day (observed)" }
+until = 2018-12-31
+
+[[day]]
+id = "garifuna_settlement_day"
+rule = "11-19; if sun then none"
+kind = "public"
+name = { en = "Garifuna Settlement Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26; if sun then none"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "commonwealth_day_observed"
+rule = "05-21; if wed,fri then none; if sun,tue,thu,sat then next mon"
+kind = "public"
+name = { en = "Commonwealth Day (observed)" }
+until = 2020-12-31
+
+[[day]]
+id = "emancipation_day"
+rule = "08-01; if sun,tue,wed,thu,fri then none"
+kind = "public"
+name = { en = "Emancipation Day" }
+since = 2022-01-01
+
+[[day]]
+id = "garifuna_settlement_day_observed"
+rule = "11-20; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Garifuna Settlement Day (observed)" }
+
+[[day]]
+id = "george_price_day_observed"
+rule = "01-16; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "George Price Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "09-22; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "indigenous_peoples_resistance_day"
+rule = "10-12; if sun,tue,wed,thu,fri then none"
+kind = "public"
+name = { en = "Indigenous Peoples' Resistance Day" }
+since = 2024-01-01
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Labour Day (observed)" }
+
+[[day]]
+id = "national_heroes_and_benefactors_day"
+rule = "03-09; if sun,tue,wed,thu,fri then none"
+kind = "public"
+name = { en = "National Heroes and Benefactors Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "pan_american_day"
+rule = "10-12; if sun,tue,wed,thu,fri then none"
+kind = "public"
+name = { en = "Pan American Day" }
+until = 2020-12-31
+
+[[day]]
+id = "saint_georges_caye_day_observed"
+rule = "09-11; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Saint George's Caye Day (observed)" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

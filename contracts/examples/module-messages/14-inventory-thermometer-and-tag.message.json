@@ -1,0 +1,44 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "b7e2f0", "seq": 0 },
+    "devices": [
+      {
+        "device": "bt_a4c138565384",
+        "identifiers": [ { "scheme": "mac", "value": "a4:c1:38:56:53:84" } ],
+        "maker": "Xiaomi",
+        "model": "LYWSD03MMC",
+        "kind": "climate_sensor",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "battery", "values": ["level"] },
+              { "capability": "humidity_measurement" },
+              { "capability": "signal", "values": ["strength"] },
+              { "capability": "temperature_measurement" }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "ib_5f0c2a7d91e3",
+        "identifiers": [ { "scheme": "vendor", "value": "ibeacon:e2c56db5-dffb-48d2-b060-d0f5a71096e0:1:258" } ],
+        "model": "iBeacon tag",
+        "kind": "tag",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "presence", "values": ["distance"] },
+              { "capability": "signal", "values": ["strength"] }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

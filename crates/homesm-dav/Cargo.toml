@@ -1,0 +1,26 @@
+[package]
+name = "homesm-dav"
+description = "HomeSM: WebDAV (RFC 4918), CalDAV (RFC 4791) and collection sync (RFC 6578) in XML, for the core's CalDAV server and the calendar module's client: request bodies, multistatus answers both ways, and the server's handling of a person's calendars"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# WebDAV's XML, read with namespaces and written by hand.
+quick-xml.workspace = true
+# Strong ETags from what is served.
+sha2.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros"] }
+# The example server over a store in memory, which clients of other programs are tried against.
+hyper = { workspace = true, features = ["server"] }
+hyper-util.workspace = true
+http-body-util.workspace = true
+bytes.workspace = true
+base64.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,212 @@
+# The holidays of Equatorial Guinea, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250518185011/https://boe.gob.gq/files/Decreto%20de%20Fijación%20de%20los%20Días%20Feriados%20en%20Guinea%20Ecuatorial.pdf
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Equatorial_Guinea
+# - https://web.archive.org/web/20250503042253/https://www.timeanddate.com/holidays/guineaecuatorial/
+# - https://web.archive.org/web/20250503042610/https://gq.usembassy.gov/holiday-calendar/
+# - https://web.archive.org/web/20250421105147/https://www.guineainfomarket.com/gobierno/2015/01/01/calendario-laboral-de-guinea-ecuatorial-2015/
+# - https://web.archive.org/web/20250212174334/https://www.guineainfomarket.com/libros/2015/12/06/calendario-laboral-de-guinea-ecuatorial-2016/
+# - https://web.archive.org/web/20241005004303/https://www.guineainfomarket.com/economia/2017/12/29/calendario-laboral-guinea-ecuatorial-2018/
+# - https://web.archive.org/web/20220526022213/https://www.guineainfomarket.com/economia/2019/01/01/calendario-laboral-guinea-ecuatorial-2019/
+# - https://web.archive.org/web/20250503044753/https://www.guineainfomarket.com/cultura/2020/01/01/calendario-laboral-de-guinea-ecuatorial-2020/
+# - https://web.archive.org/web/20250503044727/https://www.guineainfomarket.com/cultura/2021/01/29/calendario-laboral-de-guinea-ecuatorial-2021/
+# - https://web.archive.org/web/20250503044746/https://www.guineainfomarket.com/cultura/2021/01/29/calendario-laboral-de-guinea-ecuatorial-2021-2/
+# - https://web.archive.org/web/20250504175804/https://www.guineainfomarket.com/business/2024/03/29/calendario-laboral-de-guinea-ecuatorial-2024/
+
+format = 1
+country = "GQ"
+updated = 2026-12-30
+languages = ["es", "fr", "pt"]
+source = "https://web.archive.org/web/20250518185011/https://boe.gob.gq/files/Decreto%20de%20Fijación%20de%20los%20Días%20Feriados%20en%20Guinea%20Ecuatorial.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "GQ"
+name = { es = "Guinea Ecuatorial", fr = "Guinée équatoriale", pt = "Guiné Equatorial", en = "Equatorial Guinea" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-AN"
+name = { es = "Annobón", fr = "Province d’Annobón", pt = "Província de Annobón", en = "Annobón" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-BN"
+name = { es = "Bioko Norte", fr = "Bioko-Norte", pt = "Bioko Norte", en = "Bioko Norte" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-BS"
+name = { es = "Bioko Sur", fr = "Bioko-Sur", pt = "Bioko Sur", en = "Bioko Sur" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-CS"
+name = { es = "Provincia Centro Sur", fr = "Centro-Sur", pt = "Centro Sur", en = "Centro Sur" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-DJ"
+name = { es = "Djibloho", fr = "Djibloho", en = "Djibloho" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-KN"
+name = { es = "Provincia Kié-Ntem", fr = "Kié-Ntem", pt = "Kié-Ntem", en = "Kié-Ntem" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-LI"
+name = { es = "Provincia Litoral", fr = "Litoral", pt = "Litoral", en = "Litoral" }
+since = 2007-01-01
+
+[[area]]
+id = "GQ-WN"
+name = { es = "Provincia Wele-Nzas", fr = "Wele-Nzas", pt = "Wele-Nzas", en = "Wele-Nzas" }
+since = 2007-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", fr = "Jour de l'an", pt = "Ano Novo", en = "New Year's Day" }
+
+[[day]]
+id = "international_womens_day"
+rule = "03-08"
+kind = "public"
+name = { es = "Día Internacional de la Mujer", fr = "Journée internationale des femmes", pt = "Dia Internacional da Mulher", en = "International Women's Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { es = "Jueves Santo", fr = "Jeudi saint", pt = "Quinta-feira Santa", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", fr = "Vendredi saint", pt = "Sexta-feira Santa", en = "Good Friday" }
+
+[[day]]
+id = "international_labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día Internacional del Trabajo", fr = "Journée internationale du Travail", pt = "Dia Internacional do Trabalhador", en = "International Labour Day" }
+
+[[day]]
+id = "international_labour_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { es = "Día Internacional del Trabajo (observado)", fr = "Journée internationale du Travail (observé)", pt = "Dia Internacional do Trabalhador (observado)", en = "International Labour Day (observed)" }
+
+[[day]]
+id = "african_liberation_day"
+rule = "05-25"
+kind = "public"
+name = { es = "Día de la liberación Africana", fr = "Journée de la libération africaine", pt = "Dia da Libertação Africana", en = "African Liberation Day" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { es = "Corpus Christi", fr = "Fête-Dieu", pt = "Corpo de Deus", en = "Corpus Christi" }
+
+[[day]]
+id = "presidents_day"
+rule = "06-05"
+kind = "public"
+name = { es = "Natalicio de Su Excelencia el Presidente de la República", fr = "Anniversaire de Son Excellence le Président de la République", pt = "Natalício de Sua Excelência o Presidente da República", en = "President's Day" }
+
+[[day]]
+id = "presidents_day_observed"
+rule = "06-12; if mon,tue,wed,thu,fri then none; if sun,sat then previous mon"
+kind = "public"
+name = { es = "Natalicio de Su Excelencia el Presidente de la República (observado)", fr = "Anniversaire de Son Excellence le Président de la République (observé)", pt = "Natalício de Sua Excelência o Presidente da República (observado)", en = "President's Day (observed)" }
+
+[[day]]
+id = "an_patron_saint_festival_of_annobon"
+rule = "06-13"
+kind = "public"
+areas = ["GQ-AN"]
+name = { es = "Fiesta Patronal de Annobón", fr = "Fête patronale d'Annobón", pt = "Festa Patronal de Annobón", en = "Patron Saint Festival of Annobón" }
+
+[[day]]
+id = "armed_forces_day"
+rule = "08-03"
+kind = "public"
+name = { es = "Día de las Fuerzas Armadas", fr = "Journée des Forces armées", pt = "Dia das Forças Armadas", en = "Armed Forces Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "08-15"
+kind = "public"
+name = { es = "Día de la Constitución", fr = "Jour de la Constitution", pt = "Dia da Constituição", en = "Constitution Day" }
+
+[[day]]
+id = "constitution_day_observed"
+rule = "08-14; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { es = "Día de la Constitución (observado)", fr = "Jour de la Constitution (observé)", pt = "Dia da Constituição (observado)", en = "Constitution Day (observed)" }
+
+[[day]]
+id = "national_independence_day"
+rule = "10-12"
+kind = "public"
+name = { es = "Día de la Independencia Nacional", fr = "Jour de l'Indépendance nationale", pt = "Dia da Independência Nacional", en = "National Independence Day" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { es = "Festividad de la Inmaculada Concepción de María", fr = "Fête de l'Immaculée Conception de Marie", pt = "Festividade da Imaculada Conceição de Maria", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Día de Navidad", fr = "Jour de Noël", pt = "Dia de Natal", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { es = "Día de Navidad (observado)", fr = "Jour de Noël (observé)", pt = "Dia de Natal (observado)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "afcon_victory_against_ivory_coast"
+rule = "table"
+dates = { 2024 = "01-23" }
+kind = "public"
+name = { es = "Victoria de la AFCON contra Costa de Marfil", fr = "Victoire à la CAN contre la Côte d'Ivoire", pt = "Vitória na CAN contra a Costa do Marfim", en = "AFCON Victory Against Ivory Coast" }
+
+[[day]]
+id = "armed_forces_day_observed"
+rule = "08-08; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "public"
+name = { es = "Día de las Fuerzas Armadas (observado)", fr = "Journée des Forces armées (observé)", pt = "Dia das Forças Armadas (observado)", en = "Armed Forces Day (observed)" }
+
+[[day]]
+id = "immaculate_conception_observed"
+rule = "12-04; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { es = "Festividad de la Inmaculada Concepción de María (observado)", fr = "Fête de l'Immaculée Conception de Marie (observé)", pt = "Festividade da Imaculada Conceição de Maria (observado)", en = "Immaculate Conception (observed)" }
+
+[[day]]
+id = "national_independence_day_observed"
+rule = "10-15; if sun,mon,thu,fri,sat then none; if tue,wed then previous mon"
+kind = "public"
+name = { es = "Día de la Independencia Nacional (observado)", fr = "Jour de l'Indépendance nationale (observé)", pt = "Dia da Independência Nacional (observado)", en = "National Independence Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { es = "Año Nuevo (observado)", fr = "Jour de l'an (observé)", pt = "Ano Novo (observado)", en = "New Year's Day (observed)" }

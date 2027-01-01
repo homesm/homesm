@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "everyone_asleep",
+  "name": "Night",
+  "description": "When the last person at home goes to sleep, the lights go off and the front door is locked; when the first one wakes, the hall lamp comes on dimmed.",
+  "enabled": true,
+  "when": [
+    { "id": "night", "kind": "presence", "who": "anyone", "which": "last", "change": "falls_asleep", "place": "p_home" },
+    { "id": "morning", "kind": "presence", "who": "anyone", "which": "first", "change": "wakes_up", "place": "p_home" }
+  ],
+  "then": [
+    {
+      "id": "which",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "eq", "args": [ { "trigger": "id" }, { "text": "night" } ] },
+          "then": [
+            { "id": "off", "do": "command", "target": { "place": "p_home", "kind": "light", "include_inner_places": true }, "capability": "onoff", "command": "turn_off" },
+            { "id": "lock", "do": "command", "target": { "device": "d_front_door", "part": "main" }, "capability": "lock", "command": "lock" }
+          ]
+        }
+      ],
+      "else": [
+        { "id": "dim", "do": "command", "target": { "device": "d_hall_lamp", "part": "main" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 20, "unit": "percent" } } }
+      ]
+    }
+  ]
+}

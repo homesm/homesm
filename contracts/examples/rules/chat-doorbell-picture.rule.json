@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "doorbell_picture",
+  "name": "Show who is at the door",
+  "description": "When someone rings at the front door, the home writes in Family with the doorbell camera's picture and a button that turns the porch light on for ten minutes; whoever taps it runs the routine as its person.",
+  "enabled": true,
+  "when": [
+    {
+      "id": "rang",
+      "kind": "event",
+      "target": { "device": "d_front_door", "part": "doorbell" },
+      "capability": "button",
+      "event": "pressed"
+    }
+  ],
+  "then": [
+    {
+      "id": "show",
+      "do": "send_message",
+      "to": "home",
+      "text": [ { "text": "Someone rang at the front door." } ],
+      "picture": { "device": "d_front_door", "part": "main" },
+      "actions": [ { "label": "Porch light", "routine": "porch_light_10_min" } ]
+    }
+  ]
+}

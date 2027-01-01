@@ -1,0 +1,122 @@
+# The public holidays of Belgium, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs).
+
+format = 1
+country = "BE"
+updated = 2026-12-30
+languages = ["nl", "fr", "de"]
+source = "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "BE"
+name = { en = "Belgium", nl = "België" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { nl = "Nieuwjaar", fr = "Jour de l’An", en = "New Year’s Day" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { nl = "Paasmaandag", fr = "Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { nl = "Dag van de Arbeid", fr = "Fête du Travail", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { nl = "O.L.H. Hemelvaart", fr = "Ascension", en = "Ascension Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { nl = "Pinkstermaandag", fr = "Lundi de Pentecôte", en = "Whit Monday" }
+
+[[day]]
+id = "national_day"
+rule = "07-21"
+kind = "public"
+name = { nl = "Nationale feestdag", fr = "Fête nationale", en = "National Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { nl = "O.L.V. Hemelvaart", fr = "Assomption", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { nl = "Allerheiligen", fr = "Toussaint", en = "All Saints’ Day" }
+
+[[day]]
+id = "armistice_day"
+rule = "11-11"
+kind = "public"
+name = { nl = "Wapenstilstand", fr = "Armistice", en = "Armistice Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { nl = "Kerstmis", fr = "Noël", en = "Christmas Day" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "observance"
+name = { nl = "Pasen", fr = "Pâques", de = "Ostern", en = "Easter Sunday" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Belgium"
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "observance"
+name = { nl = "Pinksteren", fr = "Pentecôte", de = "Pfingsten", en = "Whit Sunday" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Belgium"
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "bank"
+name = { nl = "Goede vrijdag", fr = "Vendredi Saint", de = "Karfreitag", en = "Good Friday" }
+source = "https://web.archive.org/web/20261013222217/https://etaamb.openjustice.be/fr/decret-du-31-mars-2022_n2022040888"
+
+[[day]]
+id = "friday_after_ascension_day"
+rule = "easter +40"
+kind = "bank"
+name = { nl = "Vrijdag na O. L. H. Hemelvaart", fr = "Vendredi suivant l'Ascension", de = "Freitag nach Christi Himmelfahrt", en = "Friday after Ascension Day" }
+source = "https://web.archive.org/web/20261013222217/https://etaamb.openjustice.be/fr/decret-du-31-mars-2022_n2022040888"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { nl = "Moederdag", fr = "Fête des mères", de = "Muttertag", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in jun"
+kind = "observance"
+name = { nl = "Vaderdag", fr = "Fête des pères", de = "Vatertag", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "bank_holiday"
+rule = "12-26"
+kind = "bank"
+name = { nl = "Banksluitingsdag", fr = "Jour de fermeture bancaire", de = "Bankschlusstag", en = "Bank Holiday" }
+source = "https://web.archive.org/web/20261013222217/https://etaamb.openjustice.be/fr/decret-du-31-mars-2022_n2022040888"

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "unlock_on_arrival",
+  "name": "Unlock when Amy comes home",
+  "description": "When Amy arrives, the front door is unlocked once she confirms it on the notification that asks her; without her answer within 2 minutes it stays locked.",
+  "enabled": true,
+  "when": [
+    { "id": "amy", "kind": "presence", "who": ["u_amy"], "change": "arrives", "place": "p_home" }
+  ],
+  "then": [
+    { "id": "unlock", "do": "command", "target": { "device": "d_front_door", "part": "main" }, "capability": "lock", "command": "unlock" }
+  ]
+}

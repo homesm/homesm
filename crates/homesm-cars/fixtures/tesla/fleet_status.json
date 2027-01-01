@@ -1,0 +1,10 @@
+{
+  "response": {
+    "key_paired_vins": [],
+    "unpaired_vins": ["5YJ3E1EA7KF317000", "7SAYGDEE5PF000001"],
+    "vehicle_info": {
+      "5YJ3E1EA7KF317000": {"firmware_version": "2019.40.50.7", "vehicle_command_protocol_required": false, "discounted_device_data": false, "fleet_telemetry_version": "unknown", "total_number_of_keys": 5},
+      "7SAYGDEE5PF000001": {"firmware_version": "2026.38.4", "vehicle_command_protocol_required": true, "discounted_device_data": false, "fleet_telemetry_version": "1.0.0", "total_number_of_keys": 3}
+    }
+  }
+}

@@ -1,0 +1,301 @@
+# The holidays of Bhutan, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Bhutan
+# - https://web.archive.org/web/20250707105447/http://www.kalacakra.org/calendar/bhutlist.htm
+# - https://web.archive.org/web/20070730055559/http://www.rcsc.gov.bt/tmpFolder/CalendarOfEvent/holiday.htm
+# - https://web.archive.org/web/20100127021618/http://www.mohca.gov.bt/?mode=READMORE&news_id=157
+# - https://web.archive.org/web/20260529185602/https://www.drukasia.com/bhutan/public-holiday-in-bhutan-2012/
+# - https://web.archive.org/web/20260529185909/https://www.drukasia.com/bhutan/public-holiday-in-bhutan-2013/
+# - https://web.archive.org/web/20141222122050/http://www.mohca.gov.bt/Publications/calander_2014-15.pdf
+# - https://web.archive.org/web/20151004161522/http://www.mohca.gov.bt/Publications/calander_2015-16.pdf
+# - https://web.archive.org/web/20170606131500/http://www.mohca.gov.bt/download/calander_2016-17.pdf
+# - https://web.archive.org/web/20180107115733/http://www.mohca.gov.bt/wp-content/uploads/2017/11/calander_2017-18.pdf
+# - https://web.archive.org/web/20180906031327/http://www.mohca.gov.bt/wp-content/uploads/2017/11/scan0126.pdf
+# - https://web.archive.org/web/20191221201614/http://www.mohca.gov.bt/downloads/scan0004.pdf
+# - https://web.archive.org/web/20200720030220/http://www.mohca.gov.bt/wp-content/uploads/2019/12/2020-Holiday-List0001.pdf
+# - https://web.archive.org/web/20230511011459/http://www.mohca.gov.bt/downloads/Holidays2021.pdf
+# - https://web.archive.org/web/20220619061040/https://www.mohca.gov.bt/wp-content/uploads/2021/11/HolidayList.pdf
+# - https://web.archive.org/web/20221210152039/https://www.mohca.gov.bt/wp-content/uploads/2022/11/Holidays-2023.pdf
+# - https://web.archive.org/web/20250407140158/https://www.moha.gov.bt/wp-content/uploads/2023/11/National-Holiday-List-for-2024-2-.pdf
+# - https://web.archive.org/web/20250703030226/https://www.moha.gov.bt/wp-content/uploads/2024/11/Calendar_2025.pdf
+# - https://web.archive.org/web/20251210152706/https://www.moha.gov.bt/wp-content/uploads/2025/11/calender-2026.pdf
+# - https://web.archive.org/web/20261215153613/https://www.moha.gov.bt/wp-content/uploads/2026/11/Clender-for-Year-2027.pdf
+
+format = 1
+country = "BT"
+updated = 2026-12-30
+languages = ["dz"]
+source = "https://web.archive.org/web/20070730055559/http://www.rcsc.gov.bt/tmpFolder/CalendarOfEvent/holiday.htm"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "BT"
+name = { dz = "འབྲུག", en = "Bhutan" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-11"
+name = { en = "Paro", dz = "Paro" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-12"
+name = { en = "Chukha", dz = "Chhukha" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-13"
+name = { en = "Haa", dz = "Haa" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-14"
+name = { en = "Samtse", dz = "Samtse" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-15"
+name = { en = "Thimphu", dz = "Thimphu" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-21"
+name = { en = "Tsirang", dz = "Tsirang" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-22"
+name = { en = "Dagana", dz = "Dagana" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-23"
+name = { en = "Punakha", dz = "Punakha" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-24"
+name = { en = "Wangdue Phodrang", dz = "Wangdue Phodrang" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-31"
+name = { en = "Sarpang", dz = "Sarpang" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-32"
+name = { en = "Trongsa", dz = "Trongsa" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-33"
+name = { en = "Bumthang", dz = "Bumthang" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-34"
+name = { en = "Zhemgang", dz = "Zhemgang" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-41"
+name = { en = "Trashigang", dz = "Trashigang" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-42"
+name = { en = "Mongar", dz = "Monggar" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-43"
+name = { en = "Pemagatshel", dz = "Pema Gatshel" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-44"
+name = { en = "Lhuntse", dz = "Lhuentse" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-45"
+name = { en = "Samdrup Jongkhar", dz = "Samdrup Jongkhar" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-GA"
+name = { en = "Gasa", dz = "Gasa" }
+since = 2007-01-01
+
+[[area]]
+id = "BT-TY"
+name = { en = "Trashiyangtse", dz = "Trashi Yangtse" }
+since = 2007-01-01
+
+[[day]]
+id = "winter_solstice"
+rule = "01-02"
+dates = { 2019 = "01-03", 2022 = "01-01" }
+kind = "public"
+name = { dz = "དགུན་ཉི་ལྡོག་གི་ངལ་གསོལ།", en = "Winter Solstice" }
+
+[[day]]
+id = "traditional_day_of_offering"
+rule = "table"
+dates = { 2007 = "01-20", 2008 = "01-09", 2009 = "01-27", 2010 = "01-16", 2011 = "01-05", 2012 = "01-24", 2013 = "01-12", 2014 = "01-31", 2015 = "01-21", 2016 = "01-10", 2017 = "01-28", 2018 = "01-17", 2019 = "01-06", 2020 = "01-25", 2021 = "01-14", 2022 = "01-03", 2023 = "01-22", 2024 = "01-12", 2025 = "01-30", 2026 = "01-19", 2027 = "01-08", 2028 = "01-27", 2029 = "01-15", 2030 = "01-04", 2031 = "01-23", 2032 = "01-13", 2033 = "01-31", 2034 = "01-21", 2035 = "01-10", 2036 = "01-29", 2037 = "01-17", 2038 = "01-06", 2039 = "01-25", 2040 = "01-14", 2041 = "02-02", 2042 = "01-22", 2043 = "01-12", 2044 = "01-31", 2045 = "01-19", 2046 = "01-08", 2047 = "01-26", 2048 = "01-16", 2049 = "01-04", 2050 = "01-24" }
+kind = "public"
+name = { dz = "སྔར་སྲོལ་འབུལ་བའི་ལོ་གསར་གྱི་ངལ་གསོལ།", en = "Traditional Day of Offering" }
+
+[[day]]
+id = "losar"
+rule = "table"
+dates = { 2007 = "02-18", 2008 = "02-08", 2009 = "02-25", 2010 = "02-14", 2011 = "02-03", 2012 = "02-22", 2013 = "02-11", 2014 = "03-02", 2015 = "02-19", 2016 = "02-09", 2017 = "02-27", 2018 = "02-16", 2019 = "02-05", 2020 = "02-24", 2021 = "02-12", 2022 = "03-03", 2023 = "02-21", 2024 = "02-10", 2025 = "02-28", 2026 = "02-18", 2027 = "02-07", 2028 = "02-26", 2029 = "02-14", 2030 = "02-03", 2031 = "02-22", 2032 = "02-12", 2033 = "03-02", 2034 = "02-19", 2035 = "02-09", 2036 = "02-28", 2037 = "02-16", 2038 = "02-05", 2039 = "02-24", 2040 = "02-13", 2041 = "03-03", 2042 = "02-21", 2043 = "02-10", 2044 = "02-29", 2045 = "02-17", 2046 = "02-06", 2047 = "02-25", 2048 = "02-14", 2049 = "02-03", 2050 = "02-22" }
+kind = "public"
+name = { dz = "གནམ་ལོ་གསར་ཚེས་ཀྱིས་དུས་སྟོན་ངལ་གསོལ།", en = "Losar" }
+
+[[day]]
+id = "losar_2"
+rule = "table"
+dates = { 2007 = "02-19", 2008 = "02-09", 2009 = "02-26", 2010 = "02-15", 2011 = "02-04", 2012 = "02-23", 2013 = "02-12", 2014 = "03-03", 2015 = "02-20", 2016 = "02-10", 2017 = "02-28", 2018 = "02-17", 2019 = "02-06", 2020 = "02-25", 2021 = "02-13", 2022 = "03-04", 2023 = "02-22", 2024 = "02-11", 2025 = "03-01", 2026 = "02-19", 2027 = "02-08", 2028 = "02-27", 2029 = "02-15", 2030 = "02-04", 2031 = "02-23", 2032 = "02-13", 2033 = "03-03", 2034 = "02-20", 2035 = "02-10", 2036 = "02-29", 2037 = "02-17", 2038 = "02-06", 2039 = "02-25", 2040 = "02-14", 2041 = "03-04", 2042 = "02-22", 2043 = "02-11", 2044 = "03-01", 2045 = "02-18", 2046 = "02-07", 2047 = "02-26", 2048 = "02-15", 2049 = "02-04", 2050 = "02-23" }
+kind = "public"
+name = { dz = "གནམ་ལོ་གསར་ཚེས་ཀྱིས་དུས་སྟོན་ངལ་གསོལ།", en = "Losar" }
+
+[[day]]
+id = "birth_anniversary_of_his_majesty_the_king"
+rule = "02-21"
+kind = "public"
+name = { dz = "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།", en = "Birth Anniversary of His Majesty the King" }
+
+[[day]]
+id = "birth_anniversary_of_his_majesty_the_king_2"
+rule = "02-22"
+kind = "public"
+name = { dz = "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།", en = "Birth Anniversary of His Majesty the King" }
+
+[[day]]
+id = "birth_anniversary_of_his_majesty_the_king_3"
+rule = "02-23"
+kind = "public"
+name = { dz = "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།", en = "Birth Anniversary of His Majesty the King" }
+
+[[day]]
+id = "death_anniversary_of_zhabdrung"
+rule = "table"
+dates = { 2007 = "04-26", 2008 = "04-15", 2009 = "05-04", 2010 = "04-23", 2011 = "05-12", 2012 = "05-01", 2013 = "04-20", 2014 = "05-09", 2015 = "04-28", 2016 = "04-16", 2017 = "05-05", 2018 = "04-25", 2019 = "04-14", 2020 = "05-02", 2021 = "04-22", 2022 = "05-11", 2023 = "04-30", 2024 = "04-18", 2025 = "05-07", 2026 = "04-26", 2027 = "04-16", 2028 = "05-04", 2029 = "04-23", 2030 = "05-12", 2031 = "05-02", 2032 = "04-20", 2033 = "05-08", 2034 = "04-28", 2035 = "04-17", 2036 = "05-05", 2037 = "04-25", 2038 = "04-14", 2039 = "05-03", 2040 = "04-21", 2041 = "05-10", 2042 = "04-29", 2043 = "04-19", 2044 = "05-06", 2045 = "04-26", 2046 = "04-16", 2047 = "05-05", 2048 = "04-23", 2049 = "05-12", 2050 = "05-01" }
+kind = "public"
+name = { dz = "མཐུ་ཆེན་ཆོས་ཀྱི་རྒྱལ་པོའི་དུས་ཆེན་ངལ་གསོལ།", en = "Death Anniversary of Zhabdrung" }
+
+[[day]]
+id = "birth_anniversary_of_the_3rd_druk_gyalpo"
+rule = "05-02"
+kind = "public"
+name = { dz = "མི་དབང་འབྲུག་རྒྱལ་གསུམ་པའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།", en = "Birth Anniversary of the 3rd Druk Gyalpo" }
+
+[[day]]
+id = "lord_buddhas_parinirvana"
+rule = "table"
+dates = { 2007 = "05-31", 2008 = "05-19", 2009 = "06-07", 2010 = "05-27", 2011 = "06-15", 2012 = "06-04", 2013 = "05-25", 2014 = "06-13", 2015 = "06-02", 2016 = "05-21", 2017 = "06-09", 2018 = "05-29", 2019 = "06-17", 2020 = "06-05", 2021 = "05-26", 2022 = "06-14", 2023 = "06-04", 2024 = "05-23", 2025 = "06-11", 2026 = "05-31", 2027 = "05-20", 2028 = "06-07", 2029 = "05-27", 2030 = "06-15", 2031 = "06-05", 2032 = "05-25", 2033 = "06-12", 2034 = "06-02", 2035 = "05-22", 2036 = "06-08", 2037 = "05-29", 2038 = "06-17", 2039 = "06-06", 2040 = "05-26", 2041 = "06-14", 2042 = "06-03", 2043 = "05-23", 2044 = "06-10", 2045 = "05-30", 2046 = "05-20", 2047 = "06-08", 2048 = "05-27", 2049 = "06-15", 2050 = "06-05" }
+kind = "public"
+name = { dz = "སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཀྱི་དུས་ཆེན་ལྔ་འཛོམས་ངལ་གསོལ།", en = "Lord Buddha's Parinirvana" }
+
+[[day]]
+id = "birth_anniversary_of_guru_rinpoche"
+rule = "table"
+dates = { 2007 = "06-25", 2008 = "06-13", 2009 = "07-02", 2010 = "06-21", 2011 = "07-10", 2012 = "06-29", 2013 = "06-18", 2014 = "07-07", 2015 = "06-26", 2016 = "06-15", 2017 = "07-03", 2018 = "06-23", 2019 = "07-11", 2020 = "06-30", 2021 = "06-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "07-05", 2026 = "06-24", 2027 = "07-13", 2028 = "07-01", 2029 = "06-21", 2030 = "07-10", 2031 = "06-30", 2032 = "06-18", 2033 = "07-07", 2034 = "06-26", 2035 = "06-15", 2036 = "07-03", 2037 = "06-22", 2038 = "07-11", 2039 = "07-01", 2040 = "06-20", 2041 = "07-08", 2042 = "06-28", 2043 = "06-17", 2044 = "07-04", 2045 = "06-24", 2046 = "07-13", 2047 = "07-02", 2048 = "06-21", 2049 = "07-10", 2050 = "06-29" }
+kind = "public"
+name = { dz = "ཨོ་རྒྱན་གུ་རུ་རིན་པོ་ཆེའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོ།", en = "Birth Anniversary of Guru Rinpoche" }
+
+[[day]]
+id = "first_sermon_of_lord_buddha"
+rule = "table"
+dates = { 2007 = "07-18", 2008 = "08-05", 2009 = "07-25", 2010 = "07-15", 2011 = "08-03", 2012 = "07-23", 2013 = "07-12", 2014 = "07-31", 2015 = "07-20", 2016 = "07-08", 2017 = "07-27", 2018 = "07-16", 2019 = "08-04", 2020 = "07-24", 2021 = "07-14", 2022 = "08-01", 2023 = "07-21", 2024 = "07-10", 2025 = "07-28", 2026 = "07-18", 2027 = "08-06", 2028 = "07-25", 2029 = "07-15", 2030 = "08-03", 2031 = "07-23", 2032 = "07-11", 2033 = "07-30", 2034 = "07-19", 2035 = "07-09", 2036 = "07-27", 2037 = "07-16", 2038 = "08-04", 2039 = "07-25", 2040 = "07-13", 2041 = "08-01", 2042 = "07-21", 2043 = "07-10", 2044 = "07-28", 2045 = "07-18", 2046 = "08-06", 2047 = "07-26", 2048 = "07-15", 2049 = "08-02", 2050 = "07-23" }
+kind = "public"
+name = { dz = "སྟོན་པ་མཆོག་ཝ་ར་ན་སིར་བདེན་བཞིའི་ཆོས་འཁོར་བསྐོར་བའི་དུས་ཆེན་ངལ་གསོ།", en = "First Sermon of Lord Buddha" }
+
+[[day]]
+id = "blessed_rainy_day"
+rule = "09-23"
+dates = { 2019 = "09-24", 2023 = "09-24", 2027 = "09-24", 2031 = "09-24", 2035 = "09-24", 2039 = "09-24", 2043 = "09-24", 2047 = "09-24" }
+kind = "public"
+name = { dz = "རྒྱལ་ཡོངས་ཁྲུས་བབས་ངལ་གསོ།", en = "Blessed Rainy Day" }
+since = 2016-01-01
+until = 2098-12-31
+
+[[day]]
+id = "r15_thimphu_drubchoe"
+rule = "table"
+dates = { 2007 = "09-17", 2008 = "10-05", 2009 = "09-24", 2010 = "09-13", 2011 = "10-02", 2012 = "09-21", 2013 = "09-10", 2014 = "09-29", 2015 = "09-19", 2016 = "10-07", 2017 = "09-26", 2018 = "09-15", 2019 = "10-04", 2020 = "09-22", 2021 = "09-11", 2022 = "09-30", 2023 = "09-20", 2024 = "09-09", 2025 = "09-28", 2026 = "09-17", 2027 = "10-06", 2028 = "09-24", 2029 = "09-13", 2030 = "10-02", 2031 = "09-22", 2032 = "09-11", 2033 = "09-29", 2034 = "09-18", 2035 = "10-07", 2036 = "09-25", 2037 = "09-15", 2038 = "10-04", 2039 = "09-23", 2040 = "09-12", 2041 = "10-01", 2042 = "09-20", 2043 = "09-09", 2044 = "09-27", 2045 = "09-16", 2046 = "10-05", 2047 = "09-25", 2048 = "09-13", 2049 = "10-02", 2050 = "09-22" }
+kind = "public"
+areas = ["BT-15"]
+name = { dz = "ཐིམ་རྫོང་ལྷ་མོའི་དངོས་འཆམ་མཇལ་རྒྱུའི་ངལ་གསོ།", en = "Thimphu Drubchoe" }
+
+[[day]]
+id = "dassain"
+rule = "table"
+dates = { 2007 = "10-21", 2008 = "10-09", 2009 = "09-28", 2010 = "10-17", 2011 = "10-06", 2012 = "10-24", 2013 = "10-14", 2014 = "10-03", 2015 = "10-22", 2016 = "10-11", 2017 = "09-30", 2018 = "10-19", 2019 = "10-08", 2020 = "10-26", 2021 = "10-15", 2022 = "10-05", 2023 = "10-24", 2024 = "10-12", 2025 = "10-02", 2026 = "10-21", 2027 = "10-10", 2028 = "09-27", 2029 = "10-16", 2030 = "10-06", 2031 = "10-25", 2032 = "10-14", 2033 = "10-03", 2034 = "10-22", 2035 = "10-11" }
+estimated = [2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035]
+kind = "public"
+name = { dz = "ལྷོ་མཚམས་ད་སའིན་ངལ་གསོ།", en = "Dassain" }
+
+[[day]]
+id = "r15_thimphu_tshechu"
+rule = "table"
+dates = { 2007 = "09-21", 2008 = "10-09", 2009 = "09-28", 2010 = "09-17", 2011 = "10-06", 2012 = "09-25", 2013 = "09-14", 2014 = "10-03", 2015 = "09-23", 2016 = "10-11", 2017 = "09-30", 2018 = "09-19", 2019 = "10-08", 2020 = "09-26", 2021 = "09-15", 2022 = "10-04", 2023 = "09-24", 2024 = "09-13", 2025 = "10-02", 2026 = "09-21", 2027 = "10-10", 2028 = "09-28", 2029 = "09-17", 2030 = "10-06", 2031 = "09-26", 2032 = "09-14", 2033 = "10-03", 2034 = "09-23", 2035 = "10-11", 2036 = "09-29", 2037 = "09-19", 2038 = "10-07", 2039 = "09-27", 2040 = "09-16", 2041 = "10-05", 2042 = "09-24", 2043 = "09-13", 2044 = "10-01", 2045 = "09-20", 2046 = "10-09", 2047 = "09-28", 2048 = "09-17", 2049 = "10-06", 2050 = "09-26" }
+kind = "public"
+areas = ["BT-15"]
+name = { dz = "ཐིམ་ཕུ་ཚེས་བཅུའི་ངལ་གསོ།", en = "Thimphu Tshechu" }
+
+[[day]]
+id = "r15_thimphu_tshechu_2"
+rule = "table"
+dates = { 2007 = "09-22", 2008 = "10-10", 2009 = "09-29", 2010 = "09-18", 2011 = "10-07", 2012 = "09-26", 2013 = "09-15", 2014 = "10-04", 2015 = "09-24", 2016 = "10-12", 2017 = "10-01", 2018 = "09-20", 2019 = "10-09", 2020 = "09-27", 2021 = "09-16", 2022 = "10-05", 2023 = "09-25", 2024 = "09-14", 2025 = "10-03", 2026 = "09-22", 2027 = "10-11", 2028 = "09-29", 2029 = "09-18", 2030 = "10-07", 2031 = "09-27", 2032 = "09-15", 2033 = "10-04", 2034 = "09-24", 2035 = "10-12", 2036 = "09-30", 2037 = "09-20", 2038 = "10-08", 2039 = "09-28", 2040 = "09-17", 2041 = "10-06", 2042 = "09-25", 2043 = "09-14", 2044 = "10-02", 2045 = "09-21", 2046 = "10-10", 2047 = "09-29", 2048 = "09-18", 2049 = "10-07", 2050 = "09-27" }
+kind = "public"
+areas = ["BT-15"]
+name = { dz = "ཐིམ་ཕུ་ཚེས་བཅུའི་ངལ་གསོ།", en = "Thimphu Tshechu" }
+
+[[day]]
+id = "r15_thimphu_tshechu_3"
+rule = "table"
+dates = { 2007 = "09-23", 2008 = "10-11", 2009 = "09-30", 2010 = "09-19", 2011 = "10-08", 2012 = "09-27", 2013 = "09-16", 2014 = "10-05", 2015 = "09-25", 2016 = "10-13", 2017 = "10-02", 2018 = "09-21", 2019 = "10-10", 2020 = "09-28", 2021 = "09-17", 2022 = "10-06", 2023 = "09-26", 2024 = "09-15", 2025 = "10-04", 2026 = "09-23", 2027 = "10-12", 2028 = "09-30", 2029 = "09-19", 2030 = "10-08", 2031 = "09-28", 2032 = "09-16", 2033 = "10-05", 2034 = "09-25", 2035 = "10-13", 2036 = "10-01", 2037 = "09-21", 2038 = "10-09", 2039 = "09-29", 2040 = "09-18", 2041 = "10-07", 2042 = "09-26", 2043 = "09-15", 2044 = "10-03", 2045 = "09-22", 2046 = "10-11", 2047 = "09-30", 2048 = "09-19", 2049 = "10-08", 2050 = "09-28" }
+kind = "public"
+areas = ["BT-15"]
+name = { dz = "ཐིམ་ཕུ་ཚེས་བཅུའི་ངལ་གསོ།", en = "Thimphu Tshechu" }
+
+[[day]]
+id = "coronation_of_his_majesty_the_king"
+rule = "11-01"
+kind = "public"
+name = { dz = "མི་དབང་མངའ་བདག་རིན་པོ་ཆེའི་གསེར་ཁྲི་མངའ་གསོལ་གྱི་དུས་ཆེན་ངལ་གསོལ།", en = "Coronation of His Majesty the King" }
+
+[[day]]
+id = "birth_anniversary_of_the_4th_druk_gyalpo_con"
+rule = "11-11"
+kind = "public"
+name = { dz = "མི་དབང་འབྲུག་རྒྱལ་བཞི་པའི་འཁྲུངས་སྐར་དུས་ཆེན་ངལ་གསོལ།", en = "Birth Anniversary of the 4th Druk Gyalpo - Constitution Day" }
+
+[[day]]
+id = "descending_day_of_lord_buddha"
+rule = "table"
+dates = { 2007 = "11-01", 2008 = "11-19", 2009 = "11-09", 2010 = "10-29", 2011 = "11-17", 2012 = "11-06", 2013 = "10-26", 2014 = "11-13", 2015 = "11-03", 2016 = "11-20", 2017 = "11-10", 2018 = "10-31", 2019 = "11-19", 2020 = "11-07", 2021 = "10-27", 2022 = "11-15", 2023 = "11-04", 2024 = "11-22", 2025 = "11-11", 2026 = "11-01", 2027 = "11-20", 2028 = "11-09", 2029 = "10-29", 2030 = "11-17", 2031 = "11-06", 2032 = "10-25", 2033 = "11-13", 2034 = "11-02", 2035 = "11-21", 2036 = "11-10", 2037 = "10-31", 2038 = "11-19", 2039 = "11-08", 2040 = "10-27", 2041 = "11-15", 2042 = "11-04", 2043 = "11-23", 2044 = "11-11", 2045 = "11-01", 2046 = "11-20", 2047 = "11-09", 2048 = "10-29", 2049 = "11-16", 2050 = "11-05" }
+kind = "public"
+name = { dz = "རྒྱལ་བ་ལྷ་ལས་བབས་པའི་དུས་ཆེན་ངལ་གསོ།", en = "Descending Day of Lord Buddha" }
+
+[[day]]
+id = "national_day"
+rule = "12-17"
+kind = "public"
+name = { dz = "རྒྱལ་ཡོངས་དུས་ཆེན་གྱི་ངལ་གསོལ།", en = "National Day" }
+
+[[day]]
+id = "blessed_rainy_day_2"
+rule = "table"
+dates = { 2010 = "09-23", 2011 = "09-24", 2012 = "09-22", 2013 = "10-21", 2014 = "09-23", 2015 = "09-22" }
+kind = "public"
+name = { dz = "རྒྱལ་ཡོངས་ཁྲུས་བབས་ངལ་གསོ།", en = "Blessed Rainy Day" }

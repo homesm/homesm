@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "type": "routine",
+  "id": "good_night",
+  "name": "Good night",
+  "mode": { "kind": "restart" },
+  "parameters": [
+    { "name": "lights_off_after", "type": "duration", "title": "Turn the lights off after", "initial": { "duration": "PT1M" } }
+  ],
+  "steps": [
+    {
+      "id": "dim",
+      "do": "command",
+      "target": { "place": "p_home", "kind": "light", "include_inner_places": true },
+      "capability": "level",
+      "command": "set_level",
+      "args": { "level": { "number": 10, "unit": "percent" }, "transition": { "duration": "PT3S" } }
+    },
+    { "id": "wait", "do": "delay", "for": { "var": "lights_off_after" } },
+    {
+      "id": "off",
+      "do": "command",
+      "target": { "place": "p_home", "kind": "light", "include_inner_places": true },
+      "capability": "onoff",
+      "command": "turn_off"
+    },
+    {
+      "id": "doors",
+      "do": "if",
+      "branches": [
+        {
+          "when": {
+            "op": "gt",
+            "args": [
+              { "count": { "place": "p_home", "kind": "contact_sensor", "include_inner_places": true }, "capability": "contact", "value": "open" },
+              { "number": 0 }
+            ]
+          },
+          "then": [
+            { "id": "tell", "do": "notify", "to": "everyone_home", "message": [ { "text": "A door or window is still open." } ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+/* The rule editor: cards that read as sentences, blanks to tap, nested cards, the text view. */
+
+.editor {
+  max-inline-size: 860px;
+}
+.ed-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-3);
+  align-items: center;
+  justify-content: space-between;
+}
+.ed-status,
+.run summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: center;
+}
+.ed-part,
+.ecards,
+.ecard,
+.ecard-inner,
+.branch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.ed-section {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-3);
+}
+.ecard {
+  padding: var(--s-2) var(--s-2) var(--s-2) var(--s-3);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--accent);
+  box-shadow: var(--shadow-1);
+  animation: fade-in var(--t-med) var(--ease);
+}
+.ecard-trigger {
+  border-inline-start-color: var(--on);
+}
+.ecard-cond {
+  border-inline-start-color: var(--info);
+}
+.ecard.is-off {
+  opacity: 0.55;
+  border-style: dashed;
+}
+.ecard.has-problem {
+  border-color: var(--warn);
+  border-inline-start-color: var(--warn);
+}
+.ecard-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+}
+.ecard-icon,
+.story-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+.ecard-icon {
+  margin-block-start: 4px;
+}
+.ecard-text {
+  flex: 1;
+  min-inline-size: 0;
+  padding-block: 4px;
+  line-height: 2.1;
+}
+.ecard-inner {
+  padding-inline-start: var(--s-3);
+  border-inline-start: 2px solid var(--border);
+  margin-inline-start: 12px;
+}
+.branch {
+  min-inline-size: 0;
+}
+.ecard-join {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-3);
+  padding-inline-start: var(--s-1);
+}
+.sentence {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  hyphenate-limit-chars: 14 5 5;
+}
+.blank {
+  display: inline;
+  padding: 3px 9px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: var(--fw-semibold);
+  line-height: 1.6;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  text-align: start;
+}
+.blank:hover {
+  background: var(--accent-soft-2);
+}
+.blank.is-empty {
+  background: transparent;
+  outline: 2px dashed var(--accent);
+  outline-offset: -2px;
+}
+.blank.is-recipe {
+  background: var(--warn-soft);
+  color: var(--warn-text);
+}
+.said {
+  font-weight: var(--fw-semibold);
+}
+.said.is-empty {
+  color: var(--warn-text);
+}
+.join-mode {
+  align-self: flex-start;
+}
+.add-card {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  align-self: flex-start;
+  min-block-size: 40px;
+  padding: 0 var(--s-3);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--r-md);
+  background: transparent;
+  color: var(--accent-text);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+}
+.add-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.card-problems {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-sm);
+  background: var(--warn-soft);
+  color: var(--warn-text);
+  font-size: var(--fs-sm);
+}
+.card-problems li {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+/* The ways to try a rule, its versions and Save, in view at the foot of the page. */
+.ed-foot {
+  position: sticky;
+  inset-block-end: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: var(--s-3) 0;
+  background: linear-gradient(transparent, var(--bg) 25%);
+}
+.ed-tries {
+  display: contents;
+}
+@media (min-width: 900px) {
+  .ed-foot {
+    inset-block-end: 0;
+  }
+}
+.title-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+.title-btn svg {
+  color: var(--text-3);
+}
+/* A long line wraps and goes on further in than any line begins (--wrap-indent, EditorPage.tsx), so the steps keep their
+   shape; the text itself has no such break. As tall as its lines. */
+.rule-text {
+  min-block-size: 88px;
+  padding-block: var(--s-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-indent: min(var(--wrap-indent), 40%) hanging each-line;
+  tab-size: 2;
+}
+/* Where a browser cannot edit an element as plain text. */
+textarea.rule-text {
+  text-indent: 0;
+  field-sizing: content;
+}
+.blank-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  padding: var(--s-1) 0;
+}
+
+.ed-foot .form-actions {
+  margin-inline-start: auto;
+}
+/* On a phone only Save stays in view; the rest is under the last step. */
+@media (max-width: 599px) {
+  .ed-foot {
+    display: contents;
+  }
+  .ed-tries {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: var(--s-2);
+  }
+  /* "Try it now, sending nothing" is longer than the page in some languages: it takes a second line. */
+  .ed-tries > *,
+  .ed-tries .btn {
+    max-inline-size: 100%;
+    white-space: normal;
+  }
+  .ed-foot .form-actions {
+    position: sticky;
+    inset-block-end: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom));
+    margin-inline-start: 0;
+    justify-content: flex-end;
+    padding-block: var(--s-3);
+    background: linear-gradient(transparent, var(--bg) 25%);
+  }
+}
+.ecard-note { margin-block: 2px 0; white-space: pre-wrap; font-style: italic; }
+.pick-insert { margin-block-start: var(--s-2); }
+
+/* Saved versions and what changed since */
+.versions { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.version-diff { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+
+/* Values in a text, shown as pills */
+.pick-pills { margin: var(--s-2) 0 0; line-height: 1.9; }
+.value-pill { display: inline-block; padding: 0 8px; margin: 0 2px; border-radius: var(--r-full); background: var(--accent-soft, var(--surface-2)); color: var(--text); font-size: 0.9em; line-height: 1.6; }

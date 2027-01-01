@@ -1,0 +1,53 @@
+# Once a week, the holidays against official feeds
+# (docs/contracts/holidays.md, "Checks"): GOV.UK's bank-holidays.json for
+# the United Kingdom's nations and OPM's federal holidays page for the
+# United States against the built-in holidays, and the KMK's calendars of
+# the German states' school holidays against the built-in school holidays
+# of Germany. It fetches the feeds, builds nothing but the small crate
+# homesm-holidays, and fails on every day they disagree on, but the known
+# ones its test names with their reasons; a failed run tells the
+# maintainers. It posts nothing anywhere: no issue, no comment, no report to
+# another project.
+# docs/development/ci.md
+name: holiday-feeds
+on:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Rust, as rust-toolchain.toml names it
+        run: |
+          curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain none
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          "$HOME/.cargo/bin/rustup" toolchain install "$(sed -n 's/^channel = "\(.*\)"/\1/p' rust-toolchain.toml)" --profile minimal
+
+      - name: Fetch the official feeds
+        run: |
+          mkdir -p "$RUNNER_TEMP/feeds/kmk"
+          curl -fsS -o "$RUNNER_TEMP/feeds/bank-holidays.json" https://www.gov.uk/bank-holidays.json
+          curl -fsS -A "Mozilla/5.0" -o "$RUNNER_TEMP/feeds/opm.html" https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+          # The KMK's page links one calendar (.ics) for each of the 16 states.
+          curl -fsS -A "Mozilla/5.0" -o "$RUNNER_TEMP/kmk.html" https://www.kmk.org/service/ferienregelung/ferienkalender.html
+          grep -o 'href="/service/ferienregelung/ferienkalender?[^"]*action%5D=ical[^"]*"' "$RUNNER_TEMP/kmk.html" \
+            | sed 's/^href="//; s/"$//; s/&amp;/\&/g' > "$RUNNER_TEMP/kmk.txt"
+          test "$(wc -l < "$RUNNER_TEMP/kmk.txt")" -eq 16
+          n=0
+          while read -r path; do
+            n=$((n + 1))
+            curl -fsS -A "Mozilla/5.0" -o "$RUNNER_TEMP/feeds/kmk/state$n.ics" "https://www.kmk.org$path"
+          done < "$RUNNER_TEMP/kmk.txt"
+
+      - name: Compare them with the holidays
+        run: HOLIDAY_FEEDS="$RUNNER_TEMP/feeds" cargo test -p homesm-holidays --test feeds -- --ignored --nocapture

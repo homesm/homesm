@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/service-keys.schema.json",
+  "title": "The list of the account service's keys",
+  "description": "What GET /keys answers, in a form people read: the payload of a signed file whose statement is homesm-service-keys-v1, a line feed, the 128 lower-case hexadecimal characters of the SHA-512 of the payload, a line feed. The file is accepted when one signature of each of the two algorithms (ES384, ML-DSA-87) verifies by a key of the service root that is built into the program and not past its not_after; it carries two to four signatures. A list does not expire: it is good until a later one takes its place. A reader refuses a list of another issuer, or one whose seq is lower than the highest it has accepted; a reader whose clock is not set takes no first list, and a later one only by its seq. See docs/contracts/remote-access-protocol.md.",
+  "type": "object",
+  "required": ["kind", "iss", "seq", "issued", "keys"],
+  "additionalProperties": false,
+  "properties": {
+    "kind": { "const": "service-keys" },
+    "iss": { "type": "string", "format": "uri", "maxLength": 255, "description": "The account service whose keys these are: https://api.home-sm.com. A reader refuses a list whose iss is not the issuer it is set up for." },
+    "seq": { "type": "integer", "minimum": 0, "description": "A number that only grows from one list to the next." },
+    "issued": { "type": "integer", "minimum": 0, "description": "When the list was signed, seconds since 1970." },
+    "keys": {
+      "type": "array",
+      "maxItems": 16,
+      "items": { "$ref": "#/$defs/key" }
+    }
+  },
+  "$defs": {
+    "key": {
+      "description": "One key of the account service. Licence keys sign nothing but licence tokens, answers keys nothing but the service's signed answers.",
+      "type": "object",
+      "required": ["kid", "alg", "use", "public_key"],
+      "additionalProperties": false,
+      "properties": {
+        "kid": { "type": "string", "pattern": "^(lic|ans)-(ec|ml)-[0-9]{4}-[0-9]{2}$", "description": "lic-ec-2026-11, lic-ml-2026-11, ans-ec-2026-11, ans-ml-2026-11: the use, the kind and the month the key was made. A key whose id does not agree with its alg and use is no key." },
+        "alg": { "enum": ["ES384", "ML-DSA-87"] },
+        "use": { "enum": ["licence", "answers"] },
+        "public_key": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$", "maxLength": 3456, "description": "base64url without padding: for ES384 the 97-byte uncompressed point, for ML-DSA-87 its 2,592 bytes." },
+        "not_after": { "type": "integer", "minimum": 0, "description": "Nothing signed with this key is accepted after this time. Set on a key that has stopped signing, 4 days after its last token." }
+      }
+    },
+    "signed": {
+      "description": "The signed file as GET /keys answers it.",
+      "type": "object",
+      "required": ["format", "payload", "signatures"],
+      "additionalProperties": false,
+      "properties": {
+        "format": { "const": 1 },
+        "payload": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$", "maxLength": 131072, "description": "The list as JSON, in base64url without padding." },
+        "signatures": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["kid", "alg", "sig"],
+            "additionalProperties": false,
+            "properties": {
+              "kid": { "type": "string", "pattern": "^root-(ec|ml)-([0-9]{4}|reserve-[0-9]{4}|test-[a-z0-9-]{1,32})$", "description": "A key of the service root: root-ec-2027, root-ml-reserve-2027." },
+              "alg": { "enum": ["ES384", "ML-DSA-87"] },
+              "sig": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$", "maxLength": 6170, "description": "The signature of the statement in base64url: ES384 r and s (96 bytes), ML-DSA-87 4,627 bytes." }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "din": "1232100-00-E--TG1210000000XY",
+  "start_time": "2021-12-16 22:13:25 +0800",
+  "up_time_seconds": "230h55m59.93s",
+  "version": "21.44 223a56cd",
+  "commission_count": 11,
+  "device_type": "teg",
+  "sync_type": "v2.1",
+  "leader": "",
+  "followers": null,
+  "cellular_disabled": false
+}

@@ -1,0 +1,41 @@
+/*
+ * The energy views' own colours, in both themes: the flow picture
+ * (energy/Flow.tsx) and every chart (pages/Chart.tsx), whose energy series
+ * name them, so the sun is one colour in the picture and in the bars. They
+ * live here, loaded with those views, and not in styles/tokens.css, which
+ * every page loads first. Gas is never red. Each colour keeps at least 3:1
+ * against the card.
+ */
+:root {
+  --flow-grid: #4157c9;
+  --flow-sun: #a86f00;
+  --flow-battery: #7a46c2;
+  --flow-car: #007a85;
+  --flow-home: #19764a;
+  --flow-rest: #75817b;
+  --flow-estimated: #5b8a72;
+  --flow-losses: #8a6a55;
+  --flow-low-carbon: #1f9d55;
+  --flow-stale: #9aa39e;
+  --flow-gas: #a35a12;
+  --flow-water: #1f78b8;
+  --flow-heat: #ad3d78;
+  --flow-dash: rgb(255 255 255 / 0.8);
+}
+
+:root[data-mode='dark'] {
+  --flow-grid: #8fa3ff;
+  --flow-sun: #f2c14e;
+  --flow-battery: #c3a2f5;
+  --flow-car: #4fd1dc;
+  --flow-home: #4cc38a;
+  --flow-rest: #8e9c95;
+  --flow-estimated: #6f9c86;
+  --flow-losses: #c9a58c;
+  --flow-low-carbon: #5fd08f;
+  --flow-stale: #5d6a63;
+  --flow-gas: #f0a65c;
+  --flow-water: #6fb6f0;
+  --flow-heat: #ec8cc0;
+  --flow-dash: rgb(13 18 16 / 0.7);
+}

@@ -1,0 +1,171 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": {
+      "session": "a25n01",
+      "seq": 0
+    },
+    "devices": [
+      {
+        "device": "unifi_f4e2c6a1b2c3",
+        "identifiers": [
+          {
+            "scheme": "mac",
+            "value": "f4:e2:c6:a1:b2:c3"
+          }
+        ],
+        "maker": "Ubiquiti",
+        "model": "USW Lite 8 PoE",
+        "versions": {
+          "software": "7.1.26"
+        },
+        "kind": "network_switch",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "USW Lite 8 PoE",
+            "capabilities": [
+              {
+                "capability": "network_clients"
+              },
+              {
+                "capability": "uptime"
+              },
+              {
+                "capability": "processor"
+              },
+              {
+                "capability": "memory",
+                "values": [
+                  "total",
+                  "usage"
+                ]
+              },
+              {
+                "capability": "temperature_measurement"
+              },
+              {
+                "capability": "restart"
+              }
+            ]
+          },
+          {
+            "part": "port_1",
+            "label": "Port 1",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              },
+              {
+                "capability": "power_measurement",
+                "values": [
+                  "voltage"
+                ]
+              },
+              {
+                "capability": "restart"
+              }
+            ]
+          },
+          {
+            "part": "port_2",
+            "label": "Garden camera",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              },
+              {
+                "capability": "power_measurement",
+                "values": [
+                  "voltage"
+                ]
+              },
+              {
+                "capability": "restart"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "unifi_78452a0b1c2d",
+        "identifiers": [
+          {
+            "scheme": "mac",
+            "value": "78:45:2a:0b:1c:2d"
+          }
+        ],
+        "maker": "Ubiquiti",
+        "model": "U6 Lite",
+        "versions": {
+          "software": "6.6.77"
+        },
+        "firmware": {
+          "update": {
+            "version": "6.7.10"
+          },
+          "checked_at": 1794400000000
+        },
+        "kind": "access_point",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "U6 Lite",
+            "capabilities": [
+              {
+                "capability": "network_clients"
+              },
+              {
+                "capability": "uptime"
+              },
+              {
+                "capability": "processor"
+              },
+              {
+                "capability": "memory",
+                "values": [
+                  "total",
+                  "usage"
+                ]
+              },
+              {
+                "capability": "restart"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "unifi_client_3a1b2c4d5e6f",
+        "identifiers": [
+          {
+            "scheme": "mac",
+            "value": "3a:1b:2c:4d:5e:6f"
+          }
+        ],
+        "kind": "phone",
+        "availability": "online",
+        "local": true,
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "presence",
+                "values": [
+                  "away_after"
+                ]
+              },
+              {
+                "capability": "network_access"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

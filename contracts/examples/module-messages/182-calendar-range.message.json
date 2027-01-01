@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 214,
+  "method": "calendar.range",
+  "params": {
+    "calendar": "google_amy_7k2m",
+    "from": 1793491200000,
+    "to": 1796083200000,
+    "mode": "items",
+    "start": 0,
+    "count": 500
+  }
+}

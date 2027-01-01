@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "licence_ended",
+    "message": "the licence has ended",
+    "state": "ended"
+  }
+}

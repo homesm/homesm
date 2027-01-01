@@ -1,0 +1,61 @@
+// The UI's own templates in French (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Bagages pour un voyage",
+    kind: "todo",
+    items: [
+      { text: "Passeport ou carte d’identité", important: true, tags: ["papiers"] },
+      { text: "Billets et réservations", important: true, tags: ["papiers"] },
+      { text: "Chargeur de téléphone", tags: ["technique"] },
+      { text: "Adaptateur de prise", tags: ["technique"] },
+      { text: "Casque ou écouteurs", tags: ["technique"] },
+      { text: "Médicaments", tags: ["santé"] },
+      { text: "Brosse à dents et dentifrice", tags: ["toilette"] },
+      { text: "Shampoing et savon", tags: ["toilette"] },
+      { text: "Crème solaire", tags: ["toilette"] },
+      { text: "Sous-vêtements et chaussettes", tags: ["vêtements"] },
+      { text: "Pyjama", tags: ["vêtements"] },
+      { text: "Veste", tags: ["vêtements"] },
+      { text: "Chaussures confortables", tags: ["vêtements"] },
+      { text: "Lunettes de soleil" },
+      { text: "Livre ou liseuse" },
+      { text: "Gourde" },
+      { text: "Clés", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Ménage de la semaine",
+    kind: "chores",
+    items: [
+      { text: "Passer l’aspirateur", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Nettoyer la salle de bains", icon: "🧽", stars: 3 },
+      { text: "Changer les draps", icon: "🛏️", stars: 2 },
+      { text: "Arroser les plantes", icon: "🪴", stars: 1 },
+      { text: "Sortir les poubelles", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Vider le lave-vaisselle", icon: "🍽️", stars: 1 },
+      { text: "Faire la lessive", icon: "🧺", stars: 2 },
+      { text: "Ranger sa chambre", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Une fête",
+    kind: "shopping",
+    items: [
+      { text: "Chips", section: "sweets" },
+      { text: "Noix et cacahuètes", section: "pantry" },
+      { text: "Pain", section: "bakery" },
+      { text: "Fromage", section: "dairy" },
+      { text: "Fruits", section: "produce" },
+      { text: "Jus de fruits", section: "drinks" },
+      { text: "Eau gazeuse", section: "drinks" },
+      { text: "Glaçons", section: "frozen" },
+      { text: "Serviettes en papier", section: "household" },
+      { text: "Bougies", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

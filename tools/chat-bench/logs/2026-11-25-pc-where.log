@@ -1,0 +1,31 @@
+chat-bench where on a9cc1a8111c1, 2026-11-25T06:14:56.343Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 14 % busy in the 5 s before
+  this script from commit b9c8cd3 with changes; the chat build /target/chat-bench/bin/homesm-chat, the build before /target/chat-bench/bin/homesm-base
+== where a message's processor time goes: 6 people, 30 conversations, 120 messages a minute for 60 s in each set-up
+  where: 200 characters, no event connection: 1.897 ms a message (116 messages; minute by minute 1.9), 6.5 wake-ups and 11.3 writes a message; load 4.80 of 24 processors
+  where: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 2.155 ms a message (116 messages; minute by minute 2.2), 6.1 wake-ups and 11.8 writes a message; load 1.63 of 24 processors
+    frames to the first connection: chat_alert 96; to the second: chat_alert 96
+  where: 200 characters, 6 pages holding Family only: 1.638 ms a message (116 messages; minute by minute 1.6), 6.4 wake-ups and 17.3 writes a message; load 1.78 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  where: 200 characters, 6 phones holding the overview and the badge only: 2.931 ms a message (116 messages; minute by minute 2.9), 6.4 wake-ups and 18.1 writes a message; load 2.17 of 24 processors
+    frames to the first connection: changed chats 116, chat_alert 96
+  where: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 4.569 ms a message (116 messages; minute by minute 4.7), 6.0 wake-ups and 23.9 writes a message; load 1.61 of 24 processors
+    frames to the first connection: changed chats 116, changed chat:<cv> 116; to the second: changed chats 116, chat_alert 96
+  where: 4,000 characters, no event connection: 2.931 ms a message (116 messages; minute by minute 3.0), 6.9 wake-ups and 19.7 writes a message; load 1.02 of 24 processors
+  where: 4,000 characters, 6 pages holding Family only: 13.621 ms a message (116 messages; minute by minute 13.6), 133.5 wake-ups and 35.8 writes a message; load 4.34 of 24 processors
+    frames to the first connection: state chat:<cv> 116
+  FIGURE where it goes: 200 characters, no event connection: 1.897 ms of processor time a message | load 4.80 of 24 processors
+  FIGURE where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 2.155 ms of processor time a message | load 1.63 of 24 processors
+  FIGURE where it goes: 200 characters, 6 pages holding Family only: 1.638 ms of processor time a message | load 1.78 of 24 processors
+  FIGURE where it goes: 200 characters, 6 phones holding the overview and the badge only: 2.931 ms of processor time a message | load 2.17 of 24 processors
+  FIGURE where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 4.569 ms of processor time a message | load 1.61 of 24 processors
+  FIGURE where it goes: 4,000 characters, no event connection: 2.931 ms of processor time a message | load 1.02 of 24 processors
+  FIGURE where it goes: 4,000 characters, 6 pages holding Family only: 13.621 ms of processor time a message | load 4.34 of 24 processors
+== figures
+           where it goes: 200 characters, no event connection: 1.897 ms of processor time a message [load 4.80 of 24 processors]
+           where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 2.155 ms of processor time a message [load 1.63 of 24 processors]
+           where it goes: 200 characters, 6 pages holding Family only: 1.638 ms of processor time a message [load 1.78 of 24 processors]
+           where it goes: 200 characters, 6 phones holding the overview and the badge only: 2.931 ms of processor time a message [load 2.17 of 24 processors]
+           where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 4.569 ms of processor time a message [load 1.61 of 24 processors]
+           where it goes: 4,000 characters, no event connection: 2.931 ms of processor time a message [load 1.02 of 24 processors]
+           where it goes: 4,000 characters, 6 pages holding Family only: 13.621 ms of processor time a message [load 4.34 of 24 processors]

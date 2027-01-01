@@ -1,0 +1,40 @@
+[package]
+name = "homesm-mqttsm"
+description = "HomeSM: mqttsm, the MQTT broker (MQTT 3.1.1 and 5, accounts and permissions, retained messages kept on disk)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-mqtt.workspace = true
+# The module role: HomeSM's module protocol and kit.
+homesm-protocol.workspace = true
+homesm-modkit.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+# TCP keep-alive on clients' sockets.
+socket2.workspace = true
+# MQTT over TLS: rustls on aws-lc-rs, already in HomeSM's program for its HTTPS clients,
+# with its rules from homesm-tls.
+homesm-tls.workspace = true
+homesm-words.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+# Passwords: SHA-256 of the random ones HomeSM makes, Argon2id of a person's own.
+sha2.workspace = true
+argon2.workspace = true
+homesm-base.workspace = true
+# The standalone role's file.
+serde.workspace = true
+serde-saphyr.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# HomeSM's own client, tested against the broker.
+homesm-mqtt = { workspace = true, features = ["client"] }
+
+[lints]
+workspace = true

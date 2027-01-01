@@ -1,0 +1,20 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "result": {
+    "cursor": { "session": "5e20a1", "seq": 50 },
+    "devices": [
+      {
+        "device": "ai_m4q8zt",
+        "identifiers": [{ "scheme": "vendor", "value": "online:ai_m4q8zt" }],
+        "maker": "Anthropic",
+        "model": "Claude",
+        "kind": "ai_model",
+        "description": "Claude Haiku 5.5 (claude-haiku-5-5) with your own API key, at most 50 questions a day. Only what a rule's question says is sent to Anthropic.",
+        "availability": "online",
+        "suggested_name": "Claude",
+        "parts": [{ "part": "main", "capabilities": [{ "capability": "language_model" }] }]
+      }
+    ]
+  }
+}

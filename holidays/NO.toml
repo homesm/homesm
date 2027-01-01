@@ -1,0 +1,159 @@
+# The public holidays of Norway, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs).
+
+format = 1
+country = "NO"
+updated = 2026-12-30
+languages = ["no"]
+source = "https://lovdata.no/dokument/NL/lov/1947-04-26-1"
+notices = ["Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "NO"
+name = { en = "Norway", no = "Norge" }
+
+[[area]]
+id = "NO-03"
+name = { en = "Oslo", no = "Oslo" }
+
+[[area]]
+id = "NO-11"
+name = { en = "Rogaland", no = "Rogaland" }
+
+[[area]]
+id = "NO-15"
+name = { en = "Møre og Romsdal", no = "Møre og Romsdal" }
+
+[[area]]
+id = "NO-18"
+name = { en = "Nordland", no = "Nordland" }
+
+[[area]]
+id = "NO-31"
+name = { no = "Østfold", en = "Østfold" }
+
+[[area]]
+id = "NO-32"
+name = { no = "Akershus", en = "Akershus" }
+
+[[area]]
+id = "NO-33"
+name = { no = "Buskerud", en = "Buskerud" }
+
+[[area]]
+id = "NO-34"
+name = { en = "Innlandet", no = "Innlandet" }
+
+[[area]]
+id = "NO-39"
+name = { no = "Vestfold", en = "Vestfold" }
+
+[[area]]
+id = "NO-40"
+name = { no = "Telemark", en = "Telemark" }
+
+[[area]]
+id = "NO-42"
+name = { en = "Agder", no = "Agder" }
+
+[[area]]
+id = "NO-46"
+name = { en = "Vestland", no = "Vestland" }
+
+[[area]]
+id = "NO-50"
+name = { en = "Trøndelag", no = "Trööndelage" }
+
+[[area]]
+id = "NO-55"
+name = { no = "Romssa", en = "Romssa" }
+
+[[area]]
+id = "NO-56"
+name = { no = "Finmarkun", en = "Finmarkun" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { no = "Første nyttårsdag", en = "New Year’s Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { no = "Skjærtorsdag", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { no = "Langfredag", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { no = "Første påskedag", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { no = "Andre påskedag", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { no = "Arbeidernes dag", en = "Labour Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "05-17"
+kind = "public"
+name = { no = "Grunnlovsdag", en = "Constitution Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { no = "Kristi himmelfartsdag", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { no = "Første pinsedag", en = "Whit Sunday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { no = "Andre pinsedag", en = "Whit Monday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { no = "Første juledag", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { no = "Andre juledag", en = "Second Day of Christmas" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in feb"
+kind = "observance"
+name = { no = "Morsdag", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in nov"
+kind = "observance"
+name = { no = "Farsdag", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

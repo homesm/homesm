@@ -1,0 +1,11 @@
+{
+  "id": "c_742",
+  "at": "2026-11-24T18:05:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "calendar.changed",
+  "subject": { "kind": "calendar", "id": "d_amy_work", "name": "Amy's work" },
+  "undo": "possible",
+  "before": { "format": 1, "soon": 30, "colour": "teal", "owner": "u_amy", "levels": { "others": "busy" } },
+  "after": { "format": 1, "soon": 30, "colour": "teal", "owner": "u_amy", "levels": { "others": "busy", "people": { "u_ben": "titles" } } }
+}

@@ -1,0 +1,320 @@
+# The public holidays of Finland, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs).
+
+format = 1
+country = "FI"
+updated = 2026-12-30
+languages = ["fi", "sv"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Finland"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "FI"
+name = { en = "Finland", fi = "Suomi" }
+
+[[area]]
+id = "FI-02"
+name = { fi = "Etelä-Karjalan maakunta", sv = "Södra Karelen", en = "South Karelia" }
+
+[[area]]
+id = "FI-03"
+name = { fi = "Etelä-Pohjanmaan maakunta", sv = "Södra Österbotten", en = "Southern Ostrobothnia" }
+
+[[area]]
+id = "FI-04"
+name = { fi = "Etelä-Savon maakunta", sv = "Södra Savolax", en = "Southern Savonia" }
+
+[[area]]
+id = "FI-05"
+name = { fi = "Kainuun maakunta", sv = "Kajanaland", en = "Kainuu" }
+
+[[area]]
+id = "FI-06"
+name = { fi = "Kanta-Hämeen maakunta", sv = "Egentliga Tavastland", en = "Tavastia Proper" }
+
+[[area]]
+id = "FI-07"
+name = { fi = "Keski-Pohjanmaan maakunta", sv = "Mellersta Österbotten", en = "Central Ostrobothnia" }
+
+[[area]]
+id = "FI-08"
+name = { fi = "Keski-Suomen maakunta", sv = "Mellersta Finland", en = "Central Finland" }
+
+[[area]]
+id = "FI-09"
+name = { fi = "Kymenlaakson maakunta", sv = "Kymmenedalen", en = "Kymenlaakso" }
+
+[[area]]
+id = "FI-10"
+name = { fi = "Lapin maakunta", sv = "Lappland", en = "Lapland" }
+
+[[area]]
+id = "FI-11"
+name = { fi = "Pirkanmaan maakunta", sv = "Birkaland", en = "Pirkanmaa" }
+
+[[area]]
+id = "FI-12"
+name = { fi = "Pohjanmaan maakunta", sv = "Österbotten", en = "Ostrobothnia" }
+
+[[area]]
+id = "FI-13"
+name = { fi = "Pohjois-Karjalan maakunta", sv = "Norra Karelen", en = "North Karelia" }
+
+[[area]]
+id = "FI-14"
+name = { fi = "Pohjois-Pohjanmaan maakunta", sv = "Norra Österbotten", en = "Northern Ostrobothnia" }
+
+[[area]]
+id = "FI-15"
+name = { fi = "Pohjois-Savon maakunta", sv = "Norra Savolax", en = "Northern Savonia" }
+
+[[area]]
+id = "FI-16"
+name = { fi = "Päijät-Hämeen maakunta", sv = "Päijänne-Tavastland", en = "Päijänne Tavastia" }
+
+[[area]]
+id = "FI-17"
+name = { fi = "Satakunnan maakunta", sv = "Satakunta", en = "Satakunta" }
+
+[[area]]
+id = "FI-18"
+name = { fi = "Uudenmaan maakunta", sv = "Nyland", en = "Uusimaa" }
+
+[[area]]
+id = "FI-19"
+name = { fi = "Varsinais-Suomen maakunta", sv = "Egentliga Finland", en = "Southwest Finland" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fi = "Uudenvuodenpäivä", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { fi = "Loppiainen", en = "Epiphany" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { fi = "Pitkäperjantai", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { fi = "Pääsiäispäivä", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fi = "2. pääsiäispäivä", en = "Easter Monday" }
+
+[[day]]
+id = "may_day"
+rule = "05-01"
+kind = "public"
+name = { fi = "Vappu", en = "May Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fi = "Helatorstai", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { fi = "Helluntaipäivä", en = "Whit Sunday" }
+
+[[day]]
+id = "midsummer_eve"
+rule = "fri >= 06-19"
+kind = "public"
+name = { fi = "Juhannusaatto", en = "Midsummer Eve" }
+
+[[day]]
+id = "midsummer"
+rule = "sat >= 06-20"
+kind = "public"
+name = { fi = "Juhannuspäivä", en = "Midsummer Day" }
+
+[[day]]
+id = "all_saints"
+rule = "sat >= 10-31"
+kind = "public"
+name = { fi = "Pyhäinpäivä", en = "All Saints’ Day" }
+
+[[day]]
+id = "independence_day"
+rule = "12-06"
+kind = "public"
+name = { fi = "Itsenäisyyspäivä", en = "Independence Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { fi = "Jouluaatto", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fi = "Joulupäivä", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { fi = "Tapaninpäivä", en = "St Stephen’s Day" }
+
+[[day]]
+id = "runeberg_day"
+rule = "02-05"
+kind = "observance"
+name = { fi = "Runebergin päivä", sv = "Runebergsdagen", en = "Runeberg Day" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "kalevala_day_day_of_finnish_culture"
+rule = "02-28"
+kind = "observance"
+name = { fi = "Kalevalan päivä, suomalaisen kulttuurin päivä", sv = "Kalevaladagen, den finska kulturens dag", en = "Kalevala Day, Day of Finnish Culture" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "minna_canth_day_day_of_equality"
+rule = "03-19"
+kind = "observance"
+name = { fi = "Minna Canthin päivä, tasa-arvon päivä", sv = "Minna Canth-dagen, jämställdhetsdagen", en = "Minna Canth Day, Day of Equality" }
+since = 2007-01-01
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "mikael_agricola_day_day_of_the_finnish_langu"
+rule = "04-09"
+dates = { 2004 = false, 2007 = false, 2012 = false, 2023 = false, 2034 = false, 2045 = false }
+kind = "observance"
+name = { fi = "Mikael Agricolan päivä, suomen kielen päivä", sv = "Mikael Agricoladagen, finska språkets dag", en = "Mikael Agricola Day, Day of the Finnish Language" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "national_war_veterans_day"
+rule = "04-27"
+kind = "observance"
+name = { fi = "Kansallinen veteraanipäivä", sv = "Nationella veterandagen", en = "National War Veterans' Day" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "europe_day"
+rule = "05-09"
+dates = { 2024 = false }
+kind = "observance"
+name = { fi = "Eurooppa-päivä", sv = "Europadagen", en = "Europe Day" }
+since = 2019-01-01
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+dates = { 2008 = false, 2035 = false, 2046 = false }
+kind = "observance"
+name = { fi = "Äitienpäivä", sv = "Mors dag", en = "Mother's Day" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "j_v_snellman_day_day_of_finnish_heritage"
+rule = "05-12"
+kind = "observance"
+name = { fi = "J.V. Snellmanin päivä, suomalaisuuden päivä", sv = "Snellmansdagen, finskhetens dag", en = "J. V. Snellman Day, Day of Finnish Heritage" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "remembrance_day"
+rule = "3rd sun in may"
+dates = { 2002 = false, 2005 = false, 2013 = false, 2016 = false, 2018 = false, 2024 = false, 2027 = false, 2029 = false, 2032 = false, 2040 = false, 2043 = false }
+kind = "observance"
+name = { fi = "Kaatuneitten muistopäivä", sv = "De stupades dag", en = "Remembrance Day" }
+until = 2099-12-31
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "flag_day_of_the_finnish_defense_forces"
+rule = "06-04"
+dates = { 2006 = false, 2017 = false, 2028 = false }
+kind = "observance"
+name = { fi = "Puolustusvoimain lippujuhlan päivä", sv = "Dagen för försvarets fanfest", en = "Flag Day of the Finnish Defense Forces" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "eino_leino_day_day_of_summer_and_poetry"
+rule = "07-06"
+kind = "observance"
+name = { fi = "Eino Leinon päivä, runon ja suven päivä", sv = "Eino Leino-dagen, diktens och sommarens dag", en = "Eino Leino Day, Day of Summer and Poetry" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "finlands_nature_day"
+rule = "last sat in aug"
+kind = "observance"
+name = { fi = "Suomen luonnon päivä", sv = "Den finska naturens dag", en = "Finland's Nature Day" }
+since = 2023-01-01
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "miina_sillanpaa_day_day_of_civic_participati"
+rule = "10-01"
+kind = "observance"
+name = { fi = "Miina Sillanpään ja kansalaisvaikuttamisen päivä", sv = "Miina Sillanpää-dagen, medborgarinflytandets dag", en = "Miina Sillanpää Day, Day of Civic Participation" }
+since = 2016-01-01
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "aleksis_kivi_day_day_of_finnish_literature"
+rule = "10-10"
+kind = "observance"
+name = { fi = "Aleksis Kiven päivä, suomalaisen kirjallisuuden päivä", sv = "Aleksis Kivi-dagen, den finska litteraturens dag", en = "Aleksis Kivi Day, Day of Finnish Literature" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "united_nations_day"
+rule = "10-24"
+kind = "observance"
+name = { fi = "YK:n päivä", sv = "FN-dagen", en = "United Nations Day" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in nov"
+kind = "observance"
+name = { fi = "Isänpäivä", sv = "Fars dag", en = "Father's Day" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "day_of_childrens_rights"
+rule = "11-20"
+kind = "observance"
+name = { fi = "Lapsen oikeuksien päivä", sv = "Barnkonventionens dag", en = "Day of Children's Rights" }
+since = 2020-01-01
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "jean_sibelius_day_day_of_finnish_music"
+rule = "12-08"
+kind = "observance"
+name = { fi = "Jean Sibeliuksen päivä, suomalaisen musiikin päivä", sv = "Sibeliusdagen, den finländska musikens dag", en = "Jean Sibelius Day, Day of Finnish Music" }
+since = 2011-01-01
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"
+
+[[day]]
+id = "finnish_swedish_heritage_day_svenska_dagen"
+rule = "11-06; if sat then none"
+kind = "observance"
+name = { fi = "Ruotsalaisuuden päivä, Kustaa Aadolfin päivä", sv = "Svenska dagen, Gustav Adolfsdagen", en = "Finnish Swedish Heritage Day, svenska dagen" }
+source = "https://web.archive.org/web/20250515054129/https://www.finlex.fi/en/legislation/collection/1978/383"

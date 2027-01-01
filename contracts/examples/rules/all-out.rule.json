@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "all_out",
+  "name": "When everyone leaves",
+  "description": "When the last person who lives here leaves, and the home counts as empty, the lights go off; the alarm is armed unless a visitor is here.",
+  "enabled": true,
+  "when": [
+    { "id": "last", "kind": "presence", "who": "anyone", "which": "last", "change": "leaves", "place": "p_home" }
+  ],
+  "then": [
+    { "id": "off", "do": "command", "target": { "place": "p_home", "kind": "light", "include_inner_places": true }, "capability": "onoff", "command": "turn_off" },
+    {
+      "id": "arm",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "not", "args": [ { "fn": "visitors_home" } ] },
+          "then": [
+            { "id": "away", "do": "command", "target": { "device": "d_alarm", "part": "main" }, "capability": "alarm_panel", "command": "arm", "args": { "mode": { "option": "armed_away" } } }
+          ]
+        }
+      ]
+    }
+  ]
+}

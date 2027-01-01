@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "id": "homesm.zigbee",
+  "name": "Zigbee",
+  "summary": "Zigbee lights, plugs, sensors and buttons through a Zigbee radio.",
+  "version": "0.4.2",
+  "item": "module",
+  "publisher": {
+    "id": "homesm",
+    "name": "HomeSM",
+    "url": "https://home-sm.com",
+    "support": "https://home-sm.com/docs"
+  },
+  "licence": "GPL-3.0-or-later",
+  "source": "https://github.com/homesm/zeesm",
+  "homesm": ">=0.1.0 <1.0.0",
+  "languages": [
+    "en",
+    "de",
+    "uk"
+  ],
+  "files": [
+    {
+      "path": "bin/zeesm.riscv64",
+      "target": "riscv64-linux-musl",
+      "sha256": "3f1c9b0e7d2a4c6f8e1b3d5a7c9e0f2b4d6a8c0e2f4b6d8a0c2e4f6b8d0a2c4e"
+    },
+    {
+      "path": "bin/zeesm.x86_64",
+      "target": "x86_64-linux-musl",
+      "sha256": "9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c2d1e0f9a8b"
+    },
+    {
+      "path": "bin/zeesm.aarch64",
+      "target": "aarch64-linux-musl",
+      "sha256": "0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c4b5a69788796a5b4c3d2e1f0"
+    },
+    {
+      "path": "texts/en.json",
+      "sha256": "5d41402abc4b2a76b9719d911017c592ae2c7f0e5b4d3c2a1f0e9d8c7b6a5948"
+    }
+  ],
+  "module": {
+    "protocol": [
+      1
+    ],
+    "runs": {
+      "program": "bin/zeesm"
+    },
+    "memory_mib": 32,
+    "data_mib": 64,
+    "runs_on_smhub": true,
+    "offers": [
+      "onoff",
+      "level",
+      "color_temperature",
+      "color",
+      "temperature_measurement",
+      "humidity_measurement",
+      "illuminance_measurement",
+      "occupancy",
+      "contact",
+      "water_leak",
+      "battery",
+      "button",
+      "power_measurement",
+      "energy_meter",
+      "identify",
+      "signal"
+    ],
+    "setup": ["network", "install_code"]
+  }
+}

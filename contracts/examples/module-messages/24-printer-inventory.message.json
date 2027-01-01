@@ -1,0 +1,33 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "c41d09", "seq": 0 },
+    "devices": [
+      {
+        "device": "printer_4509a3207ab24c5c8f8a6c2b8e7d1f30",
+        "identifiers": [ { "scheme": "vendor", "value": "ipp:urn:uuid:4509a320-7ab2-4c5c-8f8a-6c2b8e7d1f30" } ],
+        "maker": "HP",
+        "model": "OfficeJet Pro 9010 series",
+        "versions": { "software": "2311A" },
+        "kind": "printer",
+        "availability": "online",
+        "parts": [
+          { "part": "main", "kind": "printer", "capabilities": [ { "capability": "printer" } ] },
+          {
+            "part": "supply_0", "label": "Black Cartridge",
+            "capabilities": [ { "capability": "supply_level", "values": ["level"] } ]
+          },
+          {
+            "part": "supply_1", "label": "Cyan Cartridge",
+            "capabilities": [ { "capability": "supply_level", "values": ["level"] } ]
+          },
+          {
+            "part": "supply_2", "label": "Toner",
+            "capabilities": [ { "capability": "supply_level" } ]
+          }
+        ]
+      }
+    ]
+  }
+}

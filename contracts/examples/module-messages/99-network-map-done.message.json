@@ -1,0 +1,20 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_map_1",
+    "state": "done",
+    "evidence": "The coordinator and 2 routers gave their neighbour tables.",
+    "map": {
+      "read_at": 1794330000000,
+      "links": [
+        { "from": { "radio": "coordinator" }, "to": { "device": "0x000b57fffe8a1c22" }, "lqi": 212, "relation": "child" },
+        { "from": { "radio": "coordinator" }, "to": { "device": "0x000b57fffe8a1c23" }, "lqi": 148, "relation": "child" },
+        { "from": { "device": "0x000b57fffe8a1c22" }, "to": { "radio": "coordinator" }, "lqi": 205, "relation": "parent" },
+        { "from": { "device": "0x000b57fffe8a1c22" }, "to": { "device": "0x00158d0001a2b3c4" }, "lqi": 96, "relation": "child" },
+        { "from": { "device": "0x000b57fffe8a1c23" }, "to": { "device": "0x00158d0001a2b3c4" }, "lqi": 40, "relation": "none" }
+      ]
+    },
+    "at": 1794330004000
+  }
+}

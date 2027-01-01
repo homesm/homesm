@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 64,
+  "method": "command",
+  "params": {
+    "op": "op_51c0aa",
+    "device": "lg_a8237f123456",
+    "part": "main",
+    "capability": "tv_remote",
+    "command": "press",
+    "args": { "key": "ok" },
+    "deadline_ms": 5000,
+    "cause": { "by": "person", "id": "p_owner" }
+  }
+}

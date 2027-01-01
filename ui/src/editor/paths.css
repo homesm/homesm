@@ -1,0 +1,99 @@
+/* Paths side by side (paths.tsx), loaded with them. The Simple view shows
+   them as sides in a grid; Advanced as lanes with a colour each: all side by
+   side where they fit at about 250 px each, else all stacked, never two and
+   one below; slim on a phone. */
+.ecard-inner.parallel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+.ecard-inner.lanes {
+  display: block;
+  border-inline-start: 0;
+  padding-inline-start: 0;
+  margin-inline-start: 0;
+  margin-block-start: var(--s-2);
+  container-type: inline-size;
+}
+/* All side by side where they fit at 250 px each, else all stacked: never two and one below. */
+.lanes-grid {
+  display: grid;
+  gap: var(--s-3);
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+@container (min-width: 516px) {
+  .lanes-2 > .lanes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (min-width: 782px) {
+  .lanes-3 > .lanes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.lane {
+  --lane: #0f7470;
+  min-inline-size: 0;
+  padding: var(--s-2) var(--s-3) var(--s-3);
+  border-inline-start: 4px solid var(--lane);
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--lane) 7%, transparent);
+}
+.lane-1 { --lane: #7a44b8; }
+.lane-2 { --lane: #a94e0d; }
+.lane-3 { --lane: #1f5fbf; }
+:where(:root[data-mode='dark']) .lane { --lane: #3fb8b0; }
+:where(:root[data-mode='dark']) .lane-1 { --lane: #b48ae6; }
+:where(:root[data-mode='dark']) .lane-2 { --lane: #e08a4a; }
+:where(:root[data-mode='dark']) .lane-3 { --lane: #7aa7ff; }
+.lane-head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  margin-block-end: var(--s-2);
+  font-size: var(--fs-sm);
+  min-inline-size: 0;
+}
+.lane-dot {
+  flex: none;
+  inline-size: 9px;
+  block-size: 9px;
+  border-radius: 50%;
+  background: var(--lane);
+  transform: translateY(-1px);
+}
+.lane-n {
+  flex: none;
+  font-weight: var(--fw-semibold);
+  color: var(--lane);
+}
+.lane-name {
+  min-inline-size: 0;
+  color: var(--text-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Where the lanes are stacked in a narrow editor (a phone), they are slim: a
+   thin coloured edge and no inner box, so the cards inside keep their width. */
+@container (max-width: 515px) {
+  .lanes-grid { gap: var(--s-2); }
+  .lane {
+    padding: var(--s-1) 0 var(--s-1) var(--s-2);
+    border-inline-start-width: 3px;
+    border-radius: 0;
+    background: none;
+  }
+  .lane-head { margin-block-end: var(--s-1); }
+}
+.after-paths {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-block: var(--s-1);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-2);
+}
+.after-paths::before,
+.after-paths::after {
+  content: '';
+  flex: 1;
+  border-block-start: 1px dashed var(--border);
+}

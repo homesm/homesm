@@ -1,0 +1,222 @@
+# The holidays of São Tomé & Príncipe, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20190319201800/http://www.mnec.gov.st/index.php/o-pais?showall=1
+# - https://web.archive.org/web/20241102204908/https://visitsaotomeprincipe.st/pt/informacoes-uteis/feriados
+# - https://en.wikipedia.org/wiki/Public_holidays_in_São_Tomé_and_Príncipe
+# - https://web.archive.org/web/20250320223941/https://www.timeanddate.com/holidays/sao-tome-and-principe/
+
+format = 1
+country = "ST"
+updated = 2026-12-30
+languages = ["pt"]
+source = "https://web.archive.org/web/20190319201800/http://www.mnec.gov.st/index.php/o-pais?showall=1"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "ST"
+name = { pt = "São Tomé e Príncipe", en = "São Tomé & Príncipe" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-01"
+name = { pt = "Água Grande", en = "Água Grande" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-02"
+name = { pt = "Cantagalo (São Tomé e Príncipe)", en = "Cantagalo" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-03"
+name = { pt = "Caué", en = "Caué" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-04"
+name = { pt = "Lembá", en = "Lembá" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-05"
+name = { pt = "Lobata", en = "Lobata" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-06"
+name = { pt = "Mé-Zóchi", en = "Mé-Zóchi" }
+since = 2014-01-01
+
+[[area]]
+id = "ST-P"
+name = { pt = "Príncipe", en = "Príncipe" }
+since = 2014-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { pt = "Ano Novo", en = "New Year's Day" }
+
+[[day]]
+id = "day_of_king_amador"
+rule = "01-04"
+kind = "public"
+name = { pt = "Dia do Rei Amador", en = "Day of King Amador" }
+
+[[day]]
+id = "p_discovery_of_principe_island"
+rule = "01-17"
+kind = "public"
+areas = ["ST-P"]
+name = { pt = "Descobrimento da Ilha do Príncipe", en = "Discovery of Príncipe Island" }
+
+[[day]]
+id = "p_discovery_of_principe_island_observed"
+rule = "01-18; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["ST-P"]
+name = { pt = "Descobrimento da Ilha do Príncipe (observado)", en = "Discovery of Príncipe Island (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "martyrs_day"
+rule = "02-03"
+kind = "public"
+name = { pt = "Dia dos Mártires", en = "Martyrs' Day" }
+
+[[day]]
+id = "p_autonomy_day"
+rule = "04-29"
+kind = "public"
+areas = ["ST-P"]
+name = { pt = "Dia da Autonomia do Príncipe", en = "Autonomy Day" }
+
+[[day]]
+id = "workers_day_observed"
+rule = "04-30; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { pt = "Dia do Trabalhador (observado)", en = "Worker's Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { pt = "Dia do Trabalhador", en = "Worker's Day" }
+
+[[day]]
+id = "independence_day"
+rule = "07-12"
+kind = "public"
+name = { pt = "Dia da Independência", en = "Independence Day" }
+
+[[day]]
+id = "p_sao_lourenco_day"
+rule = "08-15"
+kind = "public"
+areas = ["ST-P"]
+name = { pt = "Dia de São Lourenço", en = "São Lourenço Day" }
+
+[[day]]
+id = "p_sao_lourenco_day_observed"
+rule = "08-14; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["ST-P"]
+name = { pt = "Dia de São Lourenço (observado)", en = "São Lourenço Day (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "armed_forces_day"
+rule = "09-06"
+kind = "public"
+name = { pt = "Dia das Forças Armadas", en = "Armed Forces Day" }
+
+[[day]]
+id = "agricultural_reform_day"
+rule = "09-30"
+kind = "public"
+name = { pt = "Dia da Reforma Agrária", en = "Agricultural Reform Day" }
+
+[[day]]
+id = "sao_tome_day"
+rule = "12-21"
+kind = "public"
+name = { pt = "Dia de São Tomé", en = "São Tomé Day" }
+since = 2019-01-01
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { pt = "Natal (observado)", en = "Christmas Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { pt = "Natal", en = "Christmas Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { pt = "Ano Novo (observado)", en = "New Year's Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "agricultural_reform_day_observed"
+rule = "09-29; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { pt = "Dia da Reforma Agrária (observado)", en = "Agricultural Reform Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "armed_forces_day_observed"
+rule = "09-05; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { pt = "Dia das Forças Armadas (observado)", en = "Armed Forces Day (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "day_of_king_amador_observed"
+rule = "01-05; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { pt = "Dia do Rei Amador (observado)", en = "Day of King Amador (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-13; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { pt = "Dia da Independência (observado)", en = "Independence Day (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "martyrs_day_observed"
+rule = "02-04; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { pt = "Dia dos Mártires (observado)", en = "Martyrs' Day (observed)" }
+since = 2024-01-01
+
+[[day]]
+id = "p_autonomy_day_observed"
+rule = "04-28; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["ST-P"]
+name = { pt = "Dia da Autonomia do Príncipe (observado)", en = "Autonomy Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "sao_tome_day_observed"
+rule = "12-20; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { pt = "Dia de São Tomé (observado)", en = "São Tomé Day (observed)" }
+since = 2024-01-01

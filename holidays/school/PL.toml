@@ -1,0 +1,183 @@
+# The school holidays of PL, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "PL"
+updated = 2026-12-30
+languages = ["pl", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2027-02-28
+
+[[area]]
+id = "PL-02"
+name = { pl = "Dolnośląskie", de = "Niederschlesien", en = "Lower Silesia" }
+
+[[area]]
+id = "PL-04"
+name = { pl = "Kujawsko-pomorskie", de = "Kujawien-Pommern", en = "Kuyavia-Pomerania" }
+
+[[area]]
+id = "PL-06"
+name = { pl = "Lubelskie", de = "Lublin", en = "Lublin" }
+
+[[area]]
+id = "PL-08"
+name = { pl = "Lubuskie", de = "Lebus", en = "Lubusz" }
+
+[[area]]
+id = "PL-10"
+name = { pl = "Łódzkie", de = "Lodsch", en = "Łódź" }
+
+[[area]]
+id = "PL-12"
+name = { pl = "Małopolskie", de = "Kleinpolen", en = "Lesser Poland" }
+
+[[area]]
+id = "PL-14"
+name = { pl = "Mazowieckie", de = "Masowien", en = "Mazovia" }
+
+[[area]]
+id = "PL-16"
+name = { pl = "Opolskie", de = "Oppeln", en = "Opole (Upper Silesia)" }
+
+[[area]]
+id = "PL-18"
+name = { pl = "Podkarpackie", de = "Karpatenvorland", en = "Subcarpathia" }
+
+[[area]]
+id = "PL-20"
+name = { pl = "Podlaskie", de = "Podlachien", en = "Podlaskie" }
+
+[[area]]
+id = "PL-22"
+name = { pl = "Pomorskie", de = "Pommern", en = "Pomerania" }
+
+[[area]]
+id = "PL-24"
+name = { pl = "Śląskie", de = "Schlesien", en = "Silesia" }
+
+[[area]]
+id = "PL-26"
+name = { pl = "Świętokrzyskie", de = "Heiligkreuz", en = "Holy Cross" }
+
+[[area]]
+id = "PL-28"
+name = { pl = "Warmińsko-mazurskie", de = "Ermland-Masuren", en = "Warmia-Masuria" }
+
+[[area]]
+id = "PL-30"
+name = { pl = "Wielkopolskie", de = "Großpolen", en = "Greater Poland" }
+
+[[area]]
+id = "PL-32"
+name = { pl = "Zachodniopomorskie", de = "Westpommern", en = "West Pomerania" }
+
+[[period]]
+from = 2025-01-20
+until = 2025-02-02
+areas = ["PL-26", "PL-08", "PL-30", "PL-12", "PL-04"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-01-27
+until = 2025-02-09
+areas = ["PL-28", "PL-20"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-03
+until = 2025-02-16
+areas = ["PL-32", "PL-02", "PL-14", "PL-16"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-17
+until = 2025-03-02
+areas = ["PL-24", "PL-18", "PL-06", "PL-22", "PL-10"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-04-17
+until = 2025-04-22
+areas = ["PL-26", "PL-24", "PL-08", "PL-30", "PL-18", "PL-28", "PL-32", "PL-20", "PL-02", "PL-12", "PL-14", "PL-06", "PL-22", "PL-16", "PL-10", "PL-04"]
+kind = "school"
+name = { pl = "Wiosenna przerwa świąteczna", de = "Frühjahrsferien", en = "Spring Break" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-31
+areas = ["PL-26", "PL-24", "PL-08", "PL-30", "PL-18", "PL-28", "PL-32", "PL-20", "PL-02", "PL-12", "PL-14", "PL-06", "PL-22", "PL-16", "PL-10", "PL-04"]
+kind = "school"
+name = { pl = "Ferie letnie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2025-12-31
+areas = ["PL-26", "PL-24", "PL-08", "PL-30", "PL-18", "PL-28", "PL-32", "PL-20", "PL-02", "PL-12", "PL-14", "PL-06", "PL-22", "PL-16", "PL-10", "PL-04"]
+kind = "school"
+name = { pl = "Zimowa przerwa świąteczna", de = "Weihnachtsferien", en = "Christmas Break" }
+
+[[period]]
+from = 2026-01-19
+until = 2026-02-01
+areas = ["PL-26", "PL-28", "PL-20", "PL-14", "PL-22"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-02-02
+until = 2026-02-15
+areas = ["PL-32", "PL-02", "PL-12", "PL-16", "PL-10", "PL-04"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-03-01
+areas = ["PL-24", "PL-08", "PL-30", "PL-18", "PL-06"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-04-02
+until = 2026-04-07
+areas = ["PL-26", "PL-24", "PL-08", "PL-30", "PL-18", "PL-28", "PL-32", "PL-20", "PL-02", "PL-12", "PL-14", "PL-06", "PL-22", "PL-16", "PL-10", "PL-04"]
+kind = "school"
+name = { pl = "Wiosenna przerwa świąteczna", de = "Frühjahrsferien", en = "Spring Break" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-31
+areas = ["PL-26", "PL-24", "PL-08", "PL-30", "PL-18", "PL-28", "PL-32", "PL-20", "PL-02", "PL-12", "PL-14", "PL-06", "PL-22", "PL-16", "PL-10", "PL-04"]
+kind = "school"
+name = { pl = "Ferie letnie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2027-01-18
+until = 2027-01-31
+areas = ["PL-24", "PL-18", "PL-20", "PL-02", "PL-16", "PL-10"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2027-02-01
+until = 2027-02-14
+areas = ["PL-26", "PL-08", "PL-14", "PL-22"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2027-02-15
+until = 2027-02-28
+areas = ["PL-30", "PL-28", "PL-32", "PL-12", "PL-04"]
+kind = "school"
+name = { pl = "Ferie zimowe", de = "Winterferien", en = "Winter Holidays" }

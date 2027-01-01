@@ -1,0 +1,342 @@
+# The holidays of Laos, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Laos
+# - https://web.archive.org/web/20250427180756/https://juristact.weebly.com/uploads/1/0/9/9/109947087/d17_386.pdf
+# - https://web.archive.org/web/20250414071145/https://asean.org/wp-content/uploads/2021/12/ASEAN-National-Holidays-2022.pdf
+# - https://web.archive.org/web/20250414071156/https://asean.org/wp-content/uploads/2022/12/ASEAN-Public-Holidays-2023.pdf
+# - https://web.archive.org/web/20250414071331/https://www.timeanddate.com/holidays/laos/
+# - https://web.archive.org/web/20250414071244/https://www.bcel.com.la/bcel/bcel-calendar.html?y=2022
+# - https://web.archive.org/web/20250414071349/https://www.bcel.com.la/bcel/bcel-calendar.html?y=2023
+# - https://web.archive.org/web/20250414071245/https://www.bcel.com.la/bcel/bcel-calendar.html?y=2024
+# - https://web.archive.org/web/20260122075248/https://www.bcel.com.la/bcel/bcel-calendar.html?y=2025
+# - https://web.archive.org/web/20260122075256/https://www.bcel.com.la/bcel/bcel-calendar.html?y=2026
+# - https://web.archive.org/web/20260122074030/http://lsx.com.la/en/about/holiday
+
+format = 1
+country = "LA"
+updated = 2026-12-30
+languages = ["lo"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Laos"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "LA"
+name = { lo = "ລາວ", en = "Laos" }
+since = 1976-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { lo = "ວັນປີໃໝ່ສາກົນ", en = "New Year's Day" }
+
+[[day]]
+id = "international_womens_rights_day"
+rule = "03-08"
+kind = "public"
+name = { lo = "ວັນແມ່ຍິງສາກົນ", en = "International Women's Rights Day" }
+
+[[day]]
+id = "lao_new_years_day"
+rule = "04-14"
+kind = "public"
+name = { lo = "ບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day" }
+
+[[day]]
+id = "lao_new_years_day_2"
+rule = "04-15"
+kind = "public"
+name = { lo = "ບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day" }
+
+[[day]]
+id = "lao_new_years_day_3"
+rule = "04-16"
+dates = { 2012 = "04-13", 2017 = "04-13" }
+kind = "public"
+name = { lo = "ບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day" }
+
+[[day]]
+id = "international_labour_day"
+rule = "05-01"
+kind = "public"
+name = { lo = "ວັນກຳມະກອນສາກົນ", en = "International Labour Day" }
+
+[[day]]
+id = "international_labour_day_in_lieu"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍວັນກຳມະກອນສາກົນ", en = "International Labour Day (in lieu)" }
+since = 2016-01-01
+
+[[day]]
+id = "international_childrens_day"
+rule = "06-01"
+kind = "public"
+name = { lo = "ວັນເດັກສາກົນ", en = "International Children's Day" }
+since = 1990-01-01
+until = 2017-12-31
+
+[[day]]
+id = "lao_national_day"
+rule = "12-02"
+kind = "public"
+name = { lo = "ວັນຊາດ", en = "Lao National Day" }
+
+[[day]]
+id = "international_womens_rights_day_in_lieu"
+rule = "03-08; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍວັນແມ່ຍິງສາກົນ", en = "International Women's Rights Day (in lieu)" }
+since = 2015-01-01
+
+[[day]]
+id = "lao_national_day_in_lieu"
+rule = "12-04; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍວັນຊາດ", en = "Lao National Day (in lieu)" }
+since = 2012-01-01
+
+[[day]]
+id = "lao_new_years_day_4"
+rule = "table"
+dates = { 2016 = "04-13", 2020 = "04-13", 2024 = "04-13" }
+kind = "public"
+name = { lo = "ບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day" }
+
+[[day]]
+id = "lao_new_years_day_in_lieu"
+rule = "04-18; if sun,fri,sat then none; if tue,wed,thu then -1"
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day (in lieu)" }
+since = 2012-01-01
+
+[[day]]
+id = "lao_new_years_day_in_lieu_2"
+rule = "04-18; if sun,mon,thu,fri,sat then none"
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day (in lieu)" }
+since = 2018-01-01
+
+[[day]]
+id = "lao_new_years_day_in_lieu_3"
+rule = "table"
+dates = { 2011 = "04-13", 2012 = "04-16", 2020 = "04-17", 2024 = "04-18" }
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day (in lieu)" }
+
+[[day]]
+id = "lao_new_years_day_special"
+rule = "table"
+dates = { 2015 = "04-17" }
+kind = "public"
+name = { lo = "ພັກບຸນປີໃໝ່ລາວ", en = "Lao New Year's Day (Special)" }
+
+[[day]]
+id = "new_years_day_in_lieu"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { lo = "ພັກຊົດເຊີຍວັນປີໃໝ່ສາກົນ", en = "New Year's Day (in lieu)" }
+since = 2012-01-01
+
+[[day]]
+id = "lao_peoples_armed_force_day"
+rule = "01-20"
+kind = "observance"
+name = { lo = "ວັນສ້າງຕັ້ງກອງທັບປະຊາຊົນລາວ", en = "Lao People's Armed Force Day" }
+
+[[day]]
+id = "lao_federation_of_trade_unions_day"
+rule = "02-01"
+kind = "observance"
+name = { lo = "ວັນສ້າງຕັ້ງສະຫະພັນກໍາມະບານລາວ", en = "Lao Federation of Trade Union's Day" }
+
+[[day]]
+id = "makha_bousa_festival"
+rule = "table"
+dates = { 2000 = "02-19", 2001 = "02-08", 2002 = "01-28", 2003 = "02-16", 2004 = "02-05", 2005 = "02-23", 2006 = "02-13", 2007 = "02-02", 2008 = "02-21", 2009 = "02-09", 2010 = "01-30", 2011 = "02-18", 2012 = "02-07", 2013 = "02-25", 2014 = "02-14", 2015 = "02-03", 2016 = "02-22", 2017 = "02-11", 2018 = "01-31", 2019 = "02-19", 2020 = "02-08", 2021 = "01-28", 2022 = "02-16", 2023 = "02-05", 2024 = "02-24", 2025 = "02-12", 2026 = "02-02", 2027 = "02-21", 2028 = "02-10", 2029 = "01-29", 2030 = "02-17", 2031 = "02-06", 2032 = "02-25", 2033 = "02-14", 2034 = "02-03", 2035 = "02-22", 2036 = "02-12", 2037 = "01-31", 2038 = "02-19", 2039 = "02-08", 2040 = "01-28", 2041 = "02-15", 2042 = "02-05", 2043 = "01-25", 2044 = "02-13", 2045 = "02-01", 2046 = "02-20", 2047 = "02-10", 2048 = "01-30", 2049 = "02-17", 2050 = "02-06" }
+kind = "school"
+name = { lo = "ວັນບຸນມາຂະບູຊາ", en = "Makha Bousa Festival" }
+
+[[day]]
+id = "establishment_day_of_the_lao_peoples_revolut"
+rule = "03-22"
+kind = "observance"
+name = { lo = "ວັນສ້າງຕັ້ງພັກປະຊາຊົນປະຕິວັດລາວ", en = "Establishment Day of the Lao People's Revolutionary Party" }
+
+[[day]]
+id = "lao_peoples_revolutionary_youth_union_day"
+rule = "04-14"
+kind = "observance"
+name = { lo = "ວັນສ້າງຕັ້ງສູນກາງຊາວໜຸ່ມປະຊາຊົນປະຕິວັດລາວ", en = "Lao People's Revolutionary Youth Union Day" }
+
+[[day]]
+id = "visakha_bousa_festival"
+rule = "table"
+dates = { 2000 = "05-17", 2001 = "05-07", 2002 = "04-26", 2003 = "05-15", 2004 = "05-03", 2005 = "05-22", 2006 = "05-12", 2007 = "05-01", 2008 = "05-19", 2009 = "05-08", 2010 = "04-28", 2011 = "05-17", 2012 = "05-05", 2013 = "05-24", 2014 = "05-13", 2015 = "05-02", 2016 = "05-20", 2017 = "05-10", 2018 = "04-29", 2019 = "05-18", 2020 = "05-06", 2021 = "04-26", 2022 = "05-15", 2023 = "05-04", 2024 = "05-22", 2025 = "05-11", 2026 = "05-01", 2027 = "05-20", 2028 = "05-08", 2029 = "04-27", 2030 = "05-16", 2031 = "05-05", 2032 = "05-23", 2033 = "05-13", 2034 = "05-02", 2035 = "05-21", 2036 = "05-10", 2037 = "04-29", 2038 = "05-18", 2039 = "05-07", 2040 = "04-25", 2041 = "05-14", 2042 = "05-04", 2043 = "04-23", 2044 = "05-11", 2045 = "04-30", 2046 = "05-19", 2047 = "05-09", 2048 = "04-27", 2049 = "05-16", 2050 = "05-05" }
+kind = "school"
+name = { lo = "ວັນບຸນວິສາຂະບູຊາ", en = "Visakha Bousa Festival" }
+
+[[day]]
+id = "international_childrens_day_2"
+rule = "06-01"
+kind = "observance"
+name = { lo = "ວັນເດັກສາກົນ", en = "International Children's Day" }
+since = 2018-01-01
+
+[[day]]
+id = "national_arbor_day"
+rule = "06-01"
+kind = "observance"
+name = { lo = "ວັນປູກຕົ້ນໄມ້ແຫ່ງຊາດ", en = "National Arbor Day" }
+since = 1989-01-01
+
+[[day]]
+id = "president_souphanouvongs_birthday"
+rule = "07-13"
+kind = "observance"
+name = { lo = "ວັນຄ້າຍວັນເກີດ ທ່ານ ປະທານ ສຸພານຸວົງ", en = "President Souphanouvong's Birthday" }
+
+[[day]]
+id = "the_national_day_for_wildlife_and_aquatic_an"
+rule = "07-13"
+kind = "observance"
+name = { lo = "ວັນປ່ອຍປາ ແລະ ວັນອະນຸລັກສັດນ້ຳ-ສັດປ່າແຫ່ງຊາດ", en = "The National Day for Wildlife and Aquatic Animal Conservation" }
+since = 1997-01-01
+
+[[day]]
+id = "begin_of_buddhist_lent"
+rule = "table"
+dates = { 2000 = "07-16", 2001 = "07-05", 2002 = "07-24", 2003 = "07-13", 2004 = "07-31", 2005 = "07-21", 2006 = "07-10", 2007 = "07-29", 2008 = "07-17", 2009 = "07-07", 2010 = "07-26", 2011 = "07-15", 2012 = "08-02", 2013 = "07-22", 2014 = "07-11", 2015 = "07-30", 2016 = "07-19", 2017 = "07-08", 2018 = "07-27", 2019 = "07-16", 2020 = "07-05", 2021 = "07-24", 2022 = "07-13", 2023 = "08-01", 2024 = "07-20", 2025 = "07-10", 2026 = "07-29", 2027 = "07-18", 2028 = "07-06", 2029 = "07-25", 2030 = "07-14", 2031 = "08-02", 2032 = "07-22", 2033 = "07-11", 2034 = "07-30", 2035 = "07-20", 2036 = "07-08", 2037 = "07-27", 2038 = "07-16", 2039 = "07-05", 2040 = "07-23", 2041 = "07-13", 2042 = "07-02", 2043 = "07-21", 2044 = "07-09", 2045 = "07-28", 2046 = "07-18", 2047 = "07-07", 2048 = "07-25", 2049 = "07-14", 2050 = "08-02" }
+kind = "school"
+name = { lo = "ວັນບຸນເຂົ້າພັນສາ", en = "Begin of Buddhist Lent" }
+
+[[day]]
+id = "establishment_day_of_the_lao_womens_union"
+rule = "07-20"
+kind = "observance"
+name = { lo = "ວັນສ້າງຕັ້ງສະຫະພັນແມ່ຍິງລາວ", en = "Establishment Day of the Lao Women's Union" }
+
+[[day]]
+id = "lao_national_mass_media_and_publishing_day"
+rule = "08-13"
+kind = "observance"
+name = { lo = "ວັນສື່ມວນຊົນແຫ່ງຊາດ ແລະ ວັນພິມຈໍາໜ່າຍ", en = "Lao National Mass Media and Publishing Day" }
+
+[[day]]
+id = "lao_national_constitution_day"
+rule = "08-15"
+kind = "observance"
+name = { lo = "ວັນລັດຖະທໍາມະນູນແຫ່ງຊາດ", en = "Lao National Constitution Day" }
+since = 1991-01-01
+
+[[day]]
+id = "national_uprising_day"
+rule = "08-23"
+kind = "observance"
+name = { lo = "ວັນຍຶດອຳນາດທົ່ວປະເທດ", en = "National Uprising Day" }
+
+[[day]]
+id = "boun_haw_khao_padapdin"
+rule = "table"
+dates = { 2000 = "08-29", 2001 = "08-18", 2002 = "09-06", 2003 = "08-26", 2004 = "09-13", 2005 = "09-03", 2006 = "08-23", 2007 = "09-11", 2008 = "08-30", 2009 = "08-20", 2010 = "09-08", 2011 = "08-28", 2012 = "09-15", 2013 = "09-04", 2014 = "08-24", 2015 = "09-12", 2016 = "09-01", 2017 = "08-21", 2018 = "09-09", 2019 = "08-29", 2020 = "08-18", 2021 = "09-06", 2022 = "08-26", 2023 = "09-14", 2024 = "09-02", 2025 = "08-23", 2026 = "09-11", 2027 = "08-31", 2028 = "08-19", 2029 = "09-07", 2030 = "08-27", 2031 = "09-15", 2032 = "09-04", 2033 = "08-24", 2034 = "09-12", 2035 = "09-02", 2036 = "08-21", 2037 = "09-09", 2038 = "08-29", 2039 = "08-18", 2040 = "09-05", 2041 = "08-26", 2042 = "08-15", 2043 = "09-03", 2044 = "08-22", 2045 = "09-10", 2046 = "08-31", 2047 = "08-20", 2048 = "09-07", 2049 = "08-27", 2050 = "09-15" }
+kind = "school"
+name = { lo = "ວັນບຸນຫໍ່ເຂົ້າປະດັບດິນ", en = "Boun Haw Khao Padapdin" }
+
+[[day]]
+id = "boun_haw_khao_salark"
+rule = "table"
+dates = { 2000 = "09-13", 2001 = "09-02", 2002 = "09-21", 2003 = "09-10", 2004 = "09-28", 2005 = "09-18", 2006 = "09-07", 2007 = "09-26", 2008 = "09-14", 2009 = "09-04", 2010 = "09-23", 2011 = "09-12", 2012 = "09-30", 2013 = "09-19", 2014 = "09-08", 2015 = "09-27", 2016 = "09-16", 2017 = "09-05", 2018 = "09-24", 2019 = "09-13", 2020 = "09-02", 2021 = "09-21", 2022 = "09-10", 2023 = "09-29", 2024 = "09-17", 2025 = "09-07", 2026 = "09-26", 2027 = "09-15", 2028 = "09-03", 2029 = "09-22", 2030 = "09-11", 2031 = "09-30", 2032 = "09-19", 2033 = "09-08", 2034 = "09-27", 2035 = "09-17", 2036 = "09-05", 2037 = "09-24", 2038 = "09-13", 2039 = "09-02", 2040 = "09-20", 2041 = "09-10", 2042 = "08-30", 2043 = "09-18", 2044 = "09-06", 2045 = "09-25", 2046 = "09-15", 2047 = "09-04", 2048 = "09-22", 2049 = "09-11", 2050 = "09-30" }
+kind = "school"
+name = { lo = "ວັນບຸນຫໍ່ເຂົ້າສະຫຼາກ", en = "Boun Haw Khao Salark" }
+
+[[day]]
+id = "establishment_day_of_the_bol"
+rule = "10-07"
+kind = "bank"
+name = { lo = "ວັນສ້າງຕັ້ງທະນາຄານແຫ່ງ ສປປ ລາວ", en = "Establishment Day of the BOL" }
+
+[[day]]
+id = "national_teacher_day"
+rule = "10-07"
+kind = "school"
+name = { lo = "ວັນຄູແຫ່ງຊາດ", en = "National Teacher Day" }
+since = 1994-01-01
+
+[[day]]
+id = "independence_declaration_day"
+rule = "10-12"
+kind = "observance"
+name = { lo = "ວັນປະກາດເອກະລາດ", en = "Independence Declaration Day" }
+
+[[day]]
+id = "end_of_buddhist_lent"
+rule = "table"
+dates = { 2000 = "10-13", 2001 = "10-02", 2002 = "10-21", 2003 = "10-10", 2004 = "10-28", 2005 = "10-18", 2006 = "10-07", 2007 = "10-26", 2008 = "10-14", 2009 = "10-04", 2010 = "10-23", 2011 = "10-12", 2012 = "10-30", 2013 = "10-19", 2014 = "10-08", 2015 = "10-27", 2016 = "10-16", 2017 = "10-05", 2018 = "10-24", 2019 = "10-13", 2020 = "10-02", 2021 = "10-21", 2022 = "10-10", 2023 = "10-29", 2024 = "10-17", 2025 = "10-07", 2026 = "10-26", 2027 = "10-15", 2028 = "10-03", 2029 = "10-22", 2030 = "10-11", 2031 = "10-30", 2032 = "10-19", 2033 = "10-08", 2034 = "10-27", 2035 = "10-17", 2036 = "10-05", 2037 = "10-24", 2038 = "10-13", 2039 = "10-02", 2040 = "10-20", 2041 = "10-10", 2042 = "09-29", 2043 = "10-18", 2044 = "10-06", 2045 = "10-25", 2046 = "10-15", 2047 = "10-04", 2048 = "10-22", 2049 = "10-11", 2050 = "10-30" }
+kind = "school"
+name = { lo = "ວັນບຸນອອກພັນສາ", en = "End of Buddhist Lent" }
+
+[[day]]
+id = "vientiane_boat_racing_festival"
+rule = "table"
+dates = { 2000 = "10-14", 2001 = "10-03", 2002 = "10-22", 2003 = "10-11", 2004 = "10-29", 2005 = "10-19", 2006 = "10-08", 2007 = "10-27", 2008 = "10-15", 2009 = "10-05", 2010 = "10-24", 2011 = "10-13", 2012 = "10-31", 2013 = "10-20", 2014 = "10-09", 2015 = "10-28", 2016 = "10-17", 2017 = "10-06", 2018 = "10-25", 2019 = "10-14", 2020 = "10-03", 2021 = "10-22", 2022 = "10-11", 2023 = "10-30", 2024 = "10-18", 2025 = "10-08", 2026 = "10-27", 2027 = "10-16", 2028 = "10-04", 2029 = "10-23", 2030 = "10-12", 2031 = "10-31", 2032 = "10-20", 2033 = "10-09", 2034 = "10-28", 2035 = "10-18", 2036 = "10-06", 2037 = "10-25", 2038 = "10-14", 2039 = "10-03", 2040 = "10-21", 2041 = "10-11", 2042 = "09-30", 2043 = "10-19", 2044 = "10-07", 2045 = "10-26", 2046 = "10-16", 2047 = "10-05", 2048 = "10-23", 2049 = "10-12", 2050 = "10-31" }
+kind = "school"
+name = { lo = "ວັນບຸນຊ່ວງເຮືອ ນະຄອນຫຼວງວຽງຈັນ", en = "Vientiane Boat Racing Festival" }
+
+[[day]]
+id = "boun_that_luang_festival"
+rule = "table"
+dates = { 2000 = "11-11", 2001 = "10-31", 2002 = "11-19", 2003 = "11-08", 2004 = "11-26", 2005 = "11-16", 2006 = "11-05", 2007 = "11-24", 2008 = "11-12", 2009 = "11-02", 2010 = "11-21", 2011 = "11-10", 2012 = "11-28", 2013 = "11-17", 2014 = "11-06", 2015 = "11-25", 2016 = "11-14", 2017 = "11-03", 2018 = "11-22", 2019 = "11-11", 2020 = "10-31", 2021 = "11-19", 2022 = "11-08", 2023 = "11-27", 2024 = "11-15", 2025 = "11-05", 2026 = "11-24", 2027 = "11-13", 2028 = "11-01", 2029 = "11-20", 2030 = "11-09", 2031 = "11-28", 2032 = "11-17", 2033 = "11-06", 2034 = "11-25", 2035 = "11-15", 2036 = "11-03", 2037 = "11-22", 2038 = "11-11", 2039 = "10-31", 2040 = "11-18", 2041 = "11-08", 2042 = "10-28", 2043 = "11-16", 2044 = "11-04", 2045 = "11-23", 2046 = "11-13", 2047 = "11-02", 2048 = "11-20", 2049 = "11-09", 2050 = "11-28" }
+kind = "school"
+name = { lo = "ວັນບຸນທາດຫລວງ", en = "Boun That Luang Festival" }
+
+[[day]]
+id = "president_kaysone_phomvihanes_birthday"
+rule = "12-13"
+kind = "observance"
+name = { lo = "ວັນຄ້າຍວັນເກີດ ທ່ານ ປະທານ ໄກສອນ ພົມວິຫານ", en = "President Kaysone Phomvihane's Birthday" }
+since = 1991-01-01
+
+[[day]]
+id = "lao_year_end_bank_holiday_2"
+rule = "12-27; if tue then +1; if sun,mon,sat then +2"
+kind = "bank"
+name = { lo = "ສາມວັນລັດຖະການສຸດທ້າຍຂອງທຸກໆປີ", en = "Lao Year-End Bank Holiday" }
+
+[[day]]
+id = "lao_year_end_bank_holiday_3"
+rule = "12-29; if sun,mon,tue,wed then +1; if fri,sat then -1"
+kind = "bank"
+name = { lo = "ສາມວັນລັດຖະການສຸດທ້າຍຂອງທຸກໆປີ", en = "Lao Year-End Bank Holiday" }
+
+[[day]]
+id = "lao_year_end_bank_holiday"
+rule = "12-31; if sun,sat then previous fri"
+kind = "bank"
+name = { lo = "ສາມວັນລັດຖະການສຸດທ້າຍຂອງທຸກໆປີ", en = "Lao Year-End Bank Holiday" }
+
+[[day]]
+id = "establishment_day_of_the_bol_in_lieu"
+rule = "10-05; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "bank"
+name = { lo = "ພັກຊົດເຊີຍວັນສ້າງຕັ້ງທະນາຄານແຫ່ງ ສປປ ລາວ", en = "Establishment Day of the BOL (in lieu)" }
+since = 2012-01-01
+
+[[day]]
+id = "establishment_day_of_the_lao_womens_union_in"
+rule = "table"
+dates = { 2019 = "07-22" }
+kind = "observance"
+name = { lo = "ພັກຊົດເຊີຍວັນສ້າງຕັ້ງສະຫະພັນແມ່ຍິງລາວ", en = "Establishment Day of the Lao Women's Union (in lieu)" }
+
+[[day]]
+id = "special_bank_holiday"
+rule = "table"
+dates = { 2015 = "01-02" }
+kind = "bank"
+name = { lo = "ມື້ປິດການໃຫ້ບໍລິການຂອງທະນາຄານຕົວແທນ", en = "Special Bank Holiday" }

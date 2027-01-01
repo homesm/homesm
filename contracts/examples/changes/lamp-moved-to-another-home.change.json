@@ -1,0 +1,11 @@
+{
+  "id": "c_512",
+  "at": "2026-11-08T20:14:02.000Z",
+  "by": "u_olivia",
+  "by_name": "Olivia",
+  "what": "device.changed",
+  "subject": { "kind": "device", "id": "d_garden_lamp", "name": "Garden lamp" },
+  "undo": "possible",
+  "before": { "format": 1, "name": "Garden lamp", "place": "p_terrace", "kind": "light", "hidden": false, "parts": {} },
+  "after": { "format": 1, "home": "p_garden_flat", "name": "Garden lamp", "kind": "light", "hidden": false, "parts": {} }
+}

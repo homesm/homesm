@@ -1,0 +1,115 @@
+{
+  "kind": "channel",
+  "channel": "dev",
+  "version": "0.1.0",
+  "build": "5728ccb",
+  "made": 1794560400,
+  "released": 1794560400,
+  "issued": 1794560400,
+  "notes": "https://github.com/homesm/homesm/releases/tag/v0.1.0",
+  "changes": "A first release to try at home.\n\n- Rooms, devices, rules and energy on one page each.\n- Lights, switches, sensors and heating over Zigbee, Matter, Thread and Wi-Fi.",
+  "files": [
+    {
+      "platform": "test0-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test1-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test2-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test3-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test4-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test5-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test6-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test7-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test8-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test9-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test10-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test11-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test12-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test13-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test14-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test15-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "test16-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    }
+  ]
+}

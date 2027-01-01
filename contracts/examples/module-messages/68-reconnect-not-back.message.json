@@ -1,0 +1,16 @@
+{
+  "jsonrpc": "2.0",
+  "method": "setup.updated",
+  "params": {
+    "flow_id": "f_9c1d",
+    "step": {
+      "kind": "choice",
+      "title": "“E22x4” did not come back",
+      "text": "The network is closed again. Check that it has power, bring it closer, then open the network again.",
+      "choices": [
+        { "id": "again", "title": "Open again", "text": "For 4 more minutes" },
+        { "id": "stop", "title": "Stop" }
+      ]
+    }
+  }
+}

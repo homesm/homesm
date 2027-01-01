@@ -1,0 +1,1413 @@
+# The holidays of Australia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20260922180159/https://www.legislation.act.gov.au/DownloadFile/ord/1930-17/19300911-49003/PDF/1930-17.PDF
+# - https://web.archive.org/web/20260927204814/https://www.legislation.act.gov.au/DownloadFile/ord/1936-18/19360514-47650/PDF/1936-18.PDF
+# - https://web.archive.org/web/20250322061953/https://www.legislation.act.gov.au/a/1958-19/
+# - https://web.archive.org/web/20240401072340/https://www.cmtedd.act.gov.au/archived-content/holidays/previous-years
+# - https://web.archive.org/web/20260323230558/https://www.act.gov.au/living-in-the-act/public-holidays-school-terms-and-daylight-saving
+# - https://web.archive.org/web/20261220034011/https://www.fairwork.gov.au/employment-conditions/public-holidays/2027-public-holidays
+# - https://web.archive.org/web/20241107225523/https://legislation.nsw.gov.au/view/html/repealed/current/act-1912-043
+# - https://web.archive.org/web/20250316173922/https://legislation.nsw.gov.au/view/html/inforce/current/act-2010-115
+# - https://web.archive.org/web/20260216073138/https://www.nsw.gov.au/about-nsw/public-holidays
+# - https://web.archive.org/web/20260726052159/https://education.nsw.gov.au/schooling/calendars/late-start-schools
+# - https://classic.austlii.edu.au/au/legis/nt/reprint_ord/ho19571959159/ho19571959159.pdf
+# - https://classic.austlii.edu.au/au/legis/nt/num_ord/ho196329o1963205.pdf
+# - https://classic.austlii.edu.au/au/legis/nt/num_ord/ho19733o1973205.pdf
+# - https://legislation.nt.gov.au/api/sitecore/Bill/APDF?id=18543
+# - https://web.archive.org/web/20250315072128/https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12145
+# - https://web.archive.org/web/20260922180205/https://www.legislation.qld.gov.au/view/pdf/asmade/act-1904-008
+# - https://web.archive.org/web/20260922180231/https://www.legislation.qld.gov.au/view/pdf/asmade/act-1912-017
+# - https://web.archive.org/web/20250404230918/https://www.legislation.qld.gov.au/view/html/inforce/current/act-1983-018
+# - https://web.archive.org/web/20261129053058/https://www.qld.gov.au/recreation/travel/holidays/public
+# - https://web.archive.org/web/20250317105330/https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1983-018
+# - https://classic.austlii.edu.au/au/legis/sa/num_act/tha976o1909182.pdf
+# - https://classic.austlii.edu.au/au/legis/sa/num_act/haaa6o1947253.pdf
+# - https://classic.austlii.edu.au/au/legis/sa/num_act/hdaa36o1991322.pdf
+# - https://web.archive.org/web/20250420203417/https://www.legislation.sa.gov.au/LZ/C/A/HOLIDAYS%20ACT%201910.aspx
+# - https://web.archive.org/web/20250429092113/https://www.legislation.sa.gov.au/lz?path=/C/A/Public%20Holidays%20Act%202023
+
+format = 1
+country = "AU"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20260922180159/https://www.legislation.act.gov.au/DownloadFile/ord/1930-17/19300911-49003/PDF/1930-17.PDF"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "AU"
+name = { en = "Australia" }
+
+[[area]]
+id = "AU-ACT"
+name = { en = "Australian Capital Territory" }
+
+[[area]]
+id = "AU-NSW"
+name = { en = "New South Wales" }
+
+[[area]]
+id = "AU-NT"
+name = { en = "Northern Territory" }
+
+[[area]]
+id = "AU-QLD"
+name = { en = "Queensland" }
+
+[[area]]
+id = "AU-QLD:brisbane"
+name = { en = "Brisbane" }
+
+[[area]]
+id = "AU-SA"
+name = { en = "South Australia" }
+
+[[area]]
+id = "AU-TAS"
+name = { en = "Tasmania" }
+
+[[area]]
+id = "AU-VIC"
+name = { en = "Victoria" }
+
+[[area]]
+id = "AU-WA"
+name = { en = "Western Australia" }
+
+[[day]]
+id = "new_year"
+rule = "01-01; if sun,sat then none"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "australia_day"
+rule = "01-26; if sun,sat then none"
+kind = "public"
+name = { en = "Australia Day" }
+since = 1996-01-01
+
+[[day]]
+id = "tas_eight_hours_day_2"
+rule = "1st mon in mar"
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "Eight Hours Day" }
+until = 2000-12-31
+
+[[day]]
+id = "wa_labour_day"
+rule = "03-02; if sun,wed,thu,fri,sat then next mon; if tue then -1"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Labour Day" }
+until = 2027-12-31
+
+[[day]]
+id = "act_canberra_day"
+rule = "2nd mon in mar"
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Canberra Day" }
+since = 2008-01-01
+
+[[day]]
+id = "labour_day_3"
+rule = "2nd mon in mar"
+dates = { 2033 = false, 2041 = false, 2045 = false }
+kind = "public"
+areas = ["AU-VIC", "AU-WA"]
+name = { en = "Labour Day" }
+since = 2030-01-01
+
+[[day]]
+id = "sa_adelaide_cup_day"
+rule = "2nd mon in mar"
+kind = "public"
+areas = ["AU-SA"]
+name = { en = "Adelaide Cup Day" }
+since = 2006-01-01
+
+[[day]]
+id = "tas_eight_hours_day"
+rule = "2nd mon in mar"
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "Eight Hours Day" }
+since = 2001-01-01
+
+[[day]]
+id = "vic_labour_day"
+rule = "03-07; if mon then none; if sun,tue,wed,thu,fri,sat then next mon"
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Labour Day" }
+until = 2027-12-31
+
+[[day]]
+id = "act_canberra_day_2"
+rule = "3rd mon in mar"
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Canberra Day" }
+until = 2007-12-31
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_saturday"
+rule = "easter -1"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA"]
+name = { en = "Easter Saturday" }
+until = 2002-12-31
+
+[[day]]
+id = "easter_saturday_2"
+rule = "easter -1"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-VIC"]
+name = { en = "Easter Saturday" }
+since = 2003-01-01
+until = 2027-12-31
+
+[[day]]
+id = "easter_saturday_3"
+rule = "easter -1"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-VIC", "AU-WA"]
+name = { en = "Easter Saturday" }
+since = 2028-01-01
+
+[[day]]
+id = "easter_sunday_2"
+rule = "easter"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-QLD", "AU-VIC"]
+name = { en = "Easter Sunday" }
+since = 2017-01-01
+until = 2021-12-31
+
+[[day]]
+id = "easter_sunday_5"
+rule = "easter"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Easter Sunday" }
+since = 2027-01-01
+
+[[day]]
+id = "nsw_easter_sunday"
+rule = "easter"
+kind = "public"
+areas = ["AU-NSW"]
+name = { en = "Easter Sunday" }
+since = 2011-01-01
+until = 2015-12-31
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "tas_easter_tuesday"
+rule = "easter +2"
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "Easter Tuesday" }
+until = 2010-12-31
+
+[[day]]
+id = "anzac_day_2"
+rule = "04-25; if mon,tue,wed,thu,fri,sat then none"
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD"]
+name = { en = "ANZAC Day" }
+since = 1993-01-01
+until = 2021-12-31
+
+[[day]]
+id = "anzac_day_3"
+rule = "04-25; if mon,tue,wed,thu,fri,sat then none"
+kind = "public"
+except = ["AU-NT", "AU-QLD"]
+name = { en = "ANZAC Day" }
+since = 2027-01-01
+
+[[day]]
+id = "anzac_day_4"
+rule = "04-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-QLD"]
+name = { en = "ANZAC Day" }
+since = 1993-01-01
+until = 2021-12-31
+
+[[day]]
+id = "anzac_day_5"
+rule = "04-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NT", "AU-QLD"]
+name = { en = "ANZAC Day" }
+since = 2027-01-01
+
+[[day]]
+id = "anzac_day_observed"
+rule = "table"
+dates = { 2026 = "04-27", 2027 = "04-26" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-WA"]
+name = { en = "ANZAC Day (observed)" }
+
+[[day]]
+id = "anzac_day_observed_2"
+rule = "04-26; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+areas = ["AU-ACT", "AU-WA"]
+name = { en = "ANZAC Day (observed)" }
+since = 2032-01-01
+
+[[day]]
+id = "anzac_day_observed_3"
+rule = "04-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NSW", "AU-SA", "AU-WA"]
+name = { en = "ANZAC Day (observed)" }
+since = 1976-01-01
+until = 2010-12-31
+
+[[day]]
+id = "nt_may_day"
+rule = "1st mon in may"
+kind = "public"
+areas = ["AU-NT"]
+name = { en = "May Day" }
+
+[[day]]
+id = "qld_labour_day"
+rule = "1st mon in may"
+dates = { 2013 = false, 2014 = false, 2015 = false }
+kind = "public"
+areas = ["AU-QLD"]
+name = { en = "Labour Day" }
+
+[[day]]
+id = "sa_adelaide_cup_day_2"
+rule = "3rd mon in may"
+kind = "public"
+areas = ["AU-SA"]
+name = { en = "Adelaide Cup Day" }
+since = 1973-01-01
+until = 2005-12-31
+
+[[day]]
+id = "act_reconciliation_day"
+rule = "mon <= 06-02"
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Reconciliation Day" }
+since = 2018-01-01
+
+[[day]]
+id = "wa_foundation_day"
+rule = "1st mon in jun"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Foundation Day" }
+until = 2011-12-31
+
+[[day]]
+id = "wa_western_australia_day_2"
+rule = "1st mon in jun"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Western Australia Day" }
+since = 2012-01-01
+until = 2027-12-31
+
+[[day]]
+id = "kings_birthday"
+rule = "06-08; if sun,tue,thu,sat then next mon"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-SA", "AU-TAS", "AU-VIC"]
+name = { en = "King's Birthday" }
+since = 2023-01-01
+until = 2027-12-31
+
+[[day]]
+id = "kings_birthday_2"
+rule = "2nd mon in jun"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "King's Birthday" }
+since = 2028-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "2nd mon in jun"
+dates = { 2012 = false }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC"]
+name = { en = "Queen's Birthday" }
+until = 2015-12-31
+
+[[day]]
+id = "queens_birthday_2"
+rule = "06-08; if tue,wed,thu,fri,sat then next mon"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-SA", "AU-TAS", "AU-VIC"]
+name = { en = "Queen's Birthday" }
+since = 2016-01-01
+until = 2022-12-31
+
+[[day]]
+id = "nsw_bank_holiday"
+rule = "1st mon in aug"
+kind = "public"
+areas = ["AU-NSW"]
+name = { en = "Bank Holiday" }
+until = 2010-12-31
+
+[[day]]
+id = "nt_picnic_day"
+rule = "1st mon in aug"
+kind = "public"
+areas = ["AU-NT"]
+name = { en = "Picnic Day" }
+since = 1982-01-01
+
+[[day]]
+id = "qld_the_royal_queensland_show"
+rule = "wed >= 08-10"
+dates = { 2020 = "08-14", 2021 = false }
+kind = "public"
+areas = ["AU-QLD:brisbane"]
+name = { en = "The Royal Queensland Show" }
+
+[[day]]
+id = "vic_friday_before_the_afl_grand_final"
+rule = "fri >= 09-23"
+dates = { 2020 = false }
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Friday before the AFL Grand Final" }
+since = 2017-01-01
+
+[[day]]
+id = "act_family_community_day"
+rule = "09-26; if tue then -1; if thu,fri,sat then next mon"
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Family & Community Day" }
+since = 2013-01-01
+until = 2017-12-31
+
+[[day]]
+id = "wa_kings_birthday"
+rule = "09-23; if tue,wed,thu,sat then next mon"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "King's Birthday" }
+since = 2023-01-01
+until = 2027-12-31
+
+[[day]]
+id = "wa_queens_birthday"
+rule = "last mon in sep"
+dates = { 2011 = false, 2012 = false }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Queen's Birthday" }
+since = 1984-01-01
+until = 2022-12-31
+
+[[day]]
+id = "labour_day"
+rule = "1st mon in oct"
+dates = { 2013 = false, 2014 = false, 2015 = false }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-SA"]
+name = { en = "Labour Day" }
+since = 1992-01-01
+
+[[day]]
+id = "qld_kings_birthday"
+rule = "1st mon in oct"
+kind = "public"
+areas = ["AU-QLD"]
+name = { en = "King's Birthday" }
+since = 2023-01-01
+
+[[day]]
+id = "qld_queens_birthday"
+rule = "10-01; if sun,tue,thu,fri,sat then next mon"
+kind = "public"
+areas = ["AU-QLD"]
+name = { en = "Queen's Birthday" }
+since = 2016-01-01
+until = 2022-12-31
+
+[[day]]
+id = "vic_melbourne_cup_day"
+rule = "1st tue in nov"
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Melbourne Cup Day" }
+since = 2009-01-01
+
+[[day]]
+id = "wa_western_australia_day"
+rule = "2nd mon in nov"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Western Australia Day" }
+since = 2028-01-01
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+part = { from = "19:00" }
+areas = ["AU-NT", "AU-SA"]
+name = { en = "Christmas Eve" }
+since = 2016-01-01
+
+[[day]]
+id = "qld_christmas_eve"
+rule = "12-24"
+kind = "public"
+part = { from = "18:00" }
+areas = ["AU-QLD"]
+name = { en = "Christmas Eve" }
+since = 2019-01-01
+
+[[day]]
+id = "sa_christmas_eve"
+rule = "12-24"
+kind = "public"
+part = { from = "19:00" }
+areas = ["AU-SA"]
+name = { en = "Christmas Eve" }
+since = 2012-01-01
+until = 2015-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+dates = { 2004 = false, 2005 = false, 2010 = false, 2011 = false, 2016 = false, 2021 = false }
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day_9"
+rule = "12-26; if mon,tue,wed,thu,fri then none"
+kind = "public"
+except = ["AU-SA", "AU-TAS"]
+name = { en = "Boxing Day" }
+since = 2026-01-01
+
+[[day]]
+id = "sa_proclamation_day"
+rule = "12-26"
+dates = { 2009 = "12-28", 2015 = "12-28", 2020 = "12-28" }
+kind = "public"
+areas = ["AU-SA"]
+name = { en = "Proclamation Day" }
+
+[[day]]
+id = "christmas_day_observed_4"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Christmas Day (observed)" }
+since = 2027-01-01
+
+[[day]]
+id = "nsw_boxing_day_observed"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NSW"]
+name = { en = "Boxing Day (observed)" }
+until = 2010-12-31
+
+[[day]]
+id = "wa_christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Christmas Day (observed)" }
+since = 1976-01-01
+until = 2004-12-31
+
+[[day]]
+id = "boxing_day_observed_2"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-VIC", "AU-WA"]
+name = { en = "Boxing Day (observed)" }
+since = 2026-01-01
+
+[[day]]
+id = "sa_proclamation_day_observed"
+rule = "12-27; if wed,thu,fri,sat then none; if sun,mon then +1"
+dates = { 2009 = false, 2015 = false, 2020 = false }
+kind = "public"
+areas = ["AU-SA"]
+name = { en = "Proclamation Day (observed)" }
+since = 2004-01-01
+
+[[day]]
+id = "tas_boxing_day"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "Boxing Day" }
+since = 2026-01-01
+
+[[day]]
+id = "wa_boxing_day_observed"
+rule = "12-27; if wed,thu,fri,sat then none; if sun,mon then +1"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Boxing Day (observed)" }
+since = 1976-01-01
+until = 2005-12-31
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "public"
+part = { from = "19:00" }
+areas = ["AU-NT", "AU-SA"]
+name = { en = "New Year's Eve" }
+since = 2016-01-01
+
+[[day]]
+id = "sa_new_years_eve"
+rule = "12-31"
+kind = "public"
+part = { from = "19:00" }
+areas = ["AU-SA"]
+name = { en = "New Year's Eve" }
+since = 2012-01-01
+until = 2015-12-31
+
+[[day]]
+id = "act_additional_public_holiday"
+rule = "table"
+dates = { 2021 = "04-25" }
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Additional Public Holiday" }
+
+[[day]]
+id = "act_declared_public_holiday"
+rule = "table"
+dates = { 2020 = "04-27" }
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Declared Public Holiday" }
+
+[[day]]
+id = "act_family_community_day_2"
+rule = "table"
+dates = { 2010 = "09-26", 2011 = "10-10", 2012 = "10-08" }
+kind = "public"
+areas = ["AU-ACT"]
+name = { en = "Family & Community Day" }
+
+[[day]]
+id = "anzac_day"
+rule = "04-25; if sun then none"
+kind = "public"
+name = { en = "ANZAC Day" }
+
+[[day]]
+id = "anzac_day_observed_4"
+rule = "table"
+dates = { 2021 = "04-26" }
+kind = "public"
+areas = ["AU-SA", "AU-WA"]
+name = { en = "ANZAC Day (observed)" }
+
+[[day]]
+id = "australia_day_2"
+rule = "table"
+dates = { 2002 = "01-26", 2003 = "01-26", 2008 = "01-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-WA"]
+name = { en = "Australia Day" }
+
+[[day]]
+id = "australia_day_3"
+rule = "01-26; if mon,tue,wed,thu,fri then none"
+kind = "public"
+except = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Australia Day" }
+since = 2025-01-01
+
+[[day]]
+id = "australia_day_4"
+rule = "table"
+dates = { 2013 = "01-26", 2019 = "01-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Australia Day" }
+
+[[day]]
+id = "australia_day_5"
+rule = "table"
+dates = { 2014 = "01-26", 2020 = "01-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Australia Day" }
+
+[[day]]
+id = "australia_day_6"
+rule = "table"
+dates = { 2002 = "01-28", 2003 = "01-27", 2008 = "01-28" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-WA"]
+name = { en = "Australia Day" }
+
+[[day]]
+id = "australia_day_7"
+rule = "01-28; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Australia Day" }
+since = 2025-01-01
+
+[[day]]
+id = "australia_day_8"
+rule = "table"
+dates = { 2013 = "01-28", 2019 = "01-28" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Australia Day" }
+
+[[day]]
+id = "australia_day_9"
+rule = "table"
+dates = { 2014 = "01-27", 2020 = "01-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Australia Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26; if sun,sat then none"
+dates = { 2005 = false, 2011 = false, 2016 = false, 2022 = false }
+kind = "public"
+except = ["AU-SA"]
+name = { en = "Boxing Day" }
+since = 1972-01-01
+
+[[day]]
+id = "boxing_day_10"
+rule = "table"
+dates = { 2011 = "12-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_11"
+rule = "table"
+dates = { 2005 = "12-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-QLD"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_12"
+rule = "table"
+dates = { 2004 = "12-28", 2009 = "12-28", 2010 = "12-28" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-TAS"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_13"
+rule = "table"
+dates = { 2015 = "12-28", 2020 = "12-28", 2021 = "12-28" }
+kind = "public"
+areas = ["AU-NT", "AU-TAS"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_14"
+rule = "table"
+dates = { 2004 = "12-27" }
+kind = "public"
+areas = ["AU-QLD", "AU-VIC"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_2"
+rule = "table"
+dates = { 2011 = "12-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-SA"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_3"
+rule = "table"
+dates = { 2016 = "12-26", 2022 = "12-26" }
+kind = "public"
+except = ["AU-NT", "AU-SA"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_4"
+rule = "table"
+dates = { 2005 = "12-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD", "AU-SA"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_5"
+rule = "table"
+dates = { 2004 = "12-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS", "AU-VIC"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_6"
+rule = "table"
+dates = { 2009 = "12-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-SA", "AU-TAS"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_7"
+rule = "table"
+dates = { 2010 = "12-26" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD", "AU-SA", "AU-TAS"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_8"
+rule = "table"
+dates = { 2015 = "12-26", 2020 = "12-26", 2021 = "12-26" }
+kind = "public"
+except = ["AU-NT", "AU-SA", "AU-TAS"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "table"
+dates = { 2015 = "12-28", 2020 = "12-28", 2021 = "12-28" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-QLD", "AU-VIC", "AU-WA"]
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed_3"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NT", "AU-WA"]
+name = { en = "Boxing Day (observed)" }
+since = 2033-01-01
+
+[[day]]
+id = "boxing_day_observed_4"
+rule = "table"
+dates = { 2009 = "12-28", 2010 = "12-28" }
+kind = "public"
+areas = ["AU-VIC", "AU-WA"]
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "christmas_10"
+rule = "table"
+dates = { 2005 = "12-26" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-QLD"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_11"
+rule = "table"
+dates = { 2010 = "12-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-SA", "AU-VIC"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "table"
+dates = { 2004 = "12-25" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-SA", "AU-TAS"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_3"
+rule = "table"
+dates = { 2005 = "12-25" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD", "AU-TAS"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_4"
+rule = "table"
+dates = { 2010 = "12-25" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-SA", "AU-VIC"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_5"
+rule = "table"
+dates = { 2011 = "12-25" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-VIC"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_6"
+rule = "table"
+dates = { 2016 = "12-25" }
+kind = "public"
+except = ["AU-VIC"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_7"
+rule = "table"
+dates = { 2021 = "12-25" }
+kind = "public"
+except = ["AU-SA"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_8"
+rule = "table"
+dates = { 2011 = "12-26" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_9"
+rule = "table"
+dates = { 2004 = "12-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-SA", "AU-TAS"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "table"
+dates = { 2016 = "12-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-QLD", "AU-TAS"]
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed_2"
+rule = "table"
+dates = { 2021 = "12-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-TAS", "AU-VIC", "AU-WA"]
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed_3"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-QLD", "AU-TAS", "AU-VIC"]
+name = { en = "Christmas Day (observed)" }
+since = 2022-01-01
+
+[[day]]
+id = "christmas_day_observed_5"
+rule = "table"
+dates = { 2011 = "12-27" }
+kind = "public"
+areas = ["AU-NSW", "AU-QLD", "AU-TAS"]
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed_6"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NT", "AU-SA", "AU-WA"]
+name = { en = "Christmas Day (observed)" }
+since = 2016-01-01
+
+[[day]]
+id = "christmas_day_observed_7"
+rule = "table"
+dates = { 2005 = "12-26", 2011 = "12-26" }
+kind = "public"
+areas = ["AU-SA", "AU-WA"]
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed_8"
+rule = "table"
+dates = { 2010 = "12-27" }
+kind = "public"
+areas = ["AU-TAS", "AU-WA"]
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "easter_sunday"
+rule = "table"
+dates = { 2016 = "03-27" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-VIC"]
+name = { en = "Easter Sunday" }
+
+[[day]]
+id = "easter_sunday_3"
+rule = "table"
+dates = { 2022 = "04-17", 2023 = "04-09" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-QLD", "AU-VIC", "AU-WA"]
+name = { en = "Easter Sunday" }
+
+[[day]]
+id = "easter_sunday_4"
+rule = "table"
+dates = { 2024 = "03-31", 2025 = "04-20", 2026 = "04-05" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-VIC", "AU-WA"]
+name = { en = "Easter Sunday" }
+
+[[day]]
+id = "labour_day_2"
+rule = "table"
+dates = { 2013 = "10-07", 2014 = "10-06", 2015 = "10-05" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-QLD", "AU-SA"]
+name = { en = "Labour Day" }
+
+[[day]]
+id = "labour_day_4"
+rule = "table"
+dates = { 2028 = "03-13" }
+kind = "public"
+areas = ["AU-VIC", "AU-WA"]
+name = { en = "Labour Day" }
+
+[[day]]
+id = "national_day_of_mourning_for_queen_elizabeth"
+rule = "table"
+dates = { 2022 = "09-22" }
+kind = "public"
+name = { en = "National Day of Mourning for Queen Elizabeth II" }
+
+[[day]]
+id = "new_year_10"
+rule = "table"
+dates = { 2005 = "01-03", 2011 = "01-03" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-SA", "AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_11"
+rule = "table"
+dates = { 2006 = "01-02" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-QLD", "AU-TAS", "AU-VIC"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_12"
+rule = "table"
+dates = { 2012 = "01-02" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_13"
+rule = "table"
+dates = { 2022 = "01-03" }
+kind = "public"
+areas = ["AU-SA", "AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "table"
+dates = { 2000 = "01-01" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-SA"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_3"
+rule = "table"
+dates = { 2005 = "01-01", 2011 = "01-01" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-SA", "AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_4"
+rule = "table"
+dates = { 2006 = "01-01" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-QLD", "AU-TAS", "AU-VIC"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_5"
+rule = "table"
+dates = { 2012 = "01-01" }
+kind = "public"
+except = ["AU-ACT", "AU-NT", "AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_6"
+rule = "01-01; if mon,tue,wed,thu,fri then none"
+kind = "public"
+except = ["AU-TAS"]
+name = { en = "New Year's Day" }
+since = 2023-01-01
+
+[[day]]
+id = "new_year_7"
+rule = "table"
+dates = { 2017 = "01-01" }
+kind = "public"
+except = ["AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_8"
+rule = "table"
+dates = { 2022 = "01-01" }
+kind = "public"
+except = ["AU-SA", "AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_year_9"
+rule = "table"
+dates = { 2000 = "01-03" }
+kind = "public"
+areas = ["AU-ACT", "AU-NT", "AU-SA"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-VIC", "AU-WA"]
+name = { en = "New Year's Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "new_years_day_observed_2"
+rule = "table"
+dates = { 2017 = "01-02" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-SA", "AU-VIC", "AU-WA"]
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed_3"
+rule = "table"
+dates = { 2022 = "01-03" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-QLD", "AU-VIC", "AU-WA"]
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed_4"
+rule = "table"
+dates = { 2006 = "01-02" }
+kind = "public"
+areas = ["AU-NSW", "AU-SA", "AU-WA"]
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed_5"
+rule = "table"
+dates = { 2011 = "01-03" }
+kind = "public"
+areas = ["AU-NSW", "AU-QLD", "AU-VIC", "AU-WA"]
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed_6"
+rule = "table"
+dates = { 2012 = "01-02" }
+kind = "public"
+areas = ["AU-NSW", "AU-QLD", "AU-SA", "AU-VIC", "AU-WA"]
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "nsw_australia_day_observed"
+rule = "01-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NSW"]
+name = { en = "Australia Day (observed)" }
+until = 2003-12-31
+
+[[day]]
+id = "nsw_christmas_day_observed"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-NSW"]
+name = { en = "Christmas Day (observed)" }
+until = 2005-12-31
+
+[[day]]
+id = "nt_boxing_day"
+rule = "table"
+dates = { 2016 = "12-27", 2022 = "12-27" }
+kind = "public"
+areas = ["AU-NT"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "qld_boxing_day"
+rule = "table"
+dates = { 2010 = "12-27" }
+kind = "public"
+areas = ["AU-QLD"]
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "qld_christmas_day_observed"
+rule = "table"
+dates = { 2010 = "12-28" }
+kind = "public"
+areas = ["AU-QLD"]
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "qld_queens_diamond_jubilee"
+rule = "table"
+dates = { 2012 = "06-11" }
+kind = "public"
+areas = ["AU-QLD"]
+name = { en = "Queen's Diamond Jubilee" }
+
+[[day]]
+id = "qld_the_royal_queensland_show_2"
+rule = "table"
+dates = { 2021 = "10-29" }
+kind = "public"
+areas = ["AU-QLD:brisbane"]
+name = { en = "The Royal Queensland Show" }
+
+[[day]]
+id = "queens_birthday_3"
+rule = "table"
+dates = { 2012 = "06-11" }
+kind = "public"
+areas = ["AU-ACT", "AU-NSW", "AU-NT", "AU-SA", "AU-TAS", "AU-VIC"]
+name = { en = "Queen's Birthday" }
+
+[[day]]
+id = "queens_birthday_4"
+rule = "table"
+dates = { 2012 = "10-01" }
+kind = "public"
+areas = ["AU-QLD", "AU-WA"]
+name = { en = "Queen's Birthday" }
+
+[[day]]
+id = "sa_australia_day_observed"
+rule = "table"
+dates = { 2014 = "01-27", 2020 = "01-27" }
+kind = "public"
+areas = ["AU-SA"]
+name = { en = "Australia Day (observed)" }
+
+[[day]]
+id = "sa_christmas"
+rule = "table"
+dates = { 2021 = "12-27" }
+kind = "public"
+areas = ["AU-SA"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "tas_christmas"
+rule = "table"
+dates = { 2005 = "12-27" }
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "tas_new_year"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "New Year's Day" }
+since = 2023-01-01
+
+[[day]]
+id = "tas_new_year_2"
+rule = "table"
+dates = { 2017 = "01-02" }
+kind = "public"
+areas = ["AU-TAS"]
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "vic_christmas"
+rule = "table"
+dates = { 2011 = "12-27", 2016 = "12-27" }
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "vic_friday_before_the_afl_grand_final_2"
+rule = "table"
+dates = { 2015 = "10-02", 2016 = "09-30", 2020 = "10-23" }
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Friday before the AFL Grand Final" }
+
+[[day]]
+id = "vic_labour_day_2"
+rule = "03-14; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Labour Day" }
+until = 2033-12-31
+
+[[day]]
+id = "vic_labour_day_3"
+rule = "mon >= 03-08; every 4 years since 2029"
+dates = { 2049 = false }
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Labour Day" }
+since = 2041-01-01
+until = 2089-12-31
+
+[[day]]
+id = "vic_labour_day_4"
+rule = "table"
+dates = { 2029 = "03-12" }
+kind = "public"
+areas = ["AU-VIC"]
+name = { en = "Labour Day" }
+
+[[day]]
+id = "wa_anzac_day_observed"
+rule = "04-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "ANZAC Day (observed)" }
+since = 1981-01-01
+until = 2020-12-31
+
+[[day]]
+id = "wa_boxing_day_observed_2"
+rule = "table"
+dates = { 2011 = "12-27", 2016 = "12-27", 2022 = "12-27" }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "wa_easter_sunday_observed"
+rule = "table"
+dates = { 2038 = "04-26" }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Easter Sunday (observed)" }
+
+[[day]]
+id = "wa_labour_day_2"
+rule = "mon >= 03-15; every 4 years since 2029"
+dates = { 2037 = false, 2049 = false }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Labour Day" }
+until = 2089-12-31
+
+[[day]]
+id = "wa_new_years_day_observed"
+rule = "01-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "New Year's Day (observed)" }
+since = 1977-01-01
+until = 2005-12-31
+
+[[day]]
+id = "wa_queens_birthday_2"
+rule = "table"
+dates = { 2011 = "10-28" }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Queen's Birthday" }
+
+[[day]]
+id = "wa_show_day"
+rule = "table"
+dates = { 2028 = "09-25", 2029 = "09-24" }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Show Day" }
+
+[[day]]
+id = "wa_special_public_holiday"
+rule = "table"
+dates = { 2011 = "04-26" }
+kind = "public"
+areas = ["AU-WA"]
+name = { en = "Special Public Holiday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "act_bank_holiday"
+rule = "1st mon in aug"
+kind = "bank"
+areas = ["AU-ACT"]
+name = { en = "Bank Holiday" }
+until = 2010-12-31
+
+[[day]]
+id = "bank_holiday"
+rule = "1st mon in aug"
+kind = "bank"
+areas = ["AU-ACT", "AU-NSW"]
+name = { en = "Bank Holiday" }
+since = 2011-01-01
+
+[[day]]
+id = "fathers_day"
+rule = "1st sun in sep"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

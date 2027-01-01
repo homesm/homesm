@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 120,
+  "method": "setup.start",
+  "params": {
+    "flow": "reconnect",
+    "language": "en",
+    "device": "0x000b57fffe8a1c22"
+  }
+}

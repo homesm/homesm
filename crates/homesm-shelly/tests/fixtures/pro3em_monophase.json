@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "Workshop",
+    "id": "shellypro3em-08f9e0e5f1b8",
+    "mac": "08F9E0E5F1B8",
+    "slot": 0,
+    "model": "SPEM-003CEBEU",
+    "gen": 2,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "Pro3EM",
+    "profile": "monophase",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "em1:0": {"id": 0, "name": "Oven", "reverse": false, "ct_type": "120A"},
+    "em1:1": {"id": 1, "name": "Heat pump", "reverse": false, "ct_type": "120A"},
+    "em1:2": {"id": 2, "name": null, "reverse": false, "ct_type": "120A"},
+    "em1data:0": {},
+    "em1data:1": {},
+    "em1data:2": {},
+    "sys": {"device": {"name": "Workshop", "mac": "08F9E0E5F1B8", "discoverable": true, "profile": "monophase"}, "cfg_rev": 5}
+  },
+  "status": {
+    "em1:0": {"id": 0, "current": 8.71, "voltage": 230.4, "act_power": 2001.3, "aprt_power": 2006.8, "pf": 1, "freq": 50, "calibration": "factory"},
+    "em1:1": {"id": 1, "current": 4.12, "voltage": 230.4, "act_power": 921.0, "aprt_power": 949.2, "pf": 0.97, "freq": 50, "calibration": "factory"},
+    "em1:2": {"id": 2, "current": 0.027, "voltage": 230.4, "act_power": 0, "aprt_power": 6.3, "pf": 0, "freq": 50, "calibration": "factory"},
+    "em1data:0": {"id": 0, "total_act_energy": 15234.5, "total_act_ret_energy": 0},
+    "em1data:1": {"id": 1, "total_act_energy": 88012.25, "total_act_ret_energy": 0},
+    "em1data:2": {"id": 2, "total_act_energy": 12.0, "total_act_ret_energy": 1.5},
+    "eth": {"ip": "192.168.1.81"},
+    "sys": {"mac": "08F9E0E5F1B8", "restart_required": false, "uptime": 7200, "cfg_rev": 5},
+    "wifi": {"sta_ip": "192.168.1.82", "status": "got ip", "ssid": "Home", "rssi": -61}
+  }
+}

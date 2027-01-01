@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "method": "setup.updated",
+  "params": {
+    "flow_id": "f_9c1d",
+    "step": {
+      "kind": "done",
+      "title": "“E22x4” is back",
+      "text": "It answers again.",
+      "device": "0x000b57fffe8a1c22"
+    }
+  }
+}

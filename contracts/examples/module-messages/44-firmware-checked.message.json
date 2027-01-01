@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_check_3",
+    "state": "done",
+    "evidence": "23 devices looked up; 2 updates found.",
+    "at": 1794380401000
+  }
+}

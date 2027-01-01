@@ -1,0 +1,331 @@
+# The public holidays of Germany, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# one-off days: Reformation Day 2017 in every state, each by a law of its
+# own for the 500th anniversary of the Reformation; Berlin's 8 May 2020 (law
+# of 30 January 2019), 8 May 2025 and 17 June 2028 (law of 10 July 2024).
+
+format = 1
+country = "DE"
+updated = 2026-12-30
+languages = ["de"]
+source = "https://de.wikipedia.org/wiki/Gesetzliche_Feiertage_in_Deutschland"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "DE"
+name = { en = "Germany", de = "Deutschland" }
+
+[[area]]
+id = "DE-BW"
+aliases = ["BW"]
+name = { en = "Baden-Württemberg", de = "Baden-Württemberg" }
+
+[[area]]
+id = "DE-BY"
+aliases = ["BY"]
+name = { en = "Bavaria", de = "Bayern" }
+
+[[area]]
+id = "DE-BE"
+aliases = ["BE"]
+name = { en = "Berlin", de = "Berlin" }
+
+[[area]]
+id = "DE-BB"
+aliases = ["BB"]
+name = { en = "Brandenburg", de = "Brandenburg" }
+
+[[area]]
+id = "DE-HB"
+aliases = ["HB"]
+name = { en = "Bremen", de = "Bremen" }
+
+[[area]]
+id = "DE-HH"
+aliases = ["HH"]
+name = { en = "Hamburg", de = "Hamburg" }
+
+[[area]]
+id = "DE-HE"
+aliases = ["HE"]
+name = { en = "Hesse", de = "Hessen" }
+
+[[area]]
+id = "DE-MV"
+aliases = ["MV"]
+name = { en = "Mecklenburg-Western Pomerania", de = "Mecklenburg-Vorpommern" }
+
+[[area]]
+id = "DE-NI"
+aliases = ["NI"]
+name = { en = "Lower Saxony", de = "Niedersachsen" }
+
+[[area]]
+id = "DE-NW"
+aliases = ["NW"]
+name = { en = "North Rhine-Westphalia", de = "Nordrhein-Westfalen" }
+
+[[area]]
+id = "DE-RP"
+aliases = ["RP"]
+name = { en = "Rhineland-Palatinate", de = "Rheinland-Pfalz" }
+
+[[area]]
+id = "DE-SL"
+aliases = ["SL"]
+name = { en = "Saarland", de = "Saarland" }
+
+[[area]]
+id = "DE-SN"
+aliases = ["SN"]
+name = { en = "Saxony", de = "Sachsen" }
+
+[[area]]
+id = "DE-ST"
+aliases = ["ST"]
+name = { en = "Saxony-Anhalt", de = "Sachsen-Anhalt" }
+
+[[area]]
+id = "DE-SH"
+aliases = ["SH"]
+name = { en = "Schleswig-Holstein", de = "Schleswig-Holstein" }
+
+[[area]]
+id = "DE-TH"
+aliases = ["TH"]
+name = { en = "Thuringia", de = "Thüringen" }
+
+[[area]]
+id = "DE-BY:09761"
+name = { de = "Augsburg", en = "Augsburg" }
+
+[[area]]
+id = "DE-BY:catholic"
+name = { de = "Bayern: überwiegend katholische Gemeinden", en = "Bavaria: mostly Catholic towns" }
+group = true
+
+[[area]]
+id = "DE-SN:catholic"
+name = { de = "Sachsen: überwiegend katholische Gemeinden", en = "Saxony: mostly Catholic towns" }
+group = true
+
+[[area]]
+id = "DE-TH:catholic"
+name = { de = "Thüringen: überwiegend katholische Gemeinden", en = "Thuringia: mostly Catholic towns" }
+group = true
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { de = "Neujahr", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+areas = ["DE-BW", "DE-BY", "DE-ST"]
+kind = "public"
+name = { de = "Heilige Drei Könige", en = "Epiphany" }
+
+[[day]]
+id = "womens_day"
+rule = "03-08"
+areas = ["DE-BE"]
+kind = "public"
+name = { de = "Internationaler Frauentag", en = "International Women’s Day" }
+since = 2019-01-01
+
+[[day]]
+id = "womens_day_2"
+rule = "03-08"
+areas = ["DE-MV"]
+kind = "public"
+name = { de = "Internationaler Frauentag", en = "International Women’s Day" }
+since = 2023-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { de = "Karfreitag", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+areas = ["DE-BB"]
+kind = "public"
+name = { de = "Ostersonntag", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { de = "Ostermontag", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { de = "Tag der Arbeit", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { de = "Christi Himmelfahrt", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+areas = ["DE-BB"]
+kind = "public"
+name = { de = "Pfingstsonntag", en = "Whit Sunday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { de = "Pfingstmontag", en = "Whit Monday" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+areas = ["DE-BW", "DE-BY", "DE-HE", "DE-NW", "DE-RP", "DE-SL"]
+kind = "public"
+name = { de = "Fronleichnam", en = "Corpus Christi" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+areas = ["DE-SL"]
+kind = "public"
+name = { de = "Mariä Himmelfahrt", en = "Assumption Day" }
+
+[[day]]
+id = "childrens_day"
+rule = "09-20"
+areas = ["DE-TH"]
+kind = "public"
+name = { de = "Weltkindertag", en = "World Children’s Day" }
+since = 2019-01-01
+
+[[day]]
+id = "unity_day"
+rule = "10-03"
+kind = "public"
+name = { de = "Tag der Deutschen Einheit", en = "German Unity Day" }
+
+[[day]]
+id = "reformation_day"
+rule = "10-31"
+dates = { 2017 = false }
+areas = ["DE-BB", "DE-MV", "DE-SN", "DE-ST", "DE-TH"]
+kind = "public"
+name = { de = "Reformationstag", en = "Reformation Day" }
+
+[[day]]
+id = "reformation_500"
+rule = "table"
+dates = { 2017 = "10-31" }
+kind = "public"
+name = { de = "Reformationstag (500. Jahrestag)", en = "Reformation Day (500th anniversary)" }
+source = "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/reformationstag-2017-ist-gesetzlicher-feiertag"
+
+[[day]]
+id = "be_liberation_75"
+rule = "table"
+dates = { 2020 = "05-08" }
+areas = ["DE-BE"]
+kind = "public"
+name = { de = "75. Jahrestag der Befreiung vom Nationalsozialismus", en = "75th anniversary of the liberation from National Socialism" }
+source = "https://www.parlament-berlin.de/ados/18/IIIPlen/vorgang/verordnungen/vo18-201.pdf"
+
+[[day]]
+id = "be_liberation_80"
+rule = "table"
+dates = { 2025 = "05-08" }
+areas = ["DE-BE"]
+kind = "public"
+name = { de = "80. Jahrestag der Befreiung vom Nationalsozialismus", en = "80th anniversary of the liberation from National Socialism" }
+source = "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/gvbl/g24280460.pdf"
+
+[[day]]
+id = "be_uprising_1953_anniversary"
+rule = "table"
+dates = { 2028 = "06-17" }
+areas = ["DE-BE"]
+kind = "public"
+name = { de = "75. Jahrestag des Aufstandes vom 17. Juni 1953", en = "75th anniversary of the uprising of 17 June 1953" }
+source = "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/gvbl/g24280460.pdf"
+
+[[day]]
+id = "reformation_day_2"
+rule = "10-31"
+areas = ["DE-HB", "DE-HH", "DE-NI", "DE-SH"]
+kind = "public"
+name = { de = "Reformationstag", en = "Reformation Day" }
+since = 2018-01-01
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+areas = ["DE-BW", "DE-BY", "DE-NW", "DE-RP", "DE-SL"]
+kind = "public"
+name = { de = "Allerheiligen", en = "All Saints’ Day" }
+
+[[day]]
+id = "repentance_day"
+rule = "wed >= 11-16"
+areas = ["DE-SN"]
+kind = "public"
+name = { de = "Buß- und Bettag", en = "Day of Repentance and Prayer" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { de = "1. Weihnachtstag", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { de = "2. Weihnachtstag", en = "Second Day of Christmas" }
+
+[[day]]
+id = "corpus_christi_2"
+rule = "easter +60"
+kind = "public"
+areas = ["DE-SN:catholic", "DE-TH:catholic"]
+name = { de = "Fronleichnam", en = "Corpus Christi" }
+source = "https://de.wikipedia.org/wiki/Feiertag_(Deutschland)"
+
+[[day]]
+id = "by_augsburg_peace_festival"
+rule = "08-08"
+kind = "public"
+areas = ["DE-BY:09761"]
+name = { de = "Augsburger Hohes Friedensfest", en = "Augsburg Peace Festival" }
+source = "https://de.wikipedia.org/wiki/Feiertag_(Deutschland)"
+
+[[day]]
+id = "assumption_2"
+rule = "08-15"
+kind = "public"
+areas = ["DE-BY:09761", "DE-BY:catholic"]
+name = { de = "Mariä Himmelfahrt", en = "Assumption Day" }
+source = "https://de.wikipedia.org/wiki/Feiertag_(Deutschland)"
+
+[[day]]
+id = "fathers_day"
+rule = "easter +39"
+kind = "observance"
+name = { de = "Vatertag", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { de = "Muttertag", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

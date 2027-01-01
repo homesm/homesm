@@ -1,0 +1,51 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "result": {
+    "cursor": { "session": "e36a10", "seq": 0 },
+    "devices": [
+      {
+        "device": "hybrid_inverter",
+        "identifiers": [ { "scheme": "serial", "value": "HY10K-2611-0042" } ],
+        "maker": "Acme",
+        "model": "Hybrid 10K",
+        "kind": "solar_inverter",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "solar", "kind": "solar_inverter", "label": "Solar",
+            "capabilities": [
+              { "capability": "energy_meter", "values": ["exported"] },
+              { "capability": "power_measurement" }
+            ]
+          },
+          {
+            "part": "battery", "kind": "home_battery", "label": "Battery",
+            "capabilities": [
+              { "capability": "energy_storage", "values": ["capacity", "reserve", "mode"] },
+              { "capability": "energy_meter", "values": ["exported"] },
+              { "capability": "power_measurement" }
+            ]
+          },
+          {
+            "part": "grid", "kind": "grid_meter", "label": "Grid",
+            "capabilities": [
+              { "capability": "energy_meter", "values": ["exported"] },
+              { "capability": "power_measurement" }
+            ]
+          },
+          {
+            "part": "load", "kind": "home_meter", "label": "Home",
+            "capabilities": [
+              { "capability": "energy_meter" },
+              { "capability": "power_measurement" }
+            ]
+          },
+          { "part": "ac_output", "label": "AC output", "capabilities": [ { "capability": "reading", "values": ["energy_total"] } ] },
+          { "part": "string_1", "label": "String 1", "capabilities": [ { "capability": "reading", "values": ["power"] } ] },
+          { "part": "string_2", "label": "String 2", "capabilities": [ { "capability": "reading", "values": ["power"] } ] }
+        ]
+      }
+    ]
+  }
+}

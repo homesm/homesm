@@ -1,0 +1,22 @@
+{
+  "jsonrpc": "2.0",
+  "id": 58,
+  "method": "command",
+  "params": {
+    "op": "op_k2v9qa7d0e",
+    "device": "telegram_q8w2nd",
+    "part": "main",
+    "capability": "messaging",
+    "command": "send",
+    "args": {
+      "title": "The washing is done",
+      "text": "Hang it out before it creases.",
+      "importance": "normal",
+      "button_1": "Done",
+      "button_2": "Remind me later",
+      "reference": "n_x7c1m0q2ab"
+    },
+    "deadline_ms": 60000,
+    "cause": { "by": "rule", "id": "washing_done", "parent": "op_run_5bq0z1" }
+  }
+}

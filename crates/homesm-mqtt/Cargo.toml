@@ -1,0 +1,19 @@
+[package]
+name = "homesm-mqtt"
+description = "HomeSM: MQTT 3.1.1 and 5 packets, their encoding and topics, for the broker (mqttsm) and HomeSM's MQTT clients"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# The packets need nothing: they borrow from the buffer they are read from, and are
+# written into a plain byte vector. The client (feature `client`) runs on Tokio.
+[dependencies]
+tokio = { workspace = true, optional = true }
+
+[features]
+client = ["dep:tokio"]
+
+[lints]
+workspace = true

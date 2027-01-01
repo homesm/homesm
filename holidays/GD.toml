@@ -1,0 +1,200 @@
+# The holidays of Grenada, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Grenada
+# - https://web.archive.org/web/20250504095840/https://laws.gov.gd/index.php/chapters/b-23-39/1042-cap25-bank-holidays-act-2/viewdocument/1042
+# - https://web.archive.org/web/20250213100825/https://www.timeanddate.com/holidays/grenada/
+# - https://web.archive.org/web/20250504095924/https://www.gov.gd/component/edocman/grenadas-first-national-heroes-day-and-october-19th-commemoration-events/viewdocument/576
+# - https://web.archive.org/web/20250504100015/https://nowgrenada.com/2025/01/gnrc-chairman-supports-1-august-as-national-holiday/
+# - https://web.archive.org/web/20100108053101/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20111007094915/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20120623100105/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20130805181426/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20140424191452/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20150701045051/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20160518030722/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20170505034606/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20180424025139/http://www.gov.gd/holiday_events.html
+# - https://web.archive.org/web/20230329094946/https://www.gov.gd/pdf/Public%20Holidays%202023.pdf
+# - https://web.archive.org/web/20250130143152/https://www.gov.gd/component/edocman/grenadas-public-holidays-2025/viewdocument/1386
+
+format = 1
+country = "GD"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250504095840/https://laws.gov.gd/index.php/chapters/b-23-39/1042-cap25-bank-holidays-act-2/viewdocument/1042"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GD"
+name = { en = "Grenada" }
+since = 2000-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "independence_day"
+rule = "02-07"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "02-08; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { en = "Corpus Christi" }
+
+[[day]]
+id = "emancipation_day"
+rule = "08-01"
+kind = "public"
+name = { en = "Emancipation Day" }
+since = 2025-01-01
+
+[[day]]
+id = "emancipation_day_2"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "Emancipation Day" }
+until = 2024-12-31
+
+[[day]]
+id = "emancipation_day_observed"
+rule = "08-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Emancipation Day (observed)" }
+since = 2027-01-01
+
+[[day]]
+id = "carnival_monday"
+rule = "2nd mon in aug"
+kind = "public"
+name = { en = "Carnival Monday" }
+
+[[day]]
+id = "carnival_tuesday"
+rule = "tue >= 08-09"
+kind = "public"
+name = { en = "Carnival Tuesday" }
+
+[[day]]
+id = "national_heroes_day"
+rule = "10-19"
+kind = "public"
+name = { en = "National Heroes' Day" }
+since = 2023-01-01
+
+[[day]]
+id = "thanksgiving_day"
+rule = "10-25"
+kind = "public"
+name = { en = "Thanksgiving Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "bank_holiday"
+rule = "table"
+dates = { 2011 = "12-27", 2013 = "02-22", 2016 = "12-27", 2018 = "03-14", 2022 = "06-24" }
+kind = "public"
+name = { en = "Bank Holiday" }
+
+[[day]]
+id = "bank_holiday_2"
+rule = "table"
+dates = { 2022 = "12-27" }
+kind = "public"
+name = { en = "Bank Holiday" }
+
+[[day]]
+id = "caricoms_50th_anniversary"
+rule = "table"
+dates = { 2023 = "07-04" }
+kind = "public"
+name = { en = "CARICOM's 50th Anniversary" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Labour Day (observed)" }
+
+[[day]]
+id = "national_heroes_day_observed"
+rule = "10-20; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "National Heroes' Day (observed)" }
+since = 2025-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "thanksgiving_day_observed"
+rule = "10-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Thanksgiving Day (observed)" }

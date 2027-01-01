@@ -1,0 +1,39 @@
+/* Screens for others and for panels: the edit bar's row for them, the list of screens, ready-made pages. */
+.reach-row {
+  flex-basis: 100%;
+  padding-block-start: var(--s-1);
+  border-block-start: 1px solid var(--border);
+}
+.reach-section {
+  display: grid;
+  gap: var(--s-1);
+}
+.reach-list {
+  display: grid;
+  gap: var(--s-1);
+}
+.reach-owner {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  inline-size: 100%;
+  min-block-size: 44px;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--text);
+  text-align: start;
+  font: inherit;
+  cursor: pointer;
+}
+.reach-owner:hover {
+  background: var(--surface-2);
+}
+.reach-owner.is-current {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.reach-says {
+  display: block;
+}

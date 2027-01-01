@@ -1,0 +1,61 @@
+// The UI's own templates in Latvian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Mantas ceļojumam",
+    kind: "todo",
+    items: [
+      { text: "Pase vai personas apliecība", important: true, tags: ["dokumenti"] },
+      { text: "Biļetes un rezervācijas", important: true, tags: ["dokumenti"] },
+      { text: "Tālruņa lādētājs", tags: ["tehnika"] },
+      { text: "Rozetes adapteris", tags: ["tehnika"] },
+      { text: "Austiņas", tags: ["tehnika"] },
+      { text: "Zāles", tags: ["veselība"] },
+      { text: "Zobu birste un zobu pasta", tags: ["higiēna"] },
+      { text: "Šampūns un ziepes", tags: ["higiēna"] },
+      { text: "Saules aizsargkrēms", tags: ["higiēna"] },
+      { text: "Apakšveļa un zeķes", tags: ["apģērbs"] },
+      { text: "Pidžama", tags: ["apģērbs"] },
+      { text: "Jaka", tags: ["apģērbs"] },
+      { text: "Ērti apavi", tags: ["apģērbs"] },
+      { text: "Saulesbrilles" },
+      { text: "Grāmata vai e-grāmatu lasītājs" },
+      { text: "Ūdens pudele" },
+      { text: "Atslēgas", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Nedēļas uzkopšana",
+    kind: "chores",
+    items: [
+      { text: "Izsūkt putekļus", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Iztīrīt vannasistabu", icon: "🧽", stars: 3 },
+      { text: "Nomainīt gultasveļu", icon: "🛏️", stars: 2 },
+      { text: "Apliet augus", icon: "🪴", stars: 1 },
+      { text: "Iznest atkritumus", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Iztukšot trauku mazgājamo mašīnu", icon: "🍽️", stars: 1 },
+      { text: "Izmazgāt veļu", icon: "🧺", stars: 2 },
+      { text: "Sakārtot savu istabu", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Ballīte",
+    kind: "shopping",
+    items: [
+      { text: "Čipsi", section: "sweets" },
+      { text: "Rieksti", section: "pantry" },
+      { text: "Maize", section: "bakery" },
+      { text: "Siers", section: "dairy" },
+      { text: "Augļi", section: "produce" },
+      { text: "Sula", section: "drinks" },
+      { text: "Gāzēts ūdens", section: "drinks" },
+      { text: "Ledus", section: "frozen" },
+      { text: "Salvetes", section: "household" },
+      { text: "Sveces", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

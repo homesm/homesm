@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 41,
+  "method": "command",
+  "params": {
+    "op": "op_7d3e91",
+    "device": "0x000b57fffe8a1c22",
+    "part": "main",
+    "capability": "level",
+    "command": "set_level",
+    "args": { "level": 60, "transition": "PT2S" },
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "hall_light_at_night", "parent": "a_01JC8Z3V2K" }
+  }
+}

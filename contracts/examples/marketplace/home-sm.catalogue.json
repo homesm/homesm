@@ -1,0 +1,86 @@
+{
+  "kind": "catalogue",
+  "issued": 1794560400,
+  "items": [
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "tested_with": ["Sonoff S31 with Tasmota 14.2.0"],
+      "manifest": {
+        "format": 1,
+        "id": "homesm.tasmota_plug_http",
+        "name": "Tasmota plug with energy monitoring (HTTP)",
+        "summary": "A plug with Tasmota firmware, reached over its HTTP interface: on and off, power, voltage, current and energy.",
+        "version": "1.0.1",
+        "item": "device_descriptions",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com",
+          "support": "https://github.com/homesm/homesm-marketplace/issues"
+        },
+        "licence": "Apache-2.0",
+        "source": "https://github.com/homesm/homesm-marketplace/tree/main/items/homesm.tasmota_plug_http",
+        "homesm": ">=0.1.0",
+        "files": [
+          {
+            "path": "tasmota-plug-http.device.yaml",
+            "sha256": "986e9f10b4f7082b310684ae92ead15884b8215aecc7486788c301ec40247929"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://catalog.brand.example/items/homesm.tasmota_plug_http/1.0.1/homesm.tasmota_plug_http-1.0.1.tar",
+          "sha256": "02790fec30f9b526382a8fef54216d2d364b0d64eff69025f46ffae88425a00c",
+          "size": 4096
+        }
+      ]
+    },
+    {
+      "level": "community",
+      "author": { "name": "octo-cat", "login": "octo-cat", "id": 583231 },
+      "manifest": {
+        "format": 1,
+        "id": "octo-cat.motion_light",
+        "name": "Light on with motion",
+        "summary": "Lights come on when someone walks in and go off when the room is empty.",
+        "version": "1.0.2",
+        "item": "recipe",
+        "publisher": {
+          "id": "octo-cat",
+          "name": "octo-cat",
+          "url": "https://github.com/octo-cat",
+          "support": "https://github.com/homesm/homesm-marketplace/issues"
+        },
+        "licence": "Apache-2.0",
+        "source": "https://github.com/homesm/homesm-marketplace/tree/main/items/octo-cat.motion_light",
+        "homesm": ">=0.1.0",
+        "files": [
+          {
+            "path": "motion-light.json",
+            "sha256": "fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "homesm": ">=0.1.0",
+          "url": "https://catalog.brand.example/items/octo-cat.motion_light/1.0.2/octo-cat.motion_light-1.0.2.tar",
+          "sha256": "fb0488ce241ef81aa2075b5a18e4a47be2c511ff6541da85acb0aa2da5154c21",
+          "size": 3072
+        }
+      ]
+    }
+  ],
+  "withdrawn": [
+    {
+      "id": "octo-cat.motion_light",
+      "version": "1.0.1",
+      "reason": "Turned the light off while someone was still in the room."
+    }
+  ]
+}

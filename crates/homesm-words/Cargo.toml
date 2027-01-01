@@ -1,0 +1,21 @@
+[package]
+name = "homesm-words"
+description = "HomeSM: what the core and its modules say themselves, as one file a language (words/<tag>.json), with each language's plural forms, numbers, times and dates, and the one place that finds a language by its tag"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+miniz_oxide.workspace = true
+
+[build-dependencies]
+miniz_oxide.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

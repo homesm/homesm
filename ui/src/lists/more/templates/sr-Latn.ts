@@ -1,0 +1,61 @@
+// The UI's own templates in Serbian (Latin) (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Pakovanje za put",
+    kind: "todo",
+    items: [
+      { text: "Pasoš ili lična karta", important: true, tags: ["dokumenta"] },
+      { text: "Karte i rezervacije", important: true, tags: ["dokumenta"] },
+      { text: "Punjač za telefon", tags: ["tehnika"] },
+      { text: "Adapter za utičnicu", tags: ["tehnika"] },
+      { text: "Slušalice", tags: ["tehnika"] },
+      { text: "Lekovi", tags: ["zdravlje"] },
+      { text: "Četkica i pasta za zube", tags: ["higijena"] },
+      { text: "Šampon i sapun", tags: ["higijena"] },
+      { text: "Krema za sunčanje", tags: ["higijena"] },
+      { text: "Donji veš i čarape", tags: ["odeća"] },
+      { text: "Pidžama", tags: ["odeća"] },
+      { text: "Jakna", tags: ["odeća"] },
+      { text: "Udobna obuća", tags: ["odeća"] },
+      { text: "Naočare za sunce" },
+      { text: "Knjiga ili e-čitač" },
+      { text: "Flašica za vodu" },
+      { text: "Ključevi", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Nedeljno čišćenje",
+    kind: "chores",
+    items: [
+      { text: "Usisaj podove", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Očisti kupatilo", icon: "🧽", stars: 3 },
+      { text: "Promeni posteljinu", icon: "🛏️", stars: 2 },
+      { text: "Zalij biljke", icon: "🪴", stars: 1 },
+      { text: "Iznesi smeće", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Isprazni mašinu za sudove", icon: "🍽️", stars: 1 },
+      { text: "Operi veš", icon: "🧺", stars: 2 },
+      { text: "Pospremi sobu", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Zabava",
+    kind: "shopping",
+    items: [
+      { text: "Čips", section: "sweets" },
+      { text: "Orasi i lešnici", section: "pantry" },
+      { text: "Hleb", section: "bakery" },
+      { text: "Sir", section: "dairy" },
+      { text: "Voće", section: "produce" },
+      { text: "Sok", section: "drinks" },
+      { text: "Kisela voda", section: "drinks" },
+      { text: "Kockice leda", section: "frozen" },
+      { text: "Salvete", section: "household" },
+      { text: "Sveće", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

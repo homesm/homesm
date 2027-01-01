@@ -1,0 +1,31 @@
+/* Pages an AI assistant drafted (Drafts.tsx): on the home screen, one line each. */
+.page-drafts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  padding: var(--s-3);
+}
+.page-draft {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+.page-draft > svg {
+  flex: none;
+  align-self: flex-start;
+  margin-block-start: 2px;
+  color: var(--accent-text);
+}
+/* The choice on the drafted page itself, apart from what stands above and below it. */
+.page-drafted .cluster {
+  margin-block: var(--s-2);
+}
+.page-draft-words {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}

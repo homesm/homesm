@@ -1,0 +1,12 @@
+{
+  "batteryChargeLevel": {"status": "OK", "value": 38, "unit": "percentage", "updatedAt": "2026-11-11T09:59:30Z"},
+  "electricRange": {"status": "OK", "value": 220, "unit": "km", "updatedAt": "2026-11-11T09:59:30Z"},
+  "chargerConnectionStatus": {"status": "OK", "value": "CONNECTED", "updatedAt": "2026-11-11T09:59:30Z"},
+  "chargingStatus": {"status": "OK", "value": "CHARGING", "updatedAt": "2026-11-11T09:59:30Z"},
+  "chargingType": {"status": "OK", "value": "AC", "updatedAt": "2026-11-11T09:59:30Z"},
+  "chargerPowerStatus": {"status": "OK", "value": "PROVIDING_POWER", "updatedAt": "2026-11-11T09:59:30Z"},
+  "estimatedChargingTimeToTargetBatteryChargeLevel": {"status": "OK", "value": 120, "unit": "minutes", "updatedAt": "2026-11-11T09:59:30Z"},
+  "chargingCurrentLimit": {"status": "ERROR", "code": "NOT_SUPPORTED", "message": "Resource is not supported for this vehicle"},
+  "targetBatteryChargeLevel": {"status": "OK", "value": 90, "unit": "percentage", "updatedAt": "2026-11-11T09:59:30Z"},
+  "chargingPower": {"status": "OK", "value": 7400, "unit": "watts", "updatedAt": "2026-11-11T09:59:30Z"}
+}

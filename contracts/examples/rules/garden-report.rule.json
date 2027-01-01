@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "garden_report",
+  "name": "Garden report",
+  "description": "At nine in the evening, posts the living room's temperature to a web service of the home's own and says what it answered.",
+  "enabled": true,
+  "when": [
+    { "id": "evening", "kind": "time", "at": "21:00" }
+  ],
+  "then": [
+    {
+      "id": "post",
+      "do": "web_request",
+      "service": { "device": "d_garden_api", "part": "main" },
+      "method": "POST",
+      "path": [ { "text": "/readings/living-room" } ],
+      "headers": [ { "name": "X-Home", "value": [ { "text": "homesm" } ] } ],
+      "body": [
+        { "text": "{\"temperature\": " },
+        { "expr": { "value": { "device": "d_living_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" } } },
+        { "text": "}" }
+      ],
+      "into": "reply",
+      "failed": [
+        { "id": "sorry", "do": "notify", "to": "everyone_home", "message": [ { "text": "The garden service did not take tonight's reading." } ] }
+      ]
+    },
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone_home",
+      "importance": "low",
+      "message": [ { "text": "The garden service answered: " }, { "expr": { "var": "reply" } } ]
+    }
+  ]
+}

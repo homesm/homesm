@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "awning_before_rain",
+  "name": "Awning in before rain",
+  "description": "Rolls the terrace awning in when the weather service expects rain this hour or in the next, or a storm.",
+  "enabled": true,
+  "when": [
+    {
+      "id": "rain_soon",
+      "kind": "becomes_true",
+      "expr": {
+        "op": "or",
+        "args": [
+          {
+            "op": "gt",
+            "args": [
+              { "value": { "device": "d_weather", "part": "now", "capability": "weather", "value": "precipitation" } },
+              { "number": 0.2, "unit": "millimetre" }
+            ]
+          },
+          {
+            "op": "gt",
+            "args": [
+              { "value": { "device": "d_weather", "part": "hour_1", "capability": "weather", "value": "precipitation" } },
+              { "number": 0.2, "unit": "millimetre" }
+            ]
+          },
+          {
+            "op": "in",
+            "args": [
+              { "value": { "device": "d_weather", "part": "hour_1", "capability": "weather", "value": "condition" } },
+              { "list": [ { "option": "heavy_rain" }, { "option": "thunderstorm" } ] }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "then": [
+    { "id": "close", "do": "command", "target": { "device": "d_terrace_awning", "part": "main" }, "capability": "window_covering", "command": "close" }
+  ]
+}

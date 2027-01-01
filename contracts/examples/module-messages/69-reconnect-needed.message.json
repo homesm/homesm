@@ -1,0 +1,40 @@
+{
+  "jsonrpc": "2.0",
+  "method": "inventory.changed",
+  "params": {
+    "cursor": {
+      "session": "s7f3",
+      "seq": 731
+    },
+    "updated": [
+      {
+        "device": "dev_geen7hwfeg",
+        "identifiers": [
+          {
+            "scheme": "ip",
+            "value": "192.168.1.20"
+          }
+        ],
+        "maker": "Example",
+        "model": "HTTPS plug",
+        "kind": "plug",
+        "description": "example.https_plug",
+        "availability": "offline",
+        "reconnect": "needed",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              },
+              {
+                "capability": "power_measurement"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_7d3e91",
+    "state": "confirmed",
+    "evidence": "The lamp reported level 60 % after the command.",
+    "at": 1783342805120
+  }
+}

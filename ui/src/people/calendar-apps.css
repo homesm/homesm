@@ -1,0 +1,100 @@
+/* Settings › People › (person) › Calendar on other devices (CalendarApps.tsx, loaded with it). */
+
+.calapps-works {
+  display: grid;
+  gap: var(--s-2);
+  margin: 0;
+}
+.calapps-works dt {
+  font-weight: var(--fw-semibold);
+}
+.calapps-works dd {
+  margin: 0;
+  color: var(--text-2);
+}
+.calapps-copy {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--s-2);
+}
+.calapps-copy > :first-child {
+  flex: 1;
+  min-inline-size: 0;
+}
+.calapps-mono .input {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+}
+.calapps-new {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--s-2);
+}
+.calapps-new > :first-child {
+  flex: 1 1 14em;
+}
+.calapps-steps {
+  margin: 0;
+  padding-inline-start: 1.4em;
+  list-style: decimal;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.calapps-android {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  align-items: flex-start;
+}
+.calapps-android > .calapps-steps {
+  flex: 1 1 16em;
+}
+.calapps-qr {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-1);
+  max-inline-size: 180px;
+  text-align: center;
+}
+.calapps-qr img {
+  inline-size: 160px;
+  block-size: 160px;
+  padding: var(--s-1);
+  background: #fff;
+  border-radius: var(--r-md);
+  image-rendering: pixelated;
+}
+.calapps-feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding-block: var(--s-2);
+  border-block-start: 1px solid var(--border);
+}
+.calapps-feed-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1) var(--s-2);
+  align-items: baseline;
+}
+
+/* Wide: what works, the app passwords and the feeds on the left, the steps beside them. Narrow: the steps right after
+   the app passwords, the feeds last. */
+@media (min-width: 1100px) {
+  .calapps-grid .calapps-start {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .calapps-grid .calapps-how {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .calapps-grid .calapps-feeds {
+    grid-column: 1;
+    grid-row: 2;
+  }
+}

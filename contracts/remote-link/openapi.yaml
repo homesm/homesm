@@ -1,0 +1,853 @@
+openapi: 3.1.0
+info:
+  title: The account service
+  version: "1"
+  license:
+    name: Apache-2.0
+    identifier: Apache-2.0
+  description: |
+    The calls a home, a relay and Stripe make to the account service of
+    HomeSM Remote Link, and the two anyone may make. The page that explains them
+    is docs/contracts/remote-access-protocol.md; the Rust types of every body
+    are the crate `homesm-remote-link-proto` (module `api`).
+
+    **Names.** The service is at `https://api.home-sm.com/v1`, the address
+    a home calls unless its settings name another. Homes are named under
+    `myhome-sm.com`. The examples write `brand.example` for the brand's
+    domain and `mybrand.example` for the homes' domain.
+
+    **Bodies** are JSON (`application/json`, UTF-8). Every time is an
+    integer: seconds since 1970, as in the licence token. A reader ignores a
+    field it does not know; a writer sends only what a schema names.
+
+    **Keys.** A home's identity (its hub key) and a relay's (its relay key)
+    are pairs of keys: an ECDSA P-384 half and an ML-DSA-65 half. A pair
+    travels in its public form `{"ec","ml"}` (`Pair`) and is named by its
+    thumbprint: base64url of the SHA-256 of `homesm-key-pair-v1`, a line
+    feed, the length of the `ec` bytes as four bytes big-endian, the `ec`
+    bytes, the length of the `ml` bytes the same way, the `ml` bytes.
+
+    **Signed calls.** A home signs every call with both halves of its pair,
+    a relay with both halves of its own, by HTTP Message Signatures (RFC
+    9421) with one profile and two signatures in every call:
+
+    - `sig1` is by the P-384 half (`ecdsa-p384-sha384` in RFC 9421's
+      registry: r and s, 96 bytes), `sig2` by the ML-DSA-65 half
+      (`ml-dsa-65`: ML-DSA.Sign with an empty context, 3,309 bytes); neither
+      algorithm is sent as a parameter;
+    - both cover the same components with the same parameters, so both are
+      made over the same signature base;
+    - the covered components are `"@method"` and `"@target-uri"`, and for a
+      call with a body `"content-digest"` and `"content-type"` after them,
+      in this order. A call without a body covers the first two and sends
+      neither field;
+    - `Content-Digest` (RFC 9530) is `sha-256=:<base64 of the SHA-256 of the
+      body>:`; `Content-Type` is `application/json`;
+    - the parameters are `created` (seconds since 1970), `keyid` (the
+      pair's thumbprint) and `nonce` (16 random bytes in base64url, new for
+      every request), and no others;
+    - `@target-uri` is the address the caller used: scheme, host, path and
+      query, exactly as sent.
+
+    The service answers `401` to a call where either signature is missing,
+    where the two differ in what they cover or in a parameter, where either
+    is not of this profile or does not verify, that names a pair it does
+    not know, that has a `created` more than 5 minutes from the service's
+    time (either way), or a `nonce` it saw from that pair in the last 10
+    minutes (the nonce is checked once for the call). With
+    `signature_expired` the answer carries the service's time (`now`), and a
+    caller whose clock is wrong signs once more with it.
+
+    The service learns a pair from the call that introduces it: a home's from
+    `POST /link-codes`, a relay's from `POST /relays/enrol`. Both calls carry
+    the pair's public form in the body and are signed with both its halves;
+    the service checks that the body's pair is the one `keyid` names.
+
+    **Signed answers.** What a home or a relay acts on is signed by keys of
+    the account service, each in two halves (ECDSA P-384 and ML-DSA-87),
+    never by the connection's certificate alone: licence tokens by the
+    licence keys, `GET /services` by the answers keys, and the list of
+    those keys (`GET /keys`) by the service root, whose public keys are
+    built into homes and relays.
+
+    **Errors** have one shape, the one the home's own API uses:
+    `{ "error": { "code", "message", … } }`. The status and the code go
+    together:
+
+    | Status | Code | When |
+    |---|---|---|
+    | 400 | `bad_request` | the body is not JSON, misses a field, or a value breaks its rule (`field` points at it) |
+    | 401 | `signature_invalid` | no signature, not this profile, or it does not verify |
+    | 401 | `signature_expired` | `created` is more than 5 minutes from the service's time (`now`) |
+    | 401 | `nonce_reused` | the nonce was used before |
+    | 401 | `unknown_key` | the service knows no home or relay with this key; a home that was linked is linked no more |
+    | 403 | `forbidden` | the key may not make this call: another key made the link code; the enrolment code is wrong, used or ended; a relay's key on a home's call |
+    | 404 | `not_found` | no such path, or no such link code |
+    | 410 | `code_ended` | the link code's 15 minutes are over |
+    | 410 | `licence_ended` | the home has no licence that gives a token (`state`) |
+    | 413 | `too_large` | the body is over the call's limit |
+    | 429 | `too_many_requests` | more calls than the limit allows (`retry_after_s`) |
+    | 500 | `internal` | the service failed |
+    | 503 | `service_unavailable` | the service cannot answer now (`retry_after_s`) |
+
+    **Limits.** A body of a home's call is at most 16 KiB, a usage report
+    512 KiB, a Stripe event 256 KiB. A licence token written out is at
+    most 16 KiB; an answer a home or a relay reads at most 160 KiB, and
+    the signed list of keys, the largest, at most 128 KiB. `Signature-Input` is at most 1,024 bytes
+    and `Signature` at most 6,144. A home asks for at most 5 link codes an
+    hour. The service may answer `429` with `retry_after_s` to any call.
+
+    **Examples.** Every body has a checked example in
+    `contracts/remote-link/examples/`. Every key that signs there (the hub
+    key, the relays' keys, the licence and answers keys, the service root
+    `root-ec-test-examples` and `root-ml-test-examples`) is made from bytes
+    written in `crates/homesm-remote-link-proto/tests/examples.rs`: anyone
+    can sign with them, and no program may trust them.
+
+servers:
+  - url: https://api.home-sm.com/v1
+    description: Production
+  - url: https://api.brand.test/v1
+    description: The test environment on a developer's PC
+
+tags:
+  - name: home
+    description: Calls a home makes, signed with its hub key
+  - name: relay
+    description: Calls a relay makes, signed with its relay key
+  - name: stripe
+    description: Stripe's events
+  - name: public
+    description: Calls anyone may make
+
+paths:
+  /link-codes:
+    post:
+      operationId: createLinkCode
+      tags: [home]
+      summary: Ask for a link code
+      description: |
+        The first call of a home: it introduces the hub key and what the
+        account pages show the person who links the home (its name, HomeSM's
+        version, the machine's model). A home that was linked before sends
+        its installation's id, so the account pages can offer to move the
+        licence to this machine. The answer is a code valid for 15 minutes;
+        the person opens `link`, or types the code at the account pages. A
+        home asks for at most 5 codes an hour.
+      security:
+        - hubKey: []
+      parameters:
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+        - $ref: "#/components/parameters/ContentDigest"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LinkCodeRequest" }
+      responses:
+        "201":
+          description: A code was made
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/LinkCode" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "413": { $ref: "#/components/responses/TooLarge" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /link-codes/{code}/wait:
+    get:
+      operationId: waitForLink
+      tags: [home]
+      summary: Wait until the person has linked the home
+      description: |
+        Held open until the person has linked the home and the licence
+        gives a token, or until the time `POST /link-codes` announced
+        (`wait_s`, 55 s by default) is over; then it answers `waiting` and
+        the home calls again at once, while the code is valid. Signed with
+        the key that made the code. `linked` is answered again to every
+        call until the code ends, so an answer lost on the way is not lost.
+        `linked` carries the first licence token and nothing else: the
+        answer is not signed, the token is. The home takes its installation
+        and its name from the token and asks `GET /services` at once for its
+        address, its group and its relays.
+      security:
+        - hubKey: []
+      parameters:
+        - name: code
+          in: path
+          required: true
+          schema: { $ref: "#/components/schemas/Code" }
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+      responses:
+        "200":
+          description: Still waiting, or linked
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/WaitAnswer" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "410":
+          description: The code has ended (`code_ended`); the home asks for a new one when the person asks again
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /tokens:
+    post:
+      operationId: renewToken
+      tags: [home]
+      summary: A fresh licence token
+      description: |
+        No body. A home renews its token once a day on an exact timer, and
+        asks again when a person opens its Remote Link page, at most once a
+        minute: a page opened sooner is answered by one call when the
+        minute is over, or when a wait this
+        service named (`retry_after_s`) is over if that is later. No
+        opened page brings a call before such a wait is over; a home counts
+        a named wait up to 6 hours and asks then.
+      security:
+        - hubKey: []
+      parameters:
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+      responses:
+        "200":
+          description: A token
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/TokenAnswer" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "410":
+          description: The licence has ended (`licence_ended`, with its `state`); the home keeps its key and name and rests its tunnels
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /services:
+    get:
+      operationId: getServices
+      tags: [home]
+      summary: Where a linked home connects
+      description: |
+        The home's public host name, its relay group and its relays (each
+        with its pair's thumbprint and P-384 half), the certificate
+        authorities for the home's certificate, and the address of the
+        account pages, as a document signed by the answers keys
+        (`SignedServices`): a home
+        checks it as it checks a licence token, with the keys whose use is
+        `answers`, refuses one for another installation or one that has
+        expired, and takes nothing it acts on from what is not signed. A
+        home asks at once after linking, when a relay fails in the handshake
+        with the key it has for it, and when a person opens its Remote Link page, at most once
+        a minute and, as with `POST /tokens`, not before a wait this
+        service named is over. A page's call asks `POST /tokens` first, and
+        does not ask here after an answer that names a wait.
+      security:
+        - hubKey: []
+      parameters:
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+      responses:
+        "200":
+          description: The services
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/SignedServices" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /unlink:
+    post:
+      operationId: unlink
+      tags: [home]
+      summary: The home leaves the account
+      description: |
+        No body. The service forgets the hub key: its later calls are
+        answered `401` with `unknown_key`, and no token is issued to it
+        again. The licence stays with the account. The home then erases its
+        key, token and certificate.
+      security:
+        - hubKey: []
+      parameters:
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+      responses:
+        "204":
+          description: Unlinked
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /keys:
+    get:
+      operationId: getKeys
+      tags: [public]
+      summary: The account service's keys, a signed list
+      description: |
+        The keys licence tokens and signed answers are checked with, at
+        most 16, in a file signed by the service root (`KeyList`). The
+        statement every signature is made over is `homesm-service-keys-v1`,
+        a line feed, the 128 lower-case hexadecimal characters of the
+        SHA-512 of the payload's bytes, a line feed. A reader accepts the
+        list when one signature of each algorithm (`ES384`, `ML-DSA-87`)
+        verifies by a root key built into it that is not past its
+        `not_after`, the list is its issuer's (`iss`), and its `seq` is not
+        lower than the highest it has accepted, which it keeps. A list does
+        not expire: it is good until a later one takes its place. A reader
+        whose clock is not set takes no first list, and a later one only by
+        its `seq`. This service serves the
+        file it was given and cannot sign one. Relays and homes ask again
+        when a token or an answer names a `kid` they do not have, at most
+        once a minute. A relay also asks at its start and once a day, with
+        pauses that double from 1 second to 60 while this service does not
+        answer, and may check tokens after a restart with the last list it
+        accepted for at most the token lifetime (4 days).
+      responses:
+        "200":
+          description: The keys
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/KeyList" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /relays/enrol:
+    post:
+      operationId: enrolRelay
+      tags: [relay]
+      summary: A relay introduces its key
+      description: |
+        Made once, at a relay's first start, with the one-time enrolment
+        code its operator made for it. The service remembers the relay key
+        for the host and gives it to the homes of the group
+        (`GET /services`). A valid code for a host that is enrolled already
+        replaces that host's key: a relay rebuilt from nothing enrols again.
+      security:
+        - relayKey: []
+      parameters:
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+        - $ref: "#/components/parameters/ContentDigest"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/EnrolRequest" }
+      responses:
+        "201":
+          description: Enrolled
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Enrolled" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "413": { $ref: "#/components/responses/TooLarge" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /relays/usage:
+    post:
+      operationId: reportUsage
+      tags: [relay]
+      summary: A relay reports what it carried
+      description: |
+        Bytes and visitor connections per installation since the relay's
+        last report: every hour on the hour, and when the relay shuts down.
+        At most 5,000 installations in one report; a relay with more sends
+        several. A report carries an id of its own, and the service counts
+        a report it has seen before only once, so a relay sends a report
+        again until it is answered. The answer gives the month's bytes of
+        every installation named, over all relays, and the relay counts on
+        from the larger of that and its own number: fair use holds across
+        the relays of a group and across a relay's restart.
+      security:
+        - relayKey: []
+      parameters:
+        - $ref: "#/components/parameters/SignatureInput"
+        - $ref: "#/components/parameters/Signature"
+        - $ref: "#/components/parameters/ContentDigest"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/UsageReport" }
+      responses:
+        "200":
+          description: Counted, now or before
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/UsageAnswer" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "413": { $ref: "#/components/responses/TooLarge" }
+        "429": { $ref: "#/components/responses/TooManyRequests" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /stripe/events:
+    post:
+      operationId: stripeEvent
+      tags: [stripe]
+      summary: An event from Stripe
+      description: |
+        Stripe's webhook. The body is Stripe's event object, as Stripe sends
+        it, and is not defined here beyond the fields the service reads
+        first. The service checks the `Stripe-Signature` header over the
+        body's bytes exactly as received, handles each event once by its
+        `id`, and answers `200` at once; Stripe sends an event again while
+        it is answered anything else.
+      security:
+        - stripeSignature: []
+      parameters:
+        - name: Stripe-Signature
+          in: header
+          required: true
+          description: |
+            Stripe's signature: entries `key=value` separated by commas.
+            `t` is the time of signing in seconds since 1970; each `v1` is
+            the HMAC-SHA256, in hexadecimal, of `<t>.<the body>` under the
+            endpoint's signing secret. The service accepts the event when
+            any `v1` matches and `t` is within 5 minutes of its own time,
+            and ignores every other entry.
+          schema: { type: string, maxLength: 1024 }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/StripeEvent" }
+      responses:
+        "200":
+          description: Received; `handled` is false for an event seen before and for a type the service does not act on
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/StripeAnswer" }
+        "400":
+          description: The signature is missing, wrong or too old, or the body is not an event (`bad_request`)
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "413": { $ref: "#/components/responses/TooLarge" }
+        "500": { $ref: "#/components/responses/Internal" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+  /health:
+    get:
+      operationId: getHealth
+      tags: [public]
+      summary: Whether the service answers
+      description: For the check from outside. It answers `200` when the service can serve its calls, and `503` when it cannot.
+      responses:
+        "200":
+          description: The service works
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Health" }
+        "503": { $ref: "#/components/responses/Unavailable" }
+
+components:
+  securitySchemes:
+    hubKey:
+      type: apiKey
+      in: header
+      name: Signature
+      description: |
+        HTTP Message Signatures (RFC 9421) by both halves of the home's
+        pair, in the profile this file's introduction describes:
+        `Signature-Input` and `Signature` with the labels `sig1` and `sig2`.
+    relayKey:
+      type: apiKey
+      in: header
+      name: Signature
+      description: The same profile, signed with both halves of a relay's pair.
+    stripeSignature:
+      type: apiKey
+      in: header
+      name: Stripe-Signature
+      description: Stripe's own signature over the body, under the endpoint's signing secret.
+
+  parameters:
+    SignatureInput:
+      name: Signature-Input
+      in: header
+      required: true
+      description: |
+        The two signatures' components and parameters, the same for both:
+        `sig1=("@method" "@target-uri" "content-digest" "content-type");created=1794009600;keyid="…";nonce="…", sig2=<the same>`,
+        or `sig1=("@method" "@target-uri");…, sig2=…` for a call without a body.
+      schema: { type: string, maxLength: 1024 }
+    Signature:
+      name: Signature
+      in: header
+      required: true
+      description: "The two signatures: `sig1=:<base64 of the 96 bytes>:, sig2=:<base64 of the 3,309 bytes>:`."
+      schema: { type: string, maxLength: 6144 }
+    ContentDigest:
+      name: Content-Digest
+      in: header
+      required: true
+      description: "The body's digest (RFC 9530): `sha-256=:<base64 of the SHA-256 of the body>:`."
+      schema: { type: string, maxLength: 256 }
+
+  responses:
+    BadRequest:
+      description: The body is not the call's (`bad_request`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    Unauthorized:
+      description: The signature is not accepted (`signature_invalid`, `signature_expired`, `nonce_reused`, `unknown_key`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    Forbidden:
+      description: The key may not make this call (`forbidden`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    NotFound:
+      description: No such thing (`not_found`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    TooLarge:
+      description: The body is over the call's limit (`too_large`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    TooManyRequests:
+      description: More calls than the limit allows (`too_many_requests`, with `retry_after_s`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    Internal:
+      description: The service failed (`internal`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    Unavailable:
+      description: The service cannot answer now (`service_unavailable`, with `retry_after_s`)
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+
+  schemas:
+    Pair:
+      type: object
+      required: [ec, ml]
+      description: "The public form of a home's pair or a relay's: `ec`, the 97-byte uncompressed P-384 point, and `ml`, the 1,952-byte ML-DSA-65 public key as FIPS 204 encodes it, each in base64url without padding. Nothing accepts a pair on one half."
+      properties:
+        ec: { type: string, minLength: 130, maxLength: 130, pattern: "^[A-Za-z0-9_-]+$" }
+        ml: { type: string, minLength: 2603, maxLength: 2603, pattern: "^[A-Za-z0-9_-]+$" }
+    Thumbprint:
+      type: string
+      pattern: "^[A-Za-z0-9_-]{43}$"
+      description: A pair's thumbprint (see the introduction), base64url without padding.
+    Installation:
+      type: string
+      pattern: "^h_[a-z0-9]{20,40}$"
+      description: An installation's id in the account service.
+    Name:
+      type: string
+      pattern: "^[a-z0-9]{6,12}$"
+      description: "A home's name under the homes' domain: `k7f2q9`."
+    Group:
+      type: string
+      pattern: "^[a-z][a-z0-9]{1,15}$"
+      description: "A relay group: `eu1`."
+    Host:
+      type: string
+      minLength: 1
+      maxLength: 253
+      pattern: "^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$"
+      description: "A host name: `a.eu1.relay.brand.example`."
+    Code:
+      type: string
+      pattern: "^[A-Z]{4}-[A-Z]{4}$"
+      description: "A link code: eight capital letters in two groups, `WDJB-MJHT`. The service picks them; the home sends back what it was given."
+    Jws:
+      type: object
+      required: [payload, signatures]
+      description: "A JWS in its JSON form (RFC 7515, 7.2.1) with exactly two signatures, one `ES384` and one `ML-DSA-87` (RFC 9964), each over its own protected header (`alg`, `typ`, `kid` and nothing else), a dot, and the payload. No unprotected header and no other member. At most 16 KiB written out."
+      properties:
+        payload: { type: string, minLength: 1, pattern: "^[A-Za-z0-9_-]+$", description: "The claims as JSON, in base64url without padding." }
+        signatures:
+          type: array
+          minItems: 2
+          maxItems: 2
+          items:
+            type: object
+            required: [protected, signature]
+            properties:
+              protected: { type: string, minLength: 1, maxLength: 512, pattern: "^[A-Za-z0-9_-]+$" }
+              signature: { type: string, minLength: 1, maxLength: 6170, pattern: "^[A-Za-z0-9_-]+$" }
+    Token:
+      $ref: "#/components/schemas/Jws"
+      description: "A licence token (`contracts/schemas/licence-token.schema.json`): `typ` `homesm-licence+jwt`, signed by the licence keys `lic-ec-…` and `lic-ml-…`."
+    Time:
+      type: integer
+      minimum: 0
+      description: Seconds since 1970.
+
+    LinkCodeRequest:
+      type: object
+      required: [public_key, home_name, version, model]
+      properties:
+        public_key: { $ref: "#/components/schemas/Pair", description: "The public form of the home's pair. The call is signed with both its halves." }
+        home_name: { type: string, minLength: 1, maxLength: 64, description: "What the people of the home call it, for the page that asks \"Link this home\"." }
+        version: { type: string, minLength: 1, maxLength: 32, description: "HomeSM's version on the machine." }
+        model: { type: string, minLength: 1, maxLength: 64, description: "The machine's model." }
+        installation: { $ref: "#/components/schemas/Installation", description: "The installation's id, when this home's data was linked before (a restored backup, a new hub key)." }
+
+    LinkCode:
+      type: object
+      required: [code, link, ends_at, wait_s]
+      properties:
+        code: { $ref: "#/components/schemas/Code" }
+        link: { type: string, format: uri, maxLength: 255, description: "The address the person opens, also shown as a QR code: the account pages' `/link/<code>`." }
+        ends_at: { $ref: "#/components/schemas/Time", description: "When the code ends: 15 minutes after it was made." }
+        wait_s: { type: integer, minimum: 1, maximum: 300, description: "How long `GET /link-codes/{code}/wait` is held before it answers `waiting`: 55 unless the service is set otherwise. A service announces less where what stands in front of it ends a silent connection sooner; the home takes the time from here and has none of its own." }
+
+    WaitAnswer:
+      oneOf:
+        - $ref: "#/components/schemas/Waiting"
+        - $ref: "#/components/schemas/Linked"
+      discriminator:
+        propertyName: state
+        mapping:
+          waiting: "#/components/schemas/Waiting"
+          linked: "#/components/schemas/Linked"
+
+    Waiting:
+      type: object
+      required: [state]
+      properties:
+        state: { const: waiting }
+
+    Linked:
+      description: "Not signed, so it carries the first token and nothing else: a home takes its installation and its name from the token, which is signed, and its address, its group and its relays from the signed `GET /services`, which it asks at once."
+      type: object
+      required: [state, token]
+      properties:
+        state: { const: linked }
+        token: { $ref: "#/components/schemas/Token", description: "The first licence token." }
+
+    Relay:
+      type: object
+      required: [id, host, port, key, ec]
+      properties:
+        id: { type: string, pattern: "^[a-z0-9]([a-z0-9.-]{0,30}[a-z0-9])?$", description: "The relay's short name: `a.eu1`." }
+        host: { $ref: "#/components/schemas/Host" }
+        port: { type: integer, minimum: 1, maximum: 65535, description: "443." }
+        key: { $ref: "#/components/schemas/Thumbprint", description: "The thumbprint of the relay's pair. The home accepts a tunnel only to a relay that proves this pair: its P-384 half in TLS, its ML-DSA-65 half by its proof, which carries the whole pair." }
+        ec: { type: string, minLength: 130, maxLength: 130, pattern: "^[A-Za-z0-9_-]+$", description: "The pair's P-384 half, the 97-byte uncompressed point in base64url without padding: the one key whose certificate the home's TLS takes from this relay, so that a server without it fails in the handshake. The ML-DSA-65 half is not written here: four of them would not fit what a key of the key service signs (4,096 bytes)." }
+
+    TokenAnswer:
+      type: object
+      required: [token]
+      properties:
+        token: { $ref: "#/components/schemas/Token" }
+
+    SignedServices:
+      $ref: "#/components/schemas/Jws"
+      description: "The answer of `GET /services`: `typ` `homesm-services+jwt`, signed by the answers keys `ans-ec-…` and `ans-ml-…`; its payload is `ServicesClaims`."
+
+    ServicesClaims:
+      description: Not a body of any call by itself; the payload of `SignedServices`.
+      type: object
+      required: [iss, sub, iat, exp, host, group, relays, acme, account]
+      properties:
+        iss: { type: string, format: uri, maxLength: 255, description: "The account service that signed it: `https://api.home-sm.com`." }
+        sub: { $ref: "#/components/schemas/Installation", description: "The installation it is for; a home refuses an answer for another." }
+        iat: { $ref: "#/components/schemas/Time", description: "Issued at." }
+        exp: { $ref: "#/components/schemas/Time", description: "Expires at: after `iat`, at most 6 hours after it." }
+        host: { $ref: "#/components/schemas/Host", description: "The home's public host name: `k7f2q9.mybrand.example`. The home's address is `https://` and this name, and its certificate is for it; a home refuses a name that is not the token's `name` under a domain." }
+        group: { $ref: "#/components/schemas/Group" }
+        relays:
+          description: Every relay of the group, two or three, at most four while one is being replaced. The home keeps a tunnel to each.
+          type: array
+          minItems: 1
+          maxItems: 4
+          items: { $ref: "#/components/schemas/Relay" }
+        acme:
+          type: object
+          required: [directory]
+          properties:
+            directory: { type: string, format: uri, maxLength: 255, description: "The ACME directory of the certificate authority the home orders its certificate from." }
+            fallback: { type: string, format: uri, maxLength: 255, description: "A second authority's directory, used when the first refuses or does not answer. Like the first, it is an authority that takes a new account with nothing but the account's key: this answer carries no external account binding (RFC 8555, 7.3.4), so an authority that asks for one cannot be named here." }
+        account: { type: string, format: uri, maxLength: 255, description: "The account pages, where the person pays and manages the licence." }
+
+    KeyList:
+      description: "The answer of `GET /keys`: a signed file whose payload is the list of the account service's keys (`contracts/schemas/service-keys.schema.json`), signed by the service root."
+      type: object
+      required: [format, payload, signatures]
+      properties:
+        format: { const: 1 }
+        payload: { type: string, maxLength: 131072, pattern: "^[A-Za-z0-9_-]+$", description: "The list as JSON, in base64url without padding: `kind` `service-keys`, `iss`, `seq`, `issued`, `keys` (each `kid`, `alg`, `use`, `public_key`, `not_after`)." }
+        signatures:
+          type: array
+          minItems: 2
+          maxItems: 4
+          items:
+            type: object
+            required: [kid, alg, sig]
+            properties:
+              kid: { type: string, pattern: "^root-(ec|ml)-([0-9]{4}|reserve-[0-9]{4}|test-[a-z0-9-]{1,32})$" }
+              alg: { type: string, enum: [ES384, ML-DSA-87] }
+              sig: { type: string, maxLength: 6170, pattern: "^[A-Za-z0-9_-]+$" }
+
+    EnrolRequest:
+      type: object
+      required: [code, public_key, group, host]
+      properties:
+        code: { type: string, pattern: "^[A-Za-z0-9_-]{16,64}$", description: "The one-time enrolment code the operator made for this relay." }
+        public_key: { $ref: "#/components/schemas/Pair", description: "The public form of the relay's pair. The call is signed with both its halves." }
+        group: { $ref: "#/components/schemas/Group" }
+        host: { $ref: "#/components/schemas/Host" }
+        port: { type: integer, minimum: 1, maximum: 65535, description: "The port homes and visitors reach the relay on; 443 when left out." }
+
+    Enrolled:
+      type: object
+      required: [id]
+      properties:
+        id: { type: string, pattern: "^[a-z0-9]([a-z0-9.-]{0,30}[a-z0-9])?$", description: "The relay's short name in `GET /services`: `a.eu1`." }
+
+    UsageReport:
+      type: object
+      required: [id, from, to, usage]
+      properties:
+        id: { type: string, pattern: "^[A-Za-z0-9_-]{16,64}$", description: "The report's own id, random, the same when the report is sent again." }
+        from: { $ref: "#/components/schemas/Time", description: "The start of what the report covers: the end of the relay's last report, or its start." }
+        to: { $ref: "#/components/schemas/Time", description: "The end of what the report covers; not before `from`." }
+        usage:
+          type: array
+          maxItems: 5000
+          items: { $ref: "#/components/schemas/Usage" }
+
+    Usage:
+      type: object
+      required: [installation, bytes, connections]
+      properties:
+        installation: { $ref: "#/components/schemas/Installation" }
+        bytes: { type: integer, minimum: 0, description: "Bytes the relay passed for the home's visitors, both ways together." }
+        connections: { type: integer, minimum: 0, description: "Visitor connections the relay passed to the home." }
+
+    UsageAnswer:
+      type: object
+      required: [totals]
+      properties:
+        totals:
+          description: For every installation the report named, the bytes of the calendar month (UTC) that `to` lies in, over all relays, this report included.
+          type: array
+          maxItems: 5000
+          items:
+            type: object
+            required: [installation, bytes]
+            properties:
+              installation: { $ref: "#/components/schemas/Installation" }
+              bytes: { type: integer, minimum: 0 }
+
+    StripeEvent:
+      description: Stripe's event object. Only what the service reads first is named; the rest is Stripe's.
+      type: object
+      required: [id, type]
+      additionalProperties: true
+      properties:
+        id: { type: string, maxLength: 255, description: "The event's id; the service handles an id once." }
+        type: { type: string, maxLength: 255, description: "`checkout.session.completed`, `invoice.paid`, `invoice.payment_failed`, `customer.subscription.updated`, `customer.subscription.deleted` and the others Stripe sends." }
+        created: { $ref: "#/components/schemas/Time" }
+        data:
+          type: object
+          additionalProperties: true
+
+    StripeAnswer:
+      type: object
+      required: [handled]
+      properties:
+        handled: { type: boolean, description: "False for an event seen before, and for a type the service does not act on." }
+
+    Health:
+      type: object
+      required: [status]
+      properties:
+        status: { const: ok }
+        build: { type: string, maxLength: 64, description: "The commit the service was built from." }
+
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code:
+              type: string
+              enum:
+                - bad_request
+                - signature_invalid
+                - signature_expired
+                - nonce_reused
+                - unknown_key
+                - forbidden
+                - not_found
+                - code_ended
+                - licence_ended
+                - too_large
+                - too_many_requests
+                - internal
+                - service_unavailable
+            message: { type: string, maxLength: 256, description: "English, for logs; the home shows its own text for the code." }
+            field: { type: string, maxLength: 128, description: "With `bad_request`: a JSON Pointer to the place in the request." }
+            retry_after_s: { type: integer, minimum: 0, description: "With `too_many_requests` and `service_unavailable`: not before this many seconds; a home counts it up to 6 hours." }
+            now: { $ref: "#/components/schemas/Time", description: "With `signature_expired`: the service's time." }
+            state: { type: string, enum: [none, ended], description: "With `licence_ended`: the licence's state. `ended`: a paid period or a grace period ran out, or the licence was cancelled. `none`: the home has no licence." }
+
+    SignedRequest:
+      description: |
+        Not a body of any call: the shape of the checked examples of a
+        signed request (`contracts/remote-link/examples/*.SignedRequest.json`),
+        which show the signature profile with a test pair nobody may trust.
+      type: object
+      required: [about, key, method, target_uri, headers, base]
+      properties:
+        about: { type: string }
+        key:
+          type: object
+          required: [public_key, thumbprint]
+          properties:
+            public_key: { $ref: "#/components/schemas/Pair" }
+            thumbprint: { $ref: "#/components/schemas/Thumbprint" }
+        method: { type: string, enum: [GET, POST] }
+        target_uri: { type: string, format: uri }
+        headers:
+          type: object
+          required: [signature-input, signature]
+          properties:
+            content-type: { type: string }
+            content-digest: { type: string }
+            signature-input: { type: string }
+            signature: { type: string }
+        body: { type: string, description: "The body's bytes, as text." }
+        base: { type: string, description: "The signature base (RFC 9421, 2.5): the lines that are signed by both signatures, joined by line feeds." }

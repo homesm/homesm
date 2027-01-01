@@ -1,0 +1,21 @@
+{
+  "id": "c_440",
+  "at": "2026-11-28T09:20:11.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "energy_role.answered",
+  "subject": { "kind": "device", "id": "d_mains_meter", "name": "Mains meter" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "parts": [{ "device": "d_mains_meter", "part": "l1" }, { "device": "d_mains_meter", "part": "l2" }, { "device": "d_mains_meter", "part": "l3" }]
+  },
+  "after": {
+    "format": 1,
+    "parts": [
+      { "device": "d_mains_meter", "part": "l1", "energy": { "role": "grid" } },
+      { "device": "d_mains_meter", "part": "l2", "energy": { "role": "grid" } },
+      { "device": "d_mains_meter", "part": "l3", "energy": { "role": "grid" } }
+    ]
+  }
+}

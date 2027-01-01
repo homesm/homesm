@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 101,
+  "method": "command",
+  "params": {
+    "op": "op_k2v7d9wq3m",
+    "device": "ai_m4q8zt",
+    "part": "main",
+    "capability": "language_model",
+    "command": "ask",
+    "args": {
+      "prompt": "Outside it is 14.2 °C, 81 % humidity and 3.1 m/s wind; rain in 4 hours is 0.6 mm. Is it a good day to hang the washing outside?",
+      "max_words": 25
+    },
+    "deadline_ms": 30000,
+    "cause": { "by": "rule", "id": "washing_weather", "parent": "op_run_01JCF4K2" }
+  }
+}

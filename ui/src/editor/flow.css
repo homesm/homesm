@@ -1,0 +1,380 @@
+/* The Flow view (flow.tsx): loaded with it, when its tab is opened. */
+
+/* the Flow view, as wide as the window. */
+.main:has(.flow), .editor:has(.flow) { max-inline-size: none; }
+.flow {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: var(--s-3);
+  block-size: min(78dvh, 820px);
+}
+.fl-palette {
+  overflow: auto;
+  padding: var(--s-3);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.fl-find { position: relative; margin-block-end: var(--s-2); }
+.fl-find > svg { position: absolute; inset-inline-start: 10px; inset-block-start: 50%; translate: 0 -50%; color: var(--text-3); pointer-events: none; }
+.fl-find .input { min-block-size: 34px; padding-inline: 30px var(--s-2); font-size: var(--fs-sm); }
+.fl-help { margin-block-end: var(--s-2); font-size: var(--fs-sm); }
+.fl-help summary { cursor: pointer; color: var(--text-2); }
+.fl-help p { margin-block: var(--s-1) 0; }
+.fl-pal-group + .fl-pal-group { margin-block-start: var(--s-1); }
+.fl-pal-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  inline-size: 100%;
+  padding: 6px 2px;
+  border: 0;
+  background: none;
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  text-align: start;
+}
+.fl-pal-head:hover { color: var(--text); }
+.fl-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: 7px var(--s-2);
+  margin-block-end: 6px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid #1f7a4d;
+  background: var(--surface);
+  font-size: var(--fs-sm);
+  cursor: grab;
+  user-select: none;
+}
+.fl-item:hover { background: var(--surface-3); }
+.fl-canvas {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+  background: var(--surface-2, #f4f6f5);
+  touch-action: none;
+  cursor: grab;
+}
+.fl-canvas:active { cursor: grabbing; }
+.fl-svg { display: block; }
+.fl-grid-dot { fill: color-mix(in srgb, var(--text-3) 35%, transparent); }
+.fl-wire { fill: none; stroke: color-mix(in srgb, var(--text-3) 70%, transparent); stroke-width: 2; }
+.fl-wire.tone-fork { stroke: #7a44b8; }
+.fl-wire.tone-check { stroke: #a94e0d; stroke-dasharray: 5 4; }
+.fl-wire.tone-ok { stroke: #1f7a4d; }
+.fl-label.tone-ok { color: #1f7a4d; border-color: color-mix(in srgb, #1f7a4d 40%, transparent); }
+.fl-wire.is-lit { stroke: #1f7a4d; stroke-dasharray: 6 5; animation: fl-flow 0.8s linear infinite; }
+@keyframes fl-flow { to { stroke-dashoffset: -22; } }
+.fl-label {
+  display: inline-block;
+  float: inline-end;
+  max-inline-size: 140px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: var(--surface);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+}
+.fl-label.tone-fork { color: #7a44b8; border-color: color-mix(in srgb, #7a44b8 40%, transparent); }
+.fl-label.tone-check { color: #a94e0d; border-color: color-mix(in srgb, #a94e0d 40%, transparent); }
+.fl-box {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  inline-size: 100%;
+  padding: 8px 12px 8px 10px;
+  border: 1px solid var(--border);
+  border-inline-start: 5px solid #1f7a4d;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  text-align: start;
+  font: inherit;
+  font-size: 13px;
+  line-height: 17px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
+}
+.fl-box.k-trigger { border-inline-start-color: #d9a400; }
+.fl-box.k-cond { border-inline-start-color: #1f5fbf; }
+.fl-box:hover { box-shadow: 0 2px 8px rgb(0 0 0 / 0.12); }
+.fl-box.is-sel { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fl-box-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 22px;
+  block-size: 22px;
+  border-radius: 6px;
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+.fl-box-text { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.fl-port {
+  position: absolute;
+  inset-block-start: calc(50% - 5px);
+  inline-size: 10px;
+  block-size: 10px;
+  border-radius: 3px;
+  background: var(--surface);
+  border: 1.5px solid color-mix(in srgb, var(--text-3) 70%, transparent);
+}
+.fl-port-in { inset-inline-start: -10px; }
+.fl-port-out { inset-inline-end: -6px; }
+.k-trigger .fl-port-in { display: none; }
+.fl-dot circle, .fl-dot rect { fill: var(--surface); stroke: color-mix(in srgb, var(--text-3) 70%, transparent); stroke-width: 2; cursor: pointer; }
+.fl-dot.k-fork circle, .fl-dot.k-join circle { stroke: #7a44b8; fill: color-mix(in srgb, #7a44b8 10%, var(--surface)); }
+.fl-dot.k-check rect { stroke: #a94e0d; fill: color-mix(in srgb, #a94e0d 10%, var(--surface)); }
+.fl-dot.k-end circle { stroke: #1f7a4d; fill: color-mix(in srgb, #1f7a4d 12%, var(--surface)); }
+.fl-dot.k-empty circle { stroke-dasharray: 3 3; }
+.fl-dot.is-sel circle, .fl-dot.is-sel rect { stroke: var(--accent); stroke-width: 3; }
+.fl-dot-icon { display: grid; place-items: center; color: var(--text-2); }
+.fl-group { fill: color-mix(in srgb, #1f5fbf 5%, transparent); stroke: color-mix(in srgb, #1f5fbf 45%, transparent); stroke-dasharray: 6 4; }
+.fl-group.is-sel { stroke: var(--accent); stroke-dasharray: none; stroke-width: 2; }
+.fl-group-head {
+  display: flex; align-items: center; gap: 6px; max-inline-size: 100%;
+  padding: 2px 8px; border: 0; border-radius: 999px; background: var(--surface);
+  font: inherit; font-size: 12px; color: #1f5fbf; cursor: pointer;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.fl-plus {
+  display: grid;
+  place-items: center;
+  inline-size: 26px;
+  block-size: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--accent-text);
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity 0.12s, transform 0.12s;
+}
+.fl-plus:hover, .fl-canvas.is-dragging .fl-plus { opacity: 1; transform: scale(1.15); border-color: var(--accent); }
+.fl-status {
+  display: flex; align-items: center; gap: 5px; margin-block-start: 4px; padding-inline-start: 4px;
+  font-size: 11px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.fl-status-dot { flex: none; inline-size: 8px; block-size: 8px; border-radius: 50%; background: currentColor; }
+.fl-status.res-ok .fl-status-dot { background: #1f7a4d; }
+.fl-status.res-warn .fl-status-dot { background: #c28a00; }
+.fl-status.res-bad .fl-status-dot { background: #bb3527; }
+.fl-status.res-off .fl-status-dot { background: #8a948f; }
+.fl-box.res-ok { box-shadow: 0 0 0 3px color-mix(in srgb, #1f7a4d 30%, transparent); }
+.fl-box.res-warn { box-shadow: 0 0 0 3px color-mix(in srgb, #c28a00 30%, transparent); }
+.fl-box.res-bad { box-shadow: 0 0 0 3px color-mix(in srgb, #bb3527 30%, transparent); }
+.fl-dot.res-ok circle { stroke: #1f7a4d; stroke-width: 3; }
+.fl-tools {
+  position: absolute;
+  inset-block-start: var(--s-2);
+  inset-inline: var(--s-2);
+  pointer-events: none;
+}
+/* Between the tools the canvas is grabbed. */
+.fl-tools :is(.fit-part, .fit-more, .fit-menu) { pointer-events: auto; }
+.fl-tools .fit-menu { z-index: 45; }
+.fl-zoom { display: flex; align-items: center; gap: 2px; padding: 2px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); }
+.fl-zoom-k { font-size: 12px; min-inline-size: 38px; text-align: center; color: var(--text-2); }
+.fl-panel {
+  position: absolute;
+  inset-block-start: var(--s-2);
+  inset-inline-end: var(--s-2);
+  inline-size: min(340px, calc(100% - 16px));
+  max-block-size: calc(100% - 16px);
+  overflow: auto;
+  padding: var(--s-3);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.16);
+  cursor: default;
+}
+.fl-panel-head { display: flex; align-items: center; justify-content: space-between; margin-block-end: var(--s-2); }
+.fl-panel-title { font-weight: var(--fw-semibold); font-size: var(--fs-sm); color: var(--text-2); text-transform: uppercase; letter-spacing: 0.04em; }
+.fl-panel-body { line-height: 2.1; }
+.fl-panel-result { margin-block: var(--s-2) 0; font-size: var(--fs-sm); padding: 6px 10px; border-radius: var(--r-md); background: var(--surface-3); }
+.fl-panel-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-block-start: var(--s-3); }
+/* A phone: the palette folds away (steps are added with the + on a wire), the panel is a sheet at the
+ * bottom. */
+@media (max-width: 720px) {
+  .flow { grid-template-columns: 1fr; block-size: 76dvh; }
+  .fl-palette { display: none; }
+  .fl-panel { inset-block-start: auto; inset-block-end: 0; inset-inline: 0; inline-size: auto; max-block-size: 55%; border-radius: var(--r-lg) var(--r-lg) 0 0; }
+}
+
+.fl-plus.is-target { opacity: 1; transform: scale(1.5); background: var(--accent); color: #fff; border-color: var(--accent); }
+.fl-wire.is-target { stroke: var(--accent); stroke-width: 4; }
+.fl-ghost {
+  position: fixed;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: var(--r-md);
+  border-inline-start: 4px solid #1f7a4d;
+  background: var(--surface);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.2);
+  font-size: var(--fs-sm);
+  pointer-events: none;
+}
+.fl-item { touch-action: none; }
+
+.fl-box.is-moving, .fl-dot.is-moving, .fl-group.is-moving { opacity: 0.35; }
+.fl-box { touch-action: none; }
+.fl-ghost.is-move { border-inline-start-color: var(--accent); }
+
+.fl-select {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface); font: inherit; font-size: 13px; cursor: pointer; color: var(--text-2);
+}
+@media (pointer: coarse) {
+  .fl-select, .fl-tools .btn { min-block-size: var(--tap); }
+}
+.fl-select.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.fl-box-select { position: absolute; border: 1.5px dashed var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); pointer-events: none; }
+.fl-group-head.is-many { outline: 2px solid var(--accent); }
+
+/* The canvas is not text: a click or a drag there never selects the page's words. */
+.flow, .fl-canvas, .fl-canvas * { -webkit-user-select: none; user-select: none; }
+.fl-panel, .fl-panel * { -webkit-user-select: text; user-select: text; }
+
+/* Loose steps, wires being drawn, steps with something to fix. */
+.fl-box.k-loose { border-style: dashed; border-inline-start-style: solid; border-inline-start-color: #8a948f; background: color-mix(in srgb, var(--surface) 92%, #c28a00); }
+.fl-loose-tag {
+  position: absolute; inset-block-start: -10px; inset-inline-end: 10px; padding: 0 7px; border-radius: 999px;
+  background: #c28a00; color: #fff; font-size: 10px; font-weight: var(--fw-semibold); line-height: 17px;
+}
+.fl-box.is-alert { animation: fl-alert 0.6s ease-in-out 5 alternate; }
+@keyframes fl-alert { to { box-shadow: 0 0 0 6px color-mix(in srgb, #bb3527 55%, transparent); } }
+.fl-box.has-issue { box-shadow: 0 0 0 2px color-mix(in srgb, #c28a00 70%, transparent); }
+.fl-issue { position: absolute; inset-block-start: -8px; inset-inline-start: -8px; display: grid; place-items: center; inline-size: 18px; block-size: 18px; border-radius: 50%; background: #c28a00; color: #fff; }
+.fl-port-out { cursor: crosshair; inline-size: 12px; block-size: 12px; inset-block-start: calc(50% - 6px); inset-inline-end: -7px; }
+.fl-port-out:hover { background: var(--accent); border-color: var(--accent); }
+.fl-wire.is-drawing { stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.fl-box.is-wire-ok, .fl-dot.is-wire-ok circle { outline: 2px dashed var(--accent); outline-offset: 3px; }
+
+.fl-status { margin-inline-start: 14px; }
+.fl-port-out { inline-size: 14px; block-size: 14px; inset-block-start: calc(50% - 7px); inset-inline-end: -9px; }
+
+/* A step that moves glides to its new place; the one being dragged follows the pointer at once. */
+.fl-pos { transition: transform 0.38s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.fl-pos.is-still { transition: none; }
+.fl-port-in { cursor: crosshair; inline-size: 14px; block-size: 14px; inset-block-start: calc(50% - 7px); inset-inline-start: -9px; }
+.fl-port-in:hover { background: var(--accent); border-color: var(--accent); }
+
+.fl-plus.is-wire-ok { opacity: 1; outline: 2px dashed var(--accent); outline-offset: 2px; }
+
+/* Loose chains, wires to click, the right-click menu. */
+.fl-box.is-loose { border-style: dashed; border-inline-start-style: solid; border-inline-start-color: #8a948f; background: color-mix(in srgb, var(--surface) 92%, #c28a00); }
+.fl-wire-hit { fill: none; stroke: transparent; stroke-width: 16; cursor: pointer; pointer-events: stroke; }
+.fl-wire.is-sel { stroke: var(--accent); stroke-width: 4; }
+.fl-menu {
+  position: absolute; z-index: 40; min-inline-size: 180px; padding: 4px; border-radius: var(--r-md);
+  background: var(--surface); border: 1px solid var(--border); box-shadow: 0 10px 28px rgb(0 0 0 / 0.18);
+}
+.fl-menu-item { display: block; inline-size: 100%; padding: 8px 12px; border: 0; border-radius: 8px; background: none; font: inherit; font-size: 14px; text-align: start; cursor: pointer; }
+.fl-menu-item:hover { background: var(--surface-3); }
+.fl-menu-item.is-danger { color: #bb3527; }
+
+/* What starts the rule: added from the canvas too. */
+.fl-add-trigger { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px dashed var(--border-strong); border-radius: 999px; background: var(--surface); color: var(--text-2); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
+.fl-add-trigger:hover { color: var(--text); background: var(--surface-3); }
+.fl-add-trigger.is-first { inline-size: 100%; block-size: 40px; justify-content: center; border-radius: var(--r-md); border-inline-start: 4px solid #d9a400; color: var(--text); }
+
+.fl-mode { display: block; padding: 2px 4px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: var(--fs-xs); text-align: start; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.fl-mode:hover { color: var(--text); }
+.fl-mode-q { color: var(--text-3); }
+
+/* A past run on the flow. */
+.fl-runbar {
+  position: absolute; z-index: 43; inset-block-start: 56px; inset-inline-start: 12px; display: flex; align-items: center; gap: 4px;
+  padding: 4px 6px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 6px 18px rgb(0 0 0 / 0.12);
+  font-size: var(--fs-sm);
+}
+.fl-runbar-text { padding-inline: 4px; }
+.fl-box.is-notrun, .fl-dot.is-notrun { opacity: 0.4; }
+
+/* What to fix: a count in the toolbar, a list that takes you to each step. */
+.fl-fix-btn.has-fix { color: #a15c00; border-color: color-mix(in srgb, #a15c00 45%, transparent); }
+.fl-fix-btn.is-ready { color: #1f7a4d; cursor: default; }
+.fl-fixes {
+  position: absolute; z-index: 44; inset-block-start: 56px; inset-inline-end: 12px; inline-size: min(320px, calc(100% - 24px)); max-block-size: 60%;
+  overflow: auto; padding: 10px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--border);
+  box-shadow: 0 14px 36px rgb(0 0 0 / 0.2); display: grid; gap: 4px;
+}
+.fl-fix { display: flex; gap: 8px; align-items: flex-start; inline-size: 100%; padding: 6px 8px; border: 0; border-radius: 8px; background: none; font: inherit; text-align: start; color: #a15c00; cursor: pointer; }
+.fl-fix.is-fail { color: #bb3527; }
+.fl-fix:hover { background: var(--surface-3); }
+.fl-fix > svg { flex: none; margin-block-start: 3px; }
+.fl-fix-body { display: grid; gap: 2px; color: var(--text); }
+.fl-fix-what { font-size: var(--fs-sm); font-weight: var(--fw-semibold); }
+.fl-fix-text { font-size: var(--fs-sm); color: var(--text-2); }
+.fl-fix-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-block-start: 4px; }
+
+.fl-pretend { display: grid; gap: 4px; }
+.fl-pretend .input { min-block-size: 32px; font-size: var(--fs-sm); }
+
+/* "What happens next?": the picker opened in place. */
+.fl-quick {
+  position: absolute; z-index: 45; inline-size: 300px; max-block-size: 370px; display: flex; flex-direction: column;
+  padding: 10px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--border);
+  box-shadow: 0 14px 36px rgb(0 0 0 / 0.2);
+}
+.fl-quick-title { font-weight: var(--fw-semibold); margin-block-end: 6px; }
+.fl-quick-list { overflow: auto; min-block-size: 0; }
+.fl-quick-group { margin: 6px 2px 2px; color: var(--text-2); font-size: var(--fs-xs); font-weight: var(--fw-semibold); }
+.fl-quick-item { display: flex; align-items: flex-start; gap: 8px; inline-size: 100%; padding: 6px 8px; border: 0; border-radius: 8px; background: none; font: inherit; text-align: start; cursor: pointer; }
+.fl-quick-item > svg { margin-block-start: 2px; flex: none; }
+.fl-quick-item.is-hi { background: var(--surface-3); }
+.fl-quick-label { display: block; font-size: var(--fs-sm); }
+.fl-quick-help { display: block; color: var(--text-2); font-size: var(--fs-xs); line-height: 1.3; }
+
+/* Links between paths: a small mark, a dashed wire, "wait for both". */
+.fl-wire.tone-meet { stroke: #7a44b8; stroke-dasharray: 7 5; stroke-width: 2.2; }
+.fl-label.tone-meet { color: #7a44b8; border-color: color-mix(in srgb, #7a44b8 40%, transparent); border-style: dashed; }
+.fl-dot.k-meet circle { stroke: #7a44b8; fill: color-mix(in srgb, #7a44b8 10%, var(--surface)); }
+.fl-dot.k-mark circle { stroke: #7a44b8; fill: #7a44b8; }
+
+.fl-choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.fl-label.is-open { cursor: pointer; font: inherit; font-size: 11px; font-weight: var(--fw-semibold); overflow: hidden; text-overflow: ellipsis; }
+.fl-label.is-open:hover { background: var(--surface-3); }
+.fl-check-opt { display: grid; gap: 6px; padding: 8px; border: 1px solid var(--border); border-radius: var(--r-md); }
+.fl-check-head { display: flex; align-items: center; justify-content: space-between; }
+.fl-check-head .fl-label { float: none; }
+.fl-check-tools { display: inline-flex; gap: 2px; }
+.fl-box.is-off { opacity: 0.5; border-style: dashed; }
+.fl-dot.is-off { opacity: 0.5; }
+.fl-group.is-off { stroke-dasharray: 6 4; opacity: 0.6; }
+.fl-choice { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font: inherit; font-size: 13px; cursor: pointer; }
+.fl-choice.is-on { background: #7a44b8; border-color: #7a44b8; color: #fff; }
+.fl-join-tag { float: none; display: block; text-align: center; }
+.fl-meet-tag { text-align: center; line-height: 0; }
+.fl-meet-tag.is-side { text-align: end; }
+.fl-meet-tag .fl-label { float: none; max-inline-size: none; line-height: normal; }
+
+.fl-plus.is-link { border-style: dashed; border-color: #7a44b8; color: #7a44b8; }
+/* A step's note: a small mark at its corner, the note on hover and in its panel. */
+.fl-note { position: absolute; inset-block-start: -7px; inset-inline-start: 12px; display: grid; place-items: center; inline-size: 18px; block-size: 18px; border-radius: 999px; background: #fff3c4; color: #7a5b00; border: 1px solid #e5cf73; }
+
+/* Frames: named, coloured boxes around steps (flow-extras.tsx) */
+.fl-frame rect { stroke-width: 1.5; }
+.fl-frame-title { font-size: 12px; font-weight: 600; pointer-events: none; }
+.fl-frame-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 0 12px 8px; }
+.fl-frame-colors { display: inline-flex; gap: 4px; }
+.fl-swatch { width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; padding: 0; cursor: pointer; }
+.fl-swatch.is-on { border-color: var(--text); }
+/* The passes of a repeat in a run, and a step's pretended outcome */
+.fl-passes { display: flex; align-items: center; gap: 6px; padding: 0 12px 8px; }
+.fl-outcome { display: grid; gap: 4px; padding: 0 12px 8px; }

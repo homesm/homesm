@@ -1,0 +1,19 @@
+{
+  "id": "c_502",
+  "at": "2026-11-08T10:12:40.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "radio.changed",
+  "subject": {
+    "kind": "radio",
+    "id": "zigbee/6f1c2b7e-4d0a-4f7b-9a51-2f3c8e1d0b42/coordinator"
+  },
+  "undo": "possible",
+  "before": {
+    "format": 1
+  },
+  "after": {
+    "format": 1,
+    "place": "p_living_room"
+  }
+}

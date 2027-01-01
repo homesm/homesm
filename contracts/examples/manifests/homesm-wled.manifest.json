@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "id": "homesm.wled",
+  "name": "WLED",
+  "summary": "LED strips and lamps running WLED, found on the home network.",
+  "version": "0.1.0",
+  "item": "module",
+  "publisher": {
+    "id": "homesm",
+    "name": "HomeSM",
+    "url": "https://home-sm.com"
+  },
+  "licence": "Apache-2.0",
+  "homesm": ">=0.1.0 <1.0.0",
+  "languages": [
+    "en",
+    "de",
+    "uk"
+  ],
+  "files": [
+    {
+      "path": "texts/en.json",
+      "sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+    }
+  ],
+  "module": {
+    "protocol": [
+      1
+    ],
+    "runs": {
+      "role": "wled"
+    },
+    "memory_mib": 4,
+    "runs_on_smhub": true,
+    "offers": [
+      "onoff",
+      "level",
+      "color",
+      "color_temperature",
+      "light_effect",
+      "stored_scenes",
+      "signal"
+    ]
+  }
+}

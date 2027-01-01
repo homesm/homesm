@@ -1,0 +1,212 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": {
+      "session": "a25n01",
+      "seq": 0
+    },
+    "devices": [
+      {
+        "device": "nas_2040abcd1234",
+        "identifiers": [
+          {
+            "scheme": "mac",
+            "value": "00:11:32:7a:8b:9c"
+          }
+        ],
+        "maker": "Synology",
+        "model": "DS920+",
+        "versions": {
+          "software": "DSM 7.2.2-72806"
+        },
+        "kind": "nas",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "DS920+",
+            "capabilities": [
+              {
+                "capability": "processor",
+                "values": [
+                  "load_1",
+                  "load_5",
+                  "load_15"
+                ]
+              },
+              {
+                "capability": "memory",
+                "values": [
+                  "total",
+                  "usage"
+                ]
+              },
+              {
+                "capability": "uptime"
+              },
+              {
+                "capability": "temperature_measurement"
+              },
+              {
+                "capability": "restart"
+              },
+              {
+                "capability": "shutdown"
+              }
+            ]
+          },
+          {
+            "part": "volume_1",
+            "label": "Volume 1",
+            "capabilities": [
+              {
+                "capability": "storage",
+                "values": [
+                  "used",
+                  "total",
+                  "usage"
+                ]
+              },
+              {
+                "capability": "storage_health"
+              }
+            ]
+          },
+          {
+            "part": "disk_sata1",
+            "label": "Drive 1, WD40EFRX",
+            "capabilities": [
+              {
+                "capability": "storage_health"
+              },
+              {
+                "capability": "temperature_measurement"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "ups_9b2219a12345",
+        "identifiers": [
+          {
+            "scheme": "serial",
+            "value": "9B2219A12345"
+          }
+        ],
+        "maker": "APC",
+        "model": "Back-UPS ES 700G",
+        "versions": {
+          "software": "871.O4 .I"
+        },
+        "kind": "ups",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "ups",
+                "values": [
+                  "runtime",
+                  "load",
+                  "replace_battery"
+                ]
+              },
+              {
+                "capability": "battery",
+                "values": [
+                  "level",
+                  "low",
+                  "voltage"
+                ]
+              },
+              {
+                "capability": "power_measurement",
+                "values": [
+                  "voltage"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "adguard_k3j9w2m4q8x1",
+        "identifiers": [
+          {
+            "scheme": "ip",
+            "value": "192.168.1.2"
+          }
+        ],
+        "maker": "AdGuard",
+        "model": "AdGuard Home",
+        "versions": {
+          "software": "v0.107.57"
+        },
+        "kind": "dns_filter",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "dns_queries",
+                "values": [
+                  "blocked_share",
+                  "response_time"
+                ]
+              }
+            ]
+          },
+          {
+            "part": "protection",
+            "label": "Protection",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              }
+            ]
+          },
+          {
+            "part": "filtering",
+            "label": "Filtering",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              }
+            ]
+          },
+          {
+            "part": "safe_browsing",
+            "label": "Safe browsing",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              }
+            ]
+          },
+          {
+            "part": "parental",
+            "label": "Parental control",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              }
+            ]
+          },
+          {
+            "part": "safe_search",
+            "label": "Safe search",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

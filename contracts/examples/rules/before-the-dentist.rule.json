@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "before_the_dentist",
+  "name": "Two hours before the dentist",
+  "enabled": true,
+  "when": [
+    {
+      "id": "soon",
+      "kind": "calendar",
+      "moment": "starts",
+      "offset": "-PT2H",
+      "calendars": ["d_family"],
+      "people": ["u_amy"],
+      "words": { "match": "any", "words": ["dentist", "doctor"] },
+      "catch_up": { "policy": "late", "within": "PT30M" }
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": ["u_amy"],
+      "message": [
+        { "expr": { "trigger": "event_title" } },
+        { "text": " at " },
+        { "expr": { "trigger": "event_starts" } }
+      ]
+    }
+  ]
+}

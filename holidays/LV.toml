@@ -1,0 +1,349 @@
+# The public holidays of Latvia, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# law's dates ("On Public Holidays, Commemoration Days and Celebration Days"):
+# 4 May a public holiday from 2002 (law of 21 March 2002); from 2007 (law of
+# 24 May 2007) Christmas Eve a public holiday, and 4 May and 18 November on a
+# Saturday or a Sunday moved to the next workday; the one-off days of 2018
+# (law of 21 June 2018) and 2023 (law of 28 May 2023). The Cabinet's yearly
+# moves of a workday to a Saturday, 2001 to 2026 (2026 checked against its
+# order 330 of 12 June 2025), are taken from python-holidays (notices below)
+# with the order each cites. Mother's Day is a celebration day, not a holiday.
+
+format = 1
+country = "LV"
+updated = 2026-12-30
+languages = ["lv"]
+source = "https://likumi.lv/doc.php?id=72608"
+observed_name = { lv = "{name} (brīvdiena)", en = "{name} (day off)" }
+transfer_name = { lv = "Brīvdiena", en = "Day off (working day moved)" }
+notices = ["The Cabinet's moves of workdays, 2001 to 2026, are taken from python-holidays 0.109 (https://github.com/vacanza/holidays), each with the decree it cites: Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "LV"
+name = { en = "Latvia", lv = "Latvija" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { lv = "Jaungada diena", en = "New Year’s Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { lv = "Lielā Piektdiena", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { lv = "Lieldienas", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { lv = "Otrās Lieldienas", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { lv = "Darba svētki", en = "Labour Day" }
+
+[[day]]
+id = "restoration_day"
+rule = "05-04"
+kind = "public"
+name = { lv = "Latvijas Republikas Neatkarības atjaunošanas diena", en = "Restoration of Independence Day" }
+since = 2002-01-01
+until = 2006-12-31
+source = "https://likumi.lv/ta/id/60998"
+
+[[day]]
+id = "restoration_day_2"
+rule = "05-04"
+kind = "public"
+name = { lv = "Latvijas Republikas Neatkarības atjaunošanas diena", en = "Restoration of Independence Day" }
+since = 2007-01-01
+observed = "next_workday"
+source = "https://likumi.lv/ta/id/158621"
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { lv = "Vasarsvētki", en = "Whit Sunday" }
+
+[[day]]
+id = "midsummer_eve"
+rule = "06-23"
+kind = "public"
+name = { lv = "Līgo diena", en = "Midsummer Eve" }
+
+[[day]]
+id = "midsummer"
+rule = "06-24"
+kind = "public"
+name = { lv = "Jāņu diena", en = "Midsummer Day" }
+
+[[day]]
+id = "proclamation_day"
+rule = "11-18"
+kind = "public"
+name = { lv = "Latvijas Republikas proklamēšanas diena", en = "Proclamation Day of the Republic of Latvia" }
+until = 2006-12-31
+
+[[day]]
+id = "proclamation_day_2"
+rule = "11-18"
+kind = "public"
+name = { lv = "Latvijas Republikas proklamēšanas diena", en = "Proclamation Day of the Republic of Latvia" }
+since = 2007-01-01
+observed = "next_workday"
+source = "https://likumi.lv/ta/id/158621"
+
+[[day]]
+id = "song_festival"
+rule = "table"
+dates = { 2018 = "07-09", 2023 = "07-10" }
+kind = "public"
+name = { lv = "Vispārējo latviešu Dziesmu un deju svētku noslēguma diena", en = "Closing day of the Latvian Song and Dance Festival" }
+source = "https://likumi.lv/ta/id/299942"
+
+[[day]]
+id = "papal_visit_2018"
+rule = "table"
+dates = { 2018 = "09-24" }
+kind = "public"
+name = { lv = "Viņa Svētības pāvesta Franciska pastorālās vizītes Latvijā diena", en = "Day of the pastoral visit of Pope Francis" }
+source = "https://likumi.lv/ta/id/299942"
+
+[[day]]
+id = "hockey_2023"
+rule = "table"
+dates = { 2023 = "05-29" }
+kind = "public"
+name = { lv = "Diena, kad Latvijas hokeja komanda ieguva bronzas medaļu 2023. gada Pasaules hokeja čempionātā", en = "Day of the Latvian ice hockey team's bronze medal of 2023" }
+source = "https://likumi.lv/ta/id/342196"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { lv = "Ziemassvētku vakars", en = "Christmas Eve" }
+since = 2007-01-01
+source = "https://likumi.lv/ta/id/158621"
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { lv = "Pirmie Ziemassvētki", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { lv = "Otrie Ziemassvētki", en = "Second Day of Christmas" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "public"
+name = { lv = "Vecgada diena", en = "New Year’s Eve" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { lv = "Mātes diena", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in sep"
+kind = "observance"
+name = { lv = "Tēva diena", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[transfer]]
+off = 2001-12-24
+work = 2001-12-22
+source = "https://likumi.lv/ta/id/56308"
+
+[[transfer]]
+off = 2002-12-30
+work = 2002-12-28
+source = "https://likumi.lv/ta/id/60769"
+
+[[transfer]]
+off = 2003-11-17
+work = 2003-11-15
+source = "https://likumi.lv/ta/id/80562"
+
+[[transfer]]
+off = 2004-01-02
+work = 2004-01-10
+source = "https://likumi.lv/ta/id/83431"
+
+[[transfer]]
+off = 2004-05-03
+work = 2004-05-08
+source = "https://likumi.lv/ta/id/83431"
+
+[[transfer]]
+off = 2004-06-25
+work = 2004-06-19
+source = "https://likumi.lv/ta/id/83431"
+
+[[transfer]]
+off = 2004-11-19
+work = 2004-11-13
+source = "https://likumi.lv/ta/id/83431"
+
+[[transfer]]
+off = 2006-11-27
+work = 2006-12-02
+source = "https://likumi.lv/ta/id/145144"
+
+[[transfer]]
+off = 2007-04-30
+work = 2007-04-14
+source = "https://likumi.lv/ta/id/131354"
+
+[[transfer]]
+off = 2008-05-02
+work = 2008-05-10
+source = "https://likumi.lv/ta/id/173689"
+
+[[transfer]]
+off = 2008-11-17
+work = 2008-11-22
+source = "https://likumi.lv/ta/id/173689"
+
+[[transfer]]
+off = 2009-01-02
+work = 2009-01-10
+source = "https://likumi.lv/ta/id/185051"
+
+[[transfer]]
+off = 2009-06-22
+work = 2009-06-27
+source = "https://likumi.lv/ta/id/185051"
+
+[[transfer]]
+off = 2010-05-03
+work = 2010-05-29
+source = "https://likumi.lv/ta/id/203023"
+
+[[transfer]]
+off = 2010-06-25
+work = 2010-06-19
+source = "https://likumi.lv/ta/id/203023"
+
+[[transfer]]
+off = 2010-11-19
+work = 2010-11-13
+source = "https://likumi.lv/ta/id/203023"
+
+[[transfer]]
+off = 2012-04-30
+work = 2012-04-28
+source = "https://likumi.lv/ta/id/228399"
+
+[[transfer]]
+off = 2013-12-23
+work = 2013-12-14
+source = "https://likumi.lv/ta/id/247102"
+
+[[transfer]]
+off = 2013-12-30
+work = 2013-12-28
+source = "https://likumi.lv/ta/id/247102"
+
+[[transfer]]
+off = 2014-05-02
+work = 2014-05-10
+source = "https://likumi.lv/ta/id/257810"
+
+[[transfer]]
+off = 2014-11-17
+work = 2014-11-22
+source = "https://likumi.lv/ta/id/257810"
+
+[[transfer]]
+off = 2015-01-02
+work = 2015-01-10
+source = "https://likumi.lv/ta/id/266487"
+
+[[transfer]]
+off = 2015-06-22
+work = 2015-06-27
+source = "https://likumi.lv/ta/id/266487"
+
+[[transfer]]
+off = 2017-05-05
+work = 2017-05-13
+source = "https://likumi.lv/ta/id/282928"
+
+[[transfer]]
+off = 2018-04-30
+work = 2018-04-21
+source = "https://likumi.lv/ta/id/290413"
+
+[[transfer]]
+off = 2020-06-22
+work = 2020-06-13
+source = "https://likumi.lv/ta/id/308097"
+
+[[transfer]]
+off = 2021-05-03
+work = 2021-05-08
+source = "https://likumi.lv/ta/id/315837"
+
+[[transfer]]
+off = 2021-06-25
+work = 2021-06-19
+source = "https://likumi.lv/ta/id/315837"
+
+[[transfer]]
+off = 2021-11-19
+work = 2021-11-13
+source = "https://likumi.lv/ta/id/315837"
+
+[[transfer]]
+off = 2023-05-05
+work = 2023-05-20
+source = "https://likumi.lv/ta/id/333470"
+
+[[transfer]]
+off = 2024-12-23
+work = 2024-12-14
+source = "https://likumi.lv/ta/id/342680"
+
+[[transfer]]
+off = 2024-12-30
+work = 2024-12-28
+source = "https://likumi.lv/ta/id/342680"
+
+[[transfer]]
+off = 2025-05-02
+work = 2025-05-10
+source = "https://likumi.lv/ta/id/351684"
+
+[[transfer]]
+off = 2025-11-17
+work = 2025-11-08
+source = "https://likumi.lv/ta/id/351684"
+
+[[transfer]]
+off = 2026-01-02
+work = 2026-01-17
+source = "https://likumi.lv/ta/id/361161"
+
+[[transfer]]
+off = 2026-06-22
+work = 2026-06-27
+source = "https://likumi.lv/ta/id/361161"

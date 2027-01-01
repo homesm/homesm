@@ -1,0 +1,4 @@
+{
+  "name": "read_traces",
+  "arguments": { "type": "rule", "id": "hall_light_at_night", "limit": 3 }
+}

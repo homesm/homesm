@@ -1,0 +1,256 @@
+# The holidays of Åland Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Åland
+# - https://en.wikipedia.org/wiki/Åland's_Autonomy_Day
+
+format = 1
+country = "AX"
+updated = 2026-12-30
+languages = ["fi", "sv"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Åland"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "AX"
+name = { fi = "Ahvenanmaa", sv = "Åland", en = "Åland Islands" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fi = "Uudenvuodenpäivä", sv = "Nyårsdagen", en = "New Year's Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { fi = "Loppiainen", sv = "Trettondag", en = "Epiphany" }
+since = 1990-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { fi = "Pitkäperjantai", sv = "Långfredagen", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { fi = "Pääsiäispäivä", sv = "Påskdagen", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fi = "Toinen pääsiäispäivä", sv = "Annandag påsk", en = "Easter Monday" }
+
+[[day]]
+id = "may_day"
+rule = "05-01"
+kind = "public"
+name = { fi = "Vappu", sv = "Första maj", en = "May Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fi = "Helatorstai", sv = "Kristi himmelsfärdsdag", en = "Ascension Day" }
+since = 1991-01-01
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { fi = "Helluntaipäivä", sv = "Pingst", en = "Pentecost" }
+
+[[day]]
+id = "alands_autonomy_day"
+rule = "06-09"
+kind = "public"
+name = { fi = "Ahvenanmaan itsehallintopäivä", sv = "Ålands självstyrelsedag", en = "Åland's Autonomy Day" }
+since = 1993-01-01
+
+[[day]]
+id = "midsummer_eve"
+rule = "fri >= 06-19"
+kind = "public"
+name = { fi = "Juhannusaatto", sv = "Midsommarafton", en = "Midsummer Eve" }
+
+[[day]]
+id = "midsummer_day"
+rule = "sat >= 06-20"
+kind = "public"
+name = { fi = "Juhannuspäivä", sv = "Midsommardagen", en = "Midsummer Day" }
+
+[[day]]
+id = "all_saints"
+rule = "sat <= 11-06"
+kind = "public"
+name = { fi = "Pyhäinpäivä", sv = "Alla helgons dag", en = "All Saints' Day" }
+
+[[day]]
+id = "independence_day"
+rule = "12-06"
+kind = "public"
+name = { fi = "Itsenäisyyspäivä", sv = "Självständighetsdagen", en = "Independence Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { fi = "Jouluaatto", sv = "Julafton", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fi = "Joulupäivä", sv = "Juldagen", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { fi = "Tapaninpäivä", sv = "Annandag jul", en = "Second Day of Christmas" }
+
+[[day]]
+id = "runeberg_day"
+rule = "02-05"
+kind = "observance"
+name = { fi = "Runebergin päivä", sv = "Runebergsdagen", en = "Runeberg Day" }
+since = 1976-01-01
+
+[[day]]
+id = "kalevala_day_day_of_finnish_culture"
+rule = "02-28"
+kind = "observance"
+name = { fi = "Kalevalan päivä, suomalaisen kulttuurin päivä", sv = "Kalevaladagen, den finska kulturens dag", en = "Kalevala Day, Day of Finnish Culture" }
+
+[[day]]
+id = "minna_canth_day_day_of_equality"
+rule = "03-19"
+kind = "observance"
+name = { fi = "Minna Canthin päivä, tasa-arvon päivä", sv = "Minna Canth-dagen, jämställdhetsdagen", en = "Minna Canth Day, Day of Equality" }
+since = 2007-01-01
+
+[[day]]
+id = "mikael_agricola_day_day_of_the_finnish_langu"
+rule = "04-09"
+kind = "observance"
+name = { fi = "Mikael Agricolan päivä, suomen kielen päivä", sv = "Mikael Agricoladagen, finska språkets dag", en = "Mikael Agricola Day, Day of the Finnish Language" }
+since = 1980-01-01
+
+[[day]]
+id = "national_war_veterans_day"
+rule = "04-27"
+kind = "observance"
+name = { fi = "Kansallinen veteraanipäivä", sv = "Nationella veterandagen", en = "National War Veterans' Day" }
+since = 1987-01-01
+
+[[day]]
+id = "europe_day"
+rule = "05-09"
+kind = "observance"
+name = { fi = "Eurooppa-päivä", sv = "Europadagen", en = "Europe Day" }
+since = 2019-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { fi = "Äitienpäivä", sv = "Mors dag", en = "Mother's Day" }
+
+[[day]]
+id = "j_v_snellman_day_day_of_finnish_heritage"
+rule = "05-12"
+kind = "observance"
+name = { fi = "J.V. Snellmanin päivä, suomalaisuuden päivä", sv = "Snellmansdagen, finskhetens dag", en = "J. V. Snellman Day, Day of Finnish Heritage" }
+since = 1978-01-01
+
+[[day]]
+id = "remembrance_day"
+rule = "3rd sun in may"
+kind = "observance"
+name = { fi = "Kaatuneitten muistopäivä", sv = "De stupades dag", en = "Remembrance Day" }
+since = 1977-01-01
+
+[[day]]
+id = "flag_day_of_the_finnish_defense_forces"
+rule = "06-04"
+kind = "observance"
+name = { fi = "Puolustusvoimain lippujuhlan päivä", sv = "Dagen för försvarets fanfest", en = "Flag Day of the Finnish Defense Forces" }
+
+[[day]]
+id = "day_of_the_finnish_flag"
+rule = "sat >= 06-20"
+kind = "observance"
+name = { fi = "Suomen lipun päivä", sv = "Finlands flaggas dag", en = "Day of the Finnish Flag" }
+
+[[day]]
+id = "eino_leino_day_day_of_summer_and_poetry"
+rule = "07-06"
+kind = "observance"
+name = { fi = "Eino Leinon päivä, runon ja suven päivä", sv = "Eino Leino-dagen, diktens och sommarens dag", en = "Eino Leino Day, Day of Summer and Poetry" }
+since = 1998-01-01
+
+[[day]]
+id = "finlands_nature_day"
+rule = "last sat in aug"
+kind = "observance"
+name = { fi = "Suomen luonnon päivä", sv = "Den finska naturens dag", en = "Finland's Nature Day" }
+since = 2023-01-01
+
+[[day]]
+id = "miina_sillanpaa_day_day_of_civic_participati"
+rule = "10-01"
+kind = "observance"
+name = { fi = "Miina Sillanpään ja kansalaisvaikuttamisen päivä", sv = "Miina Sillanpää-dagen, medborgarinflytandets dag", en = "Miina Sillanpää Day, Day of Civic Participation" }
+since = 2016-01-01
+
+[[day]]
+id = "aleksis_kivi_day_day_of_finnish_literature"
+rule = "10-10"
+kind = "observance"
+name = { fi = "Aleksis Kiven päivä, suomalaisen kirjallisuuden päivä", sv = "Aleksis Kivi-dagen, den finska litteraturens dag", en = "Aleksis Kivi Day, Day of Finnish Literature" }
+since = 1978-01-01
+
+[[day]]
+id = "united_nations_day"
+rule = "10-24"
+kind = "observance"
+name = { fi = "YK:n päivä", sv = "FN-dagen", en = "United Nations Day" }
+since = 1987-01-01
+
+[[day]]
+id = "finnish_swedish_heritage_day_svenska_dagen"
+rule = "11-06"
+kind = "observance"
+name = { fi = "Ruotsalaisuuden päivä, Kustaa Aadolfin päivä", sv = "Svenska dagen, Gustav Adolfsdagen", en = "Finnish Swedish Heritage Day, svenska dagen" }
+since = 1979-01-01
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in nov"
+kind = "observance"
+name = { fi = "Isänpäivä", sv = "Fars dag", en = "Father's Day" }
+since = 1987-01-01
+
+[[day]]
+id = "day_of_childrens_rights"
+rule = "11-20"
+kind = "observance"
+name = { fi = "Lapsen oikeuksien päivä", sv = "Barnkonventionens dag", en = "Day of Children's Rights" }
+since = 2020-01-01
+
+[[day]]
+id = "jean_sibelius_day_day_of_finnish_music"
+rule = "12-08"
+kind = "observance"
+name = { fi = "Jean Sibeliuksen päivä, suomalaisen musiikin päivä", sv = "Sibeliusdagen, den finländska musikens dag", en = "Jean Sibelius Day, Day of Finnish Music" }
+since = 2011-01-01

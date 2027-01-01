@@ -1,0 +1,352 @@
+# The holidays of Tanzania, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250426030228/http://www.parliament.go.tz/polis/uploads/bills/acts/1565172859-The%20Public%20Holidays%20Ordinance%20(amendment)
+# - https://web.archive.org/web/20241130122429/http://www.parliament.go.tz/polis/uploads/bills/acts/1565692654-The%20Public%20Holidays%20Ordinance%20(Amendment)
+# - https://web.archive.org/web/20250726035131/https://archive.gazettes.africa/archive/tz/1973/tz-government-gazette-dated-1973-02-02-no-5.pdf
+# - https://web.archive.org/web/20250425095011/https://www.parliament.go.tz/polis/uploads/bills/acts/1566639469-The%20Written%20Laws%20(Miscellaneous%20Amendments)
+# - https://web.archive.org/web/20240515125908/https://www.parliament.go.tz/polis/uploads/bills/acts/1566638051-The%20Written%20Laws%20(Miscellaneous%20Amendments)
+# - https://web.archive.org/web/20250726035133/https://media.tanzlii.org/media/legislation/375064/source_file/276a8691d29bd8a3/tz-act-gn-2002-451-publication-document.pdf
+# - https://web.archive.org/web/20250427172313/http://parliament.go.tz/polis/uploads/bills/acts/1454076376-ActNo-25-2002.pdf
+# - https://web.archive.org/web/20250815171402/https://media.tanzlii.org/media/legislation/325046/source_file/aaaaa31bca89a995/tz-act-gn-2022-486-publication-document.pdf
+# - https://web.archive.org/web/20250726035253/https://www.nps.go.tz/uploads/documents/sw-1751397436-THE%20PUBLIC%20HOLIDAYS%20ACT.pdf
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Tanzania
+# - https://web.archive.org/web/20250427125715/https://mytanzaniatimes.blogspot.com/2014/08/holiday-nane-nane-farmers-day-in.html
+# - https://web.archive.org/web/20250717150107/https://archive.gazettes.africa/archive/tz/1964/tz-government-gazette-dated-1964-12-18-no-75.pdf
+# - https://web.archive.org/web/20250726043344/https://archive.gazettes.africa/archive/tz/1968/tz-government-gazette-dated-1968-11-29-no-53.pdf
+# - https://web.archive.org/web/20250717155730/https://archive.gazettes.africa/archive/tz/1969/tz-government-gazette-dated-1969-09-26-no-42.pdf
+# - https://web.archive.org/web/20250726043340/https://archive.gazettes.africa/archive/tz/1974/tz-government-gazette-dated-1974-10-25-no-43.pdf
+# - https://web.archive.org/web/20250726043116/https://archive.gazettes.africa/archive/tz/1981/tz-government-gazette-dated-1981-09-25-no-39.pdf
+# - https://web.archive.org/web/20250726042943/https://archive.gazettes.africa/archive/tz/1982/tz-government-gazette-dated-1982-11-12-no-46.pdf
+# - https://web.archive.org/web/20250726043037/https://archive.gazettes.africa/archive/tz/1983/tz-government-gazette-dated-1983-11-18-no-46.pdf
+# - https://web.archive.org/web/20250726043022/https://archive.gazettes.africa/archive/tz/1986/tz-government-gazette-dated-1986-10-10-no-41.pdf
+# - https://web.archive.org/web/20250726043011/https://archive.gazettes.africa/archive/tz/1990/tz-government-gazette-dated-1990-08-24-no-36.pdf
+# - https://web.archive.org/web/20250726043006/https://archive.gazettes.africa/archive/tz/1991/tz-government-gazette-dated-1991-08-30-no-35.pdf
+# - https://web.archive.org/web/20250726043005/https://archive.gazettes.africa/archive/tz/1993/tz-government-gazette-dated-1993-10-15-no-42.pdf
+# - https://web.archive.org/web/20250726042845/https://archive.gazettes.africa/archive/tz/1997/tz-government-gazette-dated-1997-10-17-no-42.pdf
+# - https://web.archive.org/web/20250726042632/https://archive.gazettes.africa/archive/tz/2000/tz-government-gazette-dated-2000-09-22-no-38.pdf
+# - https://web.archive.org/web/20250726042713/https://archive.gazettes.africa/archive/tz/2001/tz-government-gazette-dated-2001-09-28-no-39.pdf
+
+format = 1
+country = "TZ"
+updated = 2026-12-30
+languages = ["sw", "en"]
+source = "https://web.archive.org/web/20250426030228/http://www.parliament.go.tz/polis/uploads/bills/acts/1565172859-The%20Public%20Holidays%20Ordinance%20(amendment)"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "TZ"
+name = { sw = "Tanzania", en = "Tanzania" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { sw = "Mwaka Mpya", en = "New Year's Day" }
+since = 1987-01-01
+
+[[day]]
+id = "zanzibar_revolution_day"
+rule = "01-12"
+kind = "public"
+name = { sw = "Mapinduzi ya Zanzibar", en = "Zanzibar Revolution Day" }
+
+[[day]]
+id = "eid_al_fitr"
+rule = "table"
+dates = { 2000 = "01-09", 2001 = "12-26", 2002 = "12-06", 2003 = "11-27", 2004 = "10-18", 2005 = "11-04", 2006 = "10-29", 2007 = "10-13", 2008 = "10-02", 2009 = "09-21", 2010 = "09-11", 2011 = "08-31", 2012 = "08-20", 2013 = "08-08", 2014 = "07-29", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-05", 2020 = "05-24", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "04-10", 2025 = "03-31", 2026 = "03-21", 2027 = "03-10", 2028 = "02-27", 2029 = "02-15", 2030 = "02-05", 2031 = "01-25", 2032 = "01-15", 2033 = "01-03", 2034 = "12-13", 2035 = "12-02", 2036 = "11-20", 2037 = "11-09", 2038 = "10-30", 2039 = "10-20", 2040 = "10-08", 2041 = "09-27", 2042 = "09-16", 2043 = "09-05", 2044 = "08-25", 2045 = "08-15", 2046 = "08-04", 2047 = "07-25", 2048 = "07-13", 2049 = "07-02", 2050 = "06-21" }
+estimated = [2000, 2002, 2005, 2008, 2009, 2010, 2011, 2012, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { sw = "Eid El-Fitri", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_2"
+rule = "table"
+dates = { 2000 = "01-10", 2001 = "12-27", 2002 = "12-07", 2003 = "11-28", 2004 = "10-19", 2005 = "11-05", 2006 = "10-30", 2007 = "10-14", 2008 = "10-03", 2009 = "09-22", 2010 = "09-12", 2011 = "09-01", 2012 = "08-21", 2013 = "08-09", 2014 = "07-30", 2015 = "07-19", 2016 = "07-08", 2017 = "06-27", 2018 = "06-16", 2019 = "06-06", 2020 = "05-25", 2021 = "05-15", 2022 = "05-04", 2023 = "04-23", 2024 = "04-11", 2025 = "04-01", 2026 = "03-22", 2027 = "03-11", 2028 = "02-28", 2029 = "02-16", 2030 = "02-06", 2031 = "01-26", 2032 = "01-16", 2033 = "01-04", 2034 = "12-14", 2035 = "12-03", 2036 = "11-21", 2037 = "11-10", 2038 = "10-31", 2039 = "10-21", 2040 = "10-09", 2041 = "09-28", 2042 = "09-17", 2043 = "09-06", 2044 = "08-26", 2045 = "08-16", 2046 = "08-05", 2047 = "07-26", 2048 = "07-14", 2049 = "07-03", 2050 = "06-22" }
+estimated = [2000, 2002, 2005, 2008, 2009, 2010, 2011, 2012, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { sw = "Eid El-Fitri", en = "Eid al-Fitr" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { sw = "Ijumaa Kuu", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { sw = "Jumatatu ya Pasaka", en = "Easter Monday" }
+
+[[day]]
+id = "the_sheikh_abeid_amani_karume_day"
+rule = "04-07"
+kind = "public"
+name = { sw = "Siku ya kumbukumbu ya Rais wa Kwanza wa Serikali ya Mapinduzi Zanzibar Sheikh Abeid Amani Karume", en = "The Sheikh Abeid Amani Karume Day" }
+since = 2006-01-01
+
+[[day]]
+id = "union_celebrations"
+rule = "04-26"
+kind = "public"
+name = { sw = "Muungano wa Tanzania", en = "Union Celebrations" }
+since = 1991-01-01
+
+[[day]]
+id = "international_workers_day"
+rule = "05-01"
+kind = "public"
+name = { sw = "Sikukuu ya Wafanyakazi Ulimwenguni", en = "International Workers' Day" }
+
+[[day]]
+id = "international_workers_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { sw = "Badala ya Sikukuu ya Wafanyakazi Ulimwenguni", en = "International Workers' Day (observed)" }
+since = 1999-01-01
+until = 2022-12-31
+
+[[day]]
+id = "eid_al_adha"
+rule = "table"
+dates = { 2000 = "03-17", 2001 = "03-05", 2002 = "02-23", 2003 = "02-12", 2004 = "02-02", 2005 = "01-22", 2006 = "01-09", 2007 = "01-01", 2008 = "12-09", 2009 = "11-28", 2010 = "11-17", 2011 = "11-07", 2012 = "10-27", 2013 = "10-15", 2014 = "10-05", 2015 = "09-23", 2016 = "09-13", 2017 = "09-02", 2018 = "08-22", 2019 = "08-13", 2020 = "07-31", 2021 = "07-21", 2022 = "07-10", 2023 = "06-29", 2024 = "06-17", 2025 = "06-07", 2026 = "05-28", 2027 = "05-17", 2028 = "05-06", 2029 = "04-25", 2030 = "04-14", 2031 = "04-03", 2032 = "03-23", 2033 = "03-12", 2034 = "03-02", 2035 = "02-19", 2036 = "02-08", 2037 = "01-27", 2038 = "01-17", 2039 = "01-06", 2040 = "12-15", 2041 = "12-05", 2042 = "11-24", 2043 = "11-13", 2044 = "11-01", 2045 = "10-22", 2046 = "10-11", 2047 = "10-01", 2048 = "09-20", 2049 = "09-09", 2050 = "08-29" }
+estimated = [2000, 2002, 2005, 2008, 2009, 2010, 2011, 2012, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { sw = "Eid El Hajj", en = "Eid al-Adha" }
+
+[[day]]
+id = "international_trade_fair"
+rule = "07-07"
+kind = "public"
+name = { sw = "Sabasaba", en = "International Trade Fair" }
+since = 1994-01-01
+
+[[day]]
+id = "peasants_day"
+rule = "08-08"
+kind = "public"
+name = { sw = "Sikukuu ya Wakulima", en = "Peasants' Day" }
+since = 1995-01-01
+
+[[day]]
+id = "peasants_day_observed"
+rule = "08-08; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { sw = "Badala ya Sikukuu ya Wakulima", en = "Peasants' Day (observed)" }
+since = 1998-01-01
+until = 2021-12-31
+
+[[day]]
+id = "prophets_birthday"
+rule = "table"
+dates = { 2000 = "06-15", 2001 = "07-06", 2002 = "05-25", 2003 = "05-12", 2004 = "05-02", 2005 = "04-22", 2006 = "04-10", 2007 = "03-31", 2008 = "03-21", 2009 = "03-10", 2010 = "02-27", 2011 = "02-16", 2012 = "02-05", 2013 = "01-24", 2014 = "01-14", 2015 = "01-03", 2016 = "12-12", 2017 = "12-01", 2018 = "11-21", 2019 = "11-10", 2020 = "10-29", 2021 = "10-19", 2022 = "10-09", 2023 = "09-28", 2024 = "09-16", 2025 = "09-04", 2026 = "08-26", 2027 = "08-15", 2028 = "08-04", 2029 = "07-25", 2030 = "07-14", 2031 = "07-03", 2032 = "06-21", 2033 = "06-10", 2034 = "05-31", 2035 = "05-21", 2036 = "05-09", 2037 = "04-29", 2038 = "04-18", 2039 = "04-07", 2040 = "03-26", 2041 = "03-16", 2042 = "03-05", 2043 = "02-23", 2044 = "02-12", 2045 = "01-31", 2046 = "01-20", 2047 = "01-09", 2048 = "12-19", 2049 = "12-08", 2050 = "11-27" }
+estimated = [2000, 2002, 2005, 2008, 2009, 2010, 2011, 2012, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { sw = "Maulidi", en = "Prophet's Birthday" }
+
+[[day]]
+id = "the_mwalimu_nyerere_day_and_climax_of_the_uh"
+rule = "10-14"
+kind = "public"
+name = { sw = "Kumbukumbu ya Mwalimu Nyerere na Kilele cha mbio za Mwenge", en = "The Mwalimu Nyerere Day and Climax of the Uhuru Torch Race" }
+since = 2002-01-01
+
+[[day]]
+id = "independence_and_republic_day"
+rule = "12-09"
+kind = "public"
+name = { sw = "Uhuru na Jamhuri", en = "Independence and Republic Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { sw = "Kuzaliwa Kristo", en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { sw = "Siku ya Kupeana Zawadi", en = "Boxing Day" }
+since = 1993-01-01
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { sw = "Badala ya Siku ya Kupeana Zawadi", en = "Boxing Day (observed)" }
+since = 1998-01-01
+until = 2021-12-31
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { sw = "Badala ya Kuzaliwa Kristo", en = "Christmas Day (observed)" }
+since = 1994-01-01
+until = 2021-12-31
+
+[[day]]
+id = "eid_al_adha_2"
+rule = "table"
+dates = { 2039 = "12-27" }
+estimated = [2039]
+kind = "public"
+name = { sw = "Eid El Hajj", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_adha_observed"
+rule = "table"
+dates = { 2002 = "02-25", 2005 = "01-24", 2009 = "11-30", 2012 = "10-29", 2014 = "10-06", 2017 = "09-04", 2022 = "07-11" }
+estimated = [2002, 2005, 2009, 2012]
+kind = "public"
+name = { sw = "Badala ya Eid El Hajj", en = "Eid al-Adha (observed)" }
+
+[[day]]
+id = "eid_al_fitr_3"
+rule = "table"
+dates = { 2000 = "12-28", 2033 = "12-24" }
+estimated = [2000, 2033]
+kind = "public"
+name = { sw = "Eid El-Fitri", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_4"
+rule = "table"
+dates = { 2000 = "12-29", 2033 = "12-25" }
+estimated = [2000, 2033]
+kind = "public"
+name = { sw = "Eid El-Fitri", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_observed"
+rule = "table"
+dates = { 2000 = "01-11", 2002 = "12-09", 2005 = "11-07", 2006 = "10-31", 2007 = "10-15", 2010 = "09-13", 2015 = "07-20", 2018 = "06-18", 2020 = "05-26", 2021 = "05-17" }
+estimated = [2000, 2002, 2005, 2010]
+kind = "public"
+name = { sw = "Badala ya Eid El-Fitri", en = "Eid al-Fitr (observed)" }
+
+[[day]]
+id = "independence_and_republic_day_observed"
+rule = "12-07; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { sw = "Badala ya Uhuru na Jamhuri", en = "Independence and Republic Day (observed)" }
+since = 1995-01-01
+until = 2018-12-31
+
+[[day]]
+id = "international_trade_fair_observed"
+rule = "07-04; if sun,mon,tue,fri,sat then none; if wed,thu then next mon"
+kind = "public"
+name = { sw = "Badala ya Sabasaba", en = "International Trade Fair (observed)" }
+since = 1996-01-01
+until = 2019-12-31
+
+[[day]]
+id = "john_pombe_magufuli_inauguration_day"
+rule = "table"
+dates = { 2015 = "11-05" }
+kind = "public"
+name = { sw = "Sikukuu ya Kuapishwa kwa John Pombe Magufuli", en = "John Pombe Magufuli Inauguration Day" }
+
+[[day]]
+id = "john_pombe_magufulis_funeral"
+rule = "table"
+dates = { 2021 = "03-22" }
+kind = "public"
+name = { sw = "Mazishi ya John Pombe Magufuli", en = "John Pombe Magufuli's Funeral" }
+
+[[day]]
+id = "john_pombe_magufulis_funeral_2"
+rule = "table"
+dates = { 2021 = "03-25" }
+kind = "public"
+name = { sw = "Mazishi ya John Pombe Magufuli", en = "John Pombe Magufuli's Funeral" }
+
+[[day]]
+id = "national_population_and_housing_census_day"
+rule = "table"
+dates = { 2002 = "08-25", 2022 = "08-23" }
+kind = "public"
+name = { sw = "Siku ya Sensa ya Kitaifa ya Watu na Makazi", en = "National Population and Housing Census Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { sw = "Badala ya Mwaka Mpya", en = "New Year's Day (observed)" }
+since = 1995-01-01
+until = 2022-12-31
+
+[[day]]
+id = "prophets_birthday_2"
+rule = "table"
+dates = { 2015 = "12-24", 2047 = "12-30" }
+estimated = [2047]
+kind = "public"
+name = { sw = "Maulidi", en = "Prophet's Birthday" }
+
+[[day]]
+id = "prophets_birthday_observed"
+rule = "table"
+dates = { 2002 = "05-27", 2004 = "05-03", 2007 = "04-02", 2010 = "03-01", 2012 = "02-06", 2015 = "01-05", 2019 = "11-11" }
+estimated = [2002, 2010, 2012]
+kind = "public"
+name = { sw = "Badala ya Maulidi", en = "Prophet's Birthday (observed)" }
+
+[[day]]
+id = "tanzania_general_election_day"
+rule = "table"
+dates = { 2020 = "10-28" }
+kind = "public"
+name = { sw = "Sikukuu ya Uchaguzi Mkuu wa Tanzania", en = "Tanzania General Election Day" }
+
+[[day]]
+id = "the_mwalimu_nyerere_day_and_climax_of_the_uh_2"
+rule = "10-15; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { sw = "Badala ya Kumbukumbu ya Mwalimu Nyerere na Kilele cha mbio za Mwenge", en = "The Mwalimu Nyerere Day and Climax of the Uhuru Torch Race (observed)" }
+since = 2006-01-01
+until = 2018-12-31
+
+[[day]]
+id = "the_sheikh_abeid_amani_karume_day_observed"
+rule = "table"
+dates = { 2007 = "04-10", 2012 = "04-10", 2013 = "04-08", 2018 = "04-09", 2019 = "04-08" }
+kind = "public"
+name = { sw = "Badala ya Siku ya kumbukumbu ya Rais wa Kwanza wa Serikali ya Mapinduzi Zanzibar Sheikh Abeid Amani Karume", en = "The Sheikh Abeid Amani Karume Day (observed)" }
+
+[[day]]
+id = "union_celebrations_observed"
+rule = "04-26; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { sw = "Badala ya Muungano wa Tanzania", en = "Union Celebrations (observed)" }
+since = 1997-01-01
+until = 2020-12-31
+
+[[day]]
+id = "zanzibar_revolution_day_observed"
+rule = "01-12; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { sw = "Badala ya Mapinduzi ya Zanzibar", en = "Zanzibar Revolution Day (observed)" }
+since = 1997-01-01
+until = 2020-12-31
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "bank"
+name = { sw = "Sikukuu ya Pasaka", en = "Easter Sunday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { sw = "Mother's Day", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

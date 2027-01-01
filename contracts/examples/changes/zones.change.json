@@ -1,0 +1,22 @@
+{
+  "id": "c_811",
+  "at": "2026-11-12T08:40:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "zones.changed",
+  "subject": { "kind": "zones", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "home_radius": 100,
+    "zones": [
+      { "id": "z_work", "name": "Work", "icon": "work", "latitude": 51.5169, "longitude": -0.1342, "radius": 150 }
+    ]
+  },
+  "after": {
+    "format": 1, "home_radius": 120,
+    "zones": [
+      { "id": "z_work", "name": "Work", "icon": "work", "latitude": 51.5169, "longitude": -0.1342, "radius": 150 },
+      { "id": "z_school", "name": "School", "icon": "school", "latitude": 51.5083, "longitude": -0.1465, "radius": 200 }
+    ]
+  }
+}

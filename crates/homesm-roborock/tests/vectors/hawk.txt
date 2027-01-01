@@ -1,0 +1,1 @@
+Hawk id="2Gh4AbCdEfGh",s="Xy12Zw",ts="1800000000",nonce="abc_DEF1",mac="Eerot05YG/ogVyB8vgMGMGQHrMJvgQsJNHTcs7MGCKU="

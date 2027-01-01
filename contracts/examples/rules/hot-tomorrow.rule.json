@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "hot_tomorrow",
+  "name": "Hot tomorrow",
+  "description": "In the evening, says so when tomorrow is expected to be hot, and how hot.",
+  "enabled": true,
+  "when": [
+    { "id": "evening", "kind": "time", "at": "20:00" }
+  ],
+  "if": {
+    "op": "ge",
+    "args": [
+      { "value": { "device": "d_weather", "part": "tomorrow", "capability": "weather", "value": "temperature_max" } },
+      { "number": 30, "unit": "celsius" }
+    ]
+  },
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone",
+      "importance": "normal",
+      "title": [ { "text": "A hot day tomorrow" } ],
+      "message": [
+        { "text": "Up to " },
+        { "expr": { "value": { "device": "d_weather", "part": "tomorrow", "capability": "weather", "value": "temperature_max" } } },
+        { "text": " is expected; the blinds could stay down in the morning." }
+      ]
+    }
+  ]
+}

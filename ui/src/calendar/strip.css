@@ -1,0 +1,7 @@
+/* The Day view's week strip (strip.tsx). */
+.cal-strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--s-1); margin-block-end: var(--s-2); }
+.cal-strip-day { display: grid; justify-items: center; min-block-size: var(--tap); padding-block: 4px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.cal-strip-day:hover { border-color: var(--accent); }
+.cal-strip-day:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.cal-strip-day.is-on { background: var(--accent); color: var(--text-on-accent); border-color: var(--accent); box-shadow: var(--shadow-2); }
+.cal-strip-day.is-today:not(.is-on) { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-text); font-weight: var(--fw-semibold); }

@@ -1,0 +1,152 @@
+{
+ "about": "Official school holidays after the last day the OpenHolidays API has of a country, read by hand from the ministries' own calendars. tools/holidays/school.mjs adds them to the country's file, each with its source; as soon as the API has periods of these days, its own are used. `estimated` names the areas whose schools set their own holidays, and the binding ones among them.",
+ "estimated": { "CH": { "CH-ZH:vs": { "but": ["Ostern"] } } },
+ "countries": {
+  "BG": {
+   "source": "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf",
+   "read": "The minister's order on the school year 2026/2027 of 31 August 2026. The spring holidays are those of classes 1 to 11; the summer begins when every class has ended (class 7 to 11), the younger ones' earlier.",
+   "periods": [
+    { "from": "2026-10-31", "until": "2026-11-02", "name": { "bg": "Есенна ваканция", "de": "Herbstferien", "en": "Autumn holidays" } },
+    { "from": "2026-12-24", "until": "2027-01-03", "name": { "bg": "Коледна ваканция", "de": "Weihnachtsferien", "en": "Christmas holidays" } },
+    { "from": "2027-01-30", "until": "2027-02-02", "name": { "bg": "Междусрочна ваканция", "de": "Winterferien", "en": "Winter holidays" } },
+    { "from": "2027-04-03", "until": "2027-04-11", "name": { "bg": "Пролетна ваканция", "de": "Frühlingsferien", "en": "Spring holidays" } },
+    { "from": "2027-05-05", "until": "2027-05-05", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-05-07", "until": "2027-05-07", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-05-19", "until": "2027-05-19", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-05-21", "until": "2027-05-21", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-05-25", "until": "2027-05-25", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-06-18", "until": "2027-06-18", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-06-21", "until": "2027-06-21", "name": { "bg": "Неучебен ден", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-07-03", "until": "2027-09-14", "name": { "bg": "Лятна ваканция", "de": "Sommerferien", "en": "Summer holidays" } }
+   ]
+  },
+  "HR": {
+   "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_58_724.html",
+   "read": "The minister's decision on the school year 2026/2027 (Narodne novine 58/2026). It gives the summer's first day; the school year ends on 31 August.",
+   "periods": [
+    { "from": "2026-12-24", "until": "2027-01-05", "name": { "hr": "Zimski odmor (prvi dio)", "de": "Winterferien (Teil 1)", "en": "Winter holidays (part 1)" } },
+    { "from": "2027-02-22", "until": "2027-02-26", "name": { "hr": "Zimski odmor (drugi dio)", "de": "Winterferien (Teil 2)", "en": "Winter holidays (part 2)" } },
+    { "from": "2027-03-25", "until": "2027-04-02", "name": { "hr": "Proljetni odmor", "de": "Frühlingsferien", "en": "Spring holidays" } },
+    { "from": "2027-06-16", "until": "2027-08-31", "name": { "hr": "Ljetni odmor", "de": "Sommerferien", "en": "Summer holidays" } }
+   ]
+  },
+  "HU": {
+   "source": "https://njt.jog.gov.hu/jogszabaly/2026-1-20-9M",
+   "read": "Decree 1/2026. (VII. 31.) OGYM, the school year 2026/2027 of general schools: the days between the last day of lessons and the first after it.",
+   "periods": [
+    { "from": "2026-10-23", "until": "2026-11-01", "name": { "hu": "Őszi szünet", "de": "Herbstferien", "en": "Autumn holidays" } },
+    { "from": "2026-12-19", "until": "2027-01-03", "name": { "hu": "Téli szünet", "de": "Winterferien", "en": "Winter holidays" } },
+    { "from": "2027-03-25", "until": "2027-04-04", "name": { "hu": "Tavaszi szünet", "de": "Frühlingsferien", "en": "Spring holidays" } },
+    { "from": "2027-06-19", "until": "2027-08-31", "name": { "hu": "Nyári szünet", "de": "Sommerferien", "en": "Summer holidays" } }
+   ]
+  },
+  "IE": {
+   "source": "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829",
+   "read": "Circular 0018/2026, appendix A. In February primary schools close on the Thursday and Friday, and may close the whole week, as post-primary schools do.",
+   "periods": [
+    { "from": "2026-10-26", "until": "2026-10-30", "name": { "en": "October mid-term break", "ga": "Sos lár-téarma Dheireadh Fómhair", "de": "Semesterferien im Oktober" } },
+    { "from": "2026-12-23", "until": "2027-01-05", "name": { "en": "Christmas", "ga": "Nollaig", "de": "Weihnachten" } },
+    { "from": "2027-02-15", "until": "2027-02-19", "name": { "en": "February mid-term break", "ga": "Sos lár-téarma na Feabhra", "de": "Semesterferien im Februar" } },
+    { "from": "2027-03-20", "until": "2027-04-04", "name": { "en": "Easter", "ga": "Cáisc", "de": "Ostern" } },
+    { "from": "2027-10-25", "until": "2027-10-29", "name": { "en": "October mid-term break", "ga": "Sos lár-téarma Dheireadh Fómhair", "de": "Semesterferien im Oktober" } },
+    { "from": "2027-12-23", "until": "2028-01-05", "name": { "en": "Christmas", "ga": "Nollaig", "de": "Weihnachten" } },
+    { "from": "2028-02-21", "until": "2028-02-25", "name": { "en": "February mid-term break", "ga": "Sos lár-téarma na Feabhra", "de": "Semesterferien im Februar" } },
+    { "from": "2028-04-08", "until": "2028-04-23", "name": { "en": "Easter", "ga": "Cáisc", "de": "Ostern" } },
+    { "from": "2028-10-30", "until": "2028-11-03", "name": { "en": "October mid-term break", "ga": "Sos lár-téarma Dheireadh Fómhair", "de": "Semesterferien im Oktober" } },
+    { "from": "2028-12-23", "until": "2029-01-07", "name": { "en": "Christmas", "ga": "Nollaig", "de": "Weihnachten" } },
+    { "from": "2029-02-12", "until": "2029-02-16", "name": { "en": "February mid-term break", "ga": "Sos lár-téarma na Feabhra", "de": "Semesterferien im Februar" } },
+    { "from": "2029-03-24", "until": "2029-04-08", "name": { "en": "Easter", "ga": "Cáisc", "de": "Ostern" } }
+   ]
+  },
+  "IT": {
+   "source": "https://www.mim.gov.it/calendario-scolastico",
+   "read": "The ministry's table of the regions' calendars 2026-2027 (Riepilogo Calendari scolastici regionali), its slips in the year set right (2025 for 2026). It gives no Christmas holidays for Basilicata. The summer is the time from the last lesson to the school year's end, 31 August.",
+   "periods": [
+    { "from": "2026-10-30", "until": "2026-11-02", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-34" ] },
+    { "from": "2026-11-02", "until": "2026-11-02", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-23", "IT-45", "IT-55", "IT-72", "IT-78", "IT-82", "IT-88", "IT-TN" ] },
+    { "from": "2026-11-02", "until": "2026-11-06", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-BZ" ] },
+    { "from": "2026-12-07", "until": "2026-12-07", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-21", "IT-23", "IT-34", "IT-36", "IT-42", "IT-55", "IT-65", "IT-72", "IT-75", "IT-78", "IT-82" ] },
+    { "from": "2026-12-07", "until": "2026-12-08", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-BZ", "IT-TN" ] },
+    { "from": "2026-12-23", "until": "2027-01-05", "name": { "it": "vacanze di Natale", "en": "Christmas holidays", "de": "Weihnachtsferien" }, "areas": [ "IT-21", "IT-25", "IT-65", "IT-72", "IT-88" ] },
+    { "from": "2026-12-23", "until": "2027-01-06", "name": { "it": "vacanze di Natale", "en": "Christmas holidays", "de": "Weihnachtsferien" }, "areas": [ "IT-42", "IT-55", "IT-57", "IT-62", "IT-67", "IT-75", "IT-78", "IT-TN" ] },
+    { "from": "2026-12-23", "until": "2027-01-07", "name": { "it": "vacanze di Natale", "en": "Christmas holidays", "de": "Weihnachtsferien" }, "areas": [ "IT-82" ] },
+    { "from": "2026-12-24", "until": "2027-01-05", "name": { "it": "vacanze di Natale", "en": "Christmas holidays", "de": "Weihnachtsferien" }, "areas": [ "IT-34", "IT-36" ] },
+    { "from": "2026-12-24", "until": "2027-01-06", "name": { "it": "vacanze di Natale", "en": "Christmas holidays", "de": "Weihnachtsferien" }, "areas": [ "IT-23", "IT-45", "IT-52", "IT-BZ" ] },
+    { "from": "2027-01-30", "until": "2027-01-30", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-23" ] },
+    { "from": "2027-02-06", "until": "2027-02-10", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-21" ] },
+    { "from": "2027-02-08", "until": "2027-02-09", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-25", "IT-42", "IT-72", "IT-77", "IT-TN" ] },
+    { "from": "2027-02-08", "until": "2027-02-10", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-23", "IT-34", "IT-36", "IT-67" ] },
+    { "from": "2027-02-08", "until": "2027-02-12", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-BZ" ] },
+    { "from": "2027-02-09", "until": "2027-02-09", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-88" ] },
+    { "from": "2027-03-25", "until": "2027-03-30", "name": { "it": "festività pasquali", "en": "Easter holidays", "de": "Osterferien" }, "areas": [ "IT-21", "IT-23", "IT-25", "IT-34", "IT-36", "IT-42", "IT-45", "IT-52", "IT-55", "IT-57", "IT-62", "IT-65", "IT-67", "IT-72", "IT-75", "IT-77", "IT-78", "IT-82", "IT-88", "IT-BZ" ] },
+    { "from": "2027-03-25", "until": "2027-03-31", "name": { "it": "festività pasquali", "en": "Easter holidays", "de": "Osterferien" }, "areas": [ "IT-TN" ] },
+    { "from": "2027-04-28", "until": "2027-04-28", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-88" ] },
+    { "from": "2027-04-29", "until": "2027-04-30", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-34" ] },
+    { "from": "2027-04-29", "until": "2027-05-01", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-TN" ] },
+    { "from": "2027-05-31", "until": "2027-06-01", "name": { "it": "sospensione delle lezioni", "en": "No school", "de": "Schulfrei" }, "areas": [ "IT-34", "IT-67" ] },
+    { "from": "2027-06-06", "until": "2027-08-31", "name": { "it": "vacanze estive", "en": "Summer holidays", "de": "Sommerferien" }, "areas": [ "IT-45", "IT-57" ] },
+    { "from": "2027-06-09", "until": "2027-08-31", "name": { "it": "vacanze estive", "en": "Summer holidays", "de": "Sommerferien" }, "areas": [ "IT-25", "IT-42", "IT-55", "IT-62", "IT-72", "IT-75", "IT-77", "IT-78", "IT-88", "IT-TN" ] },
+    { "from": "2027-06-10", "until": "2027-08-31", "name": { "it": "vacanze estive", "en": "Summer holidays", "de": "Sommerferien" }, "areas": [ "IT-23", "IT-36", "IT-65", "IT-67" ] },
+    { "from": "2027-06-11", "until": "2027-08-31", "name": { "it": "vacanze estive", "en": "Summer holidays", "de": "Sommerferien" }, "areas": [ "IT-21", "IT-52", "IT-82" ] },
+    { "from": "2027-06-13", "until": "2027-08-31", "name": { "it": "vacanze estive", "en": "Summer holidays", "de": "Sommerferien" }, "areas": [ "IT-34" ] },
+    { "from": "2027-06-17", "until": "2027-08-31", "name": { "it": "vacanze estive", "en": "Summer holidays", "de": "Sommerferien" }, "areas": [ "IT-BZ" ] }
+   ]
+  },
+  "LV": {
+   "source": "https://likumi.lv/ta/id/365210",
+   "read": "Cabinet regulation 768 on the school year 2026/2027, and the minister's decision of 14 December 2026 on 2027/2028; the summer is that of classes 1 to 8, 10 and 11.",
+   "periods": [
+    { "from": "2026-10-19", "until": "2026-10-23", "name": { "lv": "Rudens brīvdienas", "de": "Herbstferien", "en": "Autumn Holidays" } },
+    { "from": "2026-12-21", "until": "2027-01-01", "name": { "lv": "Ziemas brīvdienas", "de": "Winterferien", "en": "Winter Holidays" } },
+    { "from": "2027-03-08", "until": "2027-03-12", "name": { "lv": "Pavasara brīvdienas", "de": "Frühjahrsferien", "en": "Spring Holidays" } },
+    { "from": "2027-06-01", "until": "2027-08-31", "name": { "lv": "Vasaras brīvdienas", "de": "Sommerferien", "en": "Summer Holidays" } },
+    { "from": "2027-10-18", "until": "2027-10-22", "name": { "lv": "Rudens brīvdienas", "de": "Herbstferien", "en": "Autumn Holidays" }, "source": "https://likumi.lv/ta/id/372979" },
+    { "from": "2027-12-20", "until": "2027-12-31", "name": { "lv": "Ziemas brīvdienas", "de": "Winterferien", "en": "Winter Holidays" }, "source": "https://likumi.lv/ta/id/372979" },
+    { "from": "2028-03-13", "until": "2028-03-17", "name": { "lv": "Pavasara brīvdienas", "de": "Frühjahrsferien", "en": "Spring Holidays" }, "source": "https://likumi.lv/ta/id/372979" },
+    { "from": "2028-06-01", "until": "2028-08-31", "name": { "lv": "Vasaras brīvdienas", "de": "Sommerferien", "en": "Summer Holidays" }, "source": "https://likumi.lv/ta/id/372979" }
+   ]
+  },
+  "MX": {
+   "source": "https://www.infobae.com/mexico/2026/07/16/vacaciones-de-invierno-semana-santa-y-mas-las-fechas-del-ciclo-escolar-sep-2026-2027/",
+   "read": "The SEP's calendar 2026-2027 for basic education (Acuerdo 07/07/26 of 15 July 2026), as published.",
+   "periods": [
+    { "from": "2026-12-21", "until": "2027-01-05", "name": { "es": "Vacaciones de invierno", "de": "Winterferien", "en": "Winter holidays" } },
+    { "from": "2027-03-22", "until": "2027-04-02", "name": { "es": "Vacaciones de Semana Santa", "de": "Osterferien", "en": "Easter holidays" } }
+   ]
+  },
+  "RO": {
+   "source": "https://www.edu.ro/node/8561",
+   "read": "The minister's order 3194 of 9 February 2026 on the school year 2026-2027 (Monitorul Oficial 126 of 16 February 2026). Its week of holidays between 15 February and 7 March 2027, which each county sets, is not in it.",
+   "periods": [
+    { "from": "2026-10-24", "until": "2026-11-01", "name": { "ro": "Vacanţa de toamnă", "de": "Herbstferien", "en": "Autumn holidays" } },
+    { "from": "2026-12-23", "until": "2027-01-10", "name": { "ro": "Vacanţa de iarnă", "de": "Winterferien", "en": "Winter holidays" } },
+    { "from": "2027-04-24", "until": "2027-05-04", "name": { "ro": "Vacanţa de primăvară", "de": "Frühlingsferien", "en": "Spring holidays" } },
+    { "from": "2027-06-19", "until": "2027-09-05", "name": { "ro": "Vacanţa de vară", "de": "Sommerferien", "en": "Summer holidays" } }
+   ]
+  },
+  "RS": {
+   "source": "https://prosveta.gov.rs/wp-content/uploads/2026/06/Kalendar-OS-2026-2027.-godina.pdf",
+   "read": "The ministry's calendar of primary schools 2026/2027. Vojvodina has its own: its winter holidays are 24 December 2026 to 8 January 2027.",
+   "periods": [
+    { "from": "2026-11-11", "until": "2026-11-13", "name": { "sr": "Јесењи распуст", "de": "Herbstferien", "en": "Autumn holidays" } },
+    { "from": "2026-12-31", "until": "2027-01-15", "name": { "sr": "Зимски распуст", "de": "Winterferien", "en": "Winter holidays" } },
+    { "from": "2027-02-15", "until": "2027-02-19", "name": { "sr": "Сретењски распуст", "de": "Sretenje-Ferien", "en": "Sretenje holidays" } },
+    { "from": "2027-04-30", "until": "2027-05-04", "name": { "sr": "Пролећни распуст", "de": "Frühlingsferien", "en": "Spring holidays" } },
+    { "from": "2027-06-14", "until": "2027-08-31", "name": { "sr": "Летњи распуст", "de": "Sommerferien", "en": "Summer holidays" } }
+   ]
+  },
+  "SI": {
+   "source": "https://www.gov.si/teme/solski-koledar-za-osnovne-sole/",
+   "read": "The Ministry of Education's school calendar 2026/2027 for primary schools (guidance 6034-11/2026-3350-1 of 5 February 2026).",
+   "periods": [
+    { "from": "2026-10-26", "until": "2026-10-30", "name": { "sl": "Jesenske počitnice", "de": "Herbstferien", "en": "Autumn holidays" } },
+    { "from": "2026-12-25", "until": "2027-01-02", "name": { "sl": "Novoletne počitnice", "de": "Neujahrsferien", "en": "New Year holidays" } },
+    { "from": "2027-02-15", "until": "2027-02-19", "name": { "sl": "Zimske počitnice", "de": "Winterferien", "en": "Winter holidays" }, "areas": [ "SI-VR" ] },
+    { "from": "2027-02-22", "until": "2027-02-26", "name": { "sl": "Zimske počitnice", "de": "Winterferien", "en": "Winter holidays" }, "areas": [ "SI-ZR" ] },
+    { "from": "2027-04-26", "until": "2027-04-26", "name": { "sl": "Pouka prost dan", "de": "Schulfrei", "en": "No school" } },
+    { "from": "2027-04-27", "until": "2027-05-02", "name": { "sl": "Prvomajske počitnice", "de": "Maiferien", "en": "May Day holidays" } },
+    { "from": "2027-06-28", "until": "2027-08-31", "name": { "sl": "Poletne počitnice", "de": "Sommerferien", "en": "Summer holidays" } }
+   ]
+  }
+ }
+}

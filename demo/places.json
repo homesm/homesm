@@ -1,0 +1,482 @@
+[
+  {
+    "at": "first",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Ground floor", "type": "floor", "parent": "p_home", "icon": "home" },
+        "keep": "ground_floor"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Living room", "type": "room", "parent": "{ground_floor}", "icon": "sofa" },
+        "keep": "living_room"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Kitchen", "type": "room", "parent": "{ground_floor}", "icon": "cart" },
+        "keep": "kitchen"
+      },
+      { "method": "POST", "path": "/places", "body": { "name": "Hall", "type": "room", "parent": "{ground_floor}", "icon": "door" }, "keep": "hall" },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Guest bathroom", "type": "room", "parent": "{ground_floor}", "icon": "droplet" },
+        "keep": "guest_bathroom"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Office", "type": "room", "parent": "{ground_floor}", "icon": "work" },
+        "keep": "office"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Garage", "type": "room", "parent": "{ground_floor}", "icon": "car" },
+        "keep": "garage"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "First floor", "type": "floor", "parent": "p_home", "icon": "layers" },
+        "keep": "first_floor"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Bedroom", "type": "room", "parent": "{first_floor}", "icon": "moon" },
+        "keep": "bedroom"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Children's room", "type": "room", "parent": "{first_floor}", "icon": "star" },
+        "keep": "childrens_room"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Landing", "type": "room", "parent": "{first_floor}", "icon": "layers" },
+        "keep": "landing"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Bathroom", "type": "room", "parent": "{first_floor}", "icon": "droplet" },
+        "keep": "bathroom"
+      },
+      { "method": "POST", "path": "/places", "body": { "name": "Cellar", "type": "floor", "parent": "p_home", "icon": "archive" }, "keep": "cellar" },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Laundry", "type": "room", "parent": "{cellar}", "icon": "refresh" },
+        "keep": "laundry"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Technical room", "type": "room", "parent": "{cellar}", "icon": "bolt" },
+        "keep": "technical_room"
+      },
+      { "method": "POST", "path": "/places", "body": { "name": "Garden", "type": "floor", "parent": "p_home", "icon": "sun" }, "keep": "garden" },
+      { "method": "POST", "path": "/places", "body": { "name": "Terrace", "type": "room", "parent": "{garden}", "icon": "sun" }, "keep": "terrace" },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Front garden", "type": "room", "parent": "{garden}", "icon": "signpost" },
+        "keep": "front_garden"
+      }
+    ]
+  },
+  {
+    "at": "setup",
+    "do": [
+      { "method": "PATCH", "path": "/devices/sim:living_ceiling", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_strip", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:reading_lamp", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_climate", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_speaker", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_tv", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_shutter", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:terrace_door", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:robot_vacuum", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_radar", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_thermostat", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:living_purifier", "body": { "place": "{living_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:living_remote",
+        "body": {
+          "place": "{living_room}",
+          "parts": {
+            "button_1": { "name": "Film night" },
+            "button_2": { "name": "Bright" },
+            "button_3": { "name": "Cosy" },
+            "button_4": { "name": "All off" }
+          }
+        }
+      },
+      { "method": "PATCH", "path": "/devices/sim:amplifier", "body": { "place": "{living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_lamp", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:counter_strip", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_window", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_shutter", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_kettle", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:coffee_maker", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:fridge", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:oven", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:cooktop", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:hood", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:dishwasher", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_leak", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_radio", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:kitchen_climate", "body": { "place": "{kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:hall_lamp", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:hall_motion", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:hall_smoke", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:front_door", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:front_door_lock", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:doorbell", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:alarm", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:siren", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:hall_switch", "body": { "place": "{hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:guest_lamp", "body": { "place": "{guest_bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:guest_leak", "body": { "place": "{guest_bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:desk_lamp", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:office_climate", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:office_blind", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:printer", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:router", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:office_ap", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:nas", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:media_server", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:ups", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:dns_filter", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:speed_test", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:desk_plug", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/devices/sim:garage_lamp", "body": { "place": "{garage}" } },
+      { "method": "PATCH", "path": "/devices/sim:garage_door", "body": { "place": "{garage}" } },
+      { "method": "PATCH", "path": "/devices/sim:garage_motion", "body": { "place": "{garage}" } },
+      { "method": "PATCH", "path": "/devices/sim:ev_charger", "body": { "place": "{garage}" } },
+      { "method": "PATCH", "path": "/devices/sim:car", "body": { "place": "{garage}" } },
+      { "method": "PATCH", "path": "/devices/sim:garage_smoke", "body": { "place": "{garage}" } },
+      { "method": "PATCH", "path": "/devices/sim:left_bedside", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:right_bedside", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bedroom_curtains", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bedroom_radiator", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bedroom_air", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bedside_remote", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bedroom_speaker", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bedroom_window", "body": { "place": "{bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:night_light", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kids_lamp", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kids_shutter", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kids_climate", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kids_radiator", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kids_speaker", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:kids_window", "body": { "place": "{childrens_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:dino_button", "body": { "place": "{childrens_room}", "icon": "star" } },
+      { "method": "PATCH", "path": "/devices/sim:landing_lamp", "body": { "place": "{landing}" } },
+      { "method": "PATCH", "path": "/devices/sim:landing_motion", "body": { "place": "{landing}" } },
+      { "method": "PATCH", "path": "/devices/sim:first_smoke", "body": { "place": "{landing}" } },
+      { "method": "PATCH", "path": "/devices/sim:bathroom_lamp", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bathroom_climate", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bathroom_fan", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:skylight_blind", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bathroom_radiator", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bathroom_leak", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:bathroom_motion", "body": { "place": "{bathroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:towel_heater", "body": { "place": "{bathroom}", "icon": "thermo" } },
+      { "method": "PATCH", "path": "/devices/sim:washer", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:dryer", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:laundry_leak", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:washer_valve", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:laundry_lamp", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:laundry_climate", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:laundry_dehumidifier", "body": { "place": "{laundry}" } },
+      { "method": "PATCH", "path": "/devices/sim:grid_meter", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:solar_inverter", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:heat_pump", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:heat_meter", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:water_meter", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:main_valve", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:water_heater", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:technical_lamp", "body": { "place": "{technical_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:zigbee_socket", "body": { "place": "{technical_room}", "icon": "cloud" } },
+      { "method": "PATCH", "path": "/devices/sim:terrace_lamp", "body": { "place": "{terrace}" } },
+      { "method": "PATCH", "path": "/devices/sim:awning", "body": { "place": "{terrace}", "icon": "sun" } },
+      { "method": "PATCH", "path": "/devices/sim:terrace_speaker", "body": { "place": "{terrace}" } },
+      { "method": "PATCH", "path": "/devices/sim:garden_camera", "body": { "place": "{terrace}" } },
+      { "method": "PATCH", "path": "/devices/sim:letterbox", "body": { "place": "{front_garden}", "icon": "page" } },
+      { "method": "PATCH", "path": "/devices/sim:porch_lamp", "body": { "place": "{front_garden}" } },
+      { "method": "PATCH", "path": "/devices/sim:front_camera", "body": { "place": "{front_garden}" } },
+      { "method": "PATCH", "path": "/devices/sim:gate", "body": { "place": "{front_garden}" } },
+      { "method": "PATCH", "path": "/devices/sim:irrigation", "body": { "place": "{front_garden}" } },
+      { "method": "PATCH", "path": "/devices/sim:garden_climate", "body": { "place": "{front_garden}" } }
+    ]
+  },
+  { "at": "-90d 11:40", "as": "mark", "do": [{ "method": "PATCH", "path": "/devices/sim:home_battery", "body": { "place": "{technical_room}" } }] },
+  {
+    "at": "first",
+    "do": [
+      { "method": "POST", "path": "/installation/homes", "body": { "name": "Cabin by the lake" }, "keep": "cabin" },
+      { "method": "PATCH", "path": "/installation/homes/{cabin}", "body": { "location": { "latitude": 51.939, "longitude": -3.269 } } }
+    ]
+  },
+  {
+    "at": "first",
+    "home": "cabin",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Main room", "type": "room", "parent": "{cabin}", "icon": "sofa" },
+        "keep": "cabin_main_room"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Bedroom", "type": "room", "parent": "{cabin}", "icon": "moon" },
+        "keep": "cabin_bedroom"
+      },
+      { "method": "POST", "path": "/places", "body": { "name": "Porch", "type": "room", "parent": "{cabin}", "icon": "sun" }, "keep": "cabin_porch" }
+    ]
+  },
+  {
+    "at": "first",
+    "do": [
+      { "method": "POST", "path": "/installation/homes", "body": { "name": "Grandma's flat" }, "keep": "grandma" },
+      { "method": "PATCH", "path": "/installation/homes/{grandma}", "body": { "location": { "latitude": 51.5163, "longitude": -0.1167 } } }
+    ]
+  },
+  {
+    "at": "first",
+    "home": "grandma",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Living room", "type": "room", "parent": "{grandma}", "icon": "sofa" },
+        "keep": "grandma_living_room"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Kitchen", "type": "room", "parent": "{grandma}", "icon": "cart" },
+        "keep": "grandma_kitchen"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Bedroom", "type": "room", "parent": "{grandma}", "icon": "moon" },
+        "keep": "grandma_bedroom"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Bathroom", "type": "room", "parent": "{grandma}", "icon": "droplet" },
+        "keep": "grandma_bathroom"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Hall", "type": "room", "parent": "{grandma}", "icon": "door" },
+        "keep": "grandma_hall"
+      }
+    ]
+  },
+  {
+    "at": "first",
+    "do": [
+      { "method": "POST", "path": "/installation/homes", "body": { "name": "Studio" }, "keep": "studio" },
+      { "method": "PATCH", "path": "/installation/homes/{studio}", "body": { "location": { "latitude": 51.5118, "longitude": -0.1373 } } }
+    ]
+  },
+  {
+    "at": "first",
+    "home": "studio",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Work room", "type": "room", "parent": "{studio}", "icon": "work" },
+        "keep": "studio_work_room"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Meeting room", "type": "room", "parent": "{studio}", "icon": "users" },
+        "keep": "studio_meeting_room"
+      },
+      {
+        "method": "POST",
+        "path": "/places",
+        "body": { "name": "Kitchenette", "type": "room", "parent": "{studio}", "icon": "cart" },
+        "keep": "studio_kitchenette"
+      }
+    ]
+  },
+  {
+    "at": "-80d 10:20",
+    "do": [
+      { "method": "PATCH", "path": "/devices/sim:cb_lamp", "body": { "home": "{cabin}", "name": "Ceiling lamp", "place": "{cabin_main_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_strip", "body": { "home": "{cabin}", "name": "Shelf light", "place": "{cabin_main_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:cb_climate",
+        "body": { "home": "{cabin}", "name": "Main room climate", "place": "{cabin_main_room}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:cb_heater", "body": { "home": "{cabin}", "name": "Heater", "place": "{cabin_main_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:cb_stove",
+        "body": { "home": "{cabin}", "name": "Smoke alarm by the stove", "place": "{cabin_main_room}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:cb_window", "body": { "home": "{cabin}", "name": "Lake window", "place": "{cabin_main_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_speaker", "body": { "home": "{cabin}", "name": "Speaker", "place": "{cabin_main_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:cb_leak",
+        "body": { "home": "{cabin}", "name": "Leak sensor under the sink", "place": "{cabin_main_room}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:cb_valve", "body": { "home": "{cabin}", "name": "Water valve", "place": "{cabin_main_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_meter", "body": { "home": "{cabin}", "name": "Electricity", "place": "{cabin_main_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_bed_lamp", "body": { "home": "{cabin}", "name": "Bedroom lamp", "place": "{cabin_bedroom}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:cb_bed_climate",
+        "body": { "home": "{cabin}", "name": "Bedroom climate", "place": "{cabin_bedroom}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:cb_radiator", "body": { "home": "{cabin}", "name": "Bedroom radiator", "place": "{cabin_bedroom}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_porch_lamp", "body": { "home": "{cabin}", "name": "Porch lamp", "place": "{cabin_porch}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_lock", "body": { "home": "{cabin}", "name": "Door lock", "place": "{cabin_porch}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_door", "body": { "home": "{cabin}", "name": "Front door", "place": "{cabin_porch}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_camera", "body": { "home": "{cabin}", "name": "Lake camera", "place": "{cabin_porch}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_motion", "body": { "home": "{cabin}", "name": "Porch motion sensor", "place": "{cabin_porch}" } },
+      { "method": "PATCH", "path": "/devices/sim:cb_weather", "body": { "home": "{cabin}", "name": "Weather at the lake", "place": "{cabin}" } }
+    ]
+  },
+  {
+    "at": "-60d 14:05",
+    "do": [
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_ceiling",
+        "body": { "home": "{grandma}", "name": "Ceiling lamp", "place": "{grandma_living_room}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_reading",
+        "body": { "home": "{grandma}", "name": "Reading lamp", "place": "{grandma_living_room}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_climate",
+        "body": { "home": "{grandma}", "name": "Living room climate", "place": "{grandma_living_room}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:gm_radiator", "body": { "home": "{grandma}", "name": "Radiator", "place": "{grandma_living_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_radar",
+        "body": {
+          "home": "{grandma}",
+          "name": "Living room presence",
+          "place": "{grandma_living_room}",
+          "parts": { "main": { "name": "Living room presence" } }
+        }
+      },
+      { "method": "PATCH", "path": "/devices/sim:gm_tv", "body": { "home": "{grandma}", "name": "TV", "place": "{grandma_living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:gm_door", "body": { "home": "{grandma}", "name": "Balcony door", "place": "{grandma_living_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:gm_kettle", "body": { "home": "{grandma}", "name": "Kettle", "place": "{grandma_kitchen}" } },
+      { "method": "PATCH", "path": "/devices/sim:gm_cooktop", "body": { "home": "{grandma}", "name": "Hob", "place": "{grandma_kitchen}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_leak",
+        "body": { "home": "{grandma}", "name": "Leak sensor under the sink", "place": "{grandma_kitchen}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_smoke",
+        "body": { "home": "{grandma}", "name": "Kitchen smoke alarm", "place": "{grandma_kitchen}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_night_light",
+        "body": { "home": "{grandma}", "name": "Night light", "place": "{grandma_bedroom}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_motion",
+        "body": { "home": "{grandma}", "name": "Bedroom motion sensor", "place": "{grandma_bedroom}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:gm_blind", "body": { "home": "{grandma}", "name": "Bedroom blind", "place": "{grandma_bedroom}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_bath_climate",
+        "body": { "home": "{grandma}", "name": "Bathroom climate", "place": "{grandma_bathroom}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_bath_leak",
+        "body": { "home": "{grandma}", "name": "Bathroom leak sensor", "place": "{grandma_bathroom}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:gm_front_door", "body": { "home": "{grandma}", "name": "Front door", "place": "{grandma_hall}" } },
+      { "method": "PATCH", "path": "/devices/sim:gm_lock", "body": { "home": "{grandma}", "name": "Front door lock", "place": "{grandma_hall}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:gm_button",
+        "body": { "home": "{grandma}", "name": "Call Eva", "place": "{grandma_hall}", "icon": "heart" }
+      }
+    ]
+  },
+  {
+    "at": "-45d 09:15",
+    "do": [
+      { "method": "PATCH", "path": "/devices/sim:st_ceiling", "body": { "home": "{studio}", "name": "Ceiling light", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_desk_1", "body": { "home": "{studio}", "name": "Eva's desk", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_desk_2", "body": { "home": "{studio}", "name": "Second desk", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_air", "body": { "home": "{studio}", "name": "Work room air", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_blind", "body": { "home": "{studio}", "name": "Work room blind", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_ac", "body": { "home": "{studio}", "name": "Air conditioner", "place": "{studio_work_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:st_window",
+        "body": { "home": "{studio}", "name": "Work room window", "place": "{studio_work_room}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:st_motion", "body": { "home": "{studio}", "name": "Motion sensor", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_door", "body": { "home": "{studio}", "name": "Studio door", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_lock", "body": { "home": "{studio}", "name": "Studio lock", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_printer", "body": { "home": "{studio}", "name": "Printer", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_switch", "body": { "home": "{studio}", "name": "Network switch", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_ap", "body": { "home": "{studio}", "name": "Wi-Fi access point", "place": "{studio_work_room}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_meter", "body": { "home": "{studio}", "name": "Electricity", "place": "{studio_work_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:st_meet_lamp",
+        "body": { "home": "{studio}", "name": "Meeting room lamp", "place": "{studio_meeting_room}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:st_meet_radar",
+        "body": { "home": "{studio}", "name": "Meeting room presence", "place": "{studio_meeting_room}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:st_screen", "body": { "home": "{studio}", "name": "Screen", "place": "{studio_meeting_room}" } },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:st_meet_air",
+        "body": { "home": "{studio}", "name": "Meeting room air", "place": "{studio_meeting_room}" }
+      },
+      {
+        "method": "PATCH",
+        "path": "/devices/sim:st_coffee",
+        "body": { "home": "{studio}", "name": "Coffee machine", "place": "{studio_kitchenette}" }
+      },
+      { "method": "PATCH", "path": "/devices/sim:st_fridge", "body": { "home": "{studio}", "name": "Fridge", "place": "{studio_kitchenette}" } },
+      { "method": "PATCH", "path": "/devices/sim:st_leak", "body": { "home": "{studio}", "name": "Leak sensor", "place": "{studio_kitchenette}" } }
+    ]
+  }
+]

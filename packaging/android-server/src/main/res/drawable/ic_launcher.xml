@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HomeSM's house (ui/public/favicon.svg) in white on its green, for the launcher. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <path android:fillColor="#1F7A5A" android:pathData="M16,1a15,15 0,1 1,0 30a15,15 0,1 1,0 -30z" />
+    <group android:pivotX="16" android:pivotY="16" android:scaleX="0.62" android:scaleY="0.62">
+        <path android:fillColor="#FFFFFF" android:pathData="M16,4L3,15h4v13h8v-8h2v8h8V15h4z" />
+    </group>
+</vector>

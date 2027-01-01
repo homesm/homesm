@@ -1,0 +1,170 @@
+/* A set-up step's link, QR code, table and text to copy, and a device too old for its module (StepParts.tsx), loaded with the set-up conversations. */
+.step-link {
+  margin: 0;
+}
+.step-link .btn {
+  max-inline-size: 100%;
+}
+.step-qr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3) var(--s-4);
+  margin: 0;
+}
+.step-qr-code {
+  display: grid;
+  place-items: center;
+  inline-size: 13rem;
+  max-inline-size: 100%;
+  aspect-ratio: 1;
+  /* A QR code is read dark on light, in the dark theme too. */
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+}
+.step-qr-code img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.step-qr figcaption {
+  flex: 1 1 10rem;
+}
+.step-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  container-type: inline-size;
+}
+.step-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+.step-table th,
+.step-table td {
+  padding: var(--s-1) var(--s-2);
+  text-align: start;
+  vertical-align: top;
+  /* Between words, so that no column is squeezed to a letter; a long address still breaks. */
+  overflow-wrap: break-word;
+}
+.step-table th {
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+}
+.step-table tbody tr + tr td {
+  border-block-start: 1px solid var(--border);
+}
+.step-table .step-num {
+  text-align: end;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.step-status {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 1px 6px;
+  border-radius: var(--r-sm);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+}
+.step-status svg {
+  flex: none;
+  margin-block-start: 2px;
+}
+
+/* A wide table where it has no room (a dialog, a phone): a card per row, each value under its
+   column's name, instead of a table to scroll sideways. */
+@container (max-width: 40rem) {
+  .step-table-wide thead {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .step-table-wide,
+  .step-table-wide tbody,
+  .step-table-wide tr {
+    display: block;
+  }
+  .step-table-wide tr {
+    padding: var(--s-2);
+  }
+  .step-table-wide tbody tr + tr {
+    border-block-start: 1px solid var(--border);
+  }
+  .step-table-wide tbody tr + tr td {
+    border-block-start: 0;
+  }
+  .step-table-wide td {
+    display: grid;
+    grid-template-columns: minmax(5.5rem, 35%) 1fr;
+    gap: var(--s-2);
+    padding: 2px 0;
+    text-align: start;
+  }
+  .step-table-wide td::before {
+    content: attr(data-label);
+    color: var(--text-2);
+    font-weight: var(--fw-semibold);
+  }
+  .step-table-wide td:empty {
+    display: none;
+  }
+  .step-table-wide .step-num {
+    text-align: start;
+  }
+}
+/* A text to copy: a fixed-width box that cannot be edited and wraps within the page (a phone of
+   360 px too); a value too long for it scrolls inside it. */
+.step-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin: 0;
+  min-inline-size: 0;
+}
+.step-copy-text {
+  margin: 0;
+  padding: var(--s-2) var(--s-3);
+  max-block-size: 12rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  user-select: all;
+}
+.step-copy-note {
+  margin: 0;
+  color: var(--text-2);
+}
+/* A device found whose firmware is too old: shown, not chosen. */
+.choice.too-old {
+  cursor: default;
+  border-style: dashed;
+}
+.choice.too-old:hover {
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+.too-old-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+.too-old-words {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}

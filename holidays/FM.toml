@@ -1,0 +1,376 @@
+# The holidays of Micronesia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Federated_States_of_Micronesia
+# - https://web.archive.org/web/20250605035443/https://www.timeanddate.com/holidays/micronesia/
+# - https://web.archive.org/web/20241213112548/http://www.fsmlaw.org/fsm/code/PDF/FSMCA2014Tit01.pdf
+# - https://web.archive.org/web/20020731194201/http://fsmlaw.org/fsm/code/title01/t01ch06.htm
+# - https://web.archive.org/web/20241213120703/http://www.fsmlaw.org/fsm/code/PDF/CODE%201/PL%207-20.pdf
+# - https://web.archive.org/web/20241213120631/http://www.fsmlaw.org/fsm/code/PDF/CODE%201/PL%2013-38.pdf
+# - https://web.archive.org/web/20241213114748/http://fsmlaw.org/fsm/code/PDF/CODE%201/PL%2016-27.pdf
+# - https://web.archive.org/web/20241213120719/http://www.fsmlaw.org/fsm/code/PDF/CODE%201/PL%2021-209.pdf
+# - https://web.archive.org/web/20250214151354/http://fsmlaw.org/chuuk/code/title01/T01_Ch03.htm
+# - https://web.archive.org/web/20241213113932/http://fsmlaw.org/chuuk/pdf/tsl_a/TSL%203-10%20EV.pdf
+# - https://web.archive.org/web/20241213113821/http://fsmlaw.org/chuuk/pdf/csl_a/CSL%20190-03%20EV.pdf
+# - https://web.archive.org/web/20250211055635/http://fsmlaw.org/kosrae/code/title02/t02c05.htm
+# - https://web.archive.org/web/20241213115951/https://fsmlaw.org/kosrae/Law/pdf/123.pdf
+# - https://web.archive.org/web/20241213115949/https://fsmlaw.org/kosrae/Law/pdf/Kosrae%20State%20Law%201989-90.pdf
+# - https://web.archive.org/web/20250211151328/https://www.kosraestatelegislature.com/4th-ksl-state-laws
+# - https://web.archive.org/web/20250211151710/https://www.kosraestatelegislature.com/7th-ksl-state-laws
+# - https://web.archive.org/web/20250430191523/https://www.kosraestatelegislature.com/9th-ksl-state-laws
+# - https://web.archive.org/web/20241211232231/https://www.kosraestatelegislature.com/_files/ugd/f1e94d_cc244ef15bea4c74ba81cb1a4621c30f.pdf
+# - https://web.archive.org/web/20250209195119/https://fsmlaw.org/pohnpei/code/pdf/pohnpei%20state%202012%20code.pdf
+# - https://web.archive.org/web/20250124225740/https://pohnpeistate.gov.fm/fy-2025-holiday-schedule/
+# - https://web.archive.org/web/20250403093235/https://pohnpeistate.gov.fm/2022/02/22/congratulations-pohnpei-womens-council-and-all-who-supported-this-important-undertaking/
+# - https://web.archive.org/web/20250223222339/http://fsmlaw.org/yap/code/title01/T01_Ch08.htm
+
+format = 1
+country = "FM"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20241213112548/http://www.fsmlaw.org/fsm/code/PDF/FSMCA2014Tit01.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "FM"
+name = { en = "Micronesia" }
+since = 1987-01-01
+
+[[area]]
+id = "FM-KSA"
+name = { en = "Kosrae" }
+since = 1987-01-01
+
+[[area]]
+id = "FM-PNI"
+name = { en = "Pohnpei" }
+since = 1987-01-01
+
+[[area]]
+id = "FM-TRK"
+name = { en = "Chuuk" }
+since = 1987-01-01
+
+[[area]]
+id = "FM-YAP"
+name = { en = "Yap" }
+since = 1987-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "ksa_kosrae_state_constitution_day"
+rule = "01-11"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Kosrae State Constitution Day" }
+since = 1991-01-01
+
+[[day]]
+id = "yap_yap_day"
+rule = "03-01"
+kind = "public"
+areas = ["FM-YAP"]
+name = { en = "Yap Day" }
+
+[[day]]
+id = "pni_womens_day"
+rule = "03-08"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Women's Day" }
+since = 2022-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+areas = ["FM-KSA", "FM-PNI"]
+name = { en = "Good Friday" }
+since = 2000-01-01
+
+[[day]]
+id = "micronesian_culture_and_tradition_day"
+rule = "03-31"
+kind = "public"
+name = { en = "Micronesian Culture and Tradition Day" }
+since = 2011-01-01
+
+[[day]]
+id = "pni_pohnpei_cultural_day"
+rule = "03-31"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Pohnpei Cultural Day" }
+
+[[day]]
+id = "federated_states_of_micronesia_day"
+rule = "05-10"
+kind = "public"
+name = { en = "Federated States of Micronesia Day" }
+
+[[day]]
+id = "ksa_gospel_day_observed"
+rule = "08-20; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Gospel Day (observed)" }
+since = 2004-01-01
+
+[[day]]
+id = "ksa_gospel_day"
+rule = "08-21"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Gospel Day" }
+since = 2000-01-01
+
+[[day]]
+id = "ksa_kosrae_liberation_day"
+rule = "09-08"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Kosrae Liberation Day" }
+since = 1991-01-01
+
+[[day]]
+id = "pni_liberation_day_observed"
+rule = "09-10; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Liberation Day (observed)" }
+
+[[day]]
+id = "pni_liberation_day"
+rule = "09-11"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Liberation Day" }
+
+[[day]]
+id = "trk_state_charter_day"
+rule = "09-26"
+kind = "public"
+areas = ["FM-TRK"]
+name = { en = "State Charter Day" }
+
+[[day]]
+id = "trk_state_charter_day_observed"
+rule = "09-25; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-TRK"]
+name = { en = "State Charter Day (observed)" }
+
+[[day]]
+id = "trk_chuuk_state_constitution_day"
+rule = "10-01"
+kind = "public"
+areas = ["FM-TRK"]
+name = { en = "Chuuk State Constitution Day" }
+since = 1990-01-01
+
+[[day]]
+id = "united_nations_day"
+rule = "10-24"
+kind = "public"
+name = { en = "United Nations Day" }
+since = 1991-01-01
+
+[[day]]
+id = "united_nations_day_observed"
+rule = "10-23; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "United Nations Day (observed)" }
+since = 1992-01-01
+
+[[day]]
+id = "independence_day"
+rule = "11-03"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "ksa_self_government_day"
+rule = "11-03"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Self Government Day" }
+
+[[day]]
+id = "pni_pohnpei_constitution_day"
+rule = "11-08"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Pohnpei Constitution Day" }
+
+[[day]]
+id = "fsm_veterans_of_foreign_wars_day"
+rule = "11-11"
+kind = "public"
+name = { en = "FSM Veterans of Foreign Wars Day" }
+since = 2004-01-01
+
+[[day]]
+id = "presidents_day"
+rule = "11-23"
+kind = "public"
+name = { en = "Presidents Day" }
+since = 2021-01-01
+
+[[day]]
+id = "ksa_thanksgiving_day"
+rule = "4th thu in nov"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Thanksgiving Day" }
+since = 2011-01-01
+
+[[day]]
+id = "ksa_kosrae_disability_day"
+rule = "12-03"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Kosrae Disability Day" }
+since = 2024-01-01
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "yap_yap_state_constitution_day"
+rule = "12-24"
+kind = "public"
+areas = ["FM-YAP"]
+name = { en = "Yap State Constitution Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "federated_states_of_micronesia_day_observed"
+rule = "05-11; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { en = "Federated States of Micronesia Day (observed)" }
+
+[[day]]
+id = "fsm_veterans_of_foreign_wars_day_observed"
+rule = "11-10; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "FSM Veterans of Foreign Wars Day (observed)" }
+since = 2006-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "11-02; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "ksa_kosrae_disability_day_observed"
+rule = "12-04; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Kosrae Disability Day (observed)" }
+since = 2028-01-01
+
+[[day]]
+id = "ksa_kosrae_liberation_day_observed"
+rule = "09-09; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Kosrae Liberation Day (observed)" }
+since = 1991-01-01
+
+[[day]]
+id = "ksa_kosrae_state_constitution_day_observed"
+rule = "01-12; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Kosrae State Constitution Day (observed)" }
+since = 1992-01-01
+
+[[day]]
+id = "ksa_self_government_day_observed"
+rule = "11-02; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-KSA"]
+name = { en = "Self Government Day (observed)" }
+
+[[day]]
+id = "micronesian_culture_and_tradition_day_observ"
+rule = "03-30; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Micronesian Culture and Tradition Day (observed)" }
+since = 2012-01-01
+
+[[day]]
+id = "pni_pohnpei_constitution_day_observed"
+rule = "11-07; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Pohnpei Constitution Day (observed)" }
+
+[[day]]
+id = "pni_pohnpei_cultural_day_observed"
+rule = "03-30; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Pohnpei Cultural Day (observed)" }
+
+[[day]]
+id = "pni_womens_day_observed"
+rule = "03-07; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-PNI"]
+name = { en = "Women's Day (observed)" }
+since = 2025-01-01
+
+[[day]]
+id = "presidents_day_observed"
+rule = "11-22; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Presidents Day (observed)" }
+since = 2024-01-01
+
+[[day]]
+id = "trk_chuuk_state_constitution_day_observed"
+rule = "09-30; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-TRK"]
+name = { en = "Chuuk State Constitution Day (observed)" }
+since = 1994-01-01
+
+[[day]]
+id = "yap_yap_day_observed"
+rule = "03-02; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+areas = ["FM-YAP"]
+name = { en = "Yap Day (observed)" }
+
+[[day]]
+id = "yap_yap_state_constitution_day_observed"
+rule = "12-23; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["FM-YAP"]
+name = { en = "Yap State Constitution Day (observed)" }

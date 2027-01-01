@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "method": "setup.updated",
+  "params": {
+    "flow_id": "f_5e0b",
+    "step": {
+      "kind": "choice",
+      "title": "3 SMLIGHT devices found",
+      "text": "Choose the one to add. No SMHUB was found.",
+      "choices": [
+        { "id": "slzb_58e6c5123456", "title": "SLZB-Ultima3", "text": "SLZB-Ultima3 · 192.168.1.13 · SLZB-OS v3.4.5" },
+        { "id": "slzb_08a6f7b81c24", "title": "slzb-kitchen", "text": "SLZB-06M · 192.168.1.27 · SLZB-OS v2.7.6",
+          "firmware_required": {
+            "version": "v3.4.5.dev1",
+            "installed": "v2.7.6"
+          }
+        },
+        { "id": "slzb_c8f09e4a7d10", "title": "SLZB-06", "text": "SLZB-06 · 192.168.1.31 · asks for its password",
+          "firmware_required": {
+            "version": "v3.4.5.dev1"
+          }
+        },
+        { "id": "address", "title": "Enter an address" }
+      ]
+    }
+  }
+}

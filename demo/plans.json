@@ -1,0 +1,716 @@
+[
+  {
+    "at": "setup",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/places/{ground_floor}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{living_room}", "points": [[900, 0], [1800, 0], [1800, 540], [900, 540]] },
+            { "place": "{kitchen}", "points": [[420, 0], [900, 0], [900, 540], [420, 540]] },
+            { "place": "{hall}", "points": [[420, 540], [980, 540], [980, 920], [420, 920]] },
+            { "place": "{guest_bathroom}", "points": [[980, 540], [1240, 540], [1240, 920], [980, 920]] },
+            { "place": "{office}", "points": [[1240, 540], [1800, 540], [1800, 920], [1240, 920]] },
+            { "place": "{garage}", "points": [[-220, 260], [320, 260], [320, 920], [-220, 920]] }
+          ],
+          "walls": [
+            { "id": "w_house", "points": [[420, 0], [1800, 0], [1800, 920], [420, 920], [420, 0]], "thick": 25 },
+            { "id": "w_garage", "points": [[-220, 260], [320, 260], [320, 920], [-220, 920], [-220, 260]], "thick": 25 },
+            { "id": "w_cross", "points": [[420, 540], [1800, 540]], "thick": 10 },
+            { "id": "w_stub", "points": [[900, 540], [900, 390]], "thick": 10 },
+            { "id": "w_bath", "points": [[980, 540], [980, 920]], "thick": 10 },
+            { "id": "w_office", "points": [[1240, 540], [1240, 920]], "thick": 10 }
+          ],
+          "openings": [
+            {
+              "id": "o_terrace",
+              "kind": "door",
+              "wall": "w_house",
+              "seg": 0,
+              "at": 0.529,
+              "width": 220,
+              "style": "sliding",
+              "flip": 2,
+              "device": "sim:terrace_door"
+            },
+            {
+              "id": "o_living",
+              "kind": "window",
+              "wall": "w_house",
+              "seg": 0,
+              "at": 0.8406,
+              "width": 240,
+              "cover": "shutter",
+              "flip": 2,
+              "motor": "sim:living_shutter"
+            },
+            { "id": "o_living_side", "kind": "window", "wall": "w_house", "seg": 1, "at": 0.2174, "width": 140 },
+            {
+              "id": "o_kitchen",
+              "kind": "window",
+              "wall": "w_house",
+              "seg": 0,
+              "at": 0.1667,
+              "width": 160,
+              "cover": "shutter",
+              "flip": 2,
+              "device": "sim:kitchen_window",
+              "motor": "sim:kitchen_shutter"
+            },
+            { "id": "o_kitchen_side", "kind": "window", "wall": "w_house", "seg": 3, "at": 0.8587, "width": 110 },
+            {
+              "id": "o_front",
+              "kind": "door",
+              "wall": "w_house",
+              "seg": 2,
+              "at": 0.7391,
+              "width": 100,
+              "flip": 2,
+              "device": "sim:front_door",
+              "lock": "sim:front_door_lock"
+            },
+            { "id": "o_garage", "kind": "door", "wall": "w_garage", "seg": 2, "at": 0.5, "width": 300, "style": "roller", "motor": "sim:garage_door" },
+            { "id": "o_garage_side", "kind": "door", "wall": "w_garage", "seg": 1, "at": 0.5455, "width": 90, "flip": 2 },
+            { "id": "o_garage_win", "kind": "window", "wall": "w_garage", "seg": 3, "at": 0.5455, "width": 110 },
+            { "id": "o_side", "kind": "door", "wall": "w_house", "seg": 3, "at": 0.3478, "width": 90, "flip": 2 },
+            { "id": "o_hall_living", "kind": "door", "wall": "w_cross", "seg": 0, "at": 0.2681, "width": 170, "style": "passage" },
+            { "id": "o_office", "kind": "door", "wall": "w_cross", "seg": 0, "at": 0.9493, "width": 80, "flip": 3 },
+            { "id": "o_bath", "kind": "door", "wall": "w_bath", "seg": 0, "at": 0.2105, "width": 80, "flip": 0 },
+            { "id": "o_bath_win", "kind": "window", "wall": "w_house", "seg": 2, "at": 0.5, "width": 70 },
+            {
+              "id": "o_office_win",
+              "kind": "window",
+              "wall": "w_house",
+              "seg": 2,
+              "at": 0.3116,
+              "width": 160,
+              "cover": "shutter",
+              "flip": 2,
+              "motor": "sim:office_blind"
+            }
+          ],
+          "items": [
+            { "device": "sim:living_ceiling", "x": 1350, "y": 190, "glow": 2000 },
+            { "device": "sim:living_strip", "x": 1275, "y": 500, "glow": 150 },
+            { "device": "sim:living_tv", "x": 1380, "y": 500 },
+            { "device": "sim:living_speaker", "x": 1485, "y": 500 },
+            { "device": "sim:amplifier", "x": 1170, "y": 500 },
+            { "device": "sim:reading_lamp", "x": 1560, "y": 300, "glow": 150 },
+            { "device": "sim:living_radar", "x": 1762, "y": 345, "facing": 285 },
+            { "device": "sim:living_climate", "x": 1755, "y": 485 },
+            { "device": "sim:living_thermostat", "x": 945, "y": 450 },
+            { "device": "sim:living_purifier", "x": 1590, "y": 500 },
+            { "device": "sim:living_remote", "x": 1405, "y": 415 },
+            { "device": "sim:robot_vacuum", "x": 945, "y": 340 },
+            { "device": "sim:kitchen_lamp", "x": 735, "y": 250, "glow": 300 },
+            { "device": "sim:dishwasher", "x": 463, "y": 48 },
+            { "device": "sim:counter_strip", "x": 463, "y": 128, "glow": 150 },
+            { "device": "sim:cooktop", "x": 463, "y": 208 },
+            { "device": "sim:hood", "x": 548, "y": 208 },
+            { "device": "sim:oven", "x": 463, "y": 288 },
+            { "device": "sim:kitchen_leak", "x": 463, "y": 394 },
+            { "device": "sim:kitchen_climate", "x": 865, "y": 150 },
+            { "device": "sim:fridge", "x": 463, "y": 498 },
+            { "device": "sim:coffee_maker", "x": 548, "y": 498 },
+            { "device": "sim:kitchen_kettle", "x": 628, "y": 498 },
+            { "device": "sim:kitchen_radio", "x": 708, "y": 498 },
+            { "device": "sim:hall_lamp", "x": 850, "y": 690, "glow": 2000 },
+            { "device": "sim:hall_motion", "x": 940, "y": 590 },
+            { "device": "sim:hall_smoke", "x": 600, "y": 700 },
+            { "device": "sim:siren", "x": 600, "y": 580 },
+            { "device": "sim:alarm", "x": 595, "y": 888 },
+            { "device": "sim:hall_switch", "x": 690, "y": 888 },
+            { "device": "sim:doorbell", "x": 865, "y": 958 },
+            { "device": "sim:guest_lamp", "x": 1110, "y": 720, "glow": 2000 },
+            { "device": "sim:guest_leak", "x": 1035, "y": 760 },
+            { "device": "sim:desk_lamp", "x": 1310, "y": 865, "glow": 150 },
+            { "device": "sim:desk_plug", "x": 1400, "y": 865 },
+            { "device": "sim:office_climate", "x": 1285, "y": 650 },
+            { "device": "sim:office_ap", "x": 1400, "y": 690 },
+            { "device": "sim:printer", "x": 1365, "y": 590 },
+            { "device": "machine:this", "x": 1480, "y": 590 },
+            { "device": "sim:speed_test", "x": 1612, "y": 660 },
+            { "device": "sim:router", "x": 1612, "y": 768 },
+            { "device": "sim:nas", "x": 1612, "y": 876 },
+            { "device": "sim:dns_filter", "x": 1748, "y": 660 },
+            { "device": "sim:media_server", "x": 1748, "y": 768 },
+            { "device": "sim:ups", "x": 1748, "y": 876 },
+            { "device": "sim:garage_lamp", "x": 90, "y": 330, "glow": 2000 },
+            { "device": "sim:garage_motion", "x": 280, "y": 300 },
+            { "device": "sim:garage_smoke", "x": -60, "y": 330 },
+            { "device": "sim:ev_charger", "x": 280, "y": 480 },
+            { "device": "sim:car", "x": 90, "y": 610 }
+          ],
+          "furniture": [
+            { "id": "f_car", "kind": "car", "x": 90, "y": 610, "w": 450, "h": 185, "rot": 90 },
+            { "id": "f_motorbike", "kind": "motorbike", "x": -140, "y": 660, "w": 210, "h": 80, "rot": 90 },
+            { "id": "f_bike", "kind": "bicycle", "x": -110, "y": 425, "w": 175, "h": 60 },
+            { "id": "f_kitchen", "kind": "kitchen", "x": 463, "y": 235, "w": 380, "h": 60, "rot": 90 },
+            { "id": "f_fridge", "kind": "wardrobe", "x": 463, "y": 500, "w": 65, "h": 65 },
+            { "id": "f_counter", "kind": "table", "x": 624, "y": 505, "w": 220, "h": 60 },
+            { "id": "f_table", "kind": "table", "x": 735, "y": 250, "w": 160, "h": 90 },
+            { "id": "f_chair_1", "kind": "chair", "x": 695, "y": 178, "w": 45, "h": 48 },
+            { "id": "f_chair_2", "kind": "chair", "x": 775, "y": 178, "w": 45, "h": 48 },
+            { "id": "f_chair_3", "kind": "chair", "x": 695, "y": 322, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_chair_4", "kind": "chair", "x": 775, "y": 322, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_chair_5", "kind": "chair", "x": 628, "y": 250, "w": 45, "h": 48, "rot": 270 },
+            { "id": "f_chair_6", "kind": "chair", "x": 842, "y": 250, "w": 45, "h": 48, "rot": 90 },
+            { "id": "f_plant_k", "kind": "plant", "x": 860, "y": 50, "w": 45, "h": 45 },
+            { "id": "f_sofa", "kind": "sofa", "x": 1380, "y": 320, "w": 230, "h": 90 },
+            { "id": "f_sofa_2", "kind": "sofa", "x": 1130, "y": 330, "w": 160, "h": 85, "rot": 270 },
+            { "id": "f_low_table", "kind": "table", "x": 1380, "y": 420, "w": 110, "h": 55 },
+            { "id": "f_tv", "kind": "tv", "x": 1380, "y": 523, "w": 150, "h": 22 },
+            { "id": "f_floor_lamp", "kind": "lamp", "x": 1560, "y": 300, "w": 40, "h": 40 },
+            { "id": "f_plant_l1", "kind": "plant", "x": 1755, "y": 50, "w": 50, "h": 50 },
+            { "id": "f_plant_l2", "kind": "plant", "x": 950, "y": 50, "w": 45, "h": 45 },
+            { "id": "f_plant_l3", "kind": "plant", "x": 1675, "y": 500, "w": 45, "h": 45 },
+            { "id": "f_hall_wardrobe", "kind": "wardrobe", "x": 900, "y": 875, "w": 120, "h": 50 },
+            { "id": "f_shower", "kind": "shower", "x": 1188, "y": 860, "w": 90, "h": 90 },
+            { "id": "f_toilet", "kind": "toilet", "x": 1060, "y": 872, "w": 40, "h": 65, "rot": 180 },
+            { "id": "f_sink", "kind": "sink", "x": 1210, "y": 600, "w": 60, "h": 45, "rot": 90 },
+            { "id": "f_desk", "kind": "table", "x": 1360, "y": 865, "w": 190, "h": 75 },
+            { "id": "f_desk_chair", "kind": "chair", "x": 1360, "y": 795, "w": 45, "h": 48 },
+            { "id": "f_laptop", "kind": "laptop", "x": 1355, "y": 866, "w": 34, "h": 24, "rot": 180 },
+            { "id": "f_printer", "kind": "printer", "x": 1365, "y": 585, "w": 50, "h": 45 },
+            { "id": "f_home_hub", "kind": "hub", "x": 1480, "y": 590, "w": 40, "h": 24 },
+            { "id": "f_rack", "kind": "wardrobe", "x": 1762, "y": 775, "w": 260, "h": 45, "rot": 90 },
+            { "id": "f_rack_2", "kind": "table", "x": 1612, "y": 770, "w": 60, "h": 270 },
+            { "id": "f_t_table", "kind": "table", "x": 1400, "y": -110, "w": 90, "h": 90 },
+            { "id": "f_t_chair_1", "kind": "chair", "x": 1335, "y": -110, "w": 45, "h": 48, "rot": 270 },
+            { "id": "f_t_chair_2", "kind": "chair", "x": 1465, "y": -110, "w": 45, "h": 48, "rot": 90 },
+            { "id": "f_t_plant_1", "kind": "plant", "x": 1000, "y": -55, "w": 50, "h": 50 },
+            { "id": "f_t_plant_2", "kind": "plant", "x": 1740, "y": -55, "w": 50, "h": 50 }
+          ],
+          "labels": [
+            { "id": "l_terrace", "text": "Terrace", "x": 1170, "y": -70, "size": 28 },
+            { "id": "l_driveway", "text": "Driveway", "x": 50, "y": 1040, "size": 28 },
+            { "id": "l_street", "text": "Street", "x": 780, "y": 1090, "size": 28 }
+          ],
+          "voids": [{ "id": "v_stairs", "points": [[433, 660], [533, 660], [533, 907], [433, 907]] }],
+          "north": 160
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/places/{first_floor}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{bedroom}", "points": [[1000, 0], [1800, 0], [1800, 540], [1000, 540]] },
+            { "place": "{childrens_room}", "points": [[420, 0], [1000, 0], [1000, 540], [420, 540]] },
+            { "place": "{landing}", "points": [[420, 540], [1240, 540], [1240, 920], [420, 920]] },
+            { "place": "{bathroom}", "points": [[1240, 540], [1800, 540], [1800, 920], [1240, 920]] }
+          ],
+          "walls": [
+            { "id": "w_house", "points": [[420, 0], [1800, 0], [1800, 920], [420, 920], [420, 0]], "thick": 25 },
+            { "id": "w_cross", "points": [[420, 540], [1800, 540]], "thick": 10 },
+            { "id": "w_rooms", "points": [[1000, 0], [1000, 540]], "thick": 10 },
+            { "id": "w_bath", "points": [[1240, 540], [1240, 920]], "thick": 10 }
+          ],
+          "openings": [
+            {
+              "id": "o_bedroom",
+              "kind": "window",
+              "wall": "w_house",
+              "seg": 0,
+              "at": 0.6739,
+              "width": 220,
+              "cover": "curtain",
+              "flip": 2,
+              "device": "sim:bedroom_window",
+              "motor": "sim:bedroom_curtains"
+            },
+            {
+              "id": "o_kids",
+              "kind": "window",
+              "wall": "w_house",
+              "seg": 0,
+              "at": 0.2174,
+              "width": 150,
+              "cover": "shutter",
+              "flip": 2,
+              "device": "sim:kids_window",
+              "motor": "sim:kids_shutter"
+            },
+            { "id": "o_kids_side", "kind": "window", "wall": "w_house", "seg": 3, "at": 0.6413, "width": 110 },
+            { "id": "o_landing", "kind": "window", "wall": "w_house", "seg": 2, "at": 0.7246, "width": 120 },
+            { "id": "o_bath2_win", "kind": "window", "wall": "w_house", "seg": 2, "at": 0.1087, "width": 80 },
+            { "id": "o_kids_door", "kind": "door", "wall": "w_cross", "seg": 0, "at": 0.3478, "width": 80, "flip": 1 },
+            { "id": "o_bed_door", "kind": "door", "wall": "w_cross", "seg": 0, "at": 0.5, "width": 80, "flip": 0 },
+            { "id": "o_bath2_door", "kind": "door", "wall": "w_bath", "seg": 0, "at": 0.2632, "width": 80, "flip": 0 }
+          ],
+          "items": [
+            { "device": "sim:left_bedside", "x": 1762, "y": 155, "glow": 150 },
+            { "device": "sim:right_bedside", "x": 1762, "y": 405, "glow": 150 },
+            { "device": "sim:bedroom_radiator", "x": 1350, "y": 48 },
+            { "device": "sim:bedroom_air", "x": 1330, "y": 505 },
+            { "device": "sim:bedroom_speaker", "x": 1470, "y": 505 },
+            { "device": "sim:bedside_remote", "x": 1762, "y": 492 },
+            { "device": "sim:night_light", "x": 560, "y": 48, "glow": 300 },
+            { "device": "sim:kids_lamp", "x": 665, "y": 500, "glow": 300 },
+            { "device": "sim:kids_radiator", "x": 720, "y": 48 },
+            { "device": "sim:kids_climate", "x": 455, "y": 420 },
+            { "device": "sim:kids_speaker", "x": 965, "y": 200 },
+            { "device": "sim:dino_button", "x": 700, "y": 280 },
+            { "device": "sim:landing_lamp", "x": 850, "y": 730, "glow": 2000 },
+            { "device": "sim:landing_motion", "x": 1205, "y": 780 },
+            { "device": "sim:first_smoke", "x": 960, "y": 640 },
+            { "device": "sim:bathroom_lamp", "x": 1420, "y": 720, "glow": 2000 },
+            { "device": "sim:bathroom_motion", "x": 1280, "y": 760 },
+            { "device": "sim:bathroom_fan", "x": 1400, "y": 610 },
+            { "device": "sim:bathroom_climate", "x": 1768, "y": 690 },
+            { "device": "sim:bathroom_radiator", "x": 1530, "y": 850 },
+            { "device": "sim:bathroom_leak", "x": 1590, "y": 660 },
+            { "device": "sim:towel_heater", "x": 1632, "y": 875 }
+          ],
+          "furniture": [
+            { "id": "f_bed", "kind": "bed", "x": 1685, "y": 280, "w": 160, "h": 200, "rot": 90 },
+            { "id": "f_stand_1", "kind": "nightstand", "x": 1762, "y": 155, "w": 45, "h": 40, "rot": 90 },
+            { "id": "f_stand_2", "kind": "nightstand", "x": 1762, "y": 405, "w": 45, "h": 40, "rot": 90 },
+            { "id": "f_bed_wardrobe", "kind": "wardrobe", "x": 1040, "y": 230, "w": 200, "h": 60, "rot": 90 },
+            { "id": "f_bed_heater", "kind": "heater", "x": 1350, "y": 22, "w": 120, "h": 12 },
+            { "id": "f_bed_drawers", "kind": "wardrobe", "x": 1400, "y": 512, "w": 200, "h": 45 },
+            { "id": "f_plant_b", "kind": "plant", "x": 1245, "y": 505, "w": 45, "h": 45 },
+            { "id": "f_kid_bed", "kind": "bed", "x": 482, "y": 132, "w": 90, "h": 200 },
+            { "id": "f_kid_stand", "kind": "nightstand", "x": 560, "y": 45, "w": 45, "h": 40 },
+            { "id": "f_kid_desk", "kind": "table", "x": 700, "y": 503, "w": 140, "h": 60 },
+            { "id": "f_kid_chair", "kind": "chair", "x": 710, "y": 438, "w": 45, "h": 48 },
+            { "id": "f_kid_laptop", "kind": "laptop", "x": 730, "y": 502, "w": 34, "h": 24, "rot": 180 },
+            { "id": "f_kid_wardrobe", "kind": "wardrobe", "x": 530, "y": 512, "w": 140, "h": 45 },
+            { "id": "f_kid_heater", "kind": "heater", "x": 720, "y": 22, "w": 100, "h": 12 },
+            { "id": "f_plant_landing", "kind": "plant", "x": 1190, "y": 880, "w": 45, "h": 45 },
+            { "id": "f_landing_shelf", "kind": "wardrobe", "x": 640, "y": 572, "w": 160, "h": 40 },
+            { "id": "f_bathtub", "kind": "bathtub", "x": 1695, "y": 592, "w": 170, "h": 75 },
+            { "id": "f_toilet_2", "kind": "toilet", "x": 1300, "y": 872, "w": 40, "h": 65, "rot": 180 },
+            { "id": "f_sink_2", "kind": "sink", "x": 1400, "y": 882, "w": 60, "h": 45, "rot": 180 },
+            { "id": "f_bath_heater", "kind": "heater", "x": 1530, "y": 900, "w": 90, "h": 12 },
+            { "id": "f_towels", "kind": "heater", "x": 1632, "y": 900, "w": 60, "h": 12 },
+            { "id": "f_skylight", "kind": "skylight", "x": 1700, "y": 790, "w": 80, "h": 100, "device": "sim:skylight_blind" }
+          ],
+          "voids": [{ "id": "v_stairs", "points": [[433, 660], [533, 660], [533, 907], [433, 907]] }],
+          "north": 160
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/places/{garden}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{terrace}", "points": [[900, -400], [1800, -400], [1800, -12], [900, -12]] },
+            { "place": "{front_garden}", "points": [[230, 932], [1934, 932], [1934, 1334], [230, 1334]] }
+          ],
+          "walls": [
+            { "id": "w_fence", "points": [[-340, -620], [1940, -620], [1940, 1340], [-340, 1340], [-340, -620]], "thick": 6 },
+            { "id": "w_path_1", "points": [[725, 940], [725, 1334]], "thick": 3 },
+            { "id": "w_path_2", "points": [[835, 940], [835, 1334]], "thick": 3 },
+            { "id": "w_drive_1", "points": [[-130, 940], [-130, 1334]], "thick": 3 }
+          ],
+          "openings": [
+            { "id": "o_gate", "kind": "door", "wall": "w_fence", "seg": 2, "at": 0.8289, "width": 350, "style": "roller", "motor": "sim:gate" },
+            { "id": "o_path", "kind": "door", "wall": "w_fence", "seg": 2, "at": 0.5088, "width": 100, "style": "passage" }
+          ],
+          "items": [
+            { "device": "sim:awning", "x": 1350, "y": -60 },
+            { "device": "sim:terrace_lamp", "x": 960, "y": -60, "glow": 400 },
+            { "device": "sim:terrace_speaker", "x": 1680, "y": -60 },
+            { "device": "sim:garden_camera", "x": 1850, "y": -60 },
+            { "device": "sim:porch_lamp", "x": 690, "y": 985, "glow": 300 },
+            { "device": "sim:front_camera", "x": 880, "y": 985 },
+            { "device": "sim:letterbox", "x": 930, "y": 1275 },
+            { "device": "sim:irrigation", "x": 1500, "y": 985 },
+            { "device": "sim:garden_climate", "x": 1680, "y": 985 }
+          ],
+          "furniture": [
+            { "id": "f_g_table", "kind": "table", "x": 1130, "y": -220, "w": 180, "h": 90 },
+            { "id": "f_g_chair_1", "kind": "chair", "x": 1080, "y": -290, "w": 45, "h": 48 },
+            { "id": "f_g_chair_2", "kind": "chair", "x": 1180, "y": -290, "w": 45, "h": 48 },
+            { "id": "f_g_chair_3", "kind": "chair", "x": 1080, "y": -150, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_g_chair_4", "kind": "chair", "x": 1180, "y": -150, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_g_sofa", "kind": "sofa", "x": 1690, "y": -240, "w": 180, "h": 80, "rot": 90 },
+            { "id": "f_g_low", "kind": "table", "x": 1590, "y": -240, "w": 60, "h": 90 },
+            { "id": "f_g_plant_1", "kind": "plant", "x": 940, "y": -340, "w": 60, "h": 60 },
+            { "id": "f_g_plant_2", "kind": "plant", "x": 940, "y": -260, "w": 60, "h": 60 },
+            { "id": "f_g_plant_3", "kind": "plant", "x": 1450, "y": -350, "w": 60, "h": 60 },
+            { "id": "f_tree_1", "kind": "plant", "x": -190, "y": -460, "w": 240, "h": 240 },
+            { "id": "f_tree_2", "kind": "plant", "x": 130, "y": -310, "w": 180, "h": 180 },
+            { "id": "f_tree_3", "kind": "plant", "x": 510, "y": -480, "w": 210, "h": 210 },
+            { "id": "f_tree_4", "kind": "plant", "x": 1300, "y": -510, "w": 150, "h": 150 },
+            { "id": "f_tree_5", "kind": "plant", "x": 1760, "y": -510, "w": 190, "h": 190 },
+            { "id": "f_bed_1", "kind": "plant", "x": 320, "y": 1005, "w": 80, "h": 80 },
+            { "id": "f_bed_2", "kind": "plant", "x": 430, "y": 1005, "w": 80, "h": 80 },
+            { "id": "f_bed_3", "kind": "plant", "x": 540, "y": 1005, "w": 80, "h": 80 },
+            { "id": "f_tree_6", "kind": "plant", "x": 430, "y": 1200, "w": 190, "h": 190 },
+            { "id": "f_tree_7", "kind": "plant", "x": 1400, "y": 1210, "w": 170, "h": 170 },
+            { "id": "f_tree_8", "kind": "plant", "x": 1750, "y": 1190, "w": 210, "h": 210 },
+            { "id": "f_mailbox", "kind": "mailbox", "x": 885, "y": 1275, "w": 40, "h": 28 }
+          ],
+          "labels": [
+            { "id": "l_house", "text": "Our house", "x": 1110, "y": 460, "size": 60 },
+            { "id": "l_garage", "text": "Garage", "x": 50, "y": 590, "size": 44 },
+            { "id": "l_lawn", "text": "Lawn", "x": 700, "y": -300, "size": 40 },
+            { "id": "l_drive", "text": "Driveway", "x": 50, "y": 1140, "size": 34 },
+            { "id": "l_street", "text": "Street", "x": 780, "y": 1430, "size": 40 }
+          ],
+          "voids": [
+            { "id": "v_house", "points": [[420, 0], [1800, 0], [1800, 920], [420, 920]] },
+            { "id": "v_garage", "points": [[-220, 260], [320, 260], [320, 920], [-220, 920]] }
+          ],
+          "north": 160
+        }
+      }
+    ]
+  },
+  {
+    "at": "-90d 12:10",
+    "as": "mark",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/places/{cellar}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{laundry}", "points": [[420, 420], [980, 420], [980, 920], [420, 920]] },
+            { "place": "{technical_room}", "points": [[980, 420], [1500, 420], [1500, 920], [980, 920]] }
+          ],
+          "walls": [
+            { "id": "w_cellar", "points": [[420, 420], [1500, 420], [1500, 920], [420, 920], [420, 420]], "thick": 25 },
+            { "id": "w_tech", "points": [[980, 420], [980, 920]], "thick": 10 }
+          ],
+          "openings": [
+            { "id": "o_laundry_win", "kind": "window", "wall": "w_cellar", "seg": 0, "at": 0.1296, "width": 80 },
+            { "id": "o_tech_win", "kind": "window", "wall": "w_cellar", "seg": 0, "at": 0.7037, "width": 80 },
+            { "id": "o_tech", "kind": "door", "wall": "w_tech", "seg": 0, "at": 0.76, "width": 90, "flip": 0 }
+          ],
+          "items": [
+            { "device": "sim:washer_valve", "x": 695, "y": 460 },
+            { "device": "sim:washer", "x": 770, "y": 460 },
+            { "device": "sim:dryer", "x": 845, "y": 460 },
+            { "device": "sim:laundry_leak", "x": 770, "y": 535 },
+            { "device": "sim:laundry_lamp", "x": 720, "y": 690, "glow": 2000 },
+            { "device": "sim:laundry_climate", "x": 948, "y": 660 },
+            { "device": "sim:laundry_dehumidifier", "x": 610, "y": 850 },
+            { "device": "sim:zigbee_socket", "x": 1035, "y": 470 },
+            { "device": "sim:home_battery", "x": 1470, "y": 500 },
+            { "device": "sim:solar_inverter", "x": 1435, "y": 595 },
+            { "device": "sim:grid_meter", "x": 1435, "y": 690 },
+            { "device": "sim:heat_pump", "x": 1440, "y": 850 },
+            { "device": "sim:heat_meter", "x": 1350, "y": 875 },
+            { "device": "sim:water_heater", "x": 1260, "y": 865 },
+            { "device": "sim:water_meter", "x": 1160, "y": 885 },
+            { "device": "sim:main_valve", "x": 1085, "y": 885 },
+            { "device": "sim:technical_lamp", "x": 1230, "y": 660, "glow": 2000 }
+          ],
+          "furniture": [
+            { "id": "f_washer", "kind": "wardrobe", "x": 770, "y": 463, "w": 60, "h": 60 },
+            { "id": "f_dryer", "kind": "wardrobe", "x": 845, "y": 463, "w": 60, "h": 60 },
+            { "id": "f_l_sink", "kind": "sink", "x": 925, "y": 460, "w": 60, "h": 45 },
+            { "id": "f_l_table", "kind": "table", "x": 800, "y": 870, "w": 160, "h": 60 },
+            { "id": "f_l_shelf", "kind": "wardrobe", "x": 460, "y": 540, "w": 120, "h": 45, "rot": 90 },
+            { "id": "f_l_dry", "kind": "heater", "x": 610, "y": 885, "w": 70, "h": 28 },
+            { "id": "f_freezer", "kind": "wardrobe", "x": 1035, "y": 470, "w": 70, "h": 65 },
+            { "id": "f_battery", "kind": "wardrobe", "x": 1470, "y": 510, "w": 70, "h": 35, "rot": 90 },
+            { "id": "f_heat_pump", "kind": "wardrobe", "x": 1440, "y": 865, "w": 75, "h": 75 },
+            { "id": "f_boiler", "kind": "wardrobe", "x": 1260, "y": 870, "w": 65, "h": 65 },
+            { "id": "f_t_hub", "kind": "hub", "x": 1470, "y": 750, "w": 40, "h": 24, "rot": 90 }
+          ],
+          "voids": [{ "id": "v_stairs", "points": [[433, 660], [533, 660], [533, 907], [433, 907]] }],
+          "north": 160
+        }
+      }
+    ]
+  },
+  {
+    "at": "-79d 20:30",
+    "home": "cabin",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/places/{cabin}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{cabin_main_room}", "points": [[0, 0], [560, 0], [560, 480], [0, 480]] },
+            { "place": "{cabin_bedroom}", "points": [[560, 0], [860, 0], [860, 480], [560, 480]] },
+            { "place": "{cabin_porch}", "points": [[0, 492], [860, 492], [860, 690], [0, 690]] }
+          ],
+          "walls": [
+            { "id": "w_cabin", "points": [[0, 0], [860, 0], [860, 480], [0, 480], [0, 0]], "thick": 25 },
+            { "id": "w_in", "points": [[560, 0], [560, 480]], "thick": 10 },
+            { "id": "w_rail", "points": [[0, 480], [0, 690], [340, 690]], "thick": 6 },
+            { "id": "w_rail_2", "points": [[500, 690], [860, 690], [860, 480]], "thick": 6 }
+          ],
+          "openings": [
+            {
+              "id": "o_door",
+              "kind": "door",
+              "wall": "w_cabin",
+              "seg": 2,
+              "at": 0.5116,
+              "width": 95,
+              "flip": 2,
+              "device": "sim:cb_door",
+              "lock": "sim:cb_lock"
+            },
+            { "id": "o_lake", "kind": "window", "wall": "w_cabin", "seg": 2, "at": 0.7791, "width": 200, "device": "sim:cb_window" },
+            { "id": "o_side", "kind": "window", "wall": "w_cabin", "seg": 3, "at": 0.5, "width": 90 },
+            { "id": "o_bed_lake", "kind": "window", "wall": "w_cabin", "seg": 2, "at": 0.1744, "width": 110 },
+            { "id": "o_bed_back", "kind": "window", "wall": "w_cabin", "seg": 0, "at": 0.8256, "width": 80 },
+            { "id": "o_bed_door", "kind": "door", "wall": "w_in", "seg": 0, "at": 0.1875, "width": 80, "flip": 0 }
+          ],
+          "items": [
+            { "device": "sim:cb_lamp", "x": 180, "y": 235, "glow": 2000 },
+            { "device": "sim:cb_strip", "x": 60, "y": 50, "glow": 200 },
+            { "device": "sim:cb_climate", "x": 525, "y": 250 },
+            { "device": "sim:cb_heater", "x": 525, "y": 330 },
+            { "device": "sim:cb_stove", "x": 130, "y": 330 },
+            { "device": "sim:cb_speaker", "x": 510, "y": 440 },
+            { "device": "sim:cb_leak", "x": 250, "y": 50 },
+            { "device": "sim:cb_valve", "x": 325, "y": 50 },
+            { "device": "sim:cb_meter", "x": 500, "y": 50 },
+            { "device": "sim:cb_bed_lamp", "x": 825, "y": 90, "glow": 200 },
+            { "device": "sim:cb_bed_climate", "x": 605, "y": 420 },
+            { "device": "sim:cb_radiator", "x": 805, "y": 420 },
+            { "device": "sim:cb_porch_lamp", "x": 520, "y": 525, "glow": 300 },
+            { "device": "sim:cb_camera", "x": 40, "y": 525 },
+            { "device": "sim:cb_motion", "x": 330, "y": 525 }
+          ],
+          "furniture": [
+            { "id": "f_kitchen", "kind": "kitchen", "x": 290, "y": 45, "w": 260, "h": 60 },
+            { "id": "f_shelf", "kind": "wardrobe", "x": 70, "y": 38, "w": 120, "h": 35 },
+            { "id": "f_stove", "kind": "wardrobe", "x": 48, "y": 390, "w": 60, "h": 60, "rot": 270 },
+            { "id": "f_sofa", "kind": "sofa", "x": 270, "y": 360, "w": 180, "h": 80 },
+            { "id": "f_table", "kind": "table", "x": 330, "y": 200, "w": 140, "h": 80 },
+            { "id": "f_chair_1", "kind": "chair", "x": 300, "y": 140, "w": 42, "h": 45 },
+            { "id": "f_chair_2", "kind": "chair", "x": 365, "y": 140, "w": 42, "h": 45 },
+            { "id": "f_chair_3", "kind": "chair", "x": 300, "y": 262, "w": 42, "h": 45, "rot": 180 },
+            { "id": "f_chair_4", "kind": "chair", "x": 365, "y": 262, "w": 42, "h": 45, "rot": 180 },
+            { "id": "f_bed", "kind": "bed", "x": 755, "y": 195, "w": 150, "h": 200, "rot": 90 },
+            { "id": "f_stand", "kind": "nightstand", "x": 830, "y": 90, "w": 42, "h": 38, "rot": 90 },
+            { "id": "f_wardrobe", "kind": "wardrobe", "x": 590, "y": 280, "w": 130, "h": 50, "rot": 90 },
+            { "id": "f_heater", "kind": "heater", "x": 710, "y": 455, "w": 90, "h": 12 },
+            { "id": "f_p_chair_1", "kind": "chair", "x": 120, "y": 600, "w": 48, "h": 50, "rot": 180 },
+            { "id": "f_p_chair_2", "kind": "chair", "x": 200, "y": 600, "w": 48, "h": 50, "rot": 180 },
+            { "id": "f_p_plant", "kind": "plant", "x": 810, "y": 640, "w": 50, "h": 50 },
+            { "id": "f_p_bike", "kind": "bicycle", "x": 660, "y": 640, "w": 165, "h": 55 }
+          ],
+          "labels": [
+            { "id": "l_stove", "text": "Stove", "x": 48, "y": 445, "size": 16 },
+            { "id": "l_jetty", "text": "To the jetty", "x": 420, "y": 740, "size": 24 },
+            { "id": "l_lake", "text": "Lake", "x": 420, "y": 850, "size": 46 }
+          ],
+          "north": 20
+        }
+      }
+    ]
+  },
+  {
+    "at": "-58d 18:40",
+    "home": "grandma",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/places/{grandma}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{grandma_living_room}", "points": [[0, 0], [500, 0], [500, 400], [0, 400]] },
+            { "place": "{grandma_kitchen}", "points": [[500, 0], [880, 0], [880, 400], [500, 400]] },
+            { "place": "{grandma_bedroom}", "points": [[0, 400], [380, 400], [380, 720], [0, 720]] },
+            { "place": "{grandma_hall}", "points": [[380, 400], [620, 400], [620, 720], [380, 720]] },
+            { "place": "{grandma_bathroom}", "points": [[620, 400], [880, 400], [880, 720], [620, 720]] }
+          ],
+          "walls": [
+            { "id": "w_flat", "points": [[0, 0], [880, 0], [880, 720], [0, 720], [0, 0]], "thick": 25 },
+            { "id": "w_cross", "points": [[0, 400], [880, 400]], "thick": 10 },
+            { "id": "w_kitchen", "points": [[500, 0], [500, 400]], "thick": 10 },
+            { "id": "w_bed", "points": [[380, 400], [380, 720]], "thick": 10 },
+            { "id": "w_bath", "points": [[620, 400], [620, 720]], "thick": 10 },
+            { "id": "w_balcony", "points": [[60, 0], [60, -140], [440, -140], [440, 0]], "thick": 5 }
+          ],
+          "openings": [
+            { "id": "o_balcony", "kind": "door", "wall": "w_flat", "seg": 0, "at": 0.1932, "width": 90, "flip": 0, "device": "sim:gm_door" },
+            { "id": "o_living", "kind": "window", "wall": "w_flat", "seg": 0, "at": 0.3864, "width": 140 },
+            { "id": "o_kitchen", "kind": "window", "wall": "w_flat", "seg": 0, "at": 0.7841, "width": 120 },
+            {
+              "id": "o_bed",
+              "kind": "window",
+              "wall": "w_flat",
+              "seg": 3,
+              "at": 0.2222,
+              "width": 130,
+              "cover": "shutter",
+              "flip": 2,
+              "motor": "sim:gm_blind"
+            },
+            {
+              "id": "o_front",
+              "kind": "door",
+              "wall": "w_flat",
+              "seg": 2,
+              "at": 0.4318,
+              "width": 90,
+              "flip": 2,
+              "device": "sim:gm_front_door",
+              "lock": "sim:gm_lock"
+            },
+            { "id": "o_living_door", "kind": "door", "wall": "w_cross", "seg": 0, "at": 0.5, "width": 80, "style": "passage" },
+            { "id": "o_kitchen_door", "kind": "door", "wall": "w_cross", "seg": 0, "at": 0.642, "width": 80, "flip": 1 },
+            { "id": "o_bed_door", "kind": "door", "wall": "w_bed", "seg": 0, "at": 0.75, "width": 80, "flip": 2 },
+            { "id": "o_bath_door", "kind": "door", "wall": "w_bath", "seg": 0, "at": 0.75, "width": 75, "flip": 0 }
+          ],
+          "items": [
+            { "device": "sim:gm_ceiling", "x": 250, "y": 190, "glow": 2000 },
+            { "device": "sim:gm_reading", "x": 45, "y": 340, "glow": 200 },
+            { "device": "sim:gm_climate", "x": 465, "y": 130 },
+            { "device": "sim:gm_radiator", "x": 340, "y": 48 },
+            { "device": "sim:gm_radar", "x": 465, "y": 40, "facing": 235 },
+            { "device": "sim:gm_tv", "x": 465, "y": 235 },
+            { "device": "sim:gm_cooktop", "x": 838, "y": 180 },
+            { "device": "sim:gm_leak", "x": 838, "y": 100 },
+            { "device": "sim:gm_kettle", "x": 838, "y": 270 },
+            { "device": "sim:gm_smoke", "x": 550, "y": 110 },
+            { "device": "sim:gm_night_light", "x": 50, "y": 440, "glow": 250 },
+            { "device": "sim:gm_motion", "x": 345, "y": 440 },
+            { "device": "sim:gm_bath_climate", "x": 845, "y": 440 },
+            { "device": "sim:gm_bath_leak", "x": 820, "y": 560 },
+            { "device": "sim:gm_button", "x": 580, "y": 560 }
+          ],
+          "furniture": [
+            { "id": "f_sofa", "kind": "sofa", "x": 60, "y": 220, "w": 190, "h": 80, "rot": 270 },
+            { "id": "f_low", "kind": "table", "x": 160, "y": 220, "w": 55, "h": 100 },
+            { "id": "f_tv", "kind": "tv", "x": 482, "y": 235, "w": 110, "h": 20, "rot": 90 },
+            { "id": "f_lamp", "kind": "lamp", "x": 45, "y": 340, "w": 36, "h": 36 },
+            { "id": "f_table", "kind": "table", "x": 300, "y": 330, "w": 90, "h": 70 },
+            { "id": "f_chair_1", "kind": "chair", "x": 235, "y": 330, "w": 42, "h": 45, "rot": 270 },
+            { "id": "f_chair_2", "kind": "chair", "x": 365, "y": 330, "w": 42, "h": 45, "rot": 90 },
+            { "id": "f_plant", "kind": "plant", "x": 40, "y": 50, "w": 45, "h": 45 },
+            { "id": "f_heater", "kind": "heater", "x": 340, "y": 24, "w": 110, "h": 12 },
+            { "id": "f_kitchen", "kind": "kitchen", "x": 838, "y": 185, "w": 280, "h": 60, "rot": 270 },
+            { "id": "f_k_table", "kind": "table", "x": 610, "y": 260, "w": 80, "h": 80 },
+            { "id": "f_k_chair_1", "kind": "chair", "x": 610, "y": 195, "w": 42, "h": 45 },
+            { "id": "f_k_chair_2", "kind": "chair", "x": 610, "y": 325, "w": 42, "h": 45, "rot": 180 },
+            { "id": "f_bed", "kind": "bed", "x": 115, "y": 565, "w": 140, "h": 200, "rot": 270 },
+            { "id": "f_stand", "kind": "nightstand", "x": 50, "y": 440, "w": 42, "h": 40, "rot": 270 },
+            { "id": "f_wardrobe", "kind": "wardrobe", "x": 250, "y": 680, "w": 200, "h": 55 },
+            { "id": "f_shower", "kind": "shower", "x": 825, "y": 665, "w": 85, "h": 85 },
+            { "id": "f_toilet", "kind": "toilet", "x": 700, "y": 440, "w": 40, "h": 65 },
+            { "id": "f_sink", "kind": "sink", "x": 780, "y": 430, "w": 55, "h": 42 },
+            { "id": "f_h_wardrobe", "kind": "wardrobe", "x": 415, "y": 465, "w": 110, "h": 45, "rot": 90 },
+            { "id": "f_b_1", "kind": "plant", "x": 100, "y": -100, "w": 45, "h": 45 },
+            { "id": "f_b_2", "kind": "plant", "x": 160, "y": -100, "w": 45, "h": 45 },
+            { "id": "f_b_3", "kind": "plant", "x": 400, "y": -100, "w": 45, "h": 45 },
+            { "id": "f_b_chair", "kind": "chair", "x": 280, "y": -80, "w": 45, "h": 48, "rot": 90 },
+            { "id": "f_b_table", "kind": "table", "x": 340, "y": -80, "w": 45, "h": 45 }
+          ],
+          "labels": [{ "id": "l_balcony", "text": "Balcony", "x": 250, "y": -30, "size": 20 }],
+          "north": 200
+        }
+      }
+    ]
+  },
+  {
+    "at": "-44d 14:15",
+    "home": "studio",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/places/{studio}/plan",
+        "body": {
+          "v": 1,
+          "rooms": [
+            { "place": "{studio_work_room}", "points": [[0, 0], [660, 0], [660, 760], [0, 760]] },
+            { "place": "{studio_meeting_room}", "points": [[660, 0], [1040, 0], [1040, 460], [660, 460]] },
+            { "place": "{studio_kitchenette}", "points": [[660, 460], [1040, 460], [1040, 760], [660, 760]] }
+          ],
+          "walls": [
+            { "id": "w_studio", "points": [[0, 0], [1040, 0], [1040, 760], [0, 760], [0, 0]], "thick": 25 },
+            { "id": "w_in", "points": [[660, 0], [660, 760]], "thick": 10 },
+            { "id": "w_kit", "points": [[660, 460], [1040, 460]], "thick": 10 }
+          ],
+          "openings": [
+            {
+              "id": "o_door",
+              "kind": "door",
+              "wall": "w_studio",
+              "seg": 2,
+              "at": 0.4615,
+              "width": 100,
+              "flip": 2,
+              "device": "sim:st_door",
+              "lock": "sim:st_lock"
+            },
+            {
+              "id": "o_win_1",
+              "kind": "window",
+              "wall": "w_studio",
+              "seg": 0,
+              "at": 0.1923,
+              "width": 220,
+              "cover": "shutter",
+              "flip": 2,
+              "device": "sim:st_window",
+              "motor": "sim:st_blind"
+            },
+            { "id": "o_win_2", "kind": "window", "wall": "w_studio", "seg": 0, "at": 0.4808, "width": 180 },
+            { "id": "o_win_3", "kind": "window", "wall": "w_studio", "seg": 3, "at": 0.5, "width": 200 },
+            { "id": "o_meet_win", "kind": "window", "wall": "w_studio", "seg": 1, "at": 0.2895, "width": 200 },
+            { "id": "o_kit_win", "kind": "window", "wall": "w_studio", "seg": 1, "at": 0.8026, "width": 90 },
+            { "id": "o_meet", "kind": "door", "wall": "w_in", "seg": 0, "at": 0.5132, "width": 85, "flip": 0 },
+            { "id": "o_kit", "kind": "door", "wall": "w_in", "seg": 0, "at": 0.8158, "width": 100, "style": "passage" }
+          ],
+          "items": [
+            { "device": "sim:st_ceiling", "x": 330, "y": 380, "glow": 2000 },
+            { "device": "sim:st_desk_1", "x": 130, "y": 170 },
+            { "device": "sim:st_desk_2", "x": 400, "y": 170 },
+            { "device": "sim:st_air", "x": 625, "y": 200 },
+            { "device": "sim:st_ac", "x": 625, "y": 300 },
+            { "device": "sim:st_motion", "x": 625, "y": 695 },
+            { "device": "sim:st_printer", "x": 50, "y": 690 },
+            { "device": "sim:st_switch", "x": 150, "y": 698 },
+            { "device": "sim:st_ap", "x": 330, "y": 560 },
+            { "device": "sim:st_meter", "x": 45, "y": 560 },
+            { "device": "sim:st_meet_lamp", "x": 850, "y": 180, "glow": 2000 },
+            { "device": "sim:st_meet_radar", "x": 1005, "y": 40, "facing": 225 },
+            { "device": "sim:st_screen", "x": 850, "y": 45 },
+            { "device": "sim:st_meet_air", "x": 695, "y": 45 },
+            { "device": "sim:st_coffee", "x": 850, "y": 698 },
+            { "device": "sim:st_fridge", "x": 765, "y": 698 },
+            { "device": "sim:st_leak", "x": 935, "y": 698 }
+          ],
+          "furniture": [
+            { "id": "f_desk_1", "kind": "table", "x": 150, "y": 190, "w": 180, "h": 80 },
+            { "id": "f_desk_1_chair", "kind": "chair", "x": 150, "y": 265, "w": 48, "h": 50, "rot": 180 },
+            { "id": "f_desk_1_laptop", "kind": "laptop", "x": 185, "y": 188, "w": 34, "h": 24 },
+            { "id": "f_desk_2", "kind": "table", "x": 420, "y": 190, "w": 180, "h": 80 },
+            { "id": "f_desk_2_chair", "kind": "chair", "x": 420, "y": 265, "w": 48, "h": 50, "rot": 180 },
+            { "id": "f_desk_2_laptop", "kind": "laptop", "x": 455, "y": 188, "w": 34, "h": 24 },
+            { "id": "f_shelf", "kind": "wardrobe", "x": 38, "y": 380, "w": 160, "h": 40, "rot": 90 },
+            { "id": "f_printer", "kind": "printer", "x": 50, "y": 700, "w": 50, "h": 45 },
+            { "id": "f_hub", "kind": "hub", "x": 150, "y": 715, "w": 40, "h": 24 },
+            { "id": "f_sofa", "kind": "sofa", "x": 300, "y": 690, "w": 180, "h": 80, "rot": 180 },
+            { "id": "f_plant_1", "kind": "plant", "x": 45, "y": 50, "w": 50, "h": 50 },
+            { "id": "f_plant_2", "kind": "plant", "x": 610, "y": 50, "w": 50, "h": 50 },
+            { "id": "f_plant_3", "kind": "plant", "x": 440, "y": 700, "w": 50, "h": 50 },
+            { "id": "f_meet_table", "kind": "table", "x": 850, "y": 180, "w": 200, "h": 100 },
+            { "id": "f_meet_a1", "kind": "chair", "x": 790, "y": 105, "w": 45, "h": 48 },
+            { "id": "f_meet_b1", "kind": "chair", "x": 790, "y": 255, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_meet_a2", "kind": "chair", "x": 850, "y": 105, "w": 45, "h": 48 },
+            { "id": "f_meet_b2", "kind": "chair", "x": 850, "y": 255, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_meet_a3", "kind": "chair", "x": 910, "y": 105, "w": 45, "h": 48 },
+            { "id": "f_meet_b3", "kind": "chair", "x": 910, "y": 255, "w": 45, "h": 48, "rot": 180 },
+            { "id": "f_screen", "kind": "tv", "x": 850, "y": 24, "w": 140, "h": 20, "rot": 180 },
+            { "id": "f_plant_4", "kind": "plant", "x": 1000, "y": 420, "w": 45, "h": 45 },
+            { "id": "f_kitchen", "kind": "kitchen", "x": 850, "y": 718, "w": 260, "h": 60, "rot": 180 },
+            { "id": "f_k_table", "kind": "table", "x": 930, "y": 560, "w": 70, "h": 70 },
+            { "id": "f_k_chair", "kind": "chair", "x": 870, "y": 560, "w": 42, "h": 45, "rot": 270 }
+          ],
+          "north": -30
+        }
+      }
+    ]
+  }
+]

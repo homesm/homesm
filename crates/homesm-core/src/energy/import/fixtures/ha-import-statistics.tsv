@@ -1,0 +1,4 @@
+statistic_id	unit	start	state	sum
+sensor.grid_energy	kWh	01.03.2026 00:00	18402.61	2310.42
+sensor.grid_energy	kWh	01.03.2026 01:00	18402.95	2310.76
+sensor.grid_energy	kWh	01.03.2026 02:00	18403.27	2311.08

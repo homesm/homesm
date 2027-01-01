@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 70,
+  "method": "setup.start",
+  "params": {
+    "flow": "add",
+    "language": "en",
+    "client_address": "192.168.1.84",
+    "possession": true
+  }
+}

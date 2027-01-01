@@ -1,0 +1,449 @@
+# The bank holidays of the United Kingdom by nation, for HomeSM
+# (docs/contracts/holidays.md), as GOV.UK lists them, with the days royal
+# proclamations moved or added, each read in the Gazette:
+# - 2002, the Golden Jubilee: in England, Wales and Northern Ireland Tuesday
+#   4 June in place of Monday 27 May, and Monday 3 June (London Gazette 56043,
+#   p. 13411); in Scotland 3 and 4 June (Edinburgh Gazette 24921, p. 2551),
+#   where no proclamation appointed 27 May 2002;
+# - 2011, the royal wedding: Friday 29 April, in every nation (London Gazette
+#   L-59637-1268656, Edinburgh Gazette E-26880-2);
+# - 2012, the Diamond Jubilee: Monday 4 June in place of Monday 28 May, and
+#   Tuesday 5 June, in every nation (London Gazette L-59806-1377705; for
+#   Scotland Edinburgh Gazette 26950, p. 1579);
+# - 2020, 2022, 2023 as GOV.UK lists them, and Scotland's 15 June 2026.
+# St Andrew's Day is a bank holiday in Scotland since the St Andrew's Day Bank
+# Holiday (Scotland) Act 2007 came into force on 16 January 2007.
+
+format = 1
+country = "GB"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://www.gov.uk/bank-holidays"
+days_off = ["public", "bank"]
+observed = "next_workday"
+observed_name = { en = "{name} (substitute day)" }
+
+[[area]]
+id = "GB"
+name = { en = "United Kingdom" }
+
+[[area]]
+id = "GB-ENG"
+aliases = ["ENG"]
+name = { en = "England" }
+
+[[area]]
+id = "GB-WLS"
+aliases = ["WLS"]
+name = { en = "Wales" }
+
+[[area]]
+id = "GB-SCT"
+aliases = ["SCT"]
+name = { en = "Scotland" }
+
+[[area]]
+id = "GB-NIR"
+aliases = ["NIR"]
+name = { en = "Northern Ireland" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "bank"
+name = { en = "New Year’s Day" }
+
+[[day]]
+id = "january_2"
+rule = "01-02"
+areas = ["GB-SCT"]
+kind = "bank"
+name = { en = "2nd January" }
+
+[[day]]
+id = "st_patrick"
+rule = "03-17"
+areas = ["GB-NIR"]
+kind = "bank"
+name = { en = "St Patrick’s Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "bank"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+areas = ["GB-ENG", "GB-WLS", "GB-NIR"]
+kind = "bank"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "early_may"
+rule = "1st mon in may"
+dates = { 2020 = "05-08" }
+kind = "bank"
+name = { en = "Early May bank holiday" }
+
+[[day]]
+id = "spring"
+rule = "last mon in may"
+dates = { 2002 = "06-04", 2012 = "06-04", 2022 = "06-02" }
+kind = "bank"
+name = { en = "Spring bank holiday" }
+
+[[day]]
+id = "boyne"
+rule = "07-12"
+areas = ["GB-NIR"]
+kind = "bank"
+name = { en = "Battle of the Boyne (Orangemen’s Day)" }
+
+[[day]]
+id = "summer"
+rule = "1st mon in aug"
+areas = ["GB-SCT"]
+kind = "bank"
+name = { en = "Summer bank holiday" }
+
+[[day]]
+id = "summer_2"
+rule = "last mon in aug"
+areas = ["GB-ENG", "GB-WLS", "GB-NIR"]
+kind = "bank"
+name = { en = "Summer bank holiday" }
+
+[[day]]
+id = "st_andrew"
+rule = "11-30"
+areas = ["GB-SCT"]
+kind = "bank"
+name = { en = "St Andrew’s Day" }
+since = 2007-01-16
+source = "https://www.legislation.gov.uk/asp/2007/2/enacted"
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "bank"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "bank"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "golden_jubilee"
+rule = "table"
+dates = { 2002 = "06-03" }
+kind = "bank"
+name = { en = "Golden Jubilee of Elizabeth II" }
+source = "https://www.thegazette.co.uk/notice/L-56043-1001"
+
+[[day]]
+id = "royal_wedding"
+rule = "table"
+dates = { 2011 = "04-29" }
+kind = "bank"
+name = { en = "Wedding of Prince William and Catherine Middleton" }
+source = "https://www.thegazette.co.uk/notice/L-59637-1268656"
+
+[[day]]
+id = "diamond_jubilee"
+rule = "table"
+dates = { 2012 = "06-05" }
+kind = "bank"
+name = { en = "Diamond Jubilee of Elizabeth II" }
+source = "https://www.thegazette.co.uk/notice/L-59806-1377705"
+
+[[day]]
+id = "platinum_jubilee"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "bank"
+name = { en = "Platinum Jubilee bank holiday" }
+
+[[day]]
+id = "state_funeral"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "bank"
+name = { en = "Bank Holiday for the State Funeral of Queen Elizabeth II" }
+
+[[day]]
+id = "coronation"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "bank"
+name = { en = "Bank holiday for the coronation of King Charles III" }
+
+[[day]]
+id = "world_cup"
+rule = "table"
+dates = { 2026 = "06-15" }
+kind = "bank"
+areas = ["GB-SCT"]
+name = { en = "World Cup bank holiday" }
+source = "https://privycouncil.independent.gov.uk/wp-content/uploads/2026/02/Scotland-Bank-Holiday-Proclamation.pdf"
+
+# Test vectors: every bank holiday of 2019 to 2028 as GOV.UK lists it (bank-holidays.json).
+
+[[day]]
+id = "mothers_day"
+rule = "easter -21"
+kind = "observance"
+name = { en = "Mothering Sunday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[test]]
+area = "GB-ENG"
+year = 2019
+off = ["01-01", "04-19", "04-22", "05-06", "05-27", "08-26", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2020
+off = ["01-01", "04-10", "04-13", "05-08", "05-25", "08-31", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2021
+off = ["01-01", "04-02", "04-05", "05-03", "05-31", "08-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2022
+off = ["01-03", "04-15", "04-18", "05-02", "06-02", "06-03", "08-29", "09-19", "12-26", "12-27"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2023
+off = ["01-02", "04-07", "04-10", "05-01", "05-08", "05-29", "08-28", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2024
+off = ["01-01", "03-29", "04-01", "05-06", "05-27", "08-26", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2025
+off = ["01-01", "04-18", "04-21", "05-05", "05-26", "08-25", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2026
+off = ["01-01", "04-03", "04-06", "05-04", "05-25", "08-31", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2027
+off = ["01-01", "03-26", "03-29", "05-03", "05-31", "08-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-ENG"
+year = 2028
+off = ["01-03", "04-14", "04-17", "05-01", "05-29", "08-28", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2019
+off = ["01-01", "04-19", "04-22", "05-06", "05-27", "08-26", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2020
+off = ["01-01", "04-10", "04-13", "05-08", "05-25", "08-31", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2021
+off = ["01-01", "04-02", "04-05", "05-03", "05-31", "08-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2022
+off = ["01-03", "04-15", "04-18", "05-02", "06-02", "06-03", "08-29", "09-19", "12-26", "12-27"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2023
+off = ["01-02", "04-07", "04-10", "05-01", "05-08", "05-29", "08-28", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2024
+off = ["01-01", "03-29", "04-01", "05-06", "05-27", "08-26", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2025
+off = ["01-01", "04-18", "04-21", "05-05", "05-26", "08-25", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2026
+off = ["01-01", "04-03", "04-06", "05-04", "05-25", "08-31", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2027
+off = ["01-01", "03-26", "03-29", "05-03", "05-31", "08-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-WLS"
+year = 2028
+off = ["01-03", "04-14", "04-17", "05-01", "05-29", "08-28", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2019
+off = ["01-01", "01-02", "04-19", "05-06", "05-27", "08-05", "12-02", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2020
+off = ["01-01", "01-02", "04-10", "05-08", "05-25", "08-03", "11-30", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2021
+off = ["01-01", "01-04", "04-02", "05-03", "05-31", "08-02", "11-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2022
+off = ["01-03", "01-04", "04-15", "05-02", "06-02", "06-03", "08-01", "09-19", "11-30", "12-26", "12-27"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2023
+off = ["01-02", "01-03", "04-07", "05-01", "05-08", "05-29", "08-07", "11-30", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2024
+off = ["01-01", "01-02", "03-29", "05-06", "05-27", "08-05", "12-02", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2025
+off = ["01-01", "01-02", "04-18", "05-05", "05-26", "08-04", "12-01", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2026
+off = ["01-01", "01-02", "04-03", "05-04", "05-25", "06-15", "08-03", "11-30", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2027
+off = ["01-01", "01-04", "03-26", "05-03", "05-31", "08-02", "11-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-SCT"
+year = 2028
+off = ["01-03", "01-04", "04-14", "05-01", "05-29", "08-07", "11-30", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2019
+off = ["01-01", "03-18", "04-19", "04-22", "05-06", "05-27", "07-12", "08-26", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2020
+off = ["01-01", "03-17", "04-10", "04-13", "05-08", "05-25", "07-13", "08-31", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2021
+off = ["01-01", "03-17", "04-02", "04-05", "05-03", "05-31", "07-12", "08-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2022
+off = ["01-03", "03-17", "04-15", "04-18", "05-02", "06-02", "06-03", "07-12", "08-29", "09-19", "12-26", "12-27"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2023
+off = ["01-02", "03-17", "04-07", "04-10", "05-01", "05-08", "05-29", "07-12", "08-28", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2024
+off = ["01-01", "03-18", "03-29", "04-01", "05-06", "05-27", "07-12", "08-26", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2025
+off = ["01-01", "03-17", "04-18", "04-21", "05-05", "05-26", "07-14", "08-25", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2026
+off = ["01-01", "03-17", "04-03", "04-06", "05-04", "05-25", "07-13", "08-31", "12-25", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2027
+off = ["01-01", "03-17", "03-26", "03-29", "05-03", "05-31", "07-12", "08-30", "12-27", "12-28"]
+source = "https://www.gov.uk/bank-holidays.json"
+
+[[test]]
+area = "GB-NIR"
+year = 2028
+off = ["01-03", "03-17", "04-14", "04-17", "05-01", "05-29", "07-12", "08-28", "12-25", "12-26"]
+source = "https://www.gov.uk/bank-holidays.json"

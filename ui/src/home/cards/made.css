@@ -1,0 +1,30 @@
+/* A card someone made (cards/marketplace.tsx): its page fills the tile. */
+.made-card {
+  position: relative;
+  overflow: hidden;
+}
+.made-frame {
+  flex: 1;
+  inline-size: 100%;
+  min-block-size: 0;
+  border: 0;
+  background: transparent;
+}
+.cell.t-marketplace.c-small,
+.cell.t-marketplace.c-wide {
+  min-block-size: 112px;
+}
+/* A card that is gone leaves no gap in the page. */
+.cell.t-marketplace:has(> .cell-view:empty) {
+  display: none;
+}
+.made-says {
+  position: absolute;
+  inset-inline: var(--s-2);
+  inset-block-end: var(--s-2);
+  margin: 0;
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--r-sm);
+  background: var(--warn-soft);
+  color: var(--warn-text);
+}

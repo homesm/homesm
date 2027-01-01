@@ -1,0 +1,17 @@
+{
+  "id": "c_448",
+  "at": "2026-11-28T16:32:10.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "device.changed",
+  "subject": { "kind": "device", "id": "d_heat_meter", "name": "Heat meter" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "name": "Heat meter", "kind": "heat_meter", "hidden": false,
+    "parts": {}
+  },
+  "after": {
+    "format": 1, "name": "Heat meter", "kind": "heat_meter", "hidden": false,
+    "parts": { "main": { "energy": { "made_by": { "device": "d_heat_pump_meter", "part": "main" } } } }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "4d17e2", "seq": 12 },
+    "devices": [
+      {
+        "device": "radio",
+        "identifiers": [{ "scheme": "vendor", "value": "online:radio" }],
+        "maker": "radio-browser.info",
+        "model": "Internet radio",
+        "kind": "radio",
+        "description": "Radio stations from radio-browser.info, a directory its community keeps.",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "s_abcdef012345467889abcdef",
+            "label": "Radio Café",
+            "capabilities": [{ "capability": "radio_station", "values": ["codec", "bitrate"] }]
+          },
+          {
+            "part": "s_9617a958060111e8ae975254",
+            "label": "Radio Example 1",
+            "capabilities": [{ "capability": "radio_station", "values": ["codec", "bitrate"] }]
+          }
+        ]
+      }
+    ]
+  }
+}

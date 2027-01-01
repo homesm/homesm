@@ -1,0 +1,184 @@
+{
+ "shelly": {
+  "type": "SHHT-1",
+  "mac": "5C2B3D4E5F60",
+  "auth": false,
+  "fw": "20230913-112316/v1.14.0-gcb84623",
+  "longid": 1,
+  "sleep_mode": true
+ },
+ "settings": {
+  "device": {
+   "type": "SHHT-1",
+   "mac": "5C2B3D4E5F60",
+   "hostname": "shellyht-5C2B3D4E5F60",
+   "sleep_mode": true
+  },
+  "name": "Bedroom",
+  "login": {
+   "enabled": false,
+   "unprotected": false,
+   "username": "admin"
+  },
+  "coiot": {
+   "enabled": true,
+   "update_period": 15,
+   "peer": ""
+  },
+  "sleep_mode": {
+   "period": 6,
+   "unit": "h"
+  },
+  "sensors": {
+   "temperature_threshold": 1.0,
+   "temperature_unit": "C",
+   "humidity_threshold": 10
+  }
+ },
+ "status": {
+  "tmp": {
+   "value": 21.5,
+   "units": "C",
+   "tC": 21.5,
+   "tF": 70.7,
+   "is_valid": true
+  },
+  "hum": {
+   "value": 48.0,
+   "is_valid": true
+  },
+  "bat": {
+   "value": 88,
+   "voltage": 2.9
+  },
+  "act_reasons": [
+   "button"
+  ],
+  "sensor_error": 0,
+  "wifi_sta": {
+   "connected": true,
+   "rssi": -70
+  }
+ },
+ "cit_d": {
+  "blk": [
+   {
+    "I": 1,
+    "D": "sensor_0"
+   },
+   {
+    "I": 2,
+    "D": "device"
+   }
+  ],
+  "sen": [
+   {
+    "I": 9103,
+    "T": "EVC",
+    "D": "cfgChanged",
+    "R": "U16",
+    "L": 2
+   },
+   {
+    "I": 3101,
+    "T": "T",
+    "D": "extTemp",
+    "U": "C",
+    "R": [
+     "-55/125",
+     "999"
+    ],
+    "L": 1
+   },
+   {
+    "I": 3102,
+    "T": "T",
+    "D": "extTemp",
+    "U": "F",
+    "R": [
+     "-67/257",
+     "999"
+    ],
+    "L": 1
+   },
+   {
+    "I": 3103,
+    "T": "H",
+    "D": "humidity",
+    "R": [
+     "0/100",
+     "999"
+    ],
+    "L": 1
+   },
+   {
+    "I": 3115,
+    "T": "S",
+    "D": "sensorError",
+    "R": "0/1",
+    "L": 1
+   },
+   {
+    "I": 3111,
+    "T": "B",
+    "D": "battery",
+    "R": [
+     "0/100",
+     "-1"
+    ],
+    "L": 2
+   },
+   {
+    "I": 9102,
+    "T": "EV",
+    "D": "wakeupEvent",
+    "R": [
+     "battery/button/periodic/poweron/sensor/alarm",
+     "unknown"
+    ],
+    "L": 2
+   }
+  ]
+ },
+ "cit_s": {
+  "G": [
+   [
+    0,
+    9103,
+    0
+   ],
+   [
+    0,
+    3101,
+    21.75
+   ],
+   [
+    0,
+    3102,
+    71.15
+   ],
+   [
+    0,
+    3103,
+    48.5
+   ],
+   [
+    0,
+    3115,
+    0
+   ],
+   [
+    0,
+    3111,
+    87
+   ],
+   [
+    0,
+    9102,
+    [
+     "sensor"
+    ]
+   ]
+  ]
+ }
+}

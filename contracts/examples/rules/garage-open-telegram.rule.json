@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "garage_open_telegram",
+  "name": "Garage left open",
+  "enabled": true,
+  "mode": { "kind": "ignore" },
+  "when": [
+    {
+      "id": "open",
+      "kind": "value_changes",
+      "value": { "device": "d_garage_door", "part": "main", "capability": "contact", "value": "open" },
+      "to": { "bool": true },
+      "for": "PT15M"
+    }
+  ],
+  "then": [
+    {
+      "id": "ask",
+      "do": "command",
+      "target": { "device": "d_family_telegram", "part": "main" },
+      "capability": "messaging",
+      "command": "send",
+      "args": {
+        "title": { "text": "Garage" },
+        "text": { "text": "The garage door has been open for 15 minutes." },
+        "importance": { "option": "high" },
+        "button_1": { "text": "Close it" },
+        "button_2": { "text": "Leave it" },
+        "reference": { "text": "garage" }
+      }
+    },
+    {
+      "id": "answer",
+      "do": "wait_for",
+      "trigger": {
+        "id": "close_pressed",
+        "kind": "event",
+        "target": { "device": "d_family_telegram", "part": "main" },
+        "capability": "messaging",
+        "event": "answered",
+        "data": { "button": { "number": 1 }, "reference": { "text": "garage" } }
+      },
+      "timeout": "PT1H",
+      "on_timeout": "stop"
+    },
+    {
+      "id": "close",
+      "do": "command",
+      "target": { "device": "d_garage_opener", "part": "main" },
+      "capability": "window_covering",
+      "command": "close"
+    }
+  ]
+}

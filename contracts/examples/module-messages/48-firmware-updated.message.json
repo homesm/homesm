@@ -1,0 +1,31 @@
+{
+  "jsonrpc": "2.0",
+  "method": "inventory.changed",
+  "params": {
+    "cursor": { "session": "s7f3", "seq": 533 },
+    "updated": [
+      {
+        "device": "0c4314fffe9b2a61",
+        "identifiers": [{ "scheme": "zigbee_ieee", "value": "0c:43:14:ff:fe:9b:2a:61" }],
+        "maker": "IKEA",
+        "model": "TRADFRI bulb E27 white spectrum",
+        "model_id": "LED1545G12",
+        "versions": { "software": "2.3.094" },
+        "firmware": { "installed": "0x23094631", "checked_at": 1794380400000 },
+        "kind": "light",
+        "network": "6f1c2b7e-4d0a-4f7b-9a51-2f3c8e1d0b42",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "onoff" },
+              { "capability": "level" },
+              { "capability": "color_temperature" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

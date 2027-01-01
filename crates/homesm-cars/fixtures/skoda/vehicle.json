@@ -1,0 +1,41 @@
+{
+  "vehicle": {
+    "vin": "TMBJC7NY0NF000001",
+    "info": {
+      "name": "Enyaq iV 80",
+      "specification": {"model": "Enyaq", "title": "Škoda Enyaq iV 80", "modelYear": "2022", "body": "SUV"},
+      "carCapturedTimestamp": "2026-11-11T09:50:00Z"
+    },
+    "status": {
+      "overall": {"doors": "CLOSED", "windows": "CLOSED", "locked": "YES", "doorsLocked": "YES", "reliableLockStatus": "LOCKED", "lights": "OFF"},
+      "detail": {"trunk": "CLOSED", "bonnet": "CLOSED", "sunroof": "UNSUPPORTED"},
+      "carCapturedTimestamp": "2026-11-11T09:50:00Z"
+    },
+    "odometer": {"mileageInKm": 23874, "carCapturedTimestamp": "2026-11-11T09:50:00Z"},
+    "parkingPosition": {
+      "state": "PARKED",
+      "gpsCoordinates": {"latitude": 50.41281, "longitude": 14.90763},
+      "carCapturedTimestamp": "2026-11-11T09:48:00Z"
+    },
+    "airConditioning": {
+      "state": "OFF",
+      "targetTemperature": {"value": 21.5, "unit": "CELSIUS"},
+      "carCapturedTimestamp": "2026-11-11T09:50:00Z"
+    },
+    "charging": {
+      "status": {
+        "state": "CHARGING",
+        "chargePowerInKw": 10.8,
+        "chargeType": "AC",
+        "remainingTimeToFullyChargedInMinutes": 140,
+        "fullyChargedAt": "2026-11-11T12:10:00Z",
+        "plugConnectionState": "CONNECTED",
+        "plugLockState": "LOCKED",
+        "battery": {"remainingCruisingRangeInMeters": 245000, "stateOfChargeInPercent": 56}
+      },
+      "settings": {"targetStateOfChargeInPercent": 80},
+      "carCapturedTimestamp": "2026-11-11T09:55:00Z"
+    }
+  },
+  "errors": []
+}

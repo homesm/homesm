@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 92,
+  "method": "command",
+  "params": {
+    "op": "op_w8n3d5q1zk",
+    "device": "telegram_q8w2nd",
+    "part": "main",
+    "capability": "messaging",
+    "command": "send",
+    "args": {
+      "title": "Front door",
+      "text": "Someone is at the front door.",
+      "importance": "normal",
+      "reference": "n_c5r8t2x0vm",
+      "picture": "http://127.0.0.1:41873/p/q3vk7m2x9c4h8n1t6w5z0b3f7j2r9d4s.jpg"
+    },
+    "deadline_ms": 60000,
+    "cause": { "by": "rule", "id": "someone_at_the_door", "parent": "a_01JCB2Q7M4" }
+  }
+}

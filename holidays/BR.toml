@@ -1,0 +1,747 @@
+# The holidays of Brazil, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://pt.wikipedia.org/wiki/Feriados_no_Brasil
+# - https://web.archive.org/web/20241226133739/https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-155-b-14-janeiro-1890-517534-publicacaooriginal-1-pe.html
+# - https://web.archive.org/web/20241006041503/http://camara.leg.br/legin/fed/decret/1930-1939/decreto-19488-15-dezembro-1930-508040-republicacao-85201-pe.html
+# - https://web.archive.org/web/20240913060643/https://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-662-6-abril-1949-347136-publicacaooriginal-1-pl.html
+# - https://web.archive.org/web/20250402234552/https://www2.camara.leg.br/legin/fed/lei/2023/lei-14759-21-dezembro-2023-795091-publicacaooriginal-170522-pl.html
+# - https://web.archive.org/web/20251231172054/https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627
+# - https://web.archive.org/web/20240613145927/https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=134573&codItemAto=816343
+# - https://web.archive.org/web/20210727183402/http://legis.alepe.pe.gov.br/texto.aspx?id=3767&tipo=TEXTOORIGINAL
+# - https://web.archive.org/web/20250420091334/https://legis.alepe.pe.gov.br/texto.aspx?id=28224&tipo=TEXTOORIGINAL
+# - https://web.archive.org/web/20200624203011/https://www.pe.gov.br/conheca/datas/
+# - https://web.archive.org/web/20160303175842/http://alerjln1.alerj.rj.gov.br/CONTLEI.NSF/c8aa0900025feef6032564ec0060dfff/1baf90ca125ff96f8325740a00776600
+# - https://web.archive.org/web/20201106190517/http://alerjln1.alerj.rj.gov.br/contlei.nsf/351902c88b9f0cde03256bcf00607a5b/063f7c027766eab48325744a007a4ab0
+# - https://web.archive.org/web/20250519045554/http://legislacao.prefeitura.sp.gov.br/leis/lei-13707-de-7-de-janeiro-de-2004/consolidado
+# - https://web.archive.org/web/20251224031221/https://legislacao.prefeitura.sp.gov.br/leis/decreto-56756-de-04-de-janeiro-de-2016/anexo/5ec3d7a71411926001a56c56/Anexo%20Único%20do%20Decreto%20nº%2056.756_2016.pdf
+
+format = 1
+country = "BR"
+updated = 2026-12-30
+languages = ["pt"]
+source = "https://web.archive.org/web/20251231172054/https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "BR"
+name = { pt = "Brasil", en = "Brazil" }
+
+[[area]]
+id = "BR-AC"
+name = { pt = "Acre", en = "Acre" }
+
+[[area]]
+id = "BR-AL"
+name = { pt = "Alagoas", en = "Alagoas" }
+
+[[area]]
+id = "BR-AM"
+name = { pt = "Amazonas", en = "Amazonas" }
+
+[[area]]
+id = "BR-AP"
+name = { pt = "Amapá", en = "Amapá" }
+
+[[area]]
+id = "BR-BA"
+name = { pt = "Bahia", en = "Bahia" }
+
+[[area]]
+id = "BR-CE"
+name = { pt = "Ceará", en = "Ceará" }
+
+[[area]]
+id = "BR-DF"
+name = { pt = "Distrito Federal", en = "Federal District" }
+
+[[area]]
+id = "BR-ES"
+name = { pt = "Espírito Santo", en = "Espírito Santo" }
+
+[[area]]
+id = "BR-GO"
+name = { pt = "Goiás", en = "Goiás" }
+
+[[area]]
+id = "BR-MA"
+name = { pt = "Maranhão", en = "Maranhão" }
+
+[[area]]
+id = "BR-MG"
+name = { pt = "Minas Gerais", en = "Minas Gerais" }
+
+[[area]]
+id = "BR-MS"
+name = { pt = "Mato Grosso do Sul", en = "Mato Grosso do Sul" }
+
+[[area]]
+id = "BR-MT"
+name = { pt = "Mato Grosso", en = "Mato Grosso" }
+
+[[area]]
+id = "BR-PA"
+name = { pt = "Pará", en = "Pará" }
+
+[[area]]
+id = "BR-PB"
+name = { pt = "Paraíba", en = "Paraíba" }
+
+[[area]]
+id = "BR-PE"
+name = { pt = "Pernambuco", en = "Pernambuco" }
+
+[[area]]
+id = "BR-PI"
+name = { pt = "Piauí", en = "Piauí" }
+
+[[area]]
+id = "BR-PR"
+name = { pt = "Paraná", en = "Paraná" }
+
+[[area]]
+id = "BR-RJ"
+name = { pt = "Rio de Janeiro", en = "Rio de Janeiro" }
+
+[[area]]
+id = "BR-RN"
+name = { pt = "Rio Grande do Norte", en = "Rio Grande do Norte" }
+
+[[area]]
+id = "BR-RO"
+name = { pt = "Rondônia", en = "Rondônia" }
+
+[[area]]
+id = "BR-RR"
+name = { pt = "Roraima", en = "Roraima" }
+
+[[area]]
+id = "BR-RS"
+name = { pt = "Rio Grande do Sul", en = "Rio Grande do Sul" }
+
+[[area]]
+id = "BR-SC"
+name = { pt = "Santa Catarina", en = "Santa Catarina" }
+
+[[area]]
+id = "BR-SE"
+name = { pt = "Sergipe", en = "Sergipe" }
+
+[[area]]
+id = "BR-SP"
+name = { pt = "São Paulo", en = "São Paulo" }
+
+[[area]]
+id = "BR-SP:sao-paulo"
+name = { pt = "São Paulo (city)", en = "São Paulo (city)" }
+
+[[area]]
+id = "BR-TO"
+name = { pt = "Tocantins", en = "Tocantins" }
+
+[[day]]
+id = "universal_fraternization_day"
+rule = "01-01"
+kind = "public"
+name = { pt = "Confraternização Universal", en = "Universal Fraternization Day" }
+
+[[day]]
+id = "ro_state_creation_day"
+rule = "01-04"
+kind = "public"
+areas = ["BR-RO"]
+name = { pt = "Criação do Estado", en = "State Creation Day" }
+since = 1996-01-01
+
+[[day]]
+id = "ac_evangelical_day"
+rule = "01-23; if tue,wed,thu then next fri"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Dia do Evangélico", en = "Evangelical Day" }
+since = 2009-01-01
+
+[[day]]
+id = "ac_evangelical_day_2"
+rule = "01-23"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Dia do Evangélico", en = "Evangelical Day" }
+since = 2005-01-01
+until = 2008-12-31
+
+[[day]]
+id = "sp_sao_paulo_city_anniversary"
+rule = "01-25"
+kind = "public"
+areas = ["BR-SP:sao-paulo"]
+name = { pt = "Aniversário da Cidade de São Paulo", en = "São Paulo City Anniversary" }
+
+[[day]]
+id = "rj_carnival"
+rule = "easter -47"
+kind = "public"
+areas = ["BR-RJ"]
+name = { pt = "Carnaval", en = "Carnival" }
+since = 2009-01-01
+
+[[day]]
+id = "pe_pernambuco_revolution_of_1817"
+rule = "03-06"
+kind = "public"
+areas = ["BR-PE"]
+name = { pt = "Revolução Pernambucana de 1817", en = "Pernambuco Revolution of 1817" }
+since = 2018-01-01
+
+[[day]]
+id = "pe_pernambuco_revolution_of_1817_2"
+rule = "1st sun in mar"
+kind = "public"
+areas = ["BR-PE"]
+name = { pt = "Revolução Pernambucana de 1817", en = "Pernambuco Revolution of 1817" }
+since = 2008-01-01
+until = 2017-12-31
+
+[[day]]
+id = "ac_international_womens_day"
+rule = "03-08; if tue,wed,thu then next fri"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Dia Internacional da Mulher", en = "International Women's Day" }
+since = 2008-01-01
+
+[[day]]
+id = "ac_international_womens_day_2"
+rule = "03-08"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Dia Internacional da Mulher", en = "International Women's Day" }
+since = 2002-01-01
+until = 2007-12-31
+
+[[day]]
+id = "to_autonomy_day"
+rule = "03-18"
+kind = "public"
+areas = ["BR-TO"]
+name = { pt = "Dia da Autonomia", en = "Autonomy Day" }
+since = 1998-01-01
+
+[[day]]
+id = "ce_saint_josephs_day"
+rule = "03-19"
+kind = "public"
+areas = ["BR-CE"]
+name = { pt = "São José", en = "Saint Joseph's Day" }
+since = 1996-01-01
+until = 2002-12-31
+
+[[day]]
+id = "saint_josephs_day"
+rule = "03-19"
+kind = "public"
+areas = ["BR-AP", "BR-CE"]
+name = { pt = "São José", en = "Saint Joseph's Day" }
+since = 2003-01-01
+
+[[day]]
+id = "ce_abolition_of_slavery_in_ceara"
+rule = "03-25"
+kind = "public"
+areas = ["BR-CE"]
+name = { pt = "Abolição da escravidão no Ceará", en = "Abolition of slavery in Ceará" }
+since = 1996-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { pt = "Sexta-feira Santa", en = "Good Friday" }
+
+[[day]]
+id = "es_our_lady_of_penha"
+rule = "easter +8"
+kind = "public"
+areas = ["BR-ES"]
+name = { pt = "Nossa Senhora da Penha", en = "Our Lady of Penha" }
+since = 2020-01-01
+
+[[day]]
+id = "df_founding_of_brasilia"
+rule = "04-21"
+kind = "public"
+areas = ["BR-DF"]
+name = { pt = "Fundação de Brasília", en = "Founding of Brasilia" }
+since = 1996-01-01
+
+[[day]]
+id = "mg_tiradentes_execution"
+rule = "04-21"
+kind = "public"
+areas = ["BR-MG"]
+name = { pt = "Execução de Tiradentes", en = "Tiradentes' Execution" }
+since = 1996-01-01
+
+[[day]]
+id = "tiradentes_day"
+rule = "04-21"
+kind = "public"
+name = { pt = "Tiradentes", en = "Tiradentes' Day" }
+
+[[day]]
+id = "rj_saint_georges_day"
+rule = "04-23"
+kind = "public"
+areas = ["BR-RJ"]
+name = { pt = "São Jorge", en = "Saint George's Day" }
+since = 2008-01-01
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { pt = "Dia do Trabalhador", en = "Worker's Day" }
+
+[[day]]
+id = "sp_corpus_christi"
+rule = "easter +60"
+kind = "public"
+areas = ["BR-SP:sao-paulo"]
+name = { pt = "Corpus Christi", en = "Corpus Christi" }
+
+[[day]]
+id = "ac_founding_of_acre"
+rule = "06-15"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Aniversário do Acre", en = "Founding of Acre" }
+since = 1996-01-01
+
+[[day]]
+id = "ro_evangelical_day"
+rule = "06-18"
+kind = "public"
+areas = ["BR-RO"]
+name = { pt = "Dia do Evangélico", en = "Evangelical Day" }
+since = 2002-01-01
+
+[[day]]
+id = "al_saint_johns_day"
+rule = "06-24"
+kind = "public"
+areas = ["BR-AL"]
+name = { pt = "São João", en = "Saint John's Day" }
+since = 1996-01-01
+
+[[day]]
+id = "al_saint_peters_day"
+rule = "06-29"
+kind = "public"
+areas = ["BR-AL"]
+name = { pt = "São Pedro", en = "Saint Peter's Day" }
+since = 1996-01-01
+
+[[day]]
+id = "ba_bahia_independence_day"
+rule = "07-02"
+kind = "public"
+areas = ["BR-BA"]
+name = { pt = "Independência da Bahia", en = "Bahia Independence Day" }
+since = 1996-01-01
+
+[[day]]
+id = "se_sergipe_political_emancipation_day"
+rule = "07-08"
+kind = "public"
+areas = ["BR-SE"]
+name = { pt = "Emancipação política de Sergipe", en = "Sergipe Political Emancipation Day" }
+since = 1996-01-01
+
+[[day]]
+id = "sp_constitutionalist_revolution"
+rule = "07-09"
+kind = "public"
+areas = ["BR-SP"]
+name = { pt = "Revolução Constitucionalista", en = "Constitutionalist Revolution" }
+since = 1997-01-01
+
+[[day]]
+id = "ap_saint_james_day"
+rule = "07-25"
+kind = "public"
+areas = ["BR-AP"]
+name = { pt = "São Tiago", en = "Saint James' Day" }
+since = 2012-01-01
+
+[[day]]
+id = "go_foundation_of_goias_city"
+rule = "07-26"
+kind = "public"
+areas = ["BR-GO"]
+name = { pt = "Fundação da cidade de Goiás", en = "Foundation of Goiás city" }
+since = 1996-01-01
+
+[[day]]
+id = "ma_maranhao_joining_to_independence_of_brazi"
+rule = "07-28"
+kind = "public"
+areas = ["BR-MA"]
+name = { pt = "Adesão do Maranhão à independência do Brasil", en = "Maranhão joining to independence of Brazil" }
+since = 1996-01-01
+
+[[day]]
+id = "pb_state_founding_day"
+rule = "08-05"
+kind = "public"
+areas = ["BR-PB"]
+name = { pt = "Fundação do Estado", en = "State Founding Day" }
+since = 1996-01-01
+
+[[day]]
+id = "rn_rio_grande_do_norte_day"
+rule = "08-07"
+kind = "public"
+areas = ["BR-RN"]
+name = { pt = "Dia do Rio Grande do Norte", en = "Rio Grande do Norte Day" }
+since = 2000-01-01
+
+[[day]]
+id = "ce_our_lady_of_assumption"
+rule = "08-15"
+kind = "public"
+areas = ["BR-CE"]
+name = { pt = "Nossa Senhora da Assunção", en = "Our Lady of Assumption" }
+since = 2004-01-01
+
+[[day]]
+id = "pa_grao_para_joining_to_independence_of_braz"
+rule = "08-15"
+kind = "public"
+areas = ["BR-PA"]
+name = { pt = "Adesão do Grão-Pará à independência do Brasil", en = "Grão-Pará joining to independence of Brazil" }
+since = 1996-01-01
+
+[[day]]
+id = "sc_santa_catarina_state_day"
+rule = "sun >= 08-11"
+kind = "public"
+areas = ["BR-SC"]
+name = { pt = "Dia do Estado de Santa Catarina", en = "Santa Catarina State Day" }
+since = 2005-01-01
+
+[[day]]
+id = "ac_amazonia_day"
+rule = "09-05; if tue,wed,thu then next fri"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Dia da Amazônia", en = "Amazonia Day" }
+since = 2008-01-01
+
+[[day]]
+id = "ac_amazonia_day_2"
+rule = "09-05"
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Dia da Amazônia", en = "Amazonia Day" }
+since = 2004-01-01
+until = 2007-12-31
+
+[[day]]
+id = "am_elevation_of_amazonas_to_province"
+rule = "09-05"
+kind = "public"
+areas = ["BR-AM"]
+name = { pt = "Elevação do Amazonas à categoria de província", en = "Elevation of Amazonas to province" }
+since = 1996-01-01
+
+[[day]]
+id = "independence_day"
+rule = "09-07"
+kind = "public"
+name = { pt = "Independência do Brasil", en = "Independence Day" }
+
+[[day]]
+id = "to_our_lady_of_nativity"
+rule = "09-08"
+kind = "public"
+areas = ["BR-TO"]
+name = { pt = "Nossa Senhora da Natividade", en = "Our Lady of Nativity" }
+since = 1996-01-01
+
+[[day]]
+id = "ap_creation_of_the_federal_territory"
+rule = "09-13"
+kind = "public"
+areas = ["BR-AP"]
+name = { pt = "Criação do Território Federal", en = "Creation of the Federal Territory" }
+since = 1996-01-01
+
+[[day]]
+id = "al_political_emancipation_of_alagoas"
+rule = "09-16"
+kind = "public"
+areas = ["BR-AL"]
+name = { pt = "Emancipação Política de Alagoas", en = "Political Emancipation of Alagoas" }
+since = 1996-01-01
+
+[[day]]
+id = "rs_gaucho_day"
+rule = "09-20"
+kind = "public"
+areas = ["BR-RS"]
+name = { pt = "Dia do Gaúcho", en = "Gaucho Day" }
+since = 1996-01-01
+
+[[day]]
+id = "rn_uruacu_and_cunhau_martyrs_day"
+rule = "10-03"
+kind = "public"
+areas = ["BR-RN"]
+name = { pt = "Mártires de Cunhaú e Uruaçu", en = "Uruaçu and Cunhaú Martyrs Day" }
+since = 2007-01-01
+
+[[day]]
+id = "state_creation_day"
+rule = "10-05"
+kind = "public"
+areas = ["BR-RR", "BR-TO"]
+name = { pt = "Criação do Estado", en = "State Creation Day" }
+since = 1996-01-01
+
+[[day]]
+id = "ms_state_creation_day"
+rule = "10-11"
+kind = "public"
+areas = ["BR-MS"]
+name = { pt = "Criação do Estado", en = "State Creation Day" }
+since = 1996-01-01
+
+[[day]]
+id = "our_lady_of_aparecida"
+rule = "10-12"
+kind = "public"
+name = { pt = "Nossa Senhora Aparecida", en = "Our Lady of Aparecida" }
+since = 1980-01-01
+
+[[day]]
+id = "pi_piaui_day"
+rule = "10-19"
+kind = "public"
+areas = ["BR-PI"]
+name = { pt = "Dia do Piauí", en = "Piauí Day" }
+since = 1996-01-01
+
+[[day]]
+id = "go_foundation_of_goiania"
+rule = "10-24"
+kind = "public"
+areas = ["BR-GO"]
+name = { pt = "Pedra fundamental de Goiânia", en = "Foundation of Goiânia" }
+since = 1996-01-01
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "public"
+name = { pt = "Finados", en = "All Souls' Day" }
+
+[[day]]
+id = "pr_our_lady_of_rocio"
+rule = "11-15"
+kind = "public"
+areas = ["BR-PR"]
+name = { pt = "Nossa Senhora do Rocio", en = "Our Lady of Rocio" }
+since = 2014-01-01
+
+[[day]]
+id = "republic_proclamation_day"
+rule = "11-15"
+kind = "public"
+name = { pt = "Proclamação da República", en = "Republic Proclamation Day" }
+
+[[day]]
+id = "ac_signing_of_the_petropolis_treaty"
+rule = "11-17; if tue,wed,thu then next fri"
+dates = { 2004 = "11-17", 2005 = "11-17" }
+kind = "public"
+areas = ["BR-AC"]
+name = { pt = "Assinatura do Tratado de Petrópolis", en = "Signing of the Petropolis Treaty" }
+since = 2000-01-01
+
+[[day]]
+id = "al_black_awareness_day"
+rule = "11-20"
+kind = "public"
+areas = ["BR-AL"]
+name = { pt = "Consciência Negra", en = "Black Awareness Day" }
+since = 1996-01-01
+until = 2001-12-31
+
+[[day]]
+id = "black_awareness_day_3"
+rule = "11-20"
+kind = "public"
+areas = ["BR-AL", "BR-MT", "BR-RJ", "BR-SP:sao-paulo"]
+name = { pt = "Consciência Negra", en = "Black Awareness Day" }
+since = 2004-01-01
+until = 2007-12-31
+
+[[day]]
+id = "black_awareness_day_5"
+rule = "11-20"
+kind = "public"
+areas = ["BR-AL", "BR-AM", "BR-AP", "BR-MT", "BR-RJ", "BR-SP:sao-paulo"]
+name = { pt = "Consciência Negra", en = "Black Awareness Day" }
+since = 2010-01-01
+until = 2023-12-31
+
+[[day]]
+id = "national_day_of_zumbi_and_black_awareness"
+rule = "11-20"
+kind = "public"
+name = { pt = "Dia Nacional de Zumbi e da Consciência Negra", en = "National Day of Zumbi and Black Awareness" }
+since = 2024-01-01
+
+[[day]]
+id = "sc_saint_catherine_of_alexandria_day"
+rule = "sun <= 12-01"
+dates = { 2004 = "11-25" }
+kind = "public"
+areas = ["BR-SC"]
+name = { pt = "Dia de Santa Catarina de Alexandria", en = "Saint Catherine of Alexandria Day" }
+since = 1999-01-01
+
+[[day]]
+id = "df_evangelical_day"
+rule = "11-30"
+kind = "public"
+areas = ["BR-DF"]
+name = { pt = "Dia do Evangélico", en = "Evangelical Day" }
+since = 1996-01-01
+until = 2012-12-31
+
+[[day]]
+id = "evangelical_day"
+rule = "11-30"
+kind = "public"
+areas = ["BR-AL", "BR-DF"]
+name = { pt = "Dia do Evangélico", en = "Evangelical Day" }
+since = 2013-01-01
+
+[[day]]
+id = "pr_political_emancipation_of_parana"
+rule = "12-19"
+kind = "public"
+areas = ["BR-PR"]
+name = { pt = "Emancipação do Paraná", en = "Political Emancipation of Paraná" }
+since = 1996-01-01
+until = 2013-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { pt = "Natal", en = "Christmas Day" }
+
+[[day]]
+id = "black_awareness_day"
+rule = "table"
+dates = { 2002 = "11-20" }
+kind = "public"
+areas = ["BR-AL", "BR-RJ"]
+name = { pt = "Consciência Negra", en = "Black Awareness Day" }
+
+[[day]]
+id = "black_awareness_day_2"
+rule = "table"
+dates = { 2003 = "11-20" }
+kind = "public"
+areas = ["BR-AL", "BR-MT", "BR-RJ"]
+name = { pt = "Consciência Negra", en = "Black Awareness Day" }
+
+[[day]]
+id = "black_awareness_day_4"
+rule = "table"
+dates = { 2008 = "11-20", 2009 = "11-20" }
+kind = "public"
+areas = ["BR-AL", "BR-AP", "BR-MT", "BR-RJ", "BR-SP:sao-paulo"]
+name = { pt = "Consciência Negra", en = "Black Awareness Day" }
+
+[[day]]
+id = "sc_santa_catarina_state_day_2"
+rule = "table"
+dates = { 2004 = "08-11" }
+kind = "public"
+areas = ["BR-SC"]
+name = { pt = "Dia do Estado de Santa Catarina", en = "Santa Catarina State Day" }
+
+[[day]]
+id = "carnival"
+rule = "easter -48"
+kind = "optional"
+name = { pt = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "carnival_2"
+rule = "easter -47"
+kind = "optional"
+name = { pt = "Carnaval", en = "Carnival" }
+until = 2008-12-31
+
+[[day]]
+id = "carnival_3"
+rule = "easter -47"
+kind = "optional"
+except = ["BR-RJ"]
+name = { pt = "Carnaval", en = "Carnival" }
+since = 2009-01-01
+
+[[day]]
+id = "ash_wednesday"
+rule = "easter -46"
+kind = "optional"
+name = { pt = "Quarta-feira de Cinzas", en = "Ash Wednesday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { pt = "Dia das Mães", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "optional"
+except = ["BR-SP:sao-paulo"]
+name = { pt = "Corpus Christi", en = "Corpus Christi" }
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in aug"
+kind = "observance"
+name = { pt = "Dia dos Pais", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "public_servants_day"
+rule = "10-28"
+kind = "optional"
+name = { pt = "Dia do Servidor Público", en = "Public Servant's Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "optional"
+name = { pt = "Véspera de Natal", en = "Christmas Eve" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "optional"
+name = { pt = "Véspera de Ano-Novo", en = "New Year's Eve" }

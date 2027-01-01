@@ -1,0 +1,49 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "e5a91c", "seq": 9 },
+    "readings": [
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_1", "capability": "target_position", "value": "field",
+        "data": 120, "at": 1783342805000, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_1", "capability": "target_position", "value": "range",
+        "data": 6, "at": 1783342805000, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "presence", "capability": "occupancy", "value": "occupied",
+        "data": true, "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_1", "capability": "target_position", "value": "present",
+        "data": true, "at": 1783342805180, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_1", "capability": "target_position", "value": "x",
+        "data": -0.42, "at": 1783342805180, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_1", "capability": "target_position", "value": "y",
+        "data": 2.15, "at": 1783342805180, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_1", "capability": "target_position", "value": "speed",
+        "data": -0.6, "at": 1783342805180, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_2", "capability": "target_position", "value": "present",
+        "data": false, "at": 1783342805180, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_2", "capability": "target_position", "value": "x",
+        "data": null, "at": 1783342805180, "quality": "fresh"
+      },
+      {
+        "device": "esphome_a842e3c3a1b2", "part": "target_2", "capability": "target_position", "value": "y",
+        "data": null, "at": 1783342805180, "quality": "fresh"
+      }
+    ]
+  }
+}

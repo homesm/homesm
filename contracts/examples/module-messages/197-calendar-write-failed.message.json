@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "9c41de", "seq": 31 },
+    "events": [
+      { "device": "google_amy_7k2m", "part": "main", "capability": "calendar", "event": "write_failed", "data": { "event": "e2z6r4", "op": "op_c4w7r2k9xe", "reason": "unreachable" }, "at": 1795600860000 }
+    ]
+  }
+}

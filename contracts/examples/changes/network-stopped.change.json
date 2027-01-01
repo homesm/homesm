@@ -1,0 +1,13 @@
+{
+  "id": "c_531",
+  "at": "2026-11-09T15:02:10.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "network.stopped",
+  "subject": {
+    "kind": "network",
+    "id": "zigbee/6f1c2b7e-4d0a-4f7b-9a51-2f3c8e1d0b42",
+    "name": "Zigbee network"
+  },
+  "undo": "not_possible"
+}

@@ -1,0 +1,428 @@
+# The holidays of Hong Kong SAR China, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Hong_Kong
+# - https://zh.wikipedia.org/wiki/香港節日與公眾假期
+# - http://archive.today/2025.04.29-125537/https://www.elegislation.gov.hk/hk/cap57!en-zh-Hant-HK?INDEX_CS=N&xpid=ID_1438403463460_002
+# - https://web.archive.org/web/20250402133857/https://www.labour.gov.hk/eng/news/holidays_list.htm
+# - http://archive.today/2025.04.29-125900/https://www.elegislation.gov.hk/hk/cap149!en-zh-Hant-HK?INDEX_CS=N
+# - https://web.archive.org/web/20250116080351/https://www.gov.hk/en/about/abouthk/holiday/index.htm
+
+format = 1
+country = "HK"
+updated = 2026-12-30
+languages = ["zh", "en"]
+source = "http://archive.today/2025.04.29-125537/https://www.elegislation.gov.hk/hk/cap57!en-zh-Hant-HK?INDEX_CS=N&xpid=ID_1438403463460_002"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "HK"
+name = { zh = "中國香港特別行政區", en = "Hong Kong SAR China" }
+
+[[day]]
+id = "the_first_day_of_january"
+rule = "01-01"
+kind = "public"
+name = { zh = "一月一日", en = "The first day of January" }
+since = 1977-01-01
+
+[[day]]
+id = "lunar_new_years_day"
+rule = "table"
+dates = { 2000 = "02-05", 2001 = "01-24", 2002 = "02-12", 2003 = "02-01", 2004 = "01-22", 2005 = "02-09", 2008 = "02-07", 2009 = "01-26", 2011 = "02-03", 2012 = "01-23", 2014 = "01-31", 2015 = "02-19", 2016 = "02-08", 2017 = "01-28", 2018 = "02-16", 2019 = "02-05", 2020 = "01-25", 2021 = "02-12", 2022 = "02-01", 2024 = "02-10", 2025 = "01-29", 2026 = "02-17", 2027 = "02-06", 2028 = "01-26", 2029 = "02-13", 2031 = "01-23", 2032 = "02-11", 2033 = "01-31", 2035 = "02-08", 2036 = "01-28", 2038 = "02-04", 2039 = "01-24", 2041 = "02-01", 2042 = "01-22", 2043 = "02-10", 2044 = "01-30", 2045 = "02-17", 2046 = "02-06", 2047 = "01-26", 2048 = "02-14", 2049 = "02-02" }
+kind = "public"
+name = { zh = "農曆年初一", en = "Lunar New Year's Day" }
+
+[[day]]
+id = "the_third_day_of_lunar_new_year"
+rule = "table"
+dates = { 2000 = "02-07", 2001 = "01-26", 2002 = "02-14", 2003 = "02-03", 2004 = "01-24", 2005 = "02-11", 2006 = "01-31", 2007 = "02-20", 2008 = "02-09", 2009 = "01-28", 2010 = "02-16", 2011 = "02-05", 2012 = "01-25", 2013 = "02-12", 2015 = "02-21", 2016 = "02-10", 2017 = "01-30", 2019 = "02-07", 2020 = "01-27", 2022 = "02-03", 2023 = "01-24", 2024 = "02-12", 2025 = "01-31", 2026 = "02-19", 2027 = "02-08", 2028 = "01-28", 2029 = "02-15", 2030 = "02-05", 2031 = "01-25", 2032 = "02-13", 2033 = "02-02", 2034 = "02-21", 2035 = "02-10", 2036 = "01-30", 2037 = "02-17", 2038 = "02-06", 2039 = "01-26", 2040 = "02-14", 2042 = "01-24", 2043 = "02-12", 2044 = "02-01", 2046 = "02-08", 2047 = "01-28", 2049 = "02-04", 2050 = "01-25" }
+kind = "public"
+name = { zh = "農曆年初三", en = "The third day of Lunar New Year" }
+
+[[day]]
+id = "the_fourth_day_of_lunar_new_year"
+rule = "table"
+dates = { 2013 = "02-13", 2014 = "02-03", 2017 = "01-31", 2018 = "02-19", 2020 = "01-28", 2021 = "02-15", 2023 = "01-25", 2024 = "02-13", 2027 = "02-09", 2030 = "02-06", 2034 = "02-22", 2037 = "02-18", 2040 = "02-15", 2041 = "02-04", 2044 = "02-02", 2045 = "02-20", 2047 = "01-29", 2048 = "02-17", 2050 = "01-26" }
+kind = "public"
+name = { zh = "農曆年初四", en = "The fourth day of Lunar New Year" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { zh = "耶穌受難節", en = "Good Friday" }
+since = 2028-01-01
+
+[[day]]
+id = "the_day_following_good_friday"
+rule = "easter -1"
+kind = "public"
+name = { zh = "耶穌受難節翌日", en = "The day following Good Friday" }
+since = 2030-01-01
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { zh = "復活節星期一", en = "Easter Monday" }
+since = 2026-01-01
+
+[[day]]
+id = "ching_ming_festival"
+rule = "04-04"
+dates = { 2043 = "04-05", 2047 = "04-05" }
+kind = "public"
+name = { zh = "清明節", en = "Ching Ming Festival" }
+since = 2040-01-01
+
+[[day]]
+id = "ching_ming_festival_4"
+rule = "04-04; if wed,thu then +1"
+kind = "public"
+name = { zh = "清明節", en = "Ching Ming Festival" }
+since = 2016-01-01
+until = 2021-12-31
+
+[[day]]
+id = "ching_ming_festival_2"
+rule = "04-05"
+dates = { 2000 = "04-04", 2004 = "04-04" }
+kind = "public"
+name = { zh = "清明節", en = "Ching Ming Festival" }
+until = 2007-12-31
+
+[[day]]
+id = "ching_ming_festival_3"
+rule = "04-04; if sun,mon then +1"
+kind = "public"
+name = { zh = "清明節", en = "Ching Ming Festival" }
+since = 2008-01-01
+until = 2013-12-31
+
+[[day]]
+id = "ching_ming_festival_5"
+rule = "04-04; if sun,mon,tue,sat then +1"
+kind = "public"
+name = { zh = "清明節", en = "Ching Ming Festival" }
+since = 2022-01-01
+until = 2027-12-31
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { zh = "勞動節", en = "Labour Day" }
+since = 1999-01-01
+
+[[day]]
+id = "the_birthday_of_the_buddha"
+rule = "table"
+dates = { 2022 = "05-08", 2023 = "05-26", 2024 = "05-15", 2025 = "05-05", 2026 = "05-24", 2027 = "05-13", 2028 = "05-02", 2029 = "05-20", 2030 = "05-09", 2031 = "05-28", 2032 = "05-16", 2033 = "05-06", 2034 = "05-25", 2035 = "05-15", 2036 = "05-03", 2037 = "05-22", 2038 = "05-11", 2039 = "04-30", 2040 = "05-18", 2041 = "05-07", 2042 = "05-26", 2043 = "05-16", 2044 = "05-05", 2045 = "05-24", 2046 = "05-13", 2047 = "05-02", 2048 = "05-20", 2049 = "05-09", 2050 = "05-28" }
+kind = "public"
+name = { zh = "佛誕", en = "The Birthday of the Buddha" }
+
+[[day]]
+id = "tuen_ng_festival"
+rule = "table"
+dates = { 2000 = "06-06", 2001 = "06-25", 2002 = "06-15", 2003 = "06-04", 2004 = "06-22", 2005 = "06-11", 2006 = "05-31", 2007 = "06-19", 2008 = "06-08", 2009 = "05-28", 2010 = "06-16", 2011 = "06-06", 2012 = "06-23", 2013 = "06-12", 2014 = "06-02", 2015 = "06-20", 2016 = "06-09", 2017 = "05-30", 2018 = "06-18", 2019 = "06-07", 2020 = "06-25", 2021 = "06-14", 2022 = "06-03", 2023 = "06-22", 2024 = "06-10", 2025 = "05-31", 2026 = "06-19", 2027 = "06-09", 2028 = "05-28", 2029 = "06-16", 2030 = "06-05", 2031 = "06-24", 2032 = "06-12", 2033 = "06-01", 2034 = "06-20", 2035 = "06-10", 2036 = "05-30", 2037 = "06-18", 2038 = "06-07", 2039 = "05-27", 2040 = "06-14", 2041 = "06-03", 2042 = "06-22", 2043 = "06-11", 2044 = "05-31", 2045 = "06-19", 2046 = "06-08", 2047 = "05-29", 2048 = "06-15", 2049 = "06-04", 2050 = "06-23" }
+kind = "public"
+name = { zh = "端午節", en = "Tuen Ng Festival" }
+
+[[day]]
+id = "hong_kong_special_administrative_region_esta"
+rule = "07-01"
+kind = "public"
+name = { zh = "香港特別行政區成立紀念日", en = "Hong Kong Special Administrative Region Establishment Day" }
+since = 1997-01-01
+
+[[day]]
+id = "the_day_following_the_chinese_mid_autumn_fes"
+rule = "table"
+dates = { 2000 = "09-13", 2001 = "10-02", 2003 = "09-12", 2004 = "09-29", 2005 = "09-19", 2006 = "10-07", 2007 = "09-26", 2008 = "09-15", 2010 = "09-23", 2011 = "09-13", 2012 = "10-01", 2013 = "09-20", 2014 = "09-09", 2015 = "09-28", 2016 = "09-16", 2017 = "10-05", 2018 = "09-25", 2019 = "09-14", 2020 = "10-02", 2021 = "09-22", 2023 = "09-30", 2024 = "09-18", 2025 = "10-07", 2026 = "09-26", 2027 = "09-16", 2028 = "10-04", 2030 = "09-13", 2031 = "10-02", 2032 = "09-20", 2033 = "09-09", 2034 = "09-28", 2035 = "09-17", 2037 = "09-25", 2038 = "09-14", 2039 = "10-03", 2040 = "09-21", 2041 = "09-11", 2042 = "09-29", 2043 = "09-18", 2044 = "10-06", 2045 = "09-26", 2047 = "10-05", 2048 = "09-23", 2050 = "10-01" }
+kind = "public"
+name = { zh = "中秋節翌日", en = "The day following the Chinese Mid-Autumn Festival" }
+
+[[day]]
+id = "national_day"
+rule = "10-01"
+kind = "public"
+name = { zh = "國慶日", en = "National Day" }
+since = 1997-01-01
+
+[[day]]
+id = "chung_yeung_festival"
+rule = "table"
+dates = { 2000 = "10-06", 2001 = "10-25", 2002 = "10-14", 2003 = "10-04", 2004 = "10-22", 2005 = "10-11", 2006 = "10-30", 2007 = "10-19", 2008 = "10-07", 2009 = "10-26", 2010 = "10-16", 2011 = "10-05", 2012 = "10-23", 2013 = "10-13", 2014 = "10-02", 2015 = "10-21", 2016 = "10-09", 2017 = "10-28", 2018 = "10-17", 2019 = "10-07", 2020 = "10-25", 2021 = "10-14", 2022 = "10-04", 2023 = "10-23", 2024 = "10-11", 2025 = "10-29", 2026 = "10-18", 2027 = "10-08", 2028 = "10-26", 2029 = "10-16", 2030 = "10-05", 2031 = "10-24", 2032 = "10-12", 2033 = "10-01", 2034 = "10-20", 2035 = "10-09", 2036 = "10-27", 2037 = "10-17", 2038 = "10-07", 2039 = "10-26", 2040 = "10-14", 2041 = "10-03", 2042 = "10-22", 2043 = "10-11", 2044 = "10-29", 2045 = "10-18", 2046 = "10-08", 2047 = "10-27", 2048 = "10-16", 2049 = "10-05", 2050 = "10-24" }
+kind = "public"
+name = { zh = "重陽節", en = "Chung Yeung Festival" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { zh = "聖誕節", en = "Christmas Day" }
+
+[[day]]
+id = "the_first_weekday_after_christmas_day"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then -1"
+kind = "public"
+name = { zh = "聖誕節後第一個周日", en = "The first weekday after Christmas Day" }
+since = 2024-01-01
+
+[[day]]
+id = "chinese_mid_autumn_festival"
+rule = "table"
+dates = { 2002 = "09-21", 2009 = "10-03" }
+kind = "public"
+name = { zh = "中秋節", en = "Chinese Mid-Autumn Festival" }
+
+[[day]]
+id = "ching_ming_festival_6"
+rule = "table"
+dates = { 2014 = "04-05", 2015 = "04-05", 2028 = "04-04", 2029 = "04-04", 2030 = "04-05", 2031 = "04-05", 2032 = "04-04", 2033 = "04-04", 2034 = "04-05", 2035 = "04-05", 2036 = "04-04", 2037 = "04-04", 2038 = "04-05", 2039 = "04-05" }
+kind = "public"
+name = { zh = "清明節", en = "Ching Ming Festival" }
+
+[[day]]
+id = "ching_ming_festival_observed"
+rule = "table"
+dates = { 2004 = "04-05", 2015 = "04-06", 2021 = "04-05", 2026 = "04-07", 2032 = "04-05", 2043 = "04-06", 2049 = "04-05" }
+kind = "public"
+name = { zh = "清明節（補假）", en = "Ching Ming Festival (observed)" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+name = { zh = "聖誕節（補假）", en = "Christmas Day (observed)" }
+since = 2033-01-01
+
+[[day]]
+id = "christmas_day_observed_2"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { zh = "聖誕節（補假）", en = "Christmas Day (observed)" }
+until = 2022-12-31
+
+[[day]]
+id = "chung_yeung_festival_observed"
+rule = "table"
+dates = { 2013 = "10-14", 2016 = "10-10", 2020 = "10-26", 2026 = "10-19", 2040 = "10-15", 2043 = "10-12", 2047 = "10-28" }
+kind = "public"
+name = { zh = "重陽節（補假）", en = "Chung Yeung Festival (observed)" }
+
+[[day]]
+id = "hong_kong_special_administrative_region_esta_2"
+rule = "07-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { zh = "香港特別行政區成立紀念日（補假）", en = "Hong Kong Special Administrative Region Establishment Day (observed)" }
+since = 2001-01-01
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { zh = "勞動節（補假）", en = "Labour Day (observed)" }
+since = 2005-01-01
+
+[[day]]
+id = "national_day_observed"
+rule = "10-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { zh = "國慶日（補假）", en = "National Day (observed)" }
+since = 2000-01-01
+until = 2090-12-31
+
+[[day]]
+id = "national_day_observed_2"
+rule = "table"
+dates = { 2012 = "10-02", 2033 = "10-03", 2050 = "10-03" }
+kind = "public"
+name = { zh = "國慶日（補假）", en = "National Day (observed)" }
+
+[[day]]
+id = "the_70th_anniversary_day_of_the_victory_of_t"
+rule = "table"
+dates = { 2015 = "09-03" }
+kind = "public"
+name = { zh = "中國人民抗日戰爭勝利70周年紀念日", en = "The 70th anniversary day of the victory of the Chinese people's war of resistance against Japanese aggression" }
+
+[[day]]
+id = "the_birthday_of_the_buddha_observed"
+rule = "table"
+dates = { 2022 = "05-09", 2026 = "05-25", 2029 = "05-21", 2032 = "05-17", 2046 = "05-14", 2049 = "05-10" }
+kind = "public"
+name = { zh = "佛誕（補假）", en = "The Birthday of the Buddha (observed)" }
+
+[[day]]
+id = "the_day_preceding_lunar_new_years_day"
+rule = "table"
+dates = { 2000 = "02-04", 2003 = "01-31", 2006 = "01-28", 2007 = "02-17", 2010 = "02-13" }
+kind = "public"
+name = { zh = "農曆年初一的前一日", en = "The day preceding Lunar New Year's Day" }
+
+[[day]]
+id = "the_first_day_of_january_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { zh = "一月一日（補假）", en = "The first day of January (observed)" }
+
+[[day]]
+id = "the_second_day_following_the_chinese_mid_aut"
+rule = "table"
+dates = { 2022 = "09-12", 2029 = "09-24", 2036 = "10-06", 2046 = "09-17", 2049 = "09-13" }
+kind = "public"
+name = { zh = "中秋節後第二日", en = "The second day following the Chinese Mid-Autumn Festival" }
+
+[[day]]
+id = "the_second_day_of_lunar_new_year"
+rule = "table"
+dates = { 2001 = "01-25", 2002 = "02-13", 2004 = "01-23", 2005 = "02-10", 2006 = "01-30", 2007 = "02-19", 2008 = "02-08", 2009 = "01-27", 2010 = "02-15", 2011 = "02-04", 2012 = "01-24", 2013 = "02-11", 2014 = "02-01", 2015 = "02-20", 2016 = "02-09", 2018 = "02-17", 2019 = "02-06", 2021 = "02-13", 2022 = "02-02", 2023 = "01-23", 2025 = "01-30", 2026 = "02-18", 2028 = "01-27", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "02-12", 2033 = "02-01", 2034 = "02-20", 2035 = "02-09", 2036 = "01-29", 2037 = "02-16", 2038 = "02-05", 2039 = "01-25", 2040 = "02-13", 2041 = "02-02", 2042 = "01-23", 2043 = "02-11", 2045 = "02-18", 2046 = "02-07", 2048 = "02-15", 2049 = "02-03", 2050 = "01-24" }
+kind = "public"
+name = { zh = "農曆年初二", en = "The second day of Lunar New Year" }
+
+[[day]]
+id = "tuen_ng_festival_observed"
+rule = "table"
+dates = { 2008 = "06-09", 2028 = "05-29", 2035 = "06-11", 2042 = "06-23" }
+kind = "public"
+name = { zh = "端午節（補假）", en = "Tuen Ng Festival (observed)" }
+
+[[day]]
+id = "good_friday_2"
+rule = "easter -2"
+kind = "optional"
+name = { zh = "耶穌受難節", en = "Good Friday" }
+until = 2027-12-31
+
+[[day]]
+id = "the_day_following_good_friday_2"
+rule = "easter -1"
+kind = "optional"
+name = { zh = "耶穌受難節翌日", en = "The day following Good Friday" }
+until = 2029-12-31
+
+[[day]]
+id = "easter_monday_2"
+rule = "easter +1"
+dates = { 2015 = false, 2021 = false }
+kind = "optional"
+name = { zh = "復活節星期一", en = "Easter Monday" }
+until = 2025-12-31
+
+[[day]]
+id = "the_day_following_ching_ming_festival"
+rule = "04-05; if sun,tue,wed,thu,fri,sat then none"
+kind = "optional"
+name = { zh = "清明節翌日", en = "The day following Ching Ming Festival" }
+since = 2060-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { zh = "母親節", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { zh = "父親節", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "the_first_weekday_after_christmas_day_2"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then -1"
+kind = "optional"
+name = { zh = "聖誕節後第一個周日", en = "The first weekday after Christmas Day" }
+until = 2023-12-31
+
+[[day]]
+id = "the_birthday_of_the_buddha_2"
+rule = "table"
+dates = { 2000 = "05-11", 2001 = "04-30", 2003 = "05-08", 2004 = "05-26", 2006 = "05-05", 2007 = "05-24", 2008 = "05-12", 2009 = "05-02", 2010 = "05-21", 2011 = "05-10", 2012 = "04-28", 2013 = "05-17", 2014 = "05-06", 2015 = "05-25", 2016 = "05-14", 2017 = "05-03", 2018 = "05-22", 2020 = "04-30", 2021 = "05-19" }
+kind = "optional"
+name = { zh = "佛誕", en = "The Birthday of the Buddha" }
+
+[[day]]
+id = "the_day_following_ching_ming_festival_2"
+rule = "table"
+dates = { 2004 = "04-05", 2010 = "04-06", 2015 = "04-06", 2021 = "04-05", 2026 = "04-06", 2032 = "04-05", 2043 = "04-06", 2049 = "04-05" }
+kind = "optional"
+name = { zh = "清明節翌日", en = "The day following Ching Ming Festival" }
+
+[[day]]
+id = "the_day_following_chung_yeung_festival"
+rule = "table"
+dates = { 2013 = "10-14", 2016 = "10-10", 2020 = "10-26", 2026 = "10-19", 2040 = "10-15", 2043 = "10-12", 2047 = "10-28" }
+kind = "optional"
+name = { zh = "重陽節翌日", en = "The day following Chung Yeung Festival" }
+
+[[day]]
+id = "the_day_following_easter_monday"
+rule = "table"
+dates = { 2015 = "04-07", 2021 = "04-06", 2026 = "04-07" }
+kind = "optional"
+name = { zh = "復活節星期一翌日", en = "The day following Easter Monday" }
+
+[[day]]
+id = "the_day_following_hong_kong_special_administ"
+rule = "07-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "optional"
+name = { zh = "香港特別行政區成立紀念日翌日", en = "The day following Hong Kong Special Administrative Region Establishment Day" }
+since = 2001-01-01
+
+[[day]]
+id = "the_day_following_labour_day"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "optional"
+name = { zh = "勞動節翌日", en = "The day following Labour Day" }
+since = 2005-01-01
+
+[[day]]
+id = "the_day_following_national_day"
+rule = "10-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "optional"
+name = { zh = "國慶日翌日", en = "The day following National Day" }
+since = 2000-01-01
+until = 2090-12-31
+
+[[day]]
+id = "the_day_following_national_day_2"
+rule = "table"
+dates = { 2012 = "10-02", 2033 = "10-03", 2050 = "10-03" }
+kind = "optional"
+name = { zh = "國慶日翌日", en = "The day following National Day" }
+
+[[day]]
+id = "the_day_following_the_birthday_of_the_buddha"
+rule = "table"
+dates = { 2002 = "05-20", 2005 = "05-16", 2019 = "05-13", 2022 = "05-09", 2026 = "05-25", 2029 = "05-21", 2032 = "05-17", 2046 = "05-14", 2049 = "05-10" }
+kind = "optional"
+name = { zh = "佛誕翌日", en = "The day following the Birthday of the Buddha" }
+
+[[day]]
+id = "the_day_following_the_first_day_of_january"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "optional"
+name = { zh = "一月一日翌日", en = "The day following the first day of January" }
+
+[[day]]
+id = "the_day_following_tuen_ng_festival"
+rule = "table"
+dates = { 2008 = "06-09", 2028 = "05-29", 2035 = "06-11", 2042 = "06-23" }
+kind = "optional"
+name = { zh = "端午節翌日", en = "The day following Tuen Ng Festival" }
+
+[[day]]
+id = "the_second_weekday_after_christmas_day"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "optional"
+name = { zh = "聖誕節後第二個周日", en = "The second weekday after Christmas Day" }

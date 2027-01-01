@@ -1,0 +1,175 @@
+# The holidays of El Salvador, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20240918054537/http://www.transparencia.gob.sv/institutions/gd-usulutan/documents/192280/download
+# - https://web.archive.org/web/20250308121509/https://www.timeanddate.com/holidays/el-salvador/
+# - https://web.archive.org/web/20250122083353/https://www.officeholidays.com/countries/el-salvador
+
+format = 1
+country = "SV"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20240918054537/http://www.transparencia.gob.sv/institutions/gd-usulutan/documents/192280/download"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "SV"
+name = { es = "El Salvador", en = "El Salvador" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-AH"
+name = { es = "Departamento de Ahuachapán", en = "Ahuachapán" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-CA"
+name = { es = "Cabañas", en = "Cabañas" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-CH"
+name = { es = "Departamento de Chalatenango", en = "Chalatenango" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-CU"
+name = { es = "Cuscatlán", en = "Cuscatlán" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-LI"
+name = { es = "Departamento de La Libertad", en = "La Libertad" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-MO"
+name = { es = "Morazán", en = "Morazán" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-PA"
+name = { es = "La Paz", en = "La Paz" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-SA"
+name = { es = "Departamento de Santa Ana", en = "Santa Ana" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-SM"
+name = { es = "San Miguel", en = "San Miguel" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-SO"
+name = { es = "Sonsonate", en = "Sonsonate" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-SS"
+name = { es = "San Salvador", en = "San Salvador" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-SV"
+name = { es = "San Vicente", en = "San Vicente" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-UN"
+name = { es = "La Unión", en = "La Unión" }
+since = 1973-01-01
+
+[[area]]
+id = "SV-US"
+name = { es = "Usulután", en = "Usulután" }
+since = 1973-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { es = "Jueves Santo", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "holy_saturday"
+rule = "easter -1"
+kind = "public"
+name = { es = "Sábado Santo", en = "Holy Saturday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "05-10"
+kind = "public"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+since = 2016-01-01
+
+[[day]]
+id = "fathers_day"
+rule = "06-17"
+kind = "public"
+name = { es = "Día del Padre", en = "Father's Day" }
+since = 2013-01-01
+
+[[day]]
+id = "ss_feast_of_san_salvador"
+rule = "08-03"
+kind = "public"
+areas = ["SV-SS"]
+name = { es = "Fiesta de San Salvador", en = "Feast of San Salvador" }
+
+[[day]]
+id = "ss_feast_of_san_salvador_2"
+rule = "08-05"
+kind = "public"
+areas = ["SV-SS"]
+name = { es = "Fiesta de San Salvador", en = "Feast of San Salvador" }
+
+[[day]]
+id = "celebrations_of_san_salvador"
+rule = "08-06"
+kind = "public"
+name = { es = "Celebración del Divino Salvador del Mundo", en = "Celebrations of San Salvador" }
+
+[[day]]
+id = "independence_day"
+rule = "09-15"
+kind = "public"
+name = { es = "Día de la Independencia", en = "Independence Day" }
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "public"
+name = { es = "Día de los Difuntos", en = "All Souls' Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }

@@ -1,0 +1,371 @@
+# The public holidays of Bulgaria, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# Labour Code's dates (Article 154): Good Friday and Holy Saturday official
+# holidays from 2010 (State Gazette 15 of 23 February 2010); a holiday on a
+# Saturday or a Sunday moves to the next workday from 2017 (State Gazette 105
+# of 30 December 2016), and before that only the Council of Ministers' yearly
+# decisions moved days. Those decisions of 2004 to 2016 (each a day off and the
+# Saturday worked for it, checked for 2016 against Decision 935 of 30 November
+# 2015 in State Gazette 94 of 4 December 2015) and the one-off days of 2004,
+# 2007, 2025 and 2026 are taken from python-holidays (notices below), each
+# with the decision it cites.
+
+format = 1
+country = "BG"
+updated = 2026-12-30
+languages = ["bg"]
+source = "https://lex.bg/laws/ldoc/1594373121"
+observed = [{ policy = "none", until = 2016-12-31 }, { policy = "next_workday", since = 2017-01-01 }]
+observed_name = { bg = "{name} (почивен ден)", en = "{name} (day off)" }
+transfer_name = { bg = "Почивен ден", en = "Day off (working day moved)" }
+notices = ["The Council of Ministers' moves of days off of 2004 to 2016 and the one-off days of 2004, 2007, 2025 and 2026 are taken from python-holidays 0.109 (https://github.com/vacanza/holidays), each with the decree it cites: Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "BG"
+name = { en = "Bulgaria", bg = "България" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { bg = "Нова година", en = "New Year’s Day" }
+
+[[day]]
+id = "liberation_day"
+rule = "03-03"
+kind = "public"
+name = { bg = "Ден на Освобождението на България", en = "Liberation Day" }
+
+[[day]]
+id = "good_friday"
+rule = "orthodox -2"
+kind = "public"
+name = { bg = "Велики петък", en = "Good Friday" }
+since = 2010-01-01
+observed = "none"
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29936"
+
+[[day]]
+id = "holy_saturday"
+rule = "orthodox -1"
+kind = "public"
+name = { bg = "Велика събота", en = "Holy Saturday" }
+since = 2010-01-01
+observed = "none"
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29936"
+
+[[day]]
+id = "easter_sunday"
+rule = "orthodox"
+kind = "public"
+name = { bg = "Великден", en = "Easter Sunday" }
+observed = "none"
+
+[[day]]
+id = "easter_monday"
+rule = "orthodox +1"
+kind = "public"
+name = { bg = "Великден (втори ден)", en = "Easter Monday" }
+observed = "none"
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { bg = "Ден на труда", en = "Labour Day" }
+
+[[day]]
+id = "st_george"
+rule = "05-06"
+kind = "public"
+name = { bg = "Гергьовден, Ден на храбростта и Българската армия", en = "St George’s Day, Day of Bravery and the Bulgarian Army" }
+
+[[day]]
+id = "cyril_methodius"
+rule = "05-24"
+kind = "public"
+name = { bg = "Ден на светите братя Кирил и Методий", en = "Day of Saints Cyril and Methodius" }
+
+[[day]]
+id = "unification_day"
+rule = "09-06"
+kind = "public"
+name = { bg = "Ден на Съединението", en = "Unification Day" }
+
+[[day]]
+id = "independence_day"
+rule = "09-22"
+kind = "public"
+name = { bg = "Ден на Независимостта на България", en = "Independence Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { bg = "Бъдни вечер", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { bg = "Рождество Христово", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { bg = "Рождество Христово (втори ден)", en = "Second Day of Christmas" }
+
+[[day]]
+id = "official_2004"
+rule = "table"
+dates = { 2004 = "04-02" }
+kind = "public"
+name = { bg = "Официален празник", en = "Official holiday (joining NATO)" }
+observed = "none"
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21351"
+
+[[day]]
+id = "official_2007"
+rule = "table"
+dates = { 2007 = "01-02" }
+kind = "public"
+name = { bg = "Официален празник", en = "Official holiday (joining the European Union)" }
+observed = "none"
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2739"
+
+[[day]]
+id = "the_day_of_the_peoples_awakeners"
+rule = "11-01"
+kind = "school"
+name = { bg = "Ден на народните будители", en = "The Day of the People's Awakeners" }
+observed = "none"
+source = "https://web.archive.org/web/20250402193136/https://lex.bg/laws/ldoc/1594373121"
+
+[[transfer]]
+off = 2025-12-31
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239075"
+
+[[transfer]]
+off = 2026-01-02
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239075"
+
+[[transfer]]
+off = 2004-05-07
+work = 2004-05-15
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21156"
+
+[[transfer]]
+off = 2005-03-04
+work = 2005-03-12
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14875"
+
+[[transfer]]
+off = 2005-05-23
+work = 2005-05-28
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14875"
+
+[[transfer]]
+off = 2005-09-05
+work = 2005-09-10
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14875"
+
+[[transfer]]
+off = 2005-09-23
+work = 2005-09-17
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14875"
+
+[[transfer]]
+off = 2006-01-02
+work = 2006-01-28
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1142"
+
+[[transfer]]
+off = 2007-04-30
+work = 2007-04-21
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3325"
+
+[[transfer]]
+off = 2007-05-25
+work = 2007-06-02
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3325"
+
+[[transfer]]
+off = 2007-09-07
+work = 2007-09-15
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3325"
+
+[[transfer]]
+off = 2007-12-31
+work = 2007-12-15
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3325"
+
+[[transfer]]
+off = 2008-05-02
+work = 2008-05-10
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4686"
+
+[[transfer]]
+off = 2008-05-05
+work = 2008-05-17
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4686"
+
+[[transfer]]
+off = 2008-12-31
+work = 2008-12-20
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4686"
+
+[[transfer]]
+off = 2009-01-02
+work = 2009-01-10
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12464"
+
+[[transfer]]
+off = 2009-03-02
+work = 2009-03-14
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12464"
+
+[[transfer]]
+off = 2009-05-04
+work = 2009-05-16
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12464"
+
+[[transfer]]
+off = 2009-05-05
+work = 2009-05-30
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12464"
+
+[[transfer]]
+off = 2009-09-21
+work = 2009-09-26
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12464"
+
+[[transfer]]
+off = 2009-12-31
+work = 2009-12-19
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12464"
+
+[[transfer]]
+off = 2010-05-07
+work = 2010-05-15
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27993"
+
+[[transfer]]
+off = 2010-12-31
+work = 2010-12-11
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27993"
+
+[[transfer]]
+off = 2011-03-04
+work = 2011-03-19
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41994"
+
+[[transfer]]
+off = 2011-05-23
+work = 2011-05-28
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41994"
+
+[[transfer]]
+off = 2011-09-05
+work = 2011-09-03
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41994"
+
+[[transfer]]
+off = 2011-09-23
+work = 2011-09-17
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=41994"
+
+[[transfer]]
+off = 2012-01-02
+work = 2012-01-21
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58790"
+
+[[transfer]]
+off = 2012-04-30
+work = 2012-04-21
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58790"
+
+[[transfer]]
+off = 2012-05-25
+work = 2012-05-19
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58790"
+
+[[transfer]]
+off = 2012-09-07
+work = 2012-09-29
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58790"
+
+[[transfer]]
+off = 2012-12-31
+work = 2012-12-15
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=58790"
+
+[[transfer]]
+off = 2013-05-02
+work = 2013-05-18
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70577"
+
+[[transfer]]
+off = 2013-12-23
+work = 2013-12-21
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70577"
+
+[[transfer]]
+off = 2013-12-31
+work = 2013-12-14
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70577"
+
+[[transfer]]
+off = 2014-05-02
+work = 2014-05-10
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80502"
+
+[[transfer]]
+off = 2014-05-05
+work = 2014-05-31
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80502"
+
+[[transfer]]
+off = 2014-12-31
+work = 2014-12-13
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=80502"
+
+[[transfer]]
+off = 2015-01-02
+work = 2015-01-24
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=89532"
+
+[[transfer]]
+off = 2015-03-02
+work = 2015-03-21
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=89532"
+
+[[transfer]]
+off = 2015-09-21
+work = 2015-09-12
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=89532"
+
+[[transfer]]
+off = 2015-12-31
+work = 2015-12-12
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=89532"
+
+[[transfer]]
+off = 2016-03-04
+work = 2016-03-12
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99143"
+
+[[transfer]]
+off = 2016-05-23
+work = 2016-05-14
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99143"
+
+[[transfer]]
+off = 2016-09-05
+work = 2016-09-10
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99143"
+
+[[transfer]]
+off = 2016-09-23
+work = 2016-09-17
+source = "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99143"

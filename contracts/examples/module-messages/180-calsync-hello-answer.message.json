@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocol": 1,
+    "module": {
+      "id": "calsync",
+      "name": "Calendars",
+      "version": "0.1.0",
+      "offers": ["setup", "remove", "refresh", "calendar"],
+      "setup": [
+        { "id": "link_calendar", "title": "Link a calendar", "purpose": "add" },
+        { "id": "allow_writing", "title": "Allow saving in this account", "purpose": "write" },
+        { "id": "sign_in_again", "title": "Sign in again", "purpose": "reconnect" },
+        { "id": "own_app", "title": "Use your own Google or Microsoft app" }
+      ]
+    }
+  }
+}

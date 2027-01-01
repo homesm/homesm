@@ -1,0 +1,4181 @@
+# The holidays of India, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250413193616/https://www.india.gov.in/calendar
+# - https://web.archive.org/web/20250413193624/https://www.india.gov.in/state-and-ut-holiday-calendar
+# - https://en.wikipedia.org/wiki/Public_holidays_in_India
+# - https://web.archive.org/web/20250413193633/https://www.calendarlabs.com/holidays/india/2021
+# - https://web.archive.org/web/20231118175007/http://slusi.dacnet.nic.in/watershedatlas/list_of_state_abbreviation.htm
+# - https://web.archive.org/web/20231008063930/https://vahan.parivahan.gov.in/vahan4dashboard/
+# - https://web.archive.org/web/20250803044148/https://doptcirculars.nic.in/Default.aspx?URL=dFaVfDsok83H
+# - https://web.archive.org/web/20201027122146/https://doptcirculars.nic.in/Default.aspx?URL=dFaVfDsok83HARCH%20
+# - https://web.archive.org/web/20261129164506/https://utilities.cept.gov.in/dop/pdfbind.ashx?id=15435
+# - https://web.archive.org/web/20220517110319/https://www.referencer.in/HolidayList.aspx
+# - https://web.archive.org/web/20260618194243/https://www.scribd.com/document/921146658/Govt-Holiday-List-07
+# - https://web.archive.org/web/20260620201925/https://www.sci.gov.in/calendar
+# - https://web.archive.org/web/20260620202110/https://bombayhighcourt.nic.in/hccalender.php
+# - https://web.archive.org/web/20260620202127/https://www.allahabadhighcourt.in/Calendar
+# - https://web.archive.org/web/20251214133200/https://andamannicobar.gov.in/admin-pannel/othersdoc/1-29-Holiday%20List%202026%20Gazette.pdf
+# - https://web.archive.org/web/20260608074309/https://www.veerayeehr.com/wp-content/uploads/2025/12/Andhra-Pradesh-Holiday-List-2026.pdf
+# - https://web.archive.org/web/20260822103542/https://only30sec.com/wp-content/uploads/2026/01/Arunachal-Pradesh-state-Govt.-2026-holidays-list-pdf-Bank-General-Public-Restricted-holidays.pdf
+# - https://archive.org/details/in.gazette.assam.2017-12-18.no__761_gaga81-2016-309_dated_18-12-17
+# - https://archive.org/details/in.gazette.assam.2018-12-19.no__629_gaga_81-2016-220_holiday_list_dated_19-12-18
+# - https://archive.org/details/in.gazette.assam.2019-12-31.no__522_gaga81-2016-535_dated_31-12-19
+# - https://archive.org/details/assam-academic-calendar-booklet-holiday-list-2024-25
+# - https://web.archive.org/web/20260822104103/https://only30sec.com/wp-content/uploads/2025/11/Assam-state-Govt.-2026-holidays-list-pdf-Bank-General-Public-Restricted-holidays.pdf
+# - https://web.archive.org/web/20260825183642/https://only30sec.com/wp-content/uploads/2025/11/Bihar-state-Govt.-2026-holidays-list-pdf-Bank-General-Public-Restricted-holidays.pdf
+# - https://web.archive.org/web/20260705144831/https://chandigarh.gov.in/files/updation2025/home25-17488-3012.pdf
+# - https://archive.org/embed/chhattisgrah-official-holidays-list-2026
+
+format = 1
+country = "IN"
+updated = 2026-12-30
+languages = ["en", "hi"]
+source = "https://web.archive.org/web/20250413193616/https://www.india.gov.in/calendar"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "IN"
+name = { en = "India", hi = "भारत" }
+
+[[area]]
+id = "IN-AN"
+name = { en = "Andaman and Nicobar Islands", hi = "अण्डमान और निकोबार द्वीपसमूह" }
+
+[[area]]
+id = "IN-AP"
+name = { en = "Andhra Pradesh", hi = "आन्ध्र प्रदेश" }
+
+[[area]]
+id = "IN-AR"
+name = { en = "Arunachal Pradesh", hi = "अरुणाचल प्रदेश" }
+
+[[area]]
+id = "IN-AS"
+name = { en = "Assam", hi = "असम" }
+
+[[area]]
+id = "IN-BR"
+name = { en = "Bihar", hi = "बिहार" }
+
+[[area]]
+id = "IN-CG"
+name = { en = "Chhattīsgarh", hi = "छत्तीसगढ़" }
+
+[[area]]
+id = "IN-CH"
+name = { en = "Chandigarh", hi = "चण्डीगढ़" }
+
+[[area]]
+id = "IN-DH"
+name = { en = "Dādra and Nagar Haveli and Damān and Diu", hi = "दादरा और नगर हवेली और दमन और दीव" }
+
+[[area]]
+id = "IN-DL"
+name = { en = "Delhi", hi = "दिल्ली" }
+
+[[area]]
+id = "IN-GA"
+name = { en = "Goa", hi = "गोआ" }
+
+[[area]]
+id = "IN-GJ"
+name = { en = "Gujarat", hi = "गुजरात" }
+
+[[area]]
+id = "IN-HP"
+name = { en = "Himachal Pradesh", hi = "हिमाचल प्रदेश" }
+
+[[area]]
+id = "IN-HR"
+name = { en = "Haryana", hi = "हरियाणा" }
+
+[[area]]
+id = "IN-JH"
+name = { en = "Jharkhand", hi = "झारखण्ड" }
+
+[[area]]
+id = "IN-JK"
+name = { en = "Jammu and Kashmir", hi = "जम्मू और कश्मीर" }
+
+[[area]]
+id = "IN-KA"
+name = { en = "Karnataka", hi = "कर्नाटक" }
+
+[[area]]
+id = "IN-KL"
+name = { en = "Kerala", hi = "केरल" }
+
+[[area]]
+id = "IN-LA"
+name = { en = "Ladakh", hi = "लद्दाख़" }
+
+[[area]]
+id = "IN-LD"
+name = { en = "Lakshadweep", hi = "लक्षद्वीप" }
+
+[[area]]
+id = "IN-MH"
+name = { en = "Maharashtra", hi = "महाराष्ट्र" }
+
+[[area]]
+id = "IN-ML"
+name = { en = "Meghalaya", hi = "मेघालय" }
+
+[[area]]
+id = "IN-MN"
+name = { en = "Manipur", hi = "मणिपुर" }
+
+[[area]]
+id = "IN-MP"
+name = { en = "Madhya Pradesh", hi = "मध्य प्रदेश" }
+
+[[area]]
+id = "IN-MZ"
+name = { en = "Mizoram", hi = "मिज़ोरम" }
+
+[[area]]
+id = "IN-NL"
+name = { en = "Nagaland", hi = "नागालैण्ड" }
+
+[[area]]
+id = "IN-OD"
+name = { en = "Odisha", hi = "ओडिशा" }
+
+[[area]]
+id = "IN-PB"
+name = { en = "Punjab", hi = "पंजाब" }
+
+[[area]]
+id = "IN-PY"
+name = { en = "Puducherry", hi = "पुदुच्चेरी" }
+
+[[area]]
+id = "IN-RJ"
+name = { en = "Rajasthan", hi = "राजस्थान" }
+
+[[area]]
+id = "IN-SK"
+name = { en = "Sikkim", hi = "सिक्किम" }
+
+[[area]]
+id = "IN-TN"
+name = { en = "Tamil Nadu", hi = "तमिल नाडु" }
+
+[[area]]
+id = "IN-TR"
+name = { en = "Tripura", hi = "त्रिपुरा" }
+
+[[area]]
+id = "IN-TS"
+name = { en = "Telangāna", hi = "तेलंगाना" }
+
+[[area]]
+id = "IN-UK"
+name = { en = "Uttarākhand", hi = "उत्तराखण्ड" }
+
+[[area]]
+id = "IN-UP"
+name = { en = "Uttar Pradesh", hi = "उत्तर प्रदेश" }
+
+[[area]]
+id = "IN-WB"
+name = { en = "West Bengal", hi = "पश्चिम बंगाल" }
+
+[[day]]
+id = "mz_new_year"
+rule = "01-01"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "New Year's Day", hi = "नए साल का दिन" }
+
+[[day]]
+id = "kl_mannams_jayanti"
+rule = "01-02"
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Mannam's Jayanti", hi = "मन्नम जयंती" }
+
+[[day]]
+id = "mz_post_new_year"
+rule = "01-02"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Post New Year", hi = "नववर्ष के बाद का दिन" }
+
+[[day]]
+id = "guru_gobind_singhs_jayanti"
+rule = "01-05"
+kind = "public"
+areas = ["IN-CH", "IN-PB"]
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+since = 2005-01-01
+until = 2010-12-31
+
+[[day]]
+id = "jk_shab_i_miraj"
+rule = "table"
+dates = { 2000 = "10-25", 2001 = "10-15", 2002 = "10-05", 2003 = "09-25", 2004 = "09-13", 2005 = "09-02", 2006 = "08-22", 2007 = "08-11", 2008 = "07-31", 2009 = "07-21", 2010 = "07-10", 2011 = "06-30", 2012 = "06-18", 2013 = "06-07", 2014 = "05-27", 2015 = "05-17", 2016 = "05-05", 2017 = "04-25", 2018 = "04-14", 2019 = "04-04", 2020 = "03-23", 2021 = "03-12", 2022 = "03-01", 2023 = "02-19", 2024 = "02-09", 2025 = "01-28", 2026 = "01-17", 2027 = "01-06", 2028 = "12-15", 2029 = "12-04", 2030 = "11-24", 2031 = "11-13", 2032 = "11-02", 2033 = "10-22", 2034 = "10-11", 2035 = "09-30", 2036 = "09-19", 2037 = "09-08", 2038 = "08-29", 2039 = "08-18", 2040 = "08-06", 2041 = "07-26", 2042 = "07-16", 2043 = "07-05", 2044 = "06-24", 2045 = "06-14", 2046 = "06-03", 2047 = "05-23", 2048 = "05-11", 2049 = "04-30", 2050 = "04-20" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Shab-I-Miraj", hi = "शब-ए-मेराज" }
+
+[[day]]
+id = "mz_missionary_day"
+rule = "01-11"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Missionary Day", hi = "मिशनरी दिवस" }
+
+[[day]]
+id = "wb_swami_vivekanandas_jayanti"
+rule = "01-12"
+kind = "public"
+areas = ["IN-WB"]
+name = { en = "Swami Vivekananda's Jayanti", hi = "स्वामी विवेकानंद जयंती" }
+
+[[day]]
+id = "gj_uttarayan_2"
+rule = "01-14"
+dates = { 2004 = "01-15" }
+kind = "public"
+areas = ["IN-GJ"]
+name = { en = "Uttarayan", hi = "उत्तरायण" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "makar_sankranti_2"
+rule = "01-14"
+dates = { 2004 = "01-15" }
+kind = "public"
+areas = ["IN-DH", "IN-KA", "IN-LD", "IN-SK"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "gj_uttarayan"
+rule = "01-15; if sun,mon,tue,sat then -1"
+dates = { 2019 = "01-15", 2021 = "01-14", 2025 = "01-14", 2026 = "01-14", 2028 = "01-15" }
+kind = "public"
+areas = ["IN-GJ"]
+name = { en = "Uttarayan", hi = "उत्तरायण" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_2"
+rule = "table"
+dates = { 2001 = "01-02", 2002 = "01-21", 2003 = "12-29", 2004 = "11-20", 2011 = "01-31", 2012 = "01-05", 2013 = "01-18", 2014 = "01-07", 2015 = "01-05", 2016 = "01-16", 2017 = "01-05", 2019 = "01-13", 2020 = "01-02", 2021 = "01-20", 2022 = "01-09", 2024 = "01-17", 2025 = "01-06", 2027 = "01-15", 2028 = "01-04", 2029 = "01-15", 2030 = "01-10", 2032 = "01-18", 2033 = "01-07", 2034 = "01-17", 2035 = "01-16" }
+kind = "public"
+areas = ["IN-CH", "IN-PB"]
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+
+[[day]]
+id = "magh_bihu"
+rule = "01-15; if sun,tue,sat then -1"
+kind = "public"
+areas = ["IN-AS", "IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+since = 2002-01-01
+until = 2007-12-31
+
+[[day]]
+id = "magh_bihu_2"
+rule = "01-15; if sun,mon then -1"
+kind = "public"
+areas = ["IN-AS", "IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+since = 2015-01-01
+until = 2020-12-31
+
+[[day]]
+id = "magh_bihu_3"
+rule = "table"
+dates = { 2001 = "01-14", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2021 = "01-14", 2022 = "01-14", 2023 = "01-15", 2024 = "01-15", 2025 = "01-14", 2026 = "01-14", 2027 = "01-15", 2028 = "01-15", 2029 = "01-14", 2030 = "01-14", 2031 = "01-15", 2032 = "01-15", 2033 = "01-14", 2034 = "01-14", 2035 = "01-15" }
+kind = "public"
+areas = ["IN-AS", "IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+
+[[day]]
+id = "makar_sankranti"
+rule = "01-15; if sun,mon,tue,sat then -1"
+dates = { 2019 = "01-15", 2021 = "01-14", 2025 = "01-14", 2026 = "01-14", 2028 = "01-15" }
+kind = "public"
+areas = ["IN-DH", "IN-KA", "IN-LD", "IN-SK"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "pongal"
+rule = "01-15; if sun,tue,sat then -1"
+kind = "public"
+areas = ["IN-DH", "IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+since = 2002-01-01
+until = 2007-12-31
+
+[[day]]
+id = "pongal_2"
+rule = "01-15; if sun,mon then -1"
+kind = "public"
+areas = ["IN-DH", "IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+since = 2015-01-01
+until = 2020-12-31
+
+[[day]]
+id = "pongal_3"
+rule = "table"
+dates = { 2001 = "01-14", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2021 = "01-14", 2022 = "01-14", 2023 = "01-15", 2024 = "01-15", 2025 = "01-14", 2027 = "01-15", 2028 = "01-15", 2029 = "01-14", 2030 = "01-14", 2031 = "01-15", 2032 = "01-15", 2033 = "01-14", 2034 = "01-14", 2035 = "01-15" }
+kind = "public"
+areas = ["IN-DH", "IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+
+[[day]]
+id = "thiruvalluvar_day"
+rule = "01-15; if wed,thu then +1"
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Thiruvalluvar Day", hi = "तिरुवल्लुवर दिवस" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "thiruvalluvar_day_3"
+rule = "01-15; if wed,thu then +1"
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Thiruvalluvar Day", hi = "तिरुवल्लुवर दिवस" }
+since = 2029-01-01
+until = 2034-12-31
+
+[[day]]
+id = "thiruvalluvar_day_2"
+rule = "01-16; if thu then -1"
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Thiruvalluvar Day", hi = "तिरुवल्लुवर दिवस" }
+since = 2023-01-01
+until = 2028-12-31
+
+[[day]]
+id = "tn_uzhavar_thirunal_3"
+rule = "01-17; if sun,mon then -1"
+kind = "public"
+areas = ["IN-TN"]
+name = { en = "Uzhavar Thirunal", hi = "उझावर थिरुनल" }
+since = 2019-01-01
+until = 2024-12-31
+
+[[day]]
+id = "tn_uzhavar_thirunal"
+rule = "01-17; if mon,tue,thu then -1"
+kind = "public"
+areas = ["IN-TN"]
+name = { en = "Uzhavar Thirunal", hi = "उझावर थिरुनल" }
+since = 2002-01-01
+until = 2007-12-31
+
+[[day]]
+id = "tn_uzhavar_thirunal_2"
+rule = "01-17; if wed,thu then -1"
+kind = "public"
+areas = ["IN-TN"]
+name = { en = "Uzhavar Thirunal", hi = "उझावर थिरुनल" }
+since = 2026-01-01
+until = 2032-12-31
+
+[[day]]
+id = "netaji_subhas_chandra_boses_jayanti"
+rule = "01-23"
+kind = "public"
+areas = ["IN-AS", "IN-TR", "IN-WB"]
+name = { en = "Netaji Subhas Chandra Bose's Jayanti", hi = "नेताजी सुभाष चंद्र बोस जयंती" }
+
+[[day]]
+id = "hp_statehood_day"
+rule = "01-25"
+kind = "public"
+areas = ["IN-HP"]
+name = { en = "Statehood Day", hi = "राज्य स्थापना दिवस" }
+
+[[day]]
+id = "republic_day"
+rule = "01-26"
+kind = "public"
+name = { en = "Republic Day", hi = "गणतंत्र दिवस" }
+
+[[day]]
+id = "as_me_dam_me_phi"
+rule = "01-31"
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Me-Dam-Me-Phi", hi = "मे-डाम-मे-फी" }
+
+[[day]]
+id = "sk_sonam_lochhar"
+rule = "table"
+dates = { 2010 = "01-16", 2011 = "02-04", 2012 = "01-24", 2013 = "02-11", 2014 = "01-31", 2015 = "01-21", 2016 = "02-09", 2017 = "01-28", 2018 = "01-18", 2019 = "02-05", 2020 = "01-25", 2021 = "02-12", 2022 = "02-02", 2023 = "01-22", 2024 = "02-10", 2025 = "01-30", 2026 = "01-19", 2027 = "02-07", 2028 = "02-26", 2029 = "01-15", 2030 = "02-03", 2031 = "01-24", 2032 = "02-12", 2033 = "01-31", 2034 = "01-21", 2035 = "02-09" }
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Sonam Lochhar", hi = "सोनम लोछार" }
+
+[[day]]
+id = "hr_sir_chottu_rams_jayanti"
+rule = "table"
+dates = { 2001 = "01-29", 2002 = "02-17", 2003 = "02-06", 2004 = "01-26", 2005 = "02-13", 2006 = "02-02", 2007 = "01-23", 2008 = "02-11", 2009 = "01-31", 2010 = "01-20", 2011 = "02-08", 2012 = "01-28", 2013 = "02-14", 2014 = "02-04", 2015 = "01-24", 2016 = "02-12", 2017 = "02-01", 2018 = "01-22", 2019 = "02-09", 2020 = "01-29", 2021 = "02-16", 2022 = "02-05", 2023 = "01-26", 2024 = "02-14", 2025 = "02-02", 2026 = "01-23", 2027 = "02-11", 2028 = "01-31", 2029 = "01-19", 2030 = "02-07", 2031 = "01-27", 2032 = "02-15", 2033 = "02-04", 2034 = "01-24", 2035 = "02-12" }
+kind = "public"
+areas = ["IN-HR"]
+name = { en = "Sir Chottu Ram's Jayanti", hi = "सर छोटू राम जयंती" }
+
+[[day]]
+id = "mh_chhatrapati_shivaji_maharajs_jayanti"
+rule = "02-19"
+kind = "public"
+areas = ["IN-MH"]
+name = { en = "Chhatrapati Shivaji Maharaj's Jayanti", hi = "छत्रपति शिवाजी महाराज जयंती" }
+
+[[day]]
+id = "hp_guru_ravi_dass_jayanti"
+rule = "table"
+dates = { 2001 = "02-08", 2002 = "02-27", 2003 = "02-16", 2004 = "02-06", 2005 = "02-24", 2006 = "02-13", 2007 = "02-02", 2008 = "02-21", 2009 = "02-09", 2010 = "01-30", 2011 = "02-18", 2012 = "02-07", 2013 = "02-25", 2014 = "02-14", 2015 = "02-03", 2016 = "02-22", 2017 = "02-10", 2018 = "01-31", 2019 = "02-19", 2020 = "02-09", 2021 = "02-27", 2022 = "02-16", 2023 = "02-05", 2024 = "02-24", 2025 = "02-12", 2026 = "02-01", 2027 = "02-20", 2028 = "02-10", 2029 = "01-30", 2030 = "02-18", 2031 = "02-07", 2032 = "02-26", 2033 = "02-14", 2034 = "02-03", 2035 = "02-22" }
+kind = "public"
+areas = ["IN-HP"]
+name = { en = "Guru Ravi Das's Jayanti", hi = "गुरु रविदास का जन्मदिन" }
+
+[[day]]
+id = "statehood_day"
+rule = "02-20"
+kind = "public"
+areas = ["IN-AR", "IN-MZ"]
+name = { en = "Statehood Day", hi = "राज्य स्थापना दिवस" }
+since = 1987-01-01
+
+[[day]]
+id = "sk_akhil_sikkim_khas_chettri_bahun_kalyan_sa"
+rule = "02-26"
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Akhil Sikkim Khas Chettri Bahun Kalyan Sangh's Foundation Day", hi = "अखिल सिक्किम खास छेत्री बहुन कल्याण संघ का स्थापना दिवस" }
+
+[[day]]
+id = "mz_chapchar_kut"
+rule = "1st fri in mar"
+dates = { 2008 = "03-14", 2010 = "03-11", 2026 = "03-13" }
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Chapchar Kut", hi = "चापचर कुट" }
+
+[[day]]
+id = "maha_shivaratri"
+rule = "table"
+dates = { 2001 = "02-21", 2002 = "03-12", 2004 = "02-18", 2005 = "03-08", 2006 = "02-26", 2007 = "02-16", 2008 = "03-06", 2011 = "03-02", 2012 = "02-20", 2017 = "02-24", 2018 = "02-13", 2019 = "03-04", 2022 = "03-01", 2025 = "02-26", 2027 = "03-06", 2028 = "02-23", 2029 = "02-11", 2030 = "03-02", 2031 = "02-20", 2032 = "03-10", 2033 = "02-27", 2034 = "02-17", 2035 = "03-08" }
+kind = "public"
+name = { en = "Maha Shivaratri", hi = "महाशिवरात्रि" }
+
+[[day]]
+id = "id_ul_fitr"
+rule = "table"
+dates = { 2000 = "01-09", 2001 = "12-17", 2002 = "12-06", 2003 = "11-26", 2004 = "11-15", 2005 = "11-04", 2006 = "10-25", 2007 = "10-14", 2008 = "10-02", 2009 = "09-21", 2010 = "09-11", 2011 = "08-31", 2012 = "08-20", 2013 = "08-09", 2014 = "07-29", 2015 = "07-18", 2016 = "07-06", 2017 = "06-26", 2018 = "06-16", 2019 = "06-05", 2020 = "05-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "04-11", 2025 = "03-31", 2026 = "03-21", 2027 = "03-10", 2028 = "02-27", 2029 = "02-15", 2030 = "02-05", 2031 = "01-25", 2032 = "01-15", 2033 = "01-03", 2034 = "12-13", 2035 = "12-02", 2036 = "11-20", 2037 = "11-09", 2038 = "10-30", 2039 = "10-20", 2040 = "10-08", 2041 = "09-27", 2042 = "09-16", 2043 = "09-05", 2044 = "08-25", 2045 = "08-15", 2046 = "08-04", 2047 = "07-25", 2048 = "07-13", 2049 = "07-02", 2050 = "06-21" }
+estimated = [2000, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Id-ul-Fitr", hi = "ईद-उल-फितर" }
+
+[[day]]
+id = "mp_veerangana_avantibais_shaheedi_diwas"
+rule = "03-20"
+kind = "public"
+areas = ["IN-MP"]
+name = { en = "Veerangana Avantibai's Shaheedi Diwas", hi = "वीरांगना अवंतीबाई शहीदी दिवस" }
+
+[[day]]
+id = "nauroz_2"
+rule = "03-20"
+kind = "public"
+areas = ["IN-JK", "IN-LA"]
+name = { en = "Nauroz", hi = "नौरोज़" }
+since = 2060-01-01
+until = 2099-12-31
+
+[[day]]
+id = "nauroz"
+rule = "03-21"
+dates = { 2000 = "03-20", 2004 = "03-20", 2008 = "03-20", 2012 = "03-20", 2016 = "03-20", 2020 = "03-20", 2024 = "03-20" }
+kind = "public"
+areas = ["IN-JK", "IN-LA"]
+name = { en = "Nauroz", hi = "नौरोज़" }
+until = 2027-12-31
+
+[[day]]
+id = "holika_dahan"
+rule = "table"
+dates = { 2001 = "03-09", 2002 = "03-28", 2003 = "03-17", 2004 = "03-06", 2005 = "03-25", 2006 = "03-14", 2007 = "03-03", 2008 = "03-21", 2009 = "03-10", 2010 = "02-28", 2011 = "03-19", 2012 = "03-07", 2013 = "03-26", 2014 = "03-16", 2015 = "03-05", 2016 = "03-23", 2017 = "03-12", 2018 = "03-01", 2019 = "03-20", 2020 = "03-09", 2021 = "03-28", 2022 = "03-17", 2023 = "03-07", 2024 = "03-24", 2025 = "03-13", 2026 = "03-03", 2027 = "03-22", 2028 = "03-10", 2029 = "02-28", 2030 = "03-19", 2031 = "03-08", 2032 = "03-26", 2033 = "03-15", 2034 = "03-04", 2035 = "03-23" }
+kind = "public"
+areas = ["IN-RJ", "IN-UK"]
+name = { en = "Holika Dahan", hi = "होलिका दहन" }
+
+[[day]]
+id = "holi"
+rule = "table"
+dates = { 2001 = "03-10", 2003 = "03-18", 2004 = "03-07", 2005 = "03-26", 2006 = "03-15", 2007 = "03-04", 2008 = "03-22", 2009 = "03-11", 2010 = "03-01", 2012 = "03-08", 2013 = "03-27", 2014 = "03-17", 2015 = "03-06", 2016 = "03-24", 2017 = "03-13", 2018 = "03-02", 2019 = "03-21", 2020 = "03-10", 2021 = "03-29", 2022 = "03-18", 2023 = "03-08", 2024 = "03-25", 2025 = "03-14", 2027 = "03-23", 2028 = "03-11", 2029 = "03-01", 2030 = "03-20", 2031 = "03-09", 2032 = "03-27", 2033 = "03-16", 2034 = "03-05", 2035 = "03-24" }
+kind = "public"
+name = { en = "Holi", hi = "होली" }
+
+[[day]]
+id = "shaheed_e_azam_bhagat_singh_sukhdev_and_rajg"
+rule = "03-23"
+kind = "public"
+areas = ["IN-HR", "IN-PB"]
+name = { en = "Shaheed-e-Azam Bhagat Singh, Sukhdev and Rajguru's Shaheedi Diwas", hi = "शहीद-ए-आज़म भगत सिंह, सुखदेव और राजगुरु शहीदी दिवस" }
+
+[[day]]
+id = "kl_maundy_thursday"
+rule = "easter -3"
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Maundy Thursday", hi = "मॉन्डी गुरुवार" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday", hi = "गुड फ्राइडे" }
+
+[[day]]
+id = "kl_easter_sunday"
+rule = "easter"
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Easter Sunday", hi = "ईस्टर रविवार" }
+
+[[day]]
+id = "cheti_chand"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-RJ", "IN-UK"]
+name = { en = "Cheti Chand", hi = "चेटी चंड" }
+
+[[day]]
+id = "dh_chaitra_sukladi"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "public"
+areas = ["IN-DH"]
+name = { en = "Chaitra Sukladi", hi = "चैत्र शुक्लादि" }
+
+[[day]]
+id = "gudi_padwa"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "public"
+areas = ["IN-DH", "IN-GA", "IN-MH"]
+name = { en = "Gudi Padwa", hi = "गुड़ी पड़वा" }
+
+[[day]]
+id = "ugadi"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "public"
+areas = ["IN-DH", "IN-KA"]
+name = { en = "Ugadi", hi = "उगादि" }
+
+[[day]]
+id = "jk_day_1st_navratra"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-22", 2005 = "04-09", 2006 = "03-30", 2007 = "03-20", 2008 = "04-07", 2009 = "03-27", 2010 = "03-17", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-29", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-20", 2027 = "04-08", 2028 = "03-27", 2029 = "04-15", 2030 = "04-04", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "1st Navratra", hi = "प्रथम नवरात्र" }
+
+[[day]]
+id = "pb_guru_nabha_dasss_jayanti"
+rule = "04-08"
+kind = "public"
+areas = ["IN-PB"]
+name = { en = "Guru Nabha Dass's Jayanti", hi = "गुरु नाभा दास जयंती" }
+
+[[day]]
+id = "rj_mahatma_jyotiba_phules_jayanti"
+rule = "04-11"
+kind = "public"
+areas = ["IN-RJ"]
+name = { en = "Mahatma Jyotiba Phule's Jayanti", hi = "महात्मा ज्योतिबा फुले जयंती" }
+
+[[day]]
+id = "as_bohag_bihu"
+rule = "04-14"
+dates = { 2000 = "04-13", 2004 = "04-13", 2008 = "04-13", 2012 = "04-13", 2016 = "04-13", 2020 = "04-13", 2024 = "04-13", 2028 = "04-13", 2032 = "04-13", 2036 = "04-13", 2040 = "04-13", 2044 = "04-13", 2048 = "04-13" }
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Bohag Bihu", hi = "बोहाग बिहू" }
+
+[[day]]
+id = "dr_b_r_ambedkars_jayanti"
+rule = "04-14"
+kind = "public"
+name = { en = "Dr. B. R. Ambedkar's Jayanti", hi = "डॉ. बी.आर. आम्बेडकर जयंती" }
+
+[[day]]
+id = "jk_baisakhi"
+rule = "04-14"
+dates = { 2004 = "04-13", 2008 = "04-13", 2012 = "04-13", 2013 = "04-13", 2016 = "04-13", 2020 = "04-13", 2024 = "04-13", 2025 = "04-13", 2028 = "04-13", 2032 = "04-13" }
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Baisakhi", hi = "बैसाखी" }
+since = 2002-01-01
+until = 2035-12-31
+
+[[day]]
+id = "pohela_boishakh_2"
+rule = "04-15; if sun,thu,fri then -1"
+kind = "public"
+areas = ["IN-TR", "IN-WB"]
+name = { en = "Pohela Boishakh", hi = "पोहेला बोइशाख" }
+since = 2001-01-01
+until = 2005-12-31
+
+[[day]]
+id = "puthandu"
+rule = "04-14"
+dates = { 2004 = "04-13", 2008 = "04-13" }
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Puthandu", hi = "पुत्ताण्डु" }
+since = 2001-01-01
+until = 2035-12-31
+
+[[day]]
+id = "vaisakhi"
+rule = "04-14"
+dates = { 2004 = "04-13", 2008 = "04-13", 2012 = "04-13", 2013 = "04-13", 2016 = "04-13", 2020 = "04-13", 2024 = "04-13", 2025 = "04-13", 2028 = "04-13", 2032 = "04-13" }
+kind = "public"
+areas = ["IN-HR", "IN-PB"]
+name = { en = "Vaisakhi", hi = "वैसाखी" }
+since = 2002-01-01
+until = 2035-12-31
+
+[[day]]
+id = "vishu"
+rule = "04-14"
+dates = { 2004 = "04-13", 2007 = "04-15", 2014 = "04-15", 2015 = "04-15" }
+kind = "public"
+areas = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2001-01-01
+until = 2021-12-31
+
+[[day]]
+id = "vishu_3"
+rule = "04-14"
+kind = "public"
+areas = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2032-01-01
+until = 2035-12-31
+
+[[day]]
+id = "bohag_bihu"
+rule = "04-15"
+dates = { 2000 = "04-14", 2004 = "04-14", 2008 = "04-14", 2012 = "04-14", 2016 = "04-14", 2020 = "04-14", 2024 = "04-14", 2028 = "04-14", 2032 = "04-14", 2036 = "04-14", 2040 = "04-14", 2044 = "04-14", 2048 = "04-14" }
+kind = "public"
+areas = ["IN-AR", "IN-AS"]
+name = { en = "Bohag Bihu", hi = "बोहाग बिहू" }
+
+[[day]]
+id = "hp_himachal_day"
+rule = "04-15"
+kind = "public"
+areas = ["IN-HP"]
+name = { en = "Himachal Day", hi = "हिमाचल दिवस" }
+
+[[day]]
+id = "pohela_boishakh"
+rule = "04-15"
+dates = { 2008 = "04-14", 2012 = "04-14", 2016 = "04-14", 2020 = "04-14", 2024 = "04-14", 2028 = "04-14", 2032 = "04-14" }
+kind = "public"
+areas = ["IN-TR", "IN-WB"]
+name = { en = "Pohela Boishakh", hi = "पोहेला बोइशाख" }
+since = 2006-01-01
+until = 2035-12-31
+
+[[day]]
+id = "py_vishu_day_2"
+rule = "04-15"
+dates = { 2004 = "04-14", 2007 = "04-16", 2014 = "04-16", 2015 = "04-16" }
+kind = "public"
+areas = ["IN-PY"]
+name = { en = "Vishu (Day 2)", hi = "विषु (दूसरा दिन)" }
+since = 2001-01-01
+until = 2021-12-31
+
+[[day]]
+id = "py_vishu_day_2_3"
+rule = "04-15"
+kind = "public"
+areas = ["IN-PY"]
+name = { en = "Vishu (Day 2)", hi = "विषु (दूसरा दिन)" }
+since = 2032-01-01
+until = 2035-12-31
+
+[[day]]
+id = "ram_navami"
+rule = "table"
+dates = { 2001 = "04-02", 2003 = "04-11", 2004 = "03-30", 2005 = "04-18", 2006 = "04-06", 2007 = "03-26", 2008 = "04-14", 2009 = "04-03", 2010 = "03-24", 2011 = "04-12", 2013 = "04-19", 2014 = "04-08", 2015 = "03-28", 2016 = "04-15", 2017 = "04-04", 2019 = "04-13", 2020 = "04-02", 2021 = "04-21", 2023 = "03-30", 2024 = "04-17", 2027 = "04-15", 2028 = "04-03", 2030 = "04-12", 2031 = "04-01", 2032 = "04-19", 2033 = "04-07", 2034 = "03-28", 2035 = "04-16" }
+kind = "public"
+name = { en = "Ram Navami", hi = "रामनवमी" }
+
+[[day]]
+id = "vishu_2"
+rule = "04-15; if sun,sat then -1"
+kind = "public"
+areas = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2026-01-01
+until = 2031-12-31
+
+[[day]]
+id = "vishu_4"
+rule = "04-15; if mon,tue then -1"
+kind = "public"
+areas = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2022-01-01
+until = 2025-12-31
+
+[[day]]
+id = "as_bohag_bihu_2"
+rule = "04-16"
+dates = { 2000 = "04-15", 2004 = "04-15", 2008 = "04-15", 2012 = "04-15", 2016 = "04-15", 2020 = "04-15", 2024 = "04-15", 2028 = "04-15", 2032 = "04-15", 2036 = "04-15", 2040 = "04-15", 2044 = "04-15", 2048 = "04-15" }
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Bohag Bihu", hi = "बोहाग बिहू" }
+
+[[day]]
+id = "py_vishu_day_2_2"
+rule = "04-16; if sun,mon then -1"
+kind = "public"
+areas = ["IN-PY"]
+name = { en = "Vishu (Day 2)", hi = "विषु (दूसरा दिन)" }
+since = 2026-01-01
+until = 2031-12-31
+
+[[day]]
+id = "py_vishu_day_2_4"
+rule = "04-16; if tue,wed then -1"
+kind = "public"
+areas = ["IN-PY"]
+name = { en = "Vishu (Day 2)", hi = "विषु (दूसरा दिन)" }
+since = 2022-01-01
+until = 2025-12-31
+
+[[day]]
+id = "mahavir_jayanti"
+rule = "table"
+dates = { 2001 = "04-06", 2002 = "04-25", 2003 = "04-15", 2004 = "04-03", 2005 = "04-22", 2006 = "04-11", 2007 = "03-31", 2008 = "04-18", 2009 = "04-07", 2010 = "04-28", 2011 = "04-16", 2012 = "04-05", 2013 = "04-24", 2014 = "04-13", 2015 = "04-02", 2016 = "04-20", 2017 = "04-09", 2018 = "03-29", 2019 = "04-17", 2020 = "04-06", 2021 = "04-25", 2022 = "04-14", 2023 = "04-04", 2024 = "04-21", 2025 = "04-10", 2026 = "03-31", 2027 = "04-19", 2028 = "04-07", 2029 = "04-26", 2030 = "04-16", 2031 = "04-05", 2032 = "04-23", 2033 = "04-12", 2034 = "04-01", 2035 = "04-20" }
+kind = "public"
+name = { en = "Mahavir Jayanti", hi = "महावीर जयंती" }
+
+[[day]]
+id = "as_sati_sadhani_divas"
+rule = "04-21"
+dates = { 2024 = "04-20", 2028 = "04-20", 2032 = "04-20", 2036 = "04-20", 2040 = "04-20", 2044 = "04-20", 2048 = "04-20" }
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Sati Sadhani Divas", hi = "सती साधनी दिवस" }
+since = 2021-01-01
+
+[[day]]
+id = "tr_garia_puja"
+rule = "04-21"
+dates = { 2000 = "04-20", 2004 = "04-20", 2008 = "04-20", 2012 = "04-20", 2016 = "04-20", 2020 = "04-20", 2024 = "04-20", 2028 = "04-20", 2032 = "04-20", 2036 = "04-20", 2040 = "04-20", 2044 = "04-20", 2048 = "04-20" }
+kind = "public"
+areas = ["IN-TR"]
+name = { en = "Garia Puja", hi = "गारिया पूजा" }
+
+[[day]]
+id = "may_day"
+rule = "05-01"
+kind = "public"
+areas = ["IN-AS", "IN-KA", "IN-KL", "IN-PY", "IN-TN", "IN-WB"]
+name = { en = "May Day", hi = "मई दिवस" }
+
+[[day]]
+id = "mh_maharashtra_day"
+rule = "05-01"
+kind = "public"
+areas = ["IN-MH"]
+name = { en = "Maharashtra Day", hi = "महाराष्ट्र दिवस" }
+
+[[day]]
+id = "bhagvan_shri_parshurams_jayanti"
+rule = "table"
+dates = { 2001 = "04-25", 2002 = "05-14", 2003 = "05-04", 2004 = "04-22", 2005 = "05-10", 2006 = "04-30", 2007 = "04-19", 2008 = "05-07", 2009 = "04-27", 2010 = "05-16", 2011 = "05-05", 2012 = "04-24", 2013 = "05-12", 2014 = "05-01", 2015 = "04-20", 2016 = "05-08", 2017 = "04-28", 2018 = "04-18", 2019 = "05-07", 2020 = "04-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "05-10", 2025 = "04-29", 2026 = "04-19", 2027 = "05-08", 2028 = "04-27", 2029 = "05-16", 2030 = "05-05", 2031 = "04-24", 2032 = "05-11", 2033 = "05-01", 2034 = "04-20", 2035 = "05-09" }
+kind = "public"
+areas = ["IN-GJ", "IN-HP", "IN-HR", "IN-PB", "IN-RJ"]
+name = { en = "Bhagvan Shri Parshuram's Jayanti", hi = "भगवान श्री परशुराम जयंती" }
+
+[[day]]
+id = "hr_akshay_tritiya"
+rule = "table"
+dates = { 2001 = "04-25", 2002 = "05-14", 2003 = "05-04", 2004 = "04-22", 2005 = "05-10", 2006 = "04-30", 2007 = "04-19", 2008 = "05-07", 2009 = "04-27", 2010 = "05-16", 2011 = "05-05", 2012 = "04-24", 2013 = "05-12", 2014 = "05-01", 2015 = "04-20", 2016 = "05-08", 2017 = "04-28", 2018 = "04-18", 2019 = "05-07", 2020 = "04-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "05-10", 2025 = "04-29", 2026 = "04-19", 2027 = "05-08", 2028 = "04-27", 2029 = "05-16", 2030 = "05-05", 2031 = "04-24", 2032 = "05-11", 2033 = "05-01", 2034 = "04-20", 2035 = "05-09" }
+kind = "public"
+areas = ["IN-HR"]
+name = { en = "Akshay Tritiya", hi = "अक्षय तृतीया" }
+
+[[day]]
+id = "wb_rabindranath_tagores_jayanti"
+rule = "05-09"
+dates = { 2000 = "05-08", 2004 = "05-08", 2008 = "05-08", 2012 = "05-08", 2016 = "05-08", 2020 = "05-08", 2024 = "05-08", 2028 = "05-08", 2032 = "05-08", 2036 = "05-08", 2040 = "05-08", 2044 = "05-08", 2048 = "05-08" }
+kind = "public"
+areas = ["IN-WB"]
+name = { en = "Rabindranath Tagore's Jayanti", hi = "रवींद्रनाथ टैगोर जयंती" }
+
+[[day]]
+id = "sk_sikkim_state_day"
+rule = "05-16"
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Sikkim State Day", hi = "सिक्किम राज्य दिवस" }
+
+[[day]]
+id = "id_ul_zuha_bakrid"
+rule = "table"
+dates = { 2000 = "03-17", 2001 = "03-06", 2002 = "02-23", 2003 = "02-12", 2004 = "02-02", 2005 = "01-21", 2006 = "01-11", 2007 = "01-01", 2008 = "12-09", 2009 = "11-28", 2010 = "11-17", 2011 = "11-07", 2012 = "10-27", 2013 = "10-16", 2014 = "10-06", 2015 = "09-25", 2016 = "09-12", 2017 = "09-02", 2018 = "08-22", 2019 = "08-12", 2020 = "08-01", 2021 = "07-21", 2022 = "07-10", 2023 = "06-29", 2024 = "06-17", 2025 = "06-07", 2026 = "05-27", 2027 = "05-17", 2028 = "05-06", 2029 = "04-25", 2030 = "04-14", 2031 = "04-03", 2032 = "03-23", 2033 = "03-12", 2034 = "03-02", 2035 = "02-19", 2036 = "02-08", 2037 = "01-27", 2038 = "01-17", 2039 = "01-06", 2040 = "12-15", 2041 = "12-05", 2042 = "11-24", 2043 = "11-13", 2044 = "11-01", 2045 = "10-22", 2046 = "10-11", 2047 = "10-01", 2048 = "09-20", 2049 = "09-09", 2050 = "08-29" }
+estimated = [2000, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Id-ul-Zuha (Bakrid)", hi = "ईद-उल-ज़ुहा (बकरीद)" }
+
+[[day]]
+id = "buddha_purnima"
+rule = "table"
+dates = { 2001 = "04-30", 2002 = "05-19", 2003 = "05-08", 2004 = "05-26", 2005 = "05-23", 2006 = "05-13", 2007 = "05-02", 2008 = "05-20", 2009 = "05-08", 2010 = "05-27", 2011 = "05-17", 2012 = "05-06", 2013 = "05-25", 2014 = "05-14", 2015 = "05-04", 2016 = "05-21", 2017 = "05-10", 2018 = "04-30", 2019 = "05-18", 2020 = "05-07", 2021 = "05-26", 2022 = "05-16", 2023 = "05-05", 2024 = "05-23", 2025 = "05-12", 2026 = "05-01", 2027 = "05-20", 2028 = "05-08", 2029 = "05-27", 2030 = "05-17", 2031 = "05-07", 2032 = "05-25", 2033 = "05-14", 2034 = "05-03", 2035 = "05-22" }
+kind = "public"
+name = { en = "Buddha Purnima", hi = "बुद्ध पूर्णिमा" }
+
+[[day]]
+id = "maharana_prataps_jayanti"
+rule = "table"
+dates = { 2001 = "05-25", 2002 = "06-13", 2003 = "06-03", 2004 = "05-22", 2005 = "06-10", 2006 = "05-30", 2007 = "06-17", 2008 = "06-06", 2009 = "05-27", 2010 = "06-15", 2011 = "06-04", 2012 = "05-24", 2013 = "06-11", 2014 = "05-31", 2015 = "05-20", 2016 = "06-07", 2017 = "05-28", 2018 = "06-16", 2019 = "06-06", 2020 = "05-25", 2021 = "06-13", 2022 = "06-02", 2023 = "05-22", 2024 = "06-09", 2025 = "05-29", 2026 = "06-17", 2027 = "06-07", 2028 = "05-27", 2029 = "05-15", 2030 = "06-04", 2031 = "05-24", 2032 = "06-11", 2033 = "05-31", 2034 = "05-20", 2035 = "06-08" }
+kind = "public"
+areas = ["IN-HP", "IN-HR", "IN-RJ"]
+name = { en = "Maharana Pratap's Jayanti", hi = "महाराणा प्रताप जयंती" }
+
+[[day]]
+id = "pb_guru_arjun_devs_shaheedi_diwas"
+rule = "table"
+dates = { 2001 = "05-28", 2002 = "06-16", 2003 = "06-06", 2004 = "05-26", 2005 = "06-14", 2006 = "06-03", 2007 = "05-24", 2008 = "06-11", 2009 = "05-31", 2010 = "05-21", 2011 = "06-09", 2012 = "05-28", 2013 = "06-16", 2014 = "06-05", 2015 = "05-25", 2016 = "06-13", 2017 = "06-02", 2018 = "06-17", 2019 = "06-16", 2020 = "05-26", 2021 = "06-14", 2022 = "06-03", 2023 = "05-23", 2024 = "06-10", 2025 = "05-30", 2026 = "06-18", 2027 = "06-08", 2028 = "05-28", 2029 = "06-16", 2030 = "06-05", 2031 = "05-26", 2032 = "06-13", 2033 = "06-02", 2034 = "05-22", 2035 = "06-11" }
+kind = "public"
+areas = ["IN-PB"]
+name = { en = "Guru Arjun Dev's Shaheedi Diwas", hi = "गुरु अर्जन देव शहीदी दिवस" }
+
+[[day]]
+id = "mz_young_mizo_associations_day"
+rule = "06-15"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Young Mizo Association's Day", hi = "यंग मिज़ो एसोसिएशन दिवस" }
+
+[[day]]
+id = "muharram"
+rule = "table"
+dates = { 2000 = "04-16", 2001 = "04-05", 2002 = "03-25", 2003 = "03-14", 2004 = "03-02", 2005 = "02-20", 2006 = "02-09", 2007 = "01-30", 2008 = "01-19", 2009 = "01-08", 2010 = "12-17", 2011 = "12-06", 2012 = "11-25", 2013 = "11-14", 2014 = "11-04", 2015 = "10-24", 2016 = "10-12", 2017 = "10-01", 2018 = "09-21", 2019 = "09-10", 2020 = "08-30", 2021 = "08-19", 2022 = "08-09", 2023 = "07-29", 2024 = "07-17", 2025 = "07-06", 2026 = "06-26", 2027 = "06-16", 2028 = "06-04", 2029 = "05-24", 2030 = "05-13", 2031 = "05-03", 2032 = "04-21", 2033 = "04-11", 2034 = "03-31", 2035 = "03-21", 2036 = "03-09", 2037 = "02-26", 2038 = "02-15", 2039 = "02-05", 2040 = "01-25", 2041 = "01-14", 2042 = "01-03", 2043 = "12-13", 2044 = "12-01", 2045 = "11-20", 2046 = "11-10", 2047 = "10-30", 2048 = "10-19", 2049 = "10-08", 2050 = "09-27" }
+estimated = [2000, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Muharram", hi = "मुहर्रम" }
+
+[[day]]
+id = "sant_kabirs_jayanti"
+rule = "table"
+dates = { 2001 = "06-06", 2002 = "06-24", 2003 = "06-14", 2004 = "06-03", 2005 = "06-22", 2006 = "06-11", 2007 = "06-30", 2008 = "06-18", 2009 = "06-07", 2010 = "06-26", 2011 = "06-15", 2012 = "06-04", 2013 = "06-23", 2014 = "06-13", 2015 = "06-02", 2016 = "06-20", 2017 = "06-09", 2018 = "06-28", 2019 = "06-17", 2020 = "06-05", 2021 = "06-24", 2022 = "06-14", 2023 = "06-04", 2024 = "06-22", 2025 = "06-11", 2026 = "06-29", 2027 = "06-18", 2028 = "06-07", 2029 = "06-26", 2030 = "06-15", 2031 = "06-05", 2032 = "06-23", 2033 = "06-12", 2034 = "06-02", 2035 = "06-20" }
+kind = "public"
+areas = ["IN-HP", "IN-HR", "IN-PB"]
+name = { en = "Sant Kabir's Jayanti", hi = "संत कबीर जयंती" }
+
+[[day]]
+id = "mz_remna_ni"
+rule = "06-30"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Remna Ni", hi = "रेमना नी" }
+since = 1987-01-01
+
+[[day]]
+id = "mz_mizo_hmeichhe_insuihkhawm_pawls_day"
+rule = "07-06"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Mizo Hmeichhe Insuihkhawm Pawl's Day", hi = "मिज़ो हमेइच्हे इंसुइहखाम पॉल दिवस" }
+
+[[day]]
+id = "tr_kharchi_puja"
+rule = "table"
+dates = { 2001 = "06-28", 2002 = "07-18", 2003 = "07-07", 2004 = "06-25", 2005 = "07-14", 2006 = "07-03", 2007 = "07-23", 2008 = "07-11", 2009 = "06-30", 2010 = "07-19", 2011 = "07-08", 2012 = "06-27", 2013 = "07-16", 2014 = "07-05", 2015 = "07-24", 2016 = "07-12", 2017 = "07-02", 2018 = "07-21", 2019 = "07-10", 2020 = "06-28", 2021 = "07-17", 2022 = "07-07", 2023 = "06-26", 2024 = "07-14", 2025 = "07-03", 2026 = "07-22", 2027 = "07-11", 2028 = "06-30", 2029 = "07-19", 2030 = "07-08", 2031 = "06-28", 2032 = "07-16", 2033 = "07-05", 2034 = "07-24", 2035 = "07-13" }
+kind = "public"
+areas = ["IN-TR"]
+name = { en = "Kharchi Puja", hi = "खारची पूजा" }
+
+[[day]]
+id = "sk_bhanus_jayanti"
+rule = "07-13"
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Bhanu's Jayanti", hi = "भानु जयंती" }
+
+[[day]]
+id = "uk_harela"
+rule = "07-16"
+kind = "public"
+areas = ["IN-UK"]
+name = { en = "Harela", hi = "हरेला" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_25"
+rule = "07-28"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2096-01-01
+until = 2099-12-31
+
+[[day]]
+id = "tr_ker_puja"
+rule = "table"
+dates = { 2001 = "07-12", 2002 = "08-01", 2003 = "07-22", 2004 = "07-10", 2005 = "07-28", 2006 = "07-18", 2007 = "08-07", 2008 = "07-26", 2009 = "07-14", 2010 = "08-03", 2011 = "07-23", 2012 = "07-11", 2013 = "07-30", 2014 = "07-19", 2015 = "08-08", 2016 = "07-26", 2017 = "07-18", 2018 = "08-04", 2019 = "07-24", 2020 = "07-14", 2021 = "07-31", 2022 = "07-21", 2023 = "07-11", 2024 = "08-03", 2025 = "07-19", 2026 = "08-04", 2027 = "07-28", 2028 = "07-25", 2029 = "07-28", 2030 = "07-17", 2031 = "08-05", 2032 = "07-24", 2033 = "07-13", 2034 = "08-01", 2035 = "07-21" }
+kind = "public"
+areas = ["IN-TR"]
+name = { en = "Ker Puja", hi = "केर पूजा" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_24"
+rule = "07-29"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2092-01-01
+until = 2095-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_23"
+rule = "07-30"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2088-01-01
+until = 2091-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_22"
+rule = "07-31"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2084-01-01
+until = 2087-12-31
+
+[[day]]
+id = "shaheed_udham_singhs_shaheedi_diwas"
+rule = "07-31"
+kind = "public"
+areas = ["IN-HR", "IN-PB"]
+name = { en = "Shaheed Udham Singh's Shaheedi Diwas", hi = "शहीद ऊधम सिंह शहीदी दिवस" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_21"
+rule = "08-01"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2080-01-01
+until = 2083-12-31
+
+[[day]]
+id = "kl_karkadaka_vavu"
+rule = "table"
+dates = { 2001 = "07-20", 2002 = "08-08", 2003 = "07-29", 2004 = "07-17", 2005 = "08-05", 2006 = "07-25", 2007 = "08-12", 2008 = "08-01", 2009 = "07-22", 2010 = "08-10", 2011 = "07-30", 2012 = "07-19", 2013 = "08-06", 2014 = "07-26", 2015 = "08-14", 2016 = "08-02", 2017 = "07-23", 2018 = "08-11", 2019 = "08-01", 2020 = "07-20", 2021 = "08-08", 2022 = "07-28", 2023 = "07-17", 2024 = "08-03", 2025 = "07-24", 2026 = "08-12", 2027 = "08-02", 2028 = "07-22", 2029 = "08-10", 2030 = "07-30", 2031 = "07-19", 2032 = "08-06", 2033 = "07-26", 2034 = "08-14", 2035 = "08-03" }
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Karkadaka Vavu", hi = "कर्कटक वावु" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_20"
+rule = "08-02"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2076-01-01
+until = 2079-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_19"
+rule = "08-03"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2072-01-01
+until = 2075-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_18"
+rule = "08-04"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2068-01-01
+until = 2071-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_17"
+rule = "08-05"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2064-01-01
+until = 2067-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_16"
+rule = "08-06"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2060-01-01
+until = 2063-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_15"
+rule = "08-07"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2056-01-01
+until = 2059-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_14"
+rule = "08-08"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2052-01-01
+until = 2055-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_13"
+rule = "08-09"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2048-01-01
+until = 2051-12-31
+
+[[day]]
+id = "rj_international_day_of_adivasi_peoples"
+rule = "08-09"
+kind = "public"
+areas = ["IN-RJ"]
+name = { en = "International Day of Adivasi Peoples", hi = "आदिवासी लोगों का अंतर्राष्ट्रीय दिवस" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_12"
+rule = "08-10"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2044-01-01
+until = 2047-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_11"
+rule = "08-11"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2040-01-01
+until = 2043-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_10"
+rule = "08-12"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2036-01-01
+until = 2039-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_9"
+rule = "08-13"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2032-01-01
+until = 2035-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_8"
+rule = "08-14"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2028-01-01
+until = 2031-12-31
+
+[[day]]
+id = "independence_day"
+rule = "08-15"
+kind = "public"
+name = { en = "Independence Day", hi = "स्वतंत्रता दिवस" }
+
+[[day]]
+id = "milad_un_nabi"
+rule = "table"
+dates = { 2000 = "06-15", 2001 = "06-05", 2002 = "05-25", 2003 = "05-14", 2004 = "05-02", 2005 = "04-22", 2006 = "04-11", 2007 = "04-01", 2008 = "03-21", 2009 = "03-10", 2010 = "02-27", 2011 = "02-16", 2012 = "02-05", 2013 = "01-25", 2014 = "01-14", 2015 = "01-04", 2016 = "12-13", 2017 = "12-02", 2018 = "11-21", 2019 = "11-10", 2020 = "10-30", 2021 = "10-19", 2022 = "10-09", 2023 = "09-28", 2024 = "09-16", 2025 = "09-05", 2026 = "08-26", 2027 = "08-15", 2028 = "08-04", 2029 = "07-25", 2030 = "07-14", 2031 = "07-03", 2032 = "06-21", 2033 = "06-10", 2034 = "05-31", 2035 = "05-21", 2036 = "05-09", 2037 = "04-29", 2038 = "04-18", 2039 = "04-07", 2040 = "03-26", 2041 = "03-16", 2042 = "03-05", 2043 = "02-23", 2044 = "02-12", 2045 = "01-31", 2046 = "01-20", 2047 = "01-09", 2048 = "12-19", 2049 = "12-08", 2050 = "11-27" }
+estimated = [2000, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Milad-un-Nabi", hi = "मिलाद-उन-नबी" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_7"
+rule = "08-15"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2024-01-01
+until = 2027-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_6"
+rule = "08-16"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2020-01-01
+until = 2023-12-31
+
+[[day]]
+id = "py_puducherry_de_jure_transfer_day"
+rule = "08-16"
+kind = "public"
+areas = ["IN-PY"]
+name = { en = "Puducherry De Jure Transfer Day", hi = "पुडुचेरी डी ज्यूर स्थानांतरण दिवस" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_5"
+rule = "08-17"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2016-01-01
+until = 2019-12-31
+
+[[day]]
+id = "raksha_bandhan"
+rule = "table"
+dates = { 2001 = "08-04", 2002 = "08-22", 2003 = "08-12", 2004 = "08-29", 2005 = "08-19", 2006 = "08-09", 2007 = "08-28", 2008 = "08-16", 2009 = "08-05", 2010 = "08-24", 2011 = "08-13", 2012 = "08-02", 2013 = "08-20", 2014 = "08-10", 2015 = "08-29", 2016 = "08-18", 2017 = "08-07", 2018 = "08-26", 2019 = "08-15", 2020 = "08-03", 2021 = "08-22", 2022 = "08-11", 2023 = "08-30", 2024 = "08-19", 2025 = "08-09", 2026 = "08-28", 2027 = "08-17", 2028 = "08-05", 2029 = "08-23", 2030 = "08-13", 2031 = "08-02", 2032 = "08-20", 2033 = "08-10", 2034 = "08-29", 2035 = "08-18" }
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-HR", "IN-MP", "IN-RJ", "IN-UK", "IN-UP"]
+name = { en = "Raksha Bandhan", hi = "रक्षाबंधन" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_4"
+rule = "08-18"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2012-01-01
+until = 2015-12-31
+
+[[day]]
+id = "parsi_new_year_shahenshahi_3"
+rule = "08-19"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2008-01-01
+until = 2011-12-31
+
+[[day]]
+id = "tr_maharaja_bir_bikram_kishore_manikya_bahad"
+rule = "08-19"
+kind = "public"
+areas = ["IN-TR"]
+name = { en = "Maharaja Bir Bikram Kishore Manikya Bahadur's Jayanti", hi = "महाराजा बीर बिक्रम किशोर माणिक्य बहादुर जयंती" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi_2"
+rule = "08-20"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2004-01-01
+until = 2007-12-31
+
+[[day]]
+id = "sk_nepali_bhasa_manyata_diwas"
+rule = "08-20"
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Nepali Bhasa Manyata Diwas", hi = "नेपाली भाषा मान्यता दिवस" }
+
+[[day]]
+id = "parsi_new_year_shahenshahi"
+rule = "08-21"
+kind = "public"
+areas = ["IN-DH", "IN-GJ", "IN-MH"]
+name = { en = "Parsi New Year (Shahenshahi)", hi = "पारसी नव वर्ष (शहंशाही)" }
+since = 2000-01-01
+until = 2003-12-31
+
+[[day]]
+id = "janmashtami_vaishnava"
+rule = "table"
+dates = { 2001 = "08-12", 2002 = "08-31", 2003 = "08-20", 2004 = "09-07", 2005 = "08-27", 2006 = "08-16", 2007 = "09-04", 2009 = "08-14", 2010 = "09-02", 2011 = "08-22", 2012 = "08-10", 2013 = "08-28", 2014 = "08-18", 2015 = "09-05", 2016 = "08-25", 2018 = "09-03", 2019 = "08-24", 2020 = "08-12", 2021 = "08-30", 2022 = "08-19", 2023 = "09-07", 2024 = "08-26", 2025 = "08-16", 2026 = "09-04", 2027 = "08-25", 2028 = "08-13", 2029 = "09-01", 2030 = "08-21", 2031 = "08-10", 2032 = "08-28", 2033 = "08-17", 2034 = "09-06", 2035 = "08-26" }
+kind = "public"
+name = { en = "Janmashtami (Vaishnava)", hi = "जन्माष्टमी (वैष्णव)" }
+
+[[day]]
+id = "kl_ayyankalis_jayanti"
+rule = "08-28"
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Ayyankali's Jayanti", hi = "अय्यंकाली जयंती" }
+
+[[day]]
+id = "sk_hartalika_teej"
+rule = "table"
+dates = { 2001 = "08-21", 2002 = "09-09", 2003 = "08-30", 2004 = "09-17", 2005 = "09-06", 2006 = "08-27", 2007 = "09-14", 2008 = "09-02", 2009 = "08-23", 2010 = "09-10", 2011 = "08-31", 2012 = "09-18", 2013 = "09-08", 2014 = "08-28", 2015 = "09-16", 2016 = "09-04", 2017 = "08-24", 2018 = "09-12", 2019 = "09-01", 2020 = "08-21", 2021 = "09-09", 2022 = "08-30", 2023 = "09-18", 2024 = "09-06", 2025 = "08-26", 2026 = "09-14", 2027 = "09-03", 2028 = "08-22", 2029 = "09-11", 2030 = "08-31", 2031 = "09-19", 2032 = "09-08", 2033 = "08-28", 2034 = "09-15", 2035 = "09-04" }
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Hartalika Teej", hi = "हरतालिका तीज" }
+
+[[day]]
+id = "dh_ganesh_chaturthi_vinayak_chaturthi"
+rule = "table"
+dates = { 2001 = "08-22", 2002 = "09-10", 2003 = "08-31", 2004 = "09-18", 2005 = "09-07", 2006 = "08-27", 2007 = "09-15", 2008 = "09-03", 2009 = "08-23", 2010 = "09-11", 2011 = "09-01", 2012 = "09-19", 2013 = "09-09", 2014 = "08-29", 2015 = "09-17", 2016 = "09-05", 2017 = "08-25", 2018 = "09-13", 2019 = "09-02", 2020 = "08-22", 2021 = "09-10", 2022 = "08-31", 2023 = "09-19", 2024 = "09-07", 2025 = "08-27", 2026 = "09-14", 2027 = "09-04", 2028 = "08-23", 2029 = "09-11", 2030 = "09-01", 2031 = "09-20", 2032 = "09-08", 2033 = "08-28", 2034 = "09-16", 2035 = "09-05" }
+kind = "public"
+areas = ["IN-DH"]
+name = { en = "Ganesh Chaturthi / Vinayak Chaturthi", hi = "गणेश चतुर्थी / विनायक चतुर्थी" }
+
+[[day]]
+id = "ganesh_chaturthi"
+rule = "table"
+dates = { 2001 = "08-22", 2002 = "09-10", 2003 = "08-31", 2004 = "09-18", 2005 = "09-07", 2006 = "08-27", 2007 = "09-15", 2008 = "09-03", 2009 = "08-23", 2010 = "09-11", 2011 = "09-01", 2012 = "09-19", 2013 = "09-09", 2014 = "08-29", 2015 = "09-17", 2016 = "09-05", 2017 = "08-25", 2018 = "09-13", 2019 = "09-02", 2020 = "08-22", 2021 = "09-10", 2022 = "08-31", 2023 = "09-19", 2024 = "09-07", 2025 = "08-27", 2026 = "09-14", 2027 = "09-04", 2028 = "08-23", 2029 = "09-11", 2030 = "09-01", 2031 = "09-20", 2032 = "09-08", 2033 = "08-28", 2034 = "09-16", 2035 = "09-05" }
+kind = "public"
+areas = ["IN-GA", "IN-KA", "IN-LD", "IN-MH", "IN-PY", "IN-TN"]
+name = { en = "Ganesh Chaturthi", hi = "गणेश चतुर्थी" }
+
+[[day]]
+id = "gj_samvatsari_day"
+rule = "table"
+dates = { 2001 = "08-23", 2002 = "09-11", 2003 = "09-01", 2004 = "09-19", 2005 = "09-08", 2006 = "08-28", 2007 = "09-16", 2008 = "09-04", 2009 = "08-24", 2010 = "09-12", 2011 = "09-02", 2012 = "09-20", 2013 = "09-10", 2014 = "08-30", 2015 = "09-18", 2016 = "09-06", 2017 = "08-26", 2018 = "09-14", 2019 = "09-03", 2020 = "08-23", 2021 = "09-11", 2022 = "09-01", 2023 = "09-20", 2024 = "09-08", 2025 = "08-28", 2026 = "09-15", 2027 = "09-04", 2028 = "08-24", 2029 = "09-12", 2030 = "09-02", 2031 = "09-21", 2032 = "09-09", 2033 = "08-30", 2034 = "09-17", 2035 = "09-06" }
+kind = "public"
+areas = ["IN-GJ"]
+name = { en = "Samvatsari Day", hi = "संवत्सरी दिवस" }
+
+[[day]]
+id = "ga_ganesh_chaturthi_day_2"
+rule = "table"
+dates = { 2001 = "08-23", 2002 = "09-11", 2003 = "09-01", 2004 = "09-19", 2005 = "09-08", 2006 = "08-28", 2007 = "09-16", 2008 = "09-04", 2009 = "08-24", 2010 = "09-12", 2011 = "09-02", 2012 = "09-20", 2013 = "09-10", 2014 = "08-30", 2015 = "09-18", 2016 = "09-06", 2017 = "08-26", 2018 = "09-14", 2019 = "09-03", 2020 = "08-23", 2021 = "09-11", 2022 = "09-01", 2023 = "09-20", 2024 = "09-08", 2025 = "08-28", 2026 = "09-15", 2027 = "09-05", 2028 = "08-24", 2029 = "09-12", 2030 = "09-02", 2031 = "09-21", 2032 = "09-09", 2033 = "08-29", 2034 = "09-17", 2035 = "09-06" }
+kind = "public"
+areas = ["IN-GA"]
+name = { en = "Ganesh Chaturthi (Day 2)", hi = "गणेश चतुर्थी (दूसरा दिन)" }
+
+[[day]]
+id = "jh_karma_puja"
+rule = "table"
+dates = { 2001 = "08-29", 2002 = "09-17", 2003 = "09-06", 2004 = "09-24", 2005 = "09-14", 2006 = "09-04", 2007 = "09-23", 2008 = "09-11", 2009 = "08-31", 2010 = "09-18", 2011 = "09-08", 2012 = "09-26", 2013 = "09-15", 2014 = "09-05", 2015 = "09-24", 2016 = "09-13", 2017 = "09-02", 2018 = "09-20", 2019 = "09-09", 2020 = "08-29", 2021 = "09-17", 2022 = "09-06", 2023 = "09-25", 2024 = "09-14", 2025 = "09-03", 2026 = "09-22", 2027 = "09-11", 2028 = "08-30", 2029 = "09-18", 2030 = "09-08", 2031 = "09-27", 2032 = "09-15", 2033 = "09-05", 2034 = "09-24", 2035 = "09-13" }
+kind = "public"
+areas = ["IN-JH"]
+name = { en = "Karma Puja", hi = "करमा पूजा" }
+
+[[day]]
+id = "onam_day_1"
+rule = "table"
+dates = { 2001 = "08-30", 2002 = "08-20", 2003 = "09-07", 2004 = "08-27", 2005 = "09-14", 2006 = "09-04", 2007 = "08-25", 2008 = "09-11", 2009 = "09-01", 2010 = "08-22", 2011 = "09-08", 2012 = "08-28", 2013 = "09-15", 2014 = "09-06", 2015 = "08-27", 2016 = "09-13", 2017 = "09-03", 2018 = "08-24", 2019 = "09-10", 2020 = "08-30", 2021 = "08-20", 2022 = "09-07", 2023 = "08-28", 2024 = "09-14", 2025 = "09-04", 2026 = "08-25", 2027 = "09-11", 2028 = "08-31", 2029 = "08-21", 2030 = "09-08", 2031 = "08-29", 2032 = "08-19", 2033 = "09-05", 2034 = "08-27", 2035 = "09-13" }
+kind = "public"
+areas = ["IN-KL", "IN-PY"]
+name = { en = "Onam (Day 1)", hi = "ओणम (पहला दिन)" }
+
+[[day]]
+id = "rj_khejarlis_shaheedi_diwas"
+rule = "09-11"
+kind = "public"
+areas = ["IN-RJ"]
+name = { en = "Khejarli's Shaheedi Diwas", hi = "खेजड़ली शहीदी दिवस" }
+
+[[day]]
+id = "onam"
+rule = "table"
+dates = { 2001 = "08-31", 2002 = "08-21", 2003 = "09-08", 2004 = "08-28", 2005 = "09-15", 2006 = "09-05", 2007 = "08-26", 2008 = "09-12", 2009 = "09-02", 2010 = "08-23", 2011 = "09-09", 2012 = "08-29", 2013 = "09-16", 2014 = "09-07", 2015 = "08-28", 2016 = "09-14", 2017 = "09-04", 2018 = "08-25", 2019 = "09-11", 2020 = "08-31", 2021 = "08-21", 2022 = "09-08", 2023 = "08-29", 2024 = "09-15", 2025 = "09-05", 2026 = "08-26", 2027 = "09-12", 2028 = "09-01", 2029 = "08-22", 2030 = "09-09", 2031 = "08-30", 2032 = "08-20", 2033 = "09-06", 2034 = "08-28", 2035 = "09-14" }
+kind = "public"
+areas = ["IN-AN", "IN-LD"]
+name = { en = "Onam", hi = "ओणम" }
+
+[[day]]
+id = "onam_day_2"
+rule = "table"
+dates = { 2001 = "08-31", 2002 = "08-21", 2003 = "09-08", 2004 = "08-28", 2005 = "09-15", 2006 = "09-05", 2007 = "08-26", 2008 = "09-12", 2009 = "09-02", 2010 = "08-23", 2011 = "09-09", 2012 = "08-29", 2013 = "09-16", 2014 = "09-07", 2015 = "08-28", 2016 = "09-14", 2017 = "09-04", 2018 = "08-25", 2019 = "09-11", 2020 = "08-31", 2021 = "08-21", 2022 = "09-08", 2023 = "08-29", 2024 = "09-15", 2025 = "09-05", 2026 = "08-26", 2027 = "09-12", 2028 = "09-01", 2029 = "08-22", 2030 = "09-09", 2031 = "08-30", 2032 = "08-20", 2033 = "09-06", 2034 = "08-28", 2035 = "09-14" }
+kind = "public"
+areas = ["IN-KL", "IN-PY"]
+name = { en = "Onam (Day 2)", hi = "ओणम (दूसरा दिन)" }
+
+[[day]]
+id = "kl_onam_day_3"
+rule = "table"
+dates = { 2001 = "09-01", 2002 = "08-22", 2003 = "09-09", 2004 = "08-29", 2005 = "09-16", 2006 = "09-06", 2007 = "08-27", 2008 = "09-13", 2009 = "09-03", 2010 = "08-24", 2011 = "09-10", 2012 = "08-30", 2013 = "09-17", 2014 = "09-08", 2015 = "08-29", 2016 = "09-15", 2017 = "09-05", 2018 = "08-26", 2019 = "09-12", 2020 = "09-01", 2021 = "08-22", 2022 = "09-09", 2023 = "08-30", 2024 = "09-16", 2025 = "09-06", 2026 = "08-27", 2027 = "09-13", 2028 = "09-02", 2029 = "08-23", 2030 = "09-10", 2031 = "08-31", 2032 = "08-21", 2033 = "09-07", 2034 = "08-29", 2035 = "09-15" }
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Onam (Day 3)", hi = "ओणम (तीसरा दिन)" }
+
+[[day]]
+id = "kl_onam_day_4"
+rule = "table"
+dates = { 2001 = "09-02", 2002 = "08-23", 2003 = "09-10", 2004 = "08-30", 2005 = "09-17", 2006 = "09-07", 2007 = "08-28", 2008 = "09-14", 2009 = "09-04", 2010 = "08-25", 2011 = "09-11", 2012 = "08-31", 2013 = "09-18", 2014 = "09-09", 2015 = "08-30", 2016 = "09-16", 2017 = "09-06", 2018 = "08-27", 2019 = "09-13", 2020 = "09-02", 2021 = "08-23", 2022 = "09-10", 2023 = "08-31", 2024 = "09-17", 2025 = "09-07", 2026 = "08-28", 2027 = "09-14", 2028 = "09-03", 2029 = "08-24", 2030 = "09-11", 2031 = "09-01", 2032 = "08-22", 2033 = "09-08", 2034 = "08-30", 2035 = "09-16" }
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Onam (Day 4)", hi = "ओणम (चौथा दिन)" }
+
+[[day]]
+id = "kl_shri_narayana_gurus_jayanti"
+rule = "table"
+dates = { 2001 = "09-02", 2002 = "08-23", 2003 = "09-10", 2004 = "08-30", 2005 = "09-17", 2006 = "09-07", 2007 = "08-28", 2008 = "09-14", 2009 = "09-04", 2010 = "08-25", 2011 = "09-11", 2012 = "08-31", 2013 = "08-22", 2014 = "09-08", 2015 = "08-30", 2016 = "09-16", 2017 = "09-06", 2018 = "08-27", 2019 = "09-13", 2020 = "09-02", 2021 = "08-23", 2022 = "09-10", 2023 = "08-31", 2024 = "08-20", 2025 = "09-07", 2026 = "08-28", 2027 = "09-15", 2028 = "09-03", 2029 = "08-24", 2030 = "09-11", 2031 = "09-01", 2032 = "08-22", 2033 = "09-08", 2034 = "08-30", 2035 = "09-16" }
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Shri Narayana Guru's Jayanti", hi = "श्री नारायण गुरु जयंती" }
+
+[[day]]
+id = "uk_vishwakarma_puja"
+rule = "09-17"
+dates = { 2004 = "09-16", 2008 = "09-16", 2012 = "09-16", 2016 = "09-16", 2020 = "09-16", 2024 = "09-16" }
+kind = "public"
+areas = ["IN-UK"]
+name = { en = "Vishwakarma Puja", hi = "विश्वकर्मा पूजा" }
+since = 2001-01-01
+until = 2035-12-31
+
+[[day]]
+id = "kl_shri_narayana_gurus_death_anniversary"
+rule = "09-21"
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Shri Narayana Guru's Death Anniversary", hi = "श्री नारायण गुरु की पुण्यतिथि" }
+
+[[day]]
+id = "hr_haryana_war_heroes_shaheedi_diwas"
+rule = "09-23"
+kind = "public"
+areas = ["IN-HR"]
+name = { en = "Haryana War Heroes' Shaheedi Diwas", hi = "हरियाणा के युद्ध वीरों का शहीदी दिवस" }
+
+[[day]]
+id = "jk_maharaja_hari_singhs_jayanti"
+rule = "09-23"
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Maharaja Hari Singh's Jayanti", hi = "महाराजा हरि सिंह जयंती" }
+
+[[day]]
+id = "wb_mahalaya"
+rule = "table"
+dates = { 2001 = "09-17", 2002 = "10-06", 2003 = "09-25", 2004 = "10-13", 2005 = "10-03", 2006 = "09-22", 2007 = "10-10", 2008 = "09-28", 2009 = "09-18", 2010 = "10-07", 2011 = "09-27", 2012 = "10-15", 2013 = "10-04", 2014 = "09-23", 2015 = "10-12", 2016 = "09-30", 2017 = "09-19", 2018 = "10-08", 2019 = "09-28", 2020 = "09-17", 2021 = "10-06", 2022 = "09-25", 2023 = "10-14", 2024 = "10-02", 2025 = "09-21", 2026 = "10-10", 2027 = "09-29", 2028 = "09-18", 2029 = "10-07", 2030 = "09-27", 2031 = "10-15", 2032 = "10-04", 2033 = "09-23", 2034 = "10-11", 2035 = "10-01" }
+kind = "public"
+areas = ["IN-WB"]
+name = { en = "Mahalaya", hi = "महालया" }
+
+[[day]]
+id = "maharaj_agrasens_jayanti"
+rule = "table"
+dates = { 2001 = "10-17", 2002 = "10-07", 2003 = "09-26", 2004 = "10-14", 2005 = "10-04", 2006 = "09-23", 2007 = "10-12", 2008 = "09-30", 2009 = "09-19", 2010 = "10-08", 2011 = "09-28", 2012 = "10-16", 2013 = "10-05", 2014 = "09-25", 2015 = "10-13", 2016 = "10-01", 2017 = "09-21", 2018 = "10-10", 2019 = "09-29", 2020 = "10-17", 2021 = "10-07", 2022 = "09-26", 2023 = "10-15", 2024 = "10-03", 2025 = "09-22", 2026 = "10-11", 2027 = "09-30", 2028 = "09-19", 2029 = "10-08", 2030 = "09-28", 2031 = "10-17", 2032 = "10-05", 2033 = "09-24", 2034 = "10-13", 2035 = "10-02" }
+kind = "public"
+areas = ["IN-HR", "IN-PB", "IN-RJ"]
+name = { en = "Maharaj Agrasen's Jayanti", hi = "महाराज अग्रसेन जयंती" }
+
+[[day]]
+id = "rj_sharad_navratri"
+rule = "table"
+dates = { 2001 = "10-17", 2002 = "10-07", 2003 = "09-26", 2004 = "10-14", 2005 = "10-04", 2006 = "09-23", 2007 = "10-12", 2008 = "09-30", 2009 = "09-19", 2010 = "10-08", 2011 = "09-28", 2012 = "10-16", 2013 = "10-05", 2014 = "09-25", 2015 = "10-13", 2016 = "10-01", 2017 = "09-21", 2018 = "10-10", 2019 = "09-29", 2020 = "10-17", 2021 = "10-07", 2022 = "09-26", 2023 = "10-15", 2024 = "10-03", 2025 = "09-22", 2026 = "10-11", 2027 = "09-30", 2028 = "09-19", 2029 = "10-08", 2030 = "09-28", 2031 = "10-17", 2032 = "10-05", 2033 = "09-24", 2034 = "10-13", 2035 = "10-02" }
+kind = "public"
+areas = ["IN-RJ"]
+name = { en = "Sharad Navratri", hi = "शारदीय नवरात्रि" }
+
+[[day]]
+id = "mahatma_gandhis_jayanti"
+rule = "10-02"
+kind = "public"
+name = { en = "Mahatma Gandhi's Jayanti", hi = "महात्मा गांधी जयंती" }
+
+[[day]]
+id = "sk_late_nar_bahadur_bhandaris_jayanti"
+rule = "10-05"
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Late Nar Bahadur Bhandari's Jayanti", hi = "दिवंगत नर बहादुर भंडारी जयंती" }
+
+[[day]]
+id = "mahasaptami"
+rule = "table"
+dates = { 2001 = "10-23", 2002 = "10-12", 2003 = "10-02", 2004 = "10-20", 2005 = "10-10", 2006 = "09-29", 2007 = "10-18", 2008 = "10-06", 2009 = "09-25", 2010 = "10-14", 2011 = "10-03", 2012 = "10-21", 2013 = "10-11", 2014 = "10-01", 2015 = "10-20", 2016 = "10-08", 2017 = "09-27", 2018 = "10-16", 2019 = "10-05", 2020 = "10-22", 2021 = "10-12", 2022 = "10-02", 2023 = "10-21", 2024 = "10-10", 2025 = "09-29", 2026 = "10-18", 2027 = "10-06", 2028 = "09-25", 2029 = "10-13", 2030 = "10-03", 2031 = "10-22", 2032 = "10-11", 2033 = "10-01", 2034 = "10-19", 2035 = "10-08" }
+kind = "public"
+areas = ["IN-TR", "IN-WB"]
+name = { en = "Mahasaptami", hi = "महासप्तमी" }
+
+[[day]]
+id = "mahashtami"
+rule = "table"
+dates = { 2001 = "10-24", 2002 = "10-13", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "09-30", 2007 = "10-19", 2008 = "10-07", 2009 = "09-26", 2010 = "10-15", 2011 = "10-04", 2012 = "10-22", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-09", 2017 = "09-28", 2018 = "10-17", 2019 = "10-06", 2020 = "10-23", 2021 = "10-13", 2022 = "10-03", 2023 = "10-22", 2024 = "10-11", 2025 = "09-30", 2026 = "10-19", 2027 = "10-07", 2028 = "09-26", 2029 = "10-14", 2030 = "10-04", 2031 = "10-23", 2032 = "10-12", 2033 = "10-02", 2034 = "10-20", 2035 = "10-09" }
+kind = "public"
+areas = ["IN-AR", "IN-TR", "IN-WB"]
+name = { en = "Mahashtami", hi = "महाष्टमी" }
+
+[[day]]
+id = "rj_durgashtami"
+rule = "table"
+dates = { 2001 = "10-24", 2002 = "10-13", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "09-30", 2007 = "10-19", 2008 = "10-07", 2009 = "09-26", 2010 = "10-15", 2011 = "10-04", 2012 = "10-22", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-09", 2017 = "09-28", 2018 = "10-17", 2019 = "10-06", 2020 = "10-23", 2021 = "10-13", 2022 = "10-03", 2023 = "10-22", 2024 = "10-11", 2025 = "09-30", 2026 = "10-19", 2027 = "10-07", 2028 = "09-26", 2029 = "10-14", 2030 = "10-04", 2031 = "10-23", 2032 = "10-12", 2033 = "10-02", 2034 = "10-20", 2035 = "10-09" }
+kind = "public"
+areas = ["IN-RJ"]
+name = { en = "Durgashtami", hi = "दुर्गाष्टमी" }
+
+[[day]]
+id = "ayudha_puja"
+rule = "table"
+dates = { 2001 = "10-25", 2002 = "10-14", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "10-01", 2007 = "10-20", 2008 = "10-08", 2009 = "09-27", 2010 = "10-16", 2011 = "10-05", 2012 = "10-23", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-10", 2017 = "09-29", 2018 = "10-17", 2019 = "10-06", 2020 = "10-24", 2021 = "10-14", 2022 = "10-04", 2023 = "10-23", 2024 = "10-11", 2025 = "10-01", 2026 = "10-19", 2027 = "10-08", 2028 = "09-26", 2029 = "10-15", 2030 = "10-05", 2031 = "10-24", 2032 = "10-13", 2033 = "10-02", 2034 = "10-21", 2035 = "10-10" }
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Ayudha Puja", hi = "आयुध पूजा" }
+
+[[day]]
+id = "mahanavami"
+rule = "table"
+dates = { 2001 = "10-25", 2002 = "10-14", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "10-01", 2007 = "10-20", 2008 = "10-08", 2009 = "09-27", 2010 = "10-16", 2011 = "10-05", 2012 = "10-23", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-10", 2017 = "09-29", 2018 = "10-17", 2019 = "10-06", 2020 = "10-24", 2021 = "10-14", 2022 = "10-04", 2023 = "10-23", 2024 = "10-11", 2025 = "10-01", 2027 = "10-08", 2028 = "09-26", 2029 = "10-15", 2030 = "10-05", 2031 = "10-24", 2032 = "10-13", 2033 = "10-02", 2034 = "10-21", 2035 = "10-10" }
+kind = "public"
+areas = ["IN-JK", "IN-KL", "IN-WB"]
+name = { en = "Mahanavami", hi = "महानवमी" }
+
+[[day]]
+id = "dussehra"
+rule = "table"
+dates = { 2001 = "10-26", 2002 = "10-15", 2003 = "10-05", 2004 = "10-22", 2005 = "10-12", 2006 = "10-02", 2007 = "10-21", 2008 = "10-09", 2009 = "09-28", 2010 = "10-17", 2011 = "10-06", 2012 = "10-24", 2013 = "10-13", 2014 = "10-03", 2015 = "10-22", 2016 = "10-11", 2017 = "09-30", 2018 = "10-19", 2019 = "10-08", 2020 = "10-25", 2021 = "10-15", 2022 = "10-05", 2023 = "10-24", 2024 = "10-12", 2025 = "10-02", 2026 = "10-20", 2027 = "10-09", 2028 = "09-27", 2029 = "10-16", 2030 = "10-06", 2031 = "10-25", 2032 = "10-14", 2033 = "10-03", 2034 = "10-22", 2035 = "10-11" }
+kind = "public"
+except = ["IN-KL", "IN-WB"]
+name = { en = "Dussehra", hi = "दशहरा" }
+
+[[day]]
+id = "vijayadashami"
+rule = "table"
+dates = { 2001 = "10-26", 2002 = "10-15", 2003 = "10-05", 2004 = "10-22", 2005 = "10-12", 2006 = "10-02", 2007 = "10-21", 2008 = "10-09", 2009 = "09-28", 2010 = "10-17", 2011 = "10-06", 2012 = "10-24", 2013 = "10-13", 2014 = "10-03", 2015 = "10-22", 2016 = "10-11", 2017 = "09-30", 2018 = "10-19", 2019 = "10-08", 2020 = "10-25", 2021 = "10-15", 2022 = "10-05", 2023 = "10-24", 2024 = "10-12", 2025 = "10-02", 2026 = "10-21", 2027 = "10-09", 2028 = "09-27", 2029 = "10-16", 2030 = "10-06", 2031 = "10-25", 2032 = "10-14", 2033 = "10-03", 2034 = "10-22", 2035 = "10-11" }
+kind = "public"
+areas = ["IN-KL", "IN-WB"]
+name = { en = "Vijayadashami", hi = "विजयादशमी" }
+
+[[day]]
+id = "maharshi_valmikis_jayanti"
+rule = "table"
+dates = { 2001 = "11-01", 2002 = "10-21", 2003 = "10-10", 2004 = "10-28", 2005 = "10-17", 2006 = "10-07", 2007 = "10-26", 2008 = "10-14", 2009 = "10-04", 2010 = "10-22", 2011 = "10-11", 2012 = "10-29", 2013 = "10-18", 2014 = "10-08", 2015 = "10-27", 2016 = "10-16", 2017 = "10-05", 2018 = "10-24", 2019 = "10-13", 2020 = "10-31", 2021 = "10-20", 2022 = "10-09", 2023 = "10-28", 2024 = "10-17", 2025 = "10-07", 2026 = "10-26", 2027 = "10-15", 2028 = "10-03", 2029 = "10-22", 2030 = "10-11", 2031 = "10-30", 2032 = "10-18", 2033 = "10-08", 2034 = "10-27", 2035 = "10-17" }
+kind = "public"
+areas = ["IN-CH", "IN-HP", "IN-HR", "IN-PB", "IN-UK"]
+name = { en = "Maharshi Valmiki's Jayanti", hi = "महर्षि वाल्मीकि जयंती" }
+
+[[day]]
+id = "jk_accession_day"
+rule = "10-26"
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Accession Day", hi = "विलय दिवस" }
+
+[[day]]
+id = "wb_kali_puja"
+rule = "table"
+dates = { 2001 = "11-14", 2002 = "11-04", 2003 = "10-24", 2004 = "11-11", 2005 = "11-01", 2006 = "10-21", 2007 = "11-09", 2008 = "10-28", 2009 = "10-17", 2010 = "11-05", 2011 = "10-26", 2012 = "11-13", 2013 = "11-02", 2014 = "10-23", 2015 = "11-10", 2016 = "10-29", 2017 = "10-19", 2018 = "11-06", 2019 = "10-27", 2020 = "11-14", 2021 = "11-04", 2022 = "10-24", 2023 = "11-12", 2024 = "10-31", 2025 = "10-20", 2026 = "11-08", 2027 = "10-28", 2028 = "10-17", 2029 = "11-05", 2030 = "10-26", 2031 = "11-14", 2032 = "11-02", 2033 = "10-22", 2034 = "11-10", 2035 = "10-30" }
+kind = "public"
+areas = ["IN-WB"]
+name = { en = "Kali Puja", hi = "काली पूजा" }
+
+[[day]]
+id = "diwali_deepavali"
+rule = "table"
+dates = { 2001 = "11-14", 2002 = "11-04", 2003 = "10-25", 2004 = "11-12", 2005 = "11-01", 2006 = "10-21", 2007 = "11-09", 2008 = "10-28", 2009 = "10-17", 2010 = "11-05", 2011 = "10-26", 2012 = "11-13", 2013 = "11-03", 2014 = "10-23", 2015 = "11-11", 2016 = "10-30", 2017 = "10-19", 2018 = "11-07", 2019 = "10-27", 2020 = "11-14", 2021 = "11-04", 2022 = "10-24", 2023 = "11-12", 2024 = "10-31", 2025 = "10-20", 2026 = "11-08", 2027 = "10-29", 2028 = "10-17", 2029 = "11-05", 2030 = "10-26", 2031 = "11-14", 2032 = "11-02", 2033 = "10-22", 2034 = "11-10", 2035 = "10-30" }
+kind = "public"
+name = { en = "Diwali (Deepavali)", hi = "दिवाली (दीपावली)" }
+
+[[day]]
+id = "gj_vikram_samvat_new_year"
+rule = "table"
+dates = { 2001 = "11-16", 2002 = "11-05", 2003 = "10-26", 2004 = "11-13", 2005 = "11-02", 2006 = "10-23", 2007 = "11-10", 2008 = "10-29", 2009 = "10-19", 2010 = "11-07", 2011 = "10-27", 2012 = "11-14", 2013 = "11-04", 2014 = "10-24", 2015 = "11-12", 2016 = "10-31", 2017 = "10-20", 2018 = "11-08", 2019 = "10-28", 2020 = "11-16", 2021 = "11-05", 2022 = "10-26", 2023 = "11-14", 2024 = "11-02", 2025 = "10-22", 2026 = "11-10", 2027 = "10-30", 2028 = "10-18", 2029 = "11-06", 2030 = "10-27", 2031 = "11-15", 2032 = "11-04", 2033 = "10-24", 2034 = "11-12", 2035 = "11-01" }
+kind = "public"
+areas = ["IN-GJ"]
+name = { en = "Vikram Samvat New Year", hi = "गुजराती नव वर्ष" }
+
+[[day]]
+id = "govardhan_puja"
+rule = "table"
+dates = { 2001 = "11-15", 2002 = "11-05", 2003 = "10-26", 2004 = "11-13", 2005 = "11-02", 2006 = "10-22", 2007 = "11-10", 2008 = "10-29", 2009 = "10-18", 2010 = "11-06", 2011 = "10-27", 2012 = "11-14", 2013 = "11-04", 2014 = "10-24", 2015 = "11-12", 2016 = "10-31", 2017 = "10-20", 2018 = "11-08", 2019 = "10-28", 2020 = "11-15", 2021 = "11-05", 2022 = "10-25", 2023 = "11-13", 2024 = "11-02", 2025 = "10-22", 2026 = "11-10", 2027 = "10-30", 2028 = "10-18", 2029 = "11-06", 2030 = "10-27", 2031 = "11-15", 2032 = "11-03", 2033 = "10-23", 2034 = "11-11", 2035 = "10-31" }
+kind = "public"
+areas = ["IN-DH", "IN-MP", "IN-RJ", "IN-UP"]
+name = { en = "Govardhan Puja", hi = "गोवर्धन पूजा" }
+
+[[day]]
+id = "mh_diwali_bali_pratipada"
+rule = "table"
+dates = { 2001 = "11-15", 2002 = "11-05", 2003 = "10-26", 2004 = "11-13", 2005 = "11-02", 2006 = "10-22", 2007 = "11-10", 2008 = "10-29", 2009 = "10-18", 2010 = "11-06", 2011 = "10-27", 2012 = "11-14", 2013 = "11-04", 2014 = "10-24", 2015 = "11-12", 2016 = "10-31", 2017 = "10-20", 2018 = "11-08", 2019 = "10-28", 2020 = "11-15", 2021 = "11-05", 2022 = "10-25", 2023 = "11-13", 2024 = "11-02", 2025 = "10-22", 2026 = "11-10", 2027 = "10-30", 2028 = "10-18", 2029 = "11-06", 2030 = "10-27", 2031 = "11-15", 2032 = "11-03", 2033 = "10-23", 2034 = "11-11", 2035 = "10-31" }
+kind = "public"
+areas = ["IN-MH"]
+name = { en = "Diwali (Bali Pratipada)", hi = "दीवाली (बलि प्रतिपदा)" }
+
+[[day]]
+id = "vishwakarma_day"
+rule = "table"
+dates = { 2001 = "11-15", 2002 = "11-05", 2003 = "10-26", 2004 = "11-13", 2005 = "11-02", 2006 = "10-22", 2007 = "11-10", 2008 = "10-29", 2009 = "10-18", 2010 = "11-06", 2011 = "10-27", 2012 = "11-14", 2013 = "11-04", 2014 = "10-24", 2015 = "11-12", 2016 = "10-31", 2017 = "10-20", 2018 = "11-08", 2019 = "10-28", 2020 = "11-15", 2021 = "11-05", 2022 = "10-25", 2023 = "11-13", 2024 = "11-02", 2025 = "10-22", 2026 = "11-10", 2027 = "10-30", 2028 = "10-18", 2029 = "11-06", 2030 = "10-27", 2031 = "11-15", 2032 = "11-03", 2033 = "10-23", 2034 = "11-11", 2035 = "10-31" }
+kind = "public"
+areas = ["IN-HR", "IN-PB"]
+name = { en = "Vishwakarma Day", hi = "विश्वकर्मा दिवस" }
+
+[[day]]
+id = "bhai_duj"
+rule = "table"
+dates = { 2001 = "11-16", 2002 = "11-06", 2003 = "10-27", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "11-11", 2008 = "10-30", 2009 = "10-19", 2010 = "11-07", 2011 = "10-28", 2012 = "11-15", 2013 = "11-05", 2014 = "10-25", 2015 = "11-13", 2016 = "11-01", 2017 = "10-21", 2018 = "11-09", 2019 = "10-29", 2020 = "11-16", 2021 = "11-06", 2022 = "10-26", 2023 = "11-14", 2024 = "11-03", 2025 = "10-23", 2026 = "11-11", 2027 = "10-31", 2028 = "10-19", 2029 = "11-07", 2030 = "10-28", 2031 = "11-16", 2032 = "11-04", 2033 = "10-24", 2034 = "11-12", 2035 = "11-01" }
+kind = "public"
+areas = ["IN-GJ", "IN-RJ", "IN-UP", "IN-WB"]
+name = { en = "Bhai Duj", hi = "भाई दूज" }
+
+[[day]]
+id = "gj_sardar_vallabhbhai_patels_jayanti"
+rule = "10-31"
+kind = "public"
+areas = ["IN-GJ"]
+name = { en = "Sardar Vallabhbhai Patel's Jayanti", hi = "सरदार वल्लभभाई पटेल जयंती" }
+
+[[day]]
+id = "up_chitragupts_jayanti"
+rule = "table"
+dates = { 2001 = "11-16", 2002 = "11-06", 2003 = "10-27", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "11-11", 2008 = "10-30", 2009 = "10-19", 2010 = "11-07", 2011 = "10-28", 2012 = "11-15", 2013 = "11-05", 2014 = "10-25", 2015 = "11-13", 2016 = "11-01", 2017 = "10-21", 2018 = "11-09", 2019 = "10-29", 2020 = "11-16", 2021 = "11-06", 2022 = "10-26", 2023 = "11-14", 2024 = "11-03", 2025 = "10-23", 2026 = "11-11", 2027 = "10-31", 2028 = "10-19", 2029 = "11-07", 2030 = "10-28", 2031 = "11-16", 2032 = "11-04", 2033 = "10-24", 2034 = "11-12", 2035 = "11-01" }
+kind = "public"
+areas = ["IN-UP"]
+name = { en = "Chitragupt's Jayanti", hi = "चित्रगुप्त जयंती" }
+
+[[day]]
+id = "hr_haryana_day"
+rule = "11-01"
+kind = "public"
+areas = ["IN-HR"]
+name = { en = "Haryana Day", hi = "हरियाणा दिवस" }
+
+[[day]]
+id = "ka_karnataka_rajyotsava"
+rule = "11-01"
+kind = "public"
+areas = ["IN-KA"]
+name = { en = "Karnataka Rajyotsava", hi = "कर्नाटक राज्योत्सव" }
+
+[[day]]
+id = "py_puducherry_liberation_day"
+rule = "11-01"
+kind = "public"
+areas = ["IN-PY"]
+name = { en = "Puducherry Liberation Day", hi = "पुडुचेरी मुक्ति दिवस" }
+
+[[day]]
+id = "chhath_puja"
+rule = "table"
+dates = { 2001 = "11-21", 2002 = "11-10", 2003 = "10-30", 2004 = "11-17", 2005 = "11-07", 2006 = "10-28", 2007 = "11-16", 2008 = "11-04", 2009 = "10-24", 2010 = "11-11", 2011 = "11-01", 2012 = "11-19", 2013 = "11-08", 2014 = "10-29", 2015 = "11-17", 2016 = "11-06", 2017 = "10-26", 2018 = "11-13", 2019 = "11-02", 2020 = "11-20", 2021 = "11-10", 2022 = "10-30", 2023 = "11-19", 2024 = "11-07", 2025 = "10-28", 2026 = "11-15", 2027 = "11-04", 2028 = "10-23", 2029 = "11-11", 2030 = "11-01", 2031 = "11-20", 2032 = "11-09", 2033 = "10-29", 2034 = "11-17", 2035 = "11-06" }
+kind = "public"
+areas = ["IN-JH", "IN-WB"]
+name = { en = "Chhath Puja", hi = "छठ पूजा" }
+
+[[day]]
+id = "dh_pratihar_shashthi_or_surya_shashthi_chhat"
+rule = "table"
+dates = { 2001 = "11-21", 2002 = "11-10", 2003 = "10-30", 2004 = "11-17", 2005 = "11-07", 2006 = "10-28", 2007 = "11-16", 2008 = "11-04", 2009 = "10-24", 2010 = "11-11", 2011 = "11-01", 2012 = "11-19", 2013 = "11-08", 2014 = "10-29", 2015 = "11-17", 2016 = "11-06", 2017 = "10-26", 2018 = "11-13", 2019 = "11-02", 2020 = "11-20", 2021 = "11-10", 2022 = "10-30", 2023 = "11-19", 2024 = "11-07", 2025 = "10-28", 2026 = "11-15", 2027 = "11-04", 2028 = "10-23", 2029 = "11-11", 2030 = "11-01", 2031 = "11-20", 2032 = "11-09", 2033 = "10-29", 2034 = "11-17", 2035 = "11-06" }
+kind = "public"
+areas = ["IN-DH"]
+name = { en = "Pratihar Shashthi or Surya Shashthi (Chhath Puja)", hi = "प्रतिहार षष्ठी या सूर्य षष्ठी (छठ पूजा)" }
+
+[[day]]
+id = "guru_nanaks_jayanti"
+rule = "table"
+dates = { 2001 = "11-30", 2002 = "11-19", 2003 = "11-08", 2004 = "11-26", 2005 = "11-15", 2006 = "11-05", 2007 = "11-24", 2008 = "11-13", 2009 = "11-02", 2010 = "11-21", 2011 = "11-10", 2012 = "11-28", 2013 = "11-17", 2014 = "11-06", 2015 = "11-25", 2016 = "11-14", 2017 = "11-04", 2018 = "11-23", 2019 = "11-12", 2020 = "11-30", 2021 = "11-19", 2022 = "11-08", 2023 = "11-27", 2024 = "11-15", 2025 = "11-05", 2026 = "11-24", 2027 = "11-14", 2028 = "11-02", 2029 = "11-21", 2030 = "11-10", 2031 = "11-28", 2032 = "11-17", 2033 = "11-06", 2034 = "11-25", 2035 = "11-15" }
+kind = "public"
+name = { en = "Guru Nanak's Jayanti", hi = "गुरु नानक जयंती" }
+
+[[day]]
+id = "wb_birsa_mundas_jayanti"
+rule = "11-15"
+kind = "public"
+areas = ["IN-WB"]
+name = { en = "Birsa Munda's Jayanti", hi = "बिरसा मुंडा जयंती" }
+
+[[day]]
+id = "pb_kartar_singh_sarabhas_shaheedi_diwas"
+rule = "11-16"
+kind = "public"
+areas = ["IN-PB"]
+name = { en = "Kartar Singh Sarabha's Shaheedi Diwas", hi = "करतार सिंह सराभा शहीदी दिवस" }
+
+[[day]]
+id = "as_lachit_divas"
+rule = "11-24"
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Lachit Divas", hi = "लाचित दिवस" }
+
+[[day]]
+id = "guru_tegh_bahadurs_shaheedi_diwas"
+rule = "11-24"
+kind = "public"
+areas = ["IN-PB", "IN-UK"]
+name = { en = "Guru Tegh Bahadur's Shaheedi Diwas", hi = "गुरु तेग बहादुर का शहीदी दिवस" }
+since = 2004-01-01
+
+[[day]]
+id = "ar_indigenous_faith_day"
+rule = "12-01"
+kind = "public"
+areas = ["IN-AR"]
+name = { en = "Indigenous Faith Day", hi = "स्वदेशी आस्था दिवस" }
+
+[[day]]
+id = "as_asom_divas"
+rule = "12-02"
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Asom Divas", hi = "असम दिवस" }
+since = 1996-01-01
+
+[[day]]
+id = "ga_saint_francis_xaviers_day"
+rule = "12-03"
+kind = "public"
+areas = ["IN-GA"]
+name = { en = "Saint Francis Xavier's Day", hi = "संत फ्रांसिस जेवियर का पर्व" }
+
+[[day]]
+id = "ga_goa_liberation_day"
+rule = "12-19"
+kind = "public"
+areas = ["IN-GA"]
+name = { en = "Goa Liberation Day", hi = "गोवा मुक्ति दिवस" }
+
+[[day]]
+id = "mz_christmas_eve"
+rule = "12-24"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Christmas Eve", hi = "क्रिसमस की पूर्व संध्या" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas", hi = "क्रिसमस" }
+
+[[day]]
+id = "jk_shab_i_miraj_2"
+rule = "table"
+dates = { 2027 = "12-26" }
+estimated = [2027]
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Shab-I-Miraj", hi = "शब-ए-मेराज" }
+
+[[day]]
+id = "mz_post_christmas"
+rule = "12-26"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "Post Christmas", hi = "क्रिसमस के बाद का दिन" }
+
+[[day]]
+id = "pb_jor_mela_fatehgarh_sahib"
+rule = "12-28"
+kind = "public"
+areas = ["IN-PB"]
+name = { en = "Jor Mela Fatehgarh Sahib", hi = "जोड़ मेला फतेहगढ़ साहिब" }
+
+[[day]]
+id = "sk_tamu_lochhar"
+rule = "12-30"
+dates = { 2019 = "12-31", 2023 = "12-31" }
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Tamu Lochhar", hi = "तामु लोछार" }
+since = 2010-01-01
+until = 2029-12-31
+
+[[day]]
+id = "mz_new_years_eve"
+rule = "12-31"
+kind = "public"
+areas = ["IN-MZ"]
+name = { en = "New Year's Eve", hi = "नववर्ष की पूर्व संध्या" }
+
+[[day]]
+id = "as_magh_bihu"
+rule = "table"
+dates = { 2023 = "01-16" }
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+
+[[day]]
+id = "as_sati_sadhani_divas_2"
+rule = "table"
+dates = { 2020 = "04-20" }
+kind = "public"
+areas = ["IN-AS"]
+name = { en = "Sati Sadhani Divas", hi = "सती साधनी दिवस" }
+
+[[day]]
+id = "dh_magh_bihu"
+rule = "table"
+dates = { 2023 = "01-14" }
+kind = "public"
+areas = ["IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+
+[[day]]
+id = "dh_pongal"
+rule = "table"
+dates = { 2026 = "01-14" }
+kind = "public"
+areas = ["IN-DH"]
+name = { en = "Pongal", hi = "पोंगल" }
+
+[[day]]
+id = "dussehra_mahanavami"
+rule = "table"
+dates = { 2002 = "10-14" }
+kind = "public"
+name = { en = "Dussehra (Mahanavami)", hi = "दशहरा (महानवमी)" }
+
+[[day]]
+id = "gj_uttarayan_3"
+rule = "table"
+dates = { 2007 = "01-15", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2035 = "01-15" }
+kind = "public"
+areas = ["IN-GJ"]
+name = { en = "Uttarayan", hi = "उत्तरायण" }
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_3"
+rule = "table"
+dates = { 2017 = "12-25", 2022 = "12-29", 2025 = "12-27", 2030 = "12-31" }
+kind = "public"
+areas = ["IN-CH", "IN-PB"]
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+
+[[day]]
+id = "guru_tegh_bahadurs_shaheedi_diwas_2"
+rule = "table"
+dates = { 2002 = "12-08", 2003 = "11-28" }
+kind = "public"
+areas = ["IN-PB", "IN-UK"]
+name = { en = "Guru Tegh Bahadur's Shaheedi Diwas", hi = "गुरु तेग बहादुर का शहीदी दिवस" }
+
+[[day]]
+id = "holi_2"
+rule = "table"
+dates = { 2026 = "03-04" }
+kind = "public"
+except = ["IN-MH"]
+name = { en = "Holi", hi = "होली" }
+
+[[day]]
+id = "id_ul_fitr_2"
+rule = "table"
+dates = { 2000 = "12-28", 2033 = "12-24" }
+estimated = [2000, 2033]
+kind = "public"
+name = { en = "Id-ul-Fitr", hi = "ईद-उल-फितर" }
+
+[[day]]
+id = "id_ul_zuha_bakrid_2"
+rule = "table"
+dates = { 2007 = "12-21", 2039 = "12-27" }
+estimated = [2039]
+kind = "public"
+name = { en = "Id-ul-Zuha (Bakrid)", hi = "ईद-उल-ज़ुहा (बकरीद)" }
+
+[[day]]
+id = "jk_baisakhi_2"
+rule = "table"
+dates = { 2001 = "04-13" }
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Baisakhi", hi = "बैसाखी" }
+
+[[day]]
+id = "jk_mahanavami"
+rule = "table"
+dates = { 2026 = "10-19" }
+kind = "public"
+areas = ["IN-JK"]
+name = { en = "Mahanavami", hi = "महानवमी" }
+
+[[day]]
+id = "kl_kerala_assembly_election_day"
+rule = "table"
+dates = { 2026 = "04-09" }
+kind = "public"
+areas = ["IN-KL"]
+name = { en = "Kerala Assembly Election Day", hi = "केरल विधानसभा चुनाव दिवस" }
+
+[[day]]
+id = "mahanavami_2"
+rule = "table"
+dates = { 2026 = "10-20" }
+kind = "public"
+areas = ["IN-KL", "IN-WB"]
+name = { en = "Mahanavami", hi = "महानवमी" }
+
+[[day]]
+id = "makar_sankranti_3"
+rule = "table"
+dates = { 2007 = "01-15", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2035 = "01-15" }
+kind = "public"
+areas = ["IN-DH", "IN-KA", "IN-LD", "IN-SK"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+
+[[day]]
+id = "mh_holi"
+rule = "table"
+dates = { 2002 = "03-29", 2011 = "03-20", 2026 = "03-03" }
+kind = "public"
+areas = ["IN-MH"]
+name = { en = "Holi", hi = "होली" }
+
+[[day]]
+id = "mh_ram_mandir_pran_pratishtha"
+rule = "table"
+dates = { 2024 = "01-22" }
+kind = "public"
+areas = ["IN-MH"]
+name = { en = "Ram Mandir Pran Pratishtha", hi = "राम मंदिर प्राण प्रतिष्ठा" }
+
+[[day]]
+id = "milad_un_nabi_2"
+rule = "table"
+dates = { 2015 = "12-24", 2047 = "12-30" }
+estimated = [2047]
+kind = "public"
+name = { en = "Milad-un-Nabi", hi = "मिलाद-उन-नबी" }
+
+[[day]]
+id = "muharram_2"
+rule = "table"
+dates = { 2009 = "12-28", 2042 = "12-24" }
+estimated = [2042]
+kind = "public"
+name = { en = "Muharram", hi = "मुहर्रम" }
+
+[[day]]
+id = "nauroz_3"
+rule = "table"
+dates = { 2028 = "03-20", 2029 = "03-20", 2030 = "03-21", 2031 = "03-21", 2032 = "03-20", 2033 = "03-20", 2034 = "03-21", 2035 = "03-21", 2036 = "03-20", 2037 = "03-20", 2038 = "03-21", 2039 = "03-21", 2040 = "03-20", 2041 = "03-20", 2042 = "03-21", 2043 = "03-21", 2044 = "03-20", 2045 = "03-20", 2046 = "03-21", 2047 = "03-21", 2048 = "03-20", 2049 = "03-20", 2050 = "03-21" }
+kind = "public"
+areas = ["IN-JK", "IN-LA"]
+name = { en = "Nauroz", hi = "नौरोज़" }
+
+[[day]]
+id = "od_ram_navami"
+rule = "table"
+dates = { 2026 = "03-27" }
+kind = "public"
+areas = ["IN-OD"]
+name = { en = "Ram Navami", hi = "रामनवमी" }
+
+[[day]]
+id = "pongal_4"
+rule = "table"
+dates = { 2026 = "01-15" }
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+
+[[day]]
+id = "ram_navami_2"
+rule = "table"
+dates = { 2026 = "03-26" }
+kind = "public"
+except = ["IN-OD"]
+name = { en = "Ram Navami", hi = "रामनवमी" }
+
+[[day]]
+id = "sk_tamu_lochhar_2"
+rule = "table"
+dates = { 2030 = "12-31", 2031 = "12-31", 2032 = "12-30" }
+kind = "public"
+areas = ["IN-SK"]
+name = { en = "Tamu Lochhar", hi = "तामु लोछार" }
+
+[[day]]
+id = "thiruvalluvar_day_4"
+rule = "table"
+dates = { 2007 = "01-16", 2008 = "01-16", 2009 = "01-15", 2010 = "01-15", 2011 = "01-16", 2012 = "01-16", 2013 = "01-15", 2014 = "01-15", 2015 = "01-16", 2016 = "01-16", 2017 = "01-15", 2018 = "01-15", 2019 = "01-16", 2020 = "01-16", 2021 = "01-15", 2022 = "01-15", 2035 = "01-16" }
+kind = "public"
+areas = ["IN-PY", "IN-TN"]
+name = { en = "Thiruvalluvar Day", hi = "तिरुवल्लुवर दिवस" }
+
+[[day]]
+id = "tn_uzhavar_thirunal_4"
+rule = "table"
+dates = { 2001 = "01-16", 2008 = "01-17", 2009 = "01-16", 2010 = "01-16", 2011 = "01-17", 2012 = "01-17", 2013 = "01-16", 2014 = "01-16", 2015 = "01-17", 2016 = "01-17", 2017 = "01-16", 2018 = "01-16", 2025 = "01-16", 2033 = "01-16", 2034 = "01-16", 2035 = "01-17" }
+kind = "public"
+areas = ["IN-TN"]
+name = { en = "Uzhavar Thirunal", hi = "उझावर थिरुनल" }
+
+[[day]]
+id = "vaisakhi_2"
+rule = "table"
+dates = { 2001 = "04-13" }
+kind = "public"
+areas = ["IN-HR", "IN-PB"]
+name = { en = "Vaisakhi", hi = "वैसाखी" }
+
+[[day]]
+id = "mn_new_year"
+rule = "01-01"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "New Year's Day", hi = "नए साल का दिन" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "optional"
+except = ["IN-MN", "IN-MZ"]
+name = { en = "New Year's Day", hi = "नए साल का दिन" }
+
+[[day]]
+id = "cg_savitribai_phules_jayanti"
+rule = "01-03"
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Savitribai Phule's Jayanti", hi = "सावित्रीबाई फुले जयंती" }
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_4"
+rule = "01-05"
+kind = "optional"
+except = ["IN-CH", "IN-PB"]
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+since = 2005-01-01
+until = 2010-12-31
+
+[[day]]
+id = "mp_maharshi_guru_gokuldass_jayanti"
+rule = "01-06"
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Maharshi Guru Gokuldas's Jayanti", hi = "महर्षि गुरु गोकुलदास जयंती" }
+
+[[day]]
+id = "shab_i_miraj"
+rule = "table"
+dates = { 2000 = "10-25", 2001 = "10-15", 2002 = "10-05", 2003 = "09-25", 2004 = "09-13", 2005 = "09-02", 2006 = "08-22", 2007 = "08-11", 2008 = "07-31", 2009 = "07-21", 2010 = "07-10", 2011 = "06-30", 2012 = "06-18", 2013 = "06-07", 2014 = "05-27", 2015 = "05-17", 2016 = "05-05", 2017 = "04-25", 2018 = "04-14", 2019 = "04-04", 2020 = "03-23", 2021 = "03-12", 2022 = "03-01", 2023 = "02-19", 2024 = "02-09", 2025 = "01-28", 2026 = "01-17", 2027 = "01-06", 2028 = "12-15", 2029 = "12-04", 2030 = "11-24", 2031 = "11-13", 2032 = "11-02", 2033 = "10-22", 2034 = "10-11", 2035 = "09-30", 2036 = "09-19", 2037 = "09-08", 2038 = "08-29", 2039 = "08-18", 2040 = "08-06", 2041 = "07-26", 2042 = "07-16", 2043 = "07-05", 2044 = "06-24", 2045 = "06-14", 2046 = "06-03", 2047 = "05-23", 2048 = "05-11", 2049 = "04-30", 2050 = "04-20" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "optional"
+areas = ["IN-AP", "IN-LA", "IN-LD", "IN-TS"]
+name = { en = "Shab-I-Miraj", hi = "शब-ए-मेराज" }
+
+[[day]]
+id = "mn_maharaja_gambhir_singhs_death_anniversary"
+rule = "01-09"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Maharaja Gambhir Singh's Death Anniversary", hi = "महाराजा गंभीर सिंह की पुण्यतिथि" }
+
+[[day]]
+id = "ap_bhogi_2"
+rule = "01-13"
+dates = { 2004 = "01-14" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Bhogi", hi = "भोगी" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "pb_lohri_2"
+rule = "01-13"
+dates = { 2004 = "01-14" }
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Lohri", hi = "लोहड़ी" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "pb_lohri_3"
+rule = "01-14; if wed,thu then -1"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Lohri", hi = "लोहड़ी" }
+since = 2007-01-01
+until = 2012-12-31
+
+[[day]]
+id = "ap_bhogi"
+rule = "01-14; if sun,mon,fri,sat then -1"
+dates = { 2019 = "01-14", 2021 = "01-13", 2025 = "01-13", 2026 = "01-13", 2028 = "01-14" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Bhogi", hi = "भोगी" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "makar_sankranti_5"
+rule = "01-14"
+dates = { 2004 = "01-15" }
+kind = "government"
+areas = ["IN-AP", "IN-JH"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "makar_sankranti_8"
+rule = "01-14"
+dates = { 2004 = "01-15" }
+kind = "optional"
+except = ["IN-AP", "IN-DH", "IN-JH", "IN-KA", "IN-LD", "IN-SK"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "pb_lohri"
+rule = "01-14; if sun,mon,tue,sat then -1"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Lohri", hi = "लोहड़ी" }
+since = 2013-01-01
+until = 2018-12-31
+
+[[day]]
+id = "pb_lohri_4"
+rule = "table"
+dates = { 2019 = "01-14", 2023 = "01-13", 2025 = "01-13", 2026 = "01-13", 2027 = "01-14", 2028 = "01-14", 2029 = "01-13", 2030 = "01-13", 2031 = "01-14", 2032 = "01-14", 2033 = "01-13", 2034 = "01-13", 2035 = "01-14" }
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Lohri", hi = "लोहड़ी" }
+
+[[day]]
+id = "ap_kanuma_2"
+rule = "01-15"
+dates = { 2004 = "01-16" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Kanuma", hi = "कनुमा" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "gj_vassi_uttarayan_2"
+rule = "01-15"
+dates = { 2004 = "01-16" }
+kind = "optional"
+areas = ["IN-GJ"]
+name = { en = "Vassi Uttarayan", hi = "वासी उत्तरायण" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_5"
+rule = "table"
+dates = { 2001 = "01-02", 2002 = "01-21", 2003 = "12-29", 2004 = "11-20", 2012 = "01-05", 2013 = "01-18", 2014 = "01-07", 2015 = "01-05", 2016 = "01-16", 2017 = "01-05", 2019 = "01-13", 2020 = "01-02", 2021 = "01-20", 2022 = "01-09", 2024 = "01-17", 2025 = "01-06", 2027 = "01-15", 2028 = "01-04", 2029 = "01-15", 2030 = "01-10", 2032 = "01-18", 2033 = "01-07", 2034 = "01-17", 2035 = "01-16" }
+kind = "optional"
+except = ["IN-CH", "IN-PB"]
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+
+[[day]]
+id = "kanuma_2"
+rule = "01-15"
+dates = { 2004 = "01-16" }
+kind = "optional"
+areas = ["IN-PY", "IN-TS"]
+name = { en = "Kanuma", hi = "कनुमा" }
+since = 2001-01-01
+until = 2006-12-31
+
+[[day]]
+id = "magh_bihu_4"
+rule = "01-15; if sun,tue,sat then -1"
+kind = "optional"
+except = ["IN-AS", "IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+since = 2030-01-01
+until = 2035-12-31
+
+[[day]]
+id = "magh_bihu_5"
+rule = "01-15; if wed,thu then -1"
+kind = "optional"
+except = ["IN-AS", "IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+since = 2024-01-01
+until = 2028-12-31
+
+[[day]]
+id = "makar_sankranti_4"
+rule = "01-15; if sun,mon,tue,sat then -1"
+dates = { 2019 = "01-15", 2021 = "01-14", 2025 = "01-14", 2026 = "01-14", 2028 = "01-15" }
+kind = "government"
+areas = ["IN-AP", "IN-JH"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "makar_sankranti_7"
+rule = "01-15; if sun,mon,tue,sat then -1"
+dates = { 2019 = "01-15", 2021 = "01-14", 2025 = "01-14", 2026 = "01-14", 2028 = "01-15" }
+kind = "optional"
+except = ["IN-AP", "IN-DH", "IN-JH", "IN-KA", "IN-LD", "IN-SK"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "pongal_5"
+rule = "01-15; if sun,tue,sat then -1"
+kind = "optional"
+except = ["IN-DH", "IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+since = 2002-01-01
+until = 2007-12-31
+
+[[day]]
+id = "pongal_6"
+rule = "01-15; if sun,mon then -1"
+kind = "optional"
+except = ["IN-DH", "IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+since = 2015-01-01
+until = 2020-12-31
+
+[[day]]
+id = "pongal_7"
+rule = "table"
+dates = { 2001 = "01-14", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2021 = "01-14", 2022 = "01-14", 2023 = "01-15", 2024 = "01-15", 2025 = "01-14", 2027 = "01-15", 2028 = "01-15", 2029 = "01-14", 2030 = "01-14", 2031 = "01-15", 2032 = "01-15", 2033 = "01-14", 2034 = "01-14", 2035 = "01-15" }
+kind = "optional"
+except = ["IN-DH", "IN-PY", "IN-TN"]
+name = { en = "Pongal", hi = "पोंगल" }
+
+[[day]]
+id = "ap_kanuma"
+rule = "01-16; if sun,mon,tue,wed then -1"
+dates = { 2019 = "01-16", 2021 = "01-15", 2025 = "01-15", 2026 = "01-15", 2028 = "01-16" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Kanuma", hi = "कनुमा" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "gj_vassi_uttarayan"
+rule = "01-16; if sun,mon,tue,wed then -1"
+dates = { 2019 = "01-16", 2021 = "01-15", 2025 = "01-15", 2026 = "01-15", 2028 = "01-16" }
+kind = "optional"
+areas = ["IN-GJ"]
+name = { en = "Vassi Uttarayan", hi = "वासी उत्तरायण" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "kanuma"
+rule = "01-16; if sun,mon,tue,wed then -1"
+dates = { 2019 = "01-16", 2021 = "01-15", 2025 = "01-15", 2026 = false, 2028 = "01-16" }
+kind = "optional"
+areas = ["IN-PY", "IN-TS"]
+name = { en = "Kanuma", hi = "कनुमा" }
+since = 2015-01-01
+until = 2034-12-31
+
+[[day]]
+id = "saint_joseph_vazs_day"
+rule = "01-16"
+kind = "optional"
+areas = ["IN-GA", "IN-PY"]
+name = { en = "Saint Joseph Vaz's Day", hi = "संत जोसेफ वाज़ दिवस" }
+
+[[day]]
+id = "as_silpi_divas"
+rule = "01-17"
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Silpi Divas", hi = "शिल्पी दिवस" }
+
+[[day]]
+id = "cg_gend_singhs_shaheedi_diwas"
+rule = "01-20"
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Gend Singh's Shaheedi Diwas", hi = "गेंद सिंह शहीदी दिवस" }
+
+[[day]]
+id = "mn_gaan_ngai"
+rule = "table"
+dates = { 2001 = "01-08", 2002 = "01-27", 2003 = "01-16", 2004 = "01-05", 2005 = "01-23", 2006 = "01-12", 2007 = "01-01", 2008 = "01-20", 2009 = "01-09", 2011 = "01-18", 2012 = "01-07", 2013 = "01-24", 2014 = "01-13", 2015 = "01-03", 2016 = "01-22", 2017 = "01-10", 2019 = "01-19", 2020 = "01-08", 2021 = "01-26", 2022 = "01-15", 2023 = "01-04", 2024 = "01-23", 2025 = "01-12", 2026 = "01-01", 2027 = "01-20", 2028 = "01-10", 2030 = "01-17", 2031 = "01-06", 2032 = "01-25", 2033 = "01-13", 2034 = "01-02", 2035 = "01-22" }
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Gaan-Ngai", hi = "गान-ङ्गाई" }
+
+[[day]]
+id = "mp_hemu_kalanis_shaheedi_diwas"
+rule = "01-21"
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Hemu Kalani's Shaheedi Diwas", hi = "हेमू कालाणी शहीदी दिवस" }
+
+[[day]]
+id = "cg_cherchera"
+rule = "table"
+dates = { 2001 = "01-09", 2002 = "01-28", 2003 = "01-18", 2004 = "01-07", 2005 = "01-25", 2006 = "01-14", 2007 = "01-03", 2008 = "01-22", 2009 = "01-11", 2011 = "01-19", 2012 = "01-09", 2013 = "01-27", 2014 = "01-16", 2015 = "01-05", 2016 = "01-24", 2017 = "01-12", 2018 = "01-02", 2019 = "01-21", 2020 = "01-10", 2021 = "01-28", 2022 = "01-17", 2023 = "01-06", 2024 = "01-25", 2025 = "01-13", 2026 = "01-03", 2027 = "01-22", 2028 = "01-12", 2030 = "01-19", 2031 = "01-08", 2032 = "01-27", 2033 = "01-15", 2034 = "01-04", 2035 = "01-23" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Cherchera" }
+
+[[day]]
+id = "cg_maa_shakambharis_jayanti"
+rule = "table"
+dates = { 2001 = "01-09", 2002 = "01-28", 2003 = "01-18", 2004 = "01-07", 2005 = "01-25", 2006 = "01-14", 2007 = "01-03", 2008 = "01-22", 2009 = "01-11", 2011 = "01-19", 2012 = "01-09", 2013 = "01-27", 2014 = "01-16", 2015 = "01-05", 2016 = "01-24", 2017 = "01-12", 2018 = "01-02", 2019 = "01-21", 2020 = "01-10", 2021 = "01-28", 2022 = "01-17", 2023 = "01-06", 2024 = "01-25", 2025 = "01-13", 2026 = "01-03", 2027 = "01-22", 2028 = "01-12", 2030 = "01-19", 2031 = "01-08", 2032 = "01-27", 2033 = "01-15", 2034 = "01-04", 2035 = "01-23" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Maa Shakambhari's Jayanti" }
+
+[[day]]
+id = "cg_netaji_subhas_chandra_boses_jayanti"
+rule = "01-23"
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Netaji Subhas Chandra Bose's Jayanti", hi = "नेताजी सुभाष चंद्र बोस जयंती" }
+
+[[day]]
+id = "netaji_subhas_chandra_boses_jayanti_2"
+rule = "01-23"
+kind = "government"
+areas = ["IN-JH", "IN-OD"]
+name = { en = "Netaji Subhas Chandra Bose's Jayanti", hi = "नेताजी सुभाष चंद्र बोस जयंती" }
+
+[[day]]
+id = "karpuri_thakurs_jayanti"
+rule = "01-24"
+kind = "optional"
+areas = ["IN-BR", "IN-UP"]
+name = { en = "Karpuri Thakur's Jayanti", hi = "कर्पूरी ठाकुर जयंती" }
+
+[[day]]
+id = "basant_panchami_shri_panchami"
+rule = "table"
+dates = { 2001 = "01-29", 2002 = "02-17", 2003 = "02-06", 2004 = "01-26", 2005 = "02-13", 2006 = "02-02", 2007 = "01-23", 2008 = "02-11", 2009 = "01-31", 2010 = "01-20", 2011 = "02-08", 2012 = "01-28", 2014 = "02-04", 2015 = "01-24", 2016 = "02-12", 2017 = "02-01", 2018 = "01-22", 2019 = "02-09", 2020 = "01-29", 2021 = "02-16", 2022 = "02-05", 2023 = "01-26", 2024 = "02-14", 2025 = "02-02", 2026 = "01-23", 2027 = "02-11", 2028 = "01-31", 2029 = "01-19", 2030 = "02-07", 2031 = "01-27", 2032 = "02-15", 2033 = "02-04", 2034 = "01-24", 2035 = "02-12" }
+kind = "optional"
+name = { en = "Basant Panchami / Shri Panchami", hi = "बसंत पंचमी / श्री पंचमी" }
+
+[[day]]
+id = "pb_satguru_ram_singhs_jayanti"
+rule = "table"
+dates = { 2001 = "01-29", 2002 = "02-17", 2003 = "02-06", 2004 = "01-26", 2005 = "02-13", 2006 = "02-02", 2007 = "01-23", 2008 = "02-11", 2009 = "01-31", 2010 = "01-20", 2011 = "02-08", 2012 = "01-28", 2013 = "02-14", 2014 = "02-04", 2015 = "01-24", 2016 = "02-12", 2017 = "02-01", 2018 = "01-22", 2019 = "02-09", 2020 = "01-29", 2021 = "02-16", 2022 = "02-05", 2023 = "01-26", 2024 = "02-14", 2025 = "02-02", 2026 = "01-23", 2027 = "02-11", 2028 = "01-31", 2029 = "01-19", 2030 = "02-07", 2031 = "01-27", 2032 = "02-15", 2033 = "02-04", 2034 = "01-24", 2035 = "02-12" }
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Satguru Ram Singh's Jayanti", hi = "सतगुरु राम सिंह जयंती" }
+
+[[day]]
+id = "mn_lui_ngai_ni"
+rule = "02-15"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Lui Ngai Ni", hi = "लुई नगाई नी" }
+since = 1988-01-01
+
+[[day]]
+id = "shivajis_jayanti"
+rule = "02-19"
+kind = "optional"
+name = { en = "Shivaji's Jayanti", hi = "शिवाजी जयंती" }
+
+[[day]]
+id = "guru_ravi_dass_jayanti"
+rule = "table"
+dates = { 2001 = "02-08", 2002 = "02-27", 2003 = "02-16", 2004 = "02-06", 2005 = "02-24", 2006 = "02-13", 2007 = "02-02", 2008 = "02-21", 2009 = "02-09", 2010 = "01-30", 2011 = "02-18", 2012 = "02-07", 2013 = "02-25", 2014 = "02-14", 2015 = "02-03", 2016 = "02-22", 2017 = "02-10", 2018 = "01-31", 2019 = "02-19", 2020 = "02-09", 2021 = "02-27", 2022 = "02-16", 2023 = "02-05", 2024 = "02-24", 2025 = "02-12", 2026 = "02-01", 2027 = "02-20", 2028 = "02-10", 2029 = "01-30", 2030 = "02-18", 2031 = "02-07", 2032 = "02-26", 2033 = "02-14", 2034 = "02-03", 2035 = "02-22" }
+kind = "optional"
+except = ["IN-HP"]
+name = { en = "Guru Ravi Das's Jayanti", hi = "गुरु रविदास का जन्मदिन" }
+
+[[day]]
+id = "mz_zomi_namni"
+rule = "02-20"
+kind = "optional"
+areas = ["IN-MZ"]
+name = { en = "Zomi Namni", hi = "जोमी नामनी" }
+
+[[day]]
+id = "rj_gadge_maharajs_jayanti"
+rule = "02-23"
+kind = "optional"
+areas = ["IN-RJ"]
+name = { en = "Gadge Maharaj's Jayanti", hi = "गाडगे महाराज जयंती" }
+
+[[day]]
+id = "mn_players_day"
+rule = "02-25"
+kind = "optional"
+areas = ["IN-MN"]
+name = { en = "Players' Day", hi = "खिलाड़ियों का दिवस" }
+
+[[day]]
+id = "swami_dayanand_saraswatis_jayanti"
+rule = "table"
+dates = { 2001 = "02-21", 2002 = "03-08", 2003 = "02-26", 2004 = "02-16", 2005 = "03-05", 2006 = "02-23", 2007 = "02-12", 2008 = "03-02", 2009 = "02-22", 2010 = "02-08", 2011 = "02-27", 2012 = "02-16", 2013 = "02-23", 2014 = "02-24", 2015 = "02-14", 2016 = "03-04", 2017 = "02-21", 2018 = "02-10", 2019 = "03-01", 2020 = "02-18", 2021 = "03-08", 2022 = "02-26", 2023 = "02-15", 2024 = "03-06", 2025 = "02-23", 2026 = "02-12", 2027 = "03-02", 2028 = "02-19", 2029 = "02-08", 2030 = "02-27", 2031 = "02-17", 2032 = "03-07", 2033 = "02-24", 2034 = "02-13", 2035 = "03-04" }
+kind = "optional"
+name = { en = "Swami Dayanand Saraswati's Jayanti", hi = "स्वामी दयानंद सरस्वती जयंती" }
+
+[[day]]
+id = "jamat_ul_vida"
+rule = "table"
+dates = { 2000 = "01-07", 2001 = "12-14", 2002 = "11-29", 2003 = "11-21", 2004 = "11-12", 2005 = "10-28", 2006 = "10-20", 2007 = "10-12", 2008 = "09-26", 2009 = "09-18", 2010 = "09-10", 2011 = "08-26", 2012 = "08-17", 2013 = "08-02", 2014 = "07-25", 2015 = "07-17", 2016 = "07-01", 2017 = "06-23", 2018 = "06-15", 2019 = "05-31", 2020 = "05-22", 2021 = "05-07", 2022 = "04-29", 2023 = "04-21", 2024 = "04-05", 2025 = "03-28", 2026 = "03-20", 2027 = "03-05", 2028 = "02-25", 2029 = "02-09", 2030 = "02-01", 2031 = "01-17", 2032 = "01-09", 2033 = "12-16", 2034 = "12-08", 2035 = "11-30", 2036 = "11-14", 2037 = "11-06", 2038 = "10-22", 2039 = "10-14", 2040 = "10-05", 2041 = "09-20", 2042 = "09-12", 2043 = "08-28", 2044 = "08-19", 2045 = "08-11", 2046 = "07-27", 2047 = "07-19", 2048 = "07-10", 2049 = "06-25", 2050 = "06-17" }
+estimated = [2000, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "optional"
+name = { en = "Jamat-Ul-Vida", hi = "जमात-उल-विदा" }
+
+[[day]]
+id = "pb_international_womens_day"
+rule = "03-08"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "International Women's Day", hi = "अंतर्राष्ट्रीय महिला दिवस" }
+
+[[day]]
+id = "cg_veerangana_avantibais_shaheedi_diwas"
+rule = "03-20"
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Veerangana Avantibai's Shaheedi Diwas", hi = "वीरांगना अवंतीबाई शहीदी दिवस" }
+
+[[day]]
+id = "dolyatra"
+rule = "table"
+dates = { 2001 = "03-09", 2002 = "03-28", 2003 = "03-17", 2004 = "03-06", 2005 = "03-25", 2006 = "03-14", 2007 = "03-03", 2008 = "03-21", 2009 = "03-10", 2010 = "02-28", 2011 = "03-19", 2016 = "03-23", 2017 = "03-12", 2018 = "03-01", 2019 = "03-20", 2020 = "03-09", 2021 = "03-28", 2022 = "03-17", 2023 = "03-07", 2024 = "03-24", 2025 = "03-13", 2026 = "03-03", 2027 = "03-22", 2028 = "03-10", 2029 = "02-28", 2030 = "03-19", 2031 = "03-08", 2032 = "03-26", 2033 = "03-15", 2034 = "03-04", 2035 = "03-23" }
+kind = "optional"
+name = { en = "Dolyatra", hi = "दोलयात्रा" }
+
+[[day]]
+id = "holika_dahan_2"
+rule = "table"
+dates = { 2001 = "03-09", 2002 = "03-28", 2003 = "03-17", 2004 = "03-06", 2005 = "03-25", 2006 = "03-14", 2007 = "03-03", 2008 = "03-21", 2009 = "03-10", 2010 = "02-28", 2011 = "03-19", 2012 = "03-07", 2013 = "03-26", 2014 = "03-16", 2015 = "03-05", 2016 = "03-23", 2017 = "03-12", 2018 = "03-01", 2019 = "03-20", 2020 = "03-09", 2021 = "03-28", 2022 = "03-17", 2023 = "03-07", 2024 = "03-24", 2025 = "03-13", 2026 = "03-03", 2027 = "03-22", 2028 = "03-10", 2029 = "02-28", 2030 = "03-19", 2031 = "03-08", 2032 = "03-26", 2033 = "03-15", 2034 = "03-04", 2035 = "03-23" }
+kind = "optional"
+except = ["IN-MN", "IN-RJ", "IN-UK"]
+name = { en = "Holika Dahan", hi = "होलिका दहन" }
+
+[[day]]
+id = "mn_holika_dahan"
+rule = "table"
+dates = { 2001 = "03-09", 2002 = "03-28", 2003 = "03-17", 2004 = "03-06", 2005 = "03-25", 2006 = "03-14", 2007 = "03-03", 2008 = "03-21", 2009 = "03-10", 2010 = "02-28", 2011 = "03-19", 2012 = "03-07", 2013 = "03-26", 2014 = "03-16", 2015 = "03-05", 2016 = "03-23", 2017 = "03-12", 2018 = "03-01", 2019 = "03-20", 2020 = "03-09", 2021 = "03-28", 2022 = "03-17", 2023 = "03-07", 2024 = "03-24", 2025 = "03-13", 2026 = "03-03", 2027 = "03-22", 2028 = "03-10", 2029 = "02-28", 2030 = "03-19", 2031 = "03-08", 2032 = "03-26", 2033 = "03-15", 2034 = "03-04", 2035 = "03-23" }
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Holika Dahan", hi = "होलिका दहन" }
+
+[[day]]
+id = "od_dola_purnima"
+rule = "table"
+dates = { 2001 = "03-09", 2002 = "03-28", 2003 = "03-17", 2004 = "03-06", 2005 = "03-25", 2006 = "03-14", 2007 = "03-03", 2008 = "03-21", 2009 = "03-10", 2010 = "02-28", 2011 = "03-19", 2012 = "03-07", 2013 = "03-26", 2014 = "03-16", 2015 = "03-05", 2016 = "03-23", 2017 = "03-12", 2018 = "03-01", 2019 = "03-20", 2020 = "03-09", 2021 = "03-28", 2022 = "03-17", 2023 = "03-07", 2024 = "03-24", 2025 = "03-13", 2026 = "03-03", 2027 = "03-22", 2028 = "03-10", 2029 = "02-28", 2030 = "03-19", 2031 = "03-08", 2032 = "03-26", 2033 = "03-15", 2034 = "03-04", 2035 = "03-23" }
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Dola Purnima", hi = "डोला पूर्णिमा" }
+
+[[day]]
+id = "pb_hola_mohalla"
+rule = "table"
+dates = { 2001 = "03-10", 2002 = "03-28", 2003 = "03-19", 2004 = "03-07", 2005 = "03-26", 2006 = "03-15", 2007 = "03-04", 2008 = "03-22", 2009 = "03-11", 2010 = "03-01", 2011 = "03-20", 2012 = "03-09", 2013 = "03-28", 2014 = "03-17", 2015 = "03-06", 2016 = "03-24", 2017 = "03-13", 2018 = "03-02", 2019 = "03-21", 2020 = "03-10", 2021 = "03-29", 2022 = "03-18", 2023 = "03-11", 2024 = "03-25", 2025 = "03-14", 2026 = "03-03", 2027 = "03-23", 2028 = "03-11", 2029 = "03-01", 2030 = "03-20", 2031 = "03-10", 2032 = "03-27", 2033 = "03-17", 2034 = "03-06", 2035 = "03-24" }
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Hola Mohalla", hi = "होला मोहल्ला" }
+
+[[day]]
+id = "ga_maundy_thursday"
+rule = "easter -3"
+kind = "optional"
+areas = ["IN-GA"]
+name = { en = "Maundy Thursday", hi = "मॉन्डी गुरुवार" }
+
+[[day]]
+id = "ka_holy_saturday"
+rule = "easter -1"
+kind = "optional"
+areas = ["IN-KA"]
+name = { en = "Holy Saturday", hi = "पवित्र शनिवार" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "optional"
+except = ["IN-KL"]
+name = { en = "Easter Sunday", hi = "ईस्टर रविवार" }
+since = 2007-01-01
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "optional"
+areas = ["IN-UK", "IN-UP"]
+name = { en = "Easter Monday", hi = "ईस्टर सोमवार" }
+
+[[day]]
+id = "od_utkal_divas"
+rule = "04-01"
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Utkal Divas", hi = "उत्कल दिवस" }
+
+[[day]]
+id = "babu_jagjivan_rams_jayanti"
+rule = "04-05"
+kind = "government"
+areas = ["IN-AP", "IN-TS"]
+name = { en = "Babu Jagjivan Ram's Jayanti", hi = "बाबू जगजीवन राम जयंती" }
+
+[[day]]
+id = "up_maharshi_kashyap_and_maharaj_nishad_rajs_"
+rule = "04-05"
+kind = "optional"
+areas = ["IN-UP"]
+name = { en = "Maharshi Kashyap and Maharaj Nishad Raj's Graha Jayanti", hi = "महर्षि कश्यप और महाराज निषाद राज गुह जयंती" }
+
+[[day]]
+id = "ap_ugadi"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Ugadi", hi = "उगादि" }
+
+[[day]]
+id = "chaitra_sukladi"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "optional"
+except = ["IN-DH"]
+name = { en = "Chaitra Sukladi", hi = "चैत्र शुक्लादि" }
+
+[[day]]
+id = "cheti_chand_2"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "optional"
+except = ["IN-DH", "IN-GJ", "IN-MP", "IN-RJ", "IN-UK"]
+name = { en = "Cheti Chand", hi = "चेटी चंड" }
+
+[[day]]
+id = "gudi_padwa_2"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "optional"
+except = ["IN-DH", "IN-GA", "IN-MH", "IN-MP"]
+name = { en = "Gudi Padwa", hi = "गुड़ी पड़वा" }
+
+[[day]]
+id = "mp_cheti_chand"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "government"
+areas = ["IN-MP"]
+name = { en = "Cheti Chand", hi = "चेटी चंड" }
+
+[[day]]
+id = "mp_gudi_padwa"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "government"
+areas = ["IN-MP"]
+name = { en = "Gudi Padwa", hi = "गुड़ी पड़वा" }
+
+[[day]]
+id = "ugadi_2"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-21", 2005 = "04-09", 2006 = "03-30", 2007 = "03-19", 2008 = "04-06", 2009 = "03-27", 2010 = "03-16", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-28", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-19", 2027 = "04-07", 2028 = "03-27", 2029 = "04-14", 2030 = "04-03", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "optional"
+except = ["IN-AP", "IN-DH", "IN-KA"]
+name = { en = "Ugadi", hi = "उगादि" }
+
+[[day]]
+id = "la_day_1st_navratra"
+rule = "table"
+dates = { 2001 = "03-26", 2002 = "04-13", 2003 = "04-02", 2004 = "03-22", 2005 = "04-09", 2006 = "03-30", 2007 = "03-20", 2008 = "04-07", 2009 = "03-27", 2010 = "03-17", 2011 = "04-04", 2012 = "03-23", 2013 = "04-11", 2014 = "03-31", 2015 = "03-21", 2016 = "04-08", 2017 = "03-29", 2018 = "03-18", 2019 = "04-06", 2020 = "03-25", 2021 = "04-13", 2022 = "04-02", 2023 = "03-22", 2024 = "04-09", 2025 = "03-30", 2026 = "03-20", 2027 = "04-08", 2028 = "03-27", 2029 = "04-15", 2030 = "04-04", 2031 = "03-24", 2032 = "04-11", 2033 = "03-31", 2034 = "03-21", 2035 = "04-09" }
+kind = "optional"
+areas = ["IN-LA"]
+name = { en = "1st Navratra", hi = "प्रथम नवरात्र" }
+
+[[day]]
+id = "mp_bhagvan_meeneshs_jayanti"
+rule = "table"
+dates = { 2001 = "03-27", 2002 = "04-15", 2003 = "04-04", 2004 = "03-23", 2005 = "04-11", 2006 = "03-31", 2007 = "03-21", 2008 = "04-08", 2009 = "03-29", 2010 = "03-18", 2011 = "04-06", 2012 = "03-25", 2013 = "04-13", 2014 = "04-02", 2015 = "03-22", 2016 = "04-09", 2017 = "03-30", 2018 = "03-20", 2019 = "04-08", 2020 = "03-27", 2021 = "04-15", 2022 = "04-03", 2023 = "03-24", 2024 = "04-11", 2025 = "03-31", 2026 = "03-21", 2027 = "04-09", 2028 = "03-28", 2029 = "04-16", 2030 = "04-05", 2031 = "03-25", 2032 = "04-12", 2033 = "04-02", 2034 = "03-22", 2035 = "04-10" }
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Bhagvan Meenesh's Jayanti", hi = "भगवान मीनेश जयंती" }
+
+[[day]]
+id = "mp_mahatma_jyotiba_phules_jayanti"
+rule = "04-11"
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Mahatma Jyotiba Phule's Jayanti", hi = "महात्मा ज्योतिबा फुले जयंती" }
+
+[[day]]
+id = "meshadi_tamil_new_years_day"
+rule = "04-14"
+dates = { 2004 = "04-13", 2008 = "04-13" }
+kind = "optional"
+name = { en = "Meshadi (Tamil New Year's Day)", hi = "मेषदी (तमिल नव वर्ष दिवस)" }
+since = 2001-01-01
+until = 2035-12-31
+
+[[day]]
+id = "od_maha_visuva_sankranti"
+rule = "04-14"
+dates = { 2000 = "04-13", 2004 = "04-13", 2008 = "04-13", 2012 = "04-13", 2016 = "04-13", 2020 = "04-13", 2024 = "04-13", 2028 = "04-13", 2032 = "04-13", 2036 = "04-13", 2040 = "04-13", 2044 = "04-13", 2048 = "04-13" }
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Maha Visuva Sankranti", hi = "महा विषुव संक्रांति" }
+
+[[day]]
+id = "vaisakhi_3"
+rule = "04-14"
+dates = { 2004 = "04-13", 2008 = "04-13", 2012 = "04-13", 2013 = "04-13", 2016 = "04-13", 2020 = "04-13", 2024 = "04-13", 2025 = "04-13", 2028 = "04-13", 2032 = "04-13" }
+kind = "optional"
+except = ["IN-HR", "IN-PB"]
+name = { en = "Vaisakhi", hi = "वैसाखी" }
+since = 2002-01-01
+until = 2035-12-31
+
+[[day]]
+id = "vishu_5"
+rule = "04-14"
+dates = { 2004 = "04-13", 2007 = "04-15", 2014 = "04-15", 2015 = "04-15" }
+kind = "optional"
+except = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2001-01-01
+until = 2021-12-31
+
+[[day]]
+id = "vishu_7"
+rule = "04-14"
+kind = "optional"
+except = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2032-01-01
+until = 2035-12-31
+
+[[day]]
+id = "bohag_bihu_2"
+rule = "04-15"
+dates = { 2000 = "04-14", 2004 = "04-14", 2008 = "04-14", 2012 = "04-14", 2016 = "04-14", 2020 = "04-14", 2024 = "04-14", 2028 = "04-14", 2032 = "04-14", 2036 = "04-14", 2040 = "04-14", 2044 = "04-14", 2048 = "04-14" }
+kind = "optional"
+except = ["IN-AR", "IN-AS"]
+name = { en = "Bohag Bihu", hi = "बोहाग बिहू" }
+
+[[day]]
+id = "vaisakhadi"
+rule = "04-15"
+dates = { 2000 = "04-14", 2004 = "04-14", 2008 = "04-14", 2012 = "04-14", 2016 = "04-14", 2020 = "04-14", 2024 = "04-14", 2028 = "04-14", 2032 = "04-14", 2036 = "04-14", 2040 = "04-14", 2044 = "04-14", 2048 = "04-14" }
+kind = "optional"
+name = { en = "Vaisakhadi", hi = "वैसाखडी" }
+
+[[day]]
+id = "vishu_6"
+rule = "04-15; if sun,sat then -1"
+kind = "optional"
+except = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2026-01-01
+until = 2031-12-31
+
+[[day]]
+id = "vishu_8"
+rule = "04-15; if mon,tue then -1"
+kind = "optional"
+except = ["IN-KL", "IN-PY"]
+name = { en = "Vishu", hi = "विशु" }
+since = 2022-01-01
+until = 2025-12-31
+
+[[day]]
+id = "up_chandrashekhars_jayanti"
+rule = "04-17"
+kind = "optional"
+areas = ["IN-UP"]
+name = { en = "Chandrashekhar's Jayanti", hi = "चंद्रशेखर जयंती" }
+
+[[day]]
+id = "as_gurudev_kalicharan_brahmas_jayanti"
+rule = "04-18"
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Gurudev Kalicharan Brahma's Jayanti", hi = "गुरुदेव कालिचरण ब्रह्म जयंती" }
+
+[[day]]
+id = "gj_hatkeshwars_jayanti"
+rule = "table"
+dates = { 2001 = "04-07", 2002 = "04-26", 2003 = "04-15", 2004 = "04-04", 2005 = "04-23", 2006 = "04-12", 2007 = "04-01", 2008 = "04-19", 2009 = "04-08", 2010 = "03-29", 2011 = "04-17", 2012 = "04-05", 2013 = "04-24", 2014 = "04-14", 2015 = "04-03", 2016 = "04-21", 2017 = "04-10", 2018 = "03-30", 2019 = "04-18", 2020 = "04-07", 2021 = "04-26", 2022 = "04-15", 2023 = "04-05", 2024 = "04-22", 2025 = "04-11", 2026 = "04-01", 2027 = "04-19", 2028 = "04-08", 2029 = "04-27", 2030 = "04-17", 2031 = "04-06", 2032 = "04-24", 2033 = "04-13", 2034 = "04-02", 2035 = "04-21" }
+kind = "optional"
+areas = ["IN-GJ"]
+name = { en = "Hatkeshwar's Jayanti", hi = "हाटकेश्वर जयंती" }
+
+[[day]]
+id = "gj_hanumans_jayanti"
+rule = "table"
+dates = { 2001 = "04-08", 2002 = "04-27", 2003 = "04-16", 2004 = "04-05", 2005 = "04-24", 2006 = "04-13", 2007 = "04-02", 2008 = "04-20", 2009 = "04-09", 2010 = "03-30", 2011 = "04-18", 2012 = "04-06", 2013 = "04-25", 2014 = "04-15", 2015 = "04-04", 2016 = "04-22", 2017 = "04-11", 2018 = "03-31", 2019 = "04-19", 2020 = "04-08", 2021 = "04-27", 2022 = "04-16", 2023 = "04-06", 2024 = "04-23", 2025 = "04-12", 2026 = "04-02", 2027 = "04-20", 2028 = "04-09", 2029 = "04-28", 2030 = "04-18", 2031 = "04-07", 2032 = "04-25", 2033 = "04-14", 2034 = "04-03", 2035 = "04-22" }
+kind = "optional"
+areas = ["IN-GJ"]
+name = { en = "Hanuman's Jayanti", hi = "हनुमान जयंती" }
+
+[[day]]
+id = "mn_khongjom_day"
+rule = "04-23"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Khongjom Day", hi = "खोंगजोम दिवस" }
+
+[[day]]
+id = "jh_majdoor_diwas"
+rule = "05-01"
+kind = "government"
+areas = ["IN-JH"]
+name = { en = "Majdoor Diwas", hi = "मजदूर दिवस" }
+
+[[day]]
+id = "mn_may_day"
+rule = "05-01"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "May Day", hi = "मई दिवस" }
+
+[[day]]
+id = "shri_vallabhacharyas_jayanti"
+rule = "table"
+dates = { 2001 = "04-19", 2002 = "05-07", 2003 = "04-27", 2004 = "04-15", 2005 = "05-03", 2006 = "04-24", 2007 = "04-14", 2008 = "05-01", 2009 = "04-21", 2010 = "04-10", 2011 = "04-28", 2012 = "04-16", 2013 = "05-05", 2014 = "04-25", 2015 = "04-15", 2016 = "05-02", 2017 = "04-22", 2018 = "04-12", 2019 = "04-30", 2020 = "04-18", 2021 = "05-06", 2022 = "04-26", 2023 = "04-16", 2024 = "05-03", 2025 = "04-24", 2026 = "04-13", 2027 = "05-01", 2028 = "04-20", 2029 = "05-08", 2030 = "04-28", 2031 = "04-17", 2032 = "05-05", 2033 = "04-25", 2034 = "04-15", 2035 = "05-03" }
+kind = "optional"
+areas = ["IN-CG", "IN-GJ", "IN-MP"]
+name = { en = "Shri Vallabhacharya's Jayanti", hi = "श्री वल्लभाचार्य जयंती" }
+
+[[day]]
+id = "sk_may_day"
+rule = "05-01"
+kind = "optional"
+areas = ["IN-SK"]
+name = { en = "May Day", hi = "मई दिवस" }
+
+[[day]]
+id = "uk_veer_kesari_chands_shaheedi_diwas"
+rule = "05-03"
+kind = "optional"
+areas = ["IN-UK"]
+name = { en = "Veer Kesari Chand's Shaheedi Diwas", hi = "वीर केसरी चंद शहीदी दिवस" }
+
+[[day]]
+id = "bhagvan_shri_parshurams_jayanti_2"
+rule = "table"
+dates = { 2001 = "04-25", 2002 = "05-14", 2003 = "05-04", 2004 = "04-22", 2005 = "05-10", 2006 = "04-30", 2007 = "04-19", 2008 = "05-07", 2009 = "04-27", 2010 = "05-16", 2011 = "05-05", 2012 = "04-24", 2013 = "05-12", 2014 = "05-01", 2015 = "04-20", 2016 = "05-08", 2017 = "04-28", 2018 = "04-18", 2019 = "05-07", 2020 = "04-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "05-10", 2025 = "04-29", 2026 = "04-19", 2027 = "05-08", 2028 = "04-27", 2029 = "05-16", 2030 = "05-05", 2031 = "04-24", 2032 = "05-11", 2033 = "05-01", 2034 = "04-20", 2035 = "05-09" }
+kind = "optional"
+areas = ["IN-CG", "IN-UP"]
+name = { en = "Bhagvan Shri Parshuram's Jayanti", hi = "भगवान श्री परशुराम जयंती" }
+
+[[day]]
+id = "mp_akshay_tritiya"
+rule = "table"
+dates = { 2001 = "04-25", 2002 = "05-14", 2003 = "05-04", 2004 = "04-22", 2005 = "05-10", 2006 = "04-30", 2007 = "04-19", 2008 = "05-07", 2009 = "04-27", 2010 = "05-16", 2011 = "05-05", 2012 = "04-24", 2013 = "05-12", 2014 = "05-01", 2015 = "04-20", 2016 = "05-08", 2017 = "04-28", 2018 = "04-18", 2019 = "05-07", 2020 = "04-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "05-10", 2025 = "04-29", 2026 = "04-19", 2027 = "05-08", 2028 = "04-27", 2029 = "05-16", 2030 = "05-05", 2031 = "04-24", 2032 = "05-11", 2033 = "05-01", 2034 = "04-20", 2035 = "05-09" }
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Akshay Tritiya", hi = "अक्षय तृतीया" }
+
+[[day]]
+id = "mp_bhagvan_shri_parshurams_jayanti"
+rule = "table"
+dates = { 2001 = "04-25", 2002 = "05-14", 2003 = "05-04", 2004 = "04-22", 2005 = "05-10", 2006 = "04-30", 2007 = "04-19", 2008 = "05-07", 2009 = "04-27", 2010 = "05-16", 2011 = "05-05", 2012 = "04-24", 2013 = "05-12", 2014 = "05-01", 2015 = "04-20", 2016 = "05-08", 2017 = "04-28", 2018 = "04-18", 2019 = "05-07", 2020 = "04-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "05-10", 2025 = "04-29", 2026 = "04-19", 2027 = "05-08", 2028 = "04-27", 2029 = "05-16", 2030 = "05-05", 2031 = "04-24", 2032 = "05-11", 2033 = "05-01", 2034 = "04-20", 2035 = "05-09" }
+kind = "government"
+areas = ["IN-MP"]
+name = { en = "Bhagvan Shri Parshuram's Jayanti", hi = "भगवान श्री परशुराम जयंती" }
+
+[[day]]
+id = "guru_rabindranaths_jayanti"
+rule = "05-09"
+dates = { 2012 = "05-08", 2016 = "05-08", 2020 = "05-08", 2024 = "05-08", 2028 = "05-08", 2032 = "05-08", 2036 = "05-08", 2040 = "05-08", 2044 = "05-08", 2048 = "05-08" }
+kind = "optional"
+name = { en = "Guru Rabindranath's Jayanti", hi = "गुरु रवींद्रनाथ जयंती" }
+since = 2009-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "adi_shankaracharyas_jayanti"
+rule = "table"
+dates = { 2001 = "04-28", 2002 = "05-16", 2003 = "05-06", 2004 = "04-24", 2005 = "05-12", 2006 = "05-01", 2007 = "04-21", 2008 = "05-09", 2009 = "04-29", 2010 = "05-18", 2011 = "05-07", 2012 = "04-26", 2013 = "05-14", 2014 = "05-03", 2015 = "04-23", 2016 = "05-10", 2017 = "04-30", 2018 = "04-20", 2019 = "05-09", 2020 = "04-28", 2021 = "05-16", 2022 = "05-05", 2023 = "04-25", 2024 = "05-12", 2025 = "05-01", 2026 = "04-21", 2027 = "05-10", 2028 = "04-29", 2029 = "05-17", 2030 = "05-07", 2031 = "04-26", 2032 = "05-13", 2033 = "05-02", 2034 = "04-23", 2035 = "05-11" }
+kind = "optional"
+areas = ["IN-CG", "IN-GJ", "IN-KA", "IN-MP"]
+name = { en = "Adi Shankaracharya's Jayanti", hi = "आदि शंकराचार्य जयंती" }
+
+[[day]]
+id = "eid_e_ghadeer"
+rule = "table"
+dates = { 2000 = "03-25", 2001 = "03-14", 2002 = "03-03", 2003 = "02-20", 2004 = "02-10", 2005 = "01-30", 2006 = "01-19", 2007 = "01-09", 2008 = "12-17", 2009 = "12-06", 2010 = "11-25", 2011 = "11-15", 2012 = "11-04", 2013 = "10-24", 2014 = "10-13", 2015 = "10-02", 2016 = "09-20", 2017 = "09-10", 2018 = "08-30", 2019 = "08-20", 2020 = "08-09", 2021 = "07-29", 2022 = "07-18", 2023 = "07-07", 2024 = "06-25", 2025 = "06-15", 2026 = "06-05", 2027 = "05-25", 2028 = "05-14", 2029 = "05-03", 2030 = "04-22", 2031 = "04-11", 2032 = "03-31", 2033 = "03-20", 2034 = "03-10", 2035 = "02-27", 2036 = "02-16", 2037 = "02-04", 2038 = "01-25", 2039 = "01-14", 2040 = "01-04", 2041 = "12-13", 2042 = "12-02", 2043 = "11-21", 2044 = "11-09", 2045 = "10-30", 2046 = "10-19", 2047 = "10-09", 2048 = "09-28", 2049 = "09-17", 2050 = "09-06" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "optional"
+areas = ["IN-AP", "IN-LA", "IN-TS"]
+name = { en = "Eid-e-Ghadeer", hi = "ईद-ए-गदीर" }
+
+[[day]]
+id = "sk_late_tenzing_norgay_sherpas_jayanti"
+rule = "05-29"
+kind = "optional"
+areas = ["IN-SK"]
+name = { en = "Late Tenzing Norgay Sherpa's Jayanti", hi = "दिवंगत तेनजिंग नोर्गे शेरपा जयंती" }
+
+[[day]]
+id = "ga_feast_of_sacred_heart_of_jesus"
+rule = "easter +68"
+kind = "optional"
+areas = ["IN-GA"]
+name = { en = "Feast of Sacred Heart of Jesus", hi = "यीशु के पवित्र हृदय का पर्व" }
+
+[[day]]
+id = "maharana_prataps_jayanti_2"
+rule = "table"
+dates = { 2001 = "05-25", 2002 = "06-13", 2003 = "06-03", 2004 = "05-22", 2005 = "06-10", 2006 = "05-30", 2007 = "06-17", 2008 = "06-06", 2009 = "05-27", 2010 = "06-15", 2011 = "06-04", 2012 = "05-24", 2013 = "06-11", 2014 = "05-31", 2015 = "05-20", 2016 = "06-07", 2017 = "05-28", 2018 = "06-16", 2019 = "06-06", 2020 = "05-25", 2021 = "06-13", 2022 = "06-02", 2023 = "05-22", 2024 = "06-09", 2025 = "05-29", 2026 = "06-17", 2027 = "06-07", 2028 = "05-27", 2029 = "05-15", 2030 = "06-04", 2031 = "05-24", 2032 = "06-11", 2033 = "05-31", 2034 = "05-20", 2035 = "06-08" }
+kind = "optional"
+areas = ["IN-CG", "IN-UP"]
+name = { en = "Maharana Pratap's Jayanti", hi = "महाराणा प्रताप जयंती" }
+
+[[day]]
+id = "guru_arjun_devs_shaheedi_diwas"
+rule = "table"
+dates = { 2001 = "05-28", 2002 = "06-16", 2003 = "06-06", 2004 = "05-26", 2005 = "06-14", 2006 = "06-03", 2007 = "05-24", 2008 = "06-11", 2009 = "05-31", 2010 = "05-21", 2011 = "06-09", 2012 = "05-28", 2013 = "06-16", 2014 = "06-05", 2015 = "05-25", 2016 = "06-13", 2017 = "06-02", 2018 = "06-17", 2019 = "06-16", 2020 = "05-26", 2021 = "06-14", 2022 = "06-03", 2023 = "05-23", 2024 = "06-10", 2025 = "05-30", 2026 = "06-18", 2027 = "06-08", 2028 = "05-28", 2029 = "06-16", 2030 = "06-05", 2031 = "05-26", 2032 = "06-13", 2033 = "06-02", 2034 = "05-22", 2035 = "06-11" }
+kind = "optional"
+areas = ["IN-CH", "IN-GJ", "IN-HR", "IN-JK", "IN-LA"]
+name = { en = "Guru Arjun Dev's Shaheedi Diwas", hi = "गुरु अर्जन देव शहीदी दिवस" }
+
+[[day]]
+id = "mahesh_navami"
+rule = "table"
+dates = { 2001 = "05-30", 2002 = "06-19", 2003 = "06-09", 2004 = "05-28", 2005 = "06-16", 2006 = "06-05", 2007 = "06-24", 2008 = "06-12", 2009 = "06-01", 2010 = "06-20", 2011 = "06-10", 2012 = "05-29", 2013 = "06-18", 2014 = "06-07", 2015 = "05-26", 2016 = "06-13", 2017 = "06-03", 2018 = "06-21", 2019 = "06-11", 2020 = "05-30", 2021 = "06-19", 2022 = "06-09", 2023 = "05-28", 2024 = "06-15", 2025 = "06-04", 2026 = "06-23", 2027 = "06-12", 2028 = "06-01", 2029 = "06-20", 2030 = "06-10", 2031 = "05-30", 2032 = "06-17", 2033 = "06-06", 2034 = "05-25", 2035 = "06-14" }
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Mahesh Navami", hi = "महेश नवमी" }
+
+[[day]]
+id = "pb_nirjala_ekadashi"
+rule = "table"
+dates = { 2001 = "06-02", 2002 = "06-21", 2003 = "06-11", 2004 = "05-30", 2005 = "06-18", 2006 = "06-07", 2007 = "06-26", 2008 = "06-14", 2009 = "06-03", 2010 = "06-22", 2011 = "06-12", 2012 = "06-01", 2013 = "06-20", 2014 = "06-09", 2015 = "05-28", 2016 = "06-16", 2017 = "06-05", 2018 = "06-24", 2019 = "06-13", 2020 = "06-02", 2021 = "06-21", 2022 = "06-11", 2023 = "05-30", 2024 = "06-18", 2025 = "06-07", 2026 = "06-25", 2027 = "06-15", 2028 = "06-03", 2029 = "06-22", 2030 = "06-12", 2031 = "06-02", 2032 = "06-19", 2033 = "06-09", 2034 = "05-28", 2035 = "06-16" }
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Nirjala Ekadashi", hi = "निर्जला एकादशी" }
+
+[[day]]
+id = "cg_sant_kabirs_jayanti"
+rule = "table"
+dates = { 2001 = "06-06", 2002 = "06-24", 2003 = "06-14", 2004 = "06-03", 2005 = "06-22", 2006 = "06-11", 2007 = "06-30", 2008 = "06-18", 2009 = "06-07", 2010 = "06-26", 2011 = "06-15", 2012 = "06-04", 2013 = "06-23", 2014 = "06-13", 2015 = "06-02", 2016 = "06-20", 2017 = "06-09", 2018 = "06-28", 2019 = "06-17", 2020 = "06-05", 2021 = "06-24", 2022 = "06-14", 2023 = "06-04", 2024 = "06-22", 2025 = "06-11", 2026 = "06-29", 2027 = "06-18", 2028 = "06-07", 2029 = "06-26", 2030 = "06-15", 2031 = "06-05", 2032 = "06-23", 2033 = "06-12", 2034 = "06-02", 2035 = "06-20" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Sant Kabir's Jayanti", hi = "संत कबीर जयंती" }
+
+[[day]]
+id = "sant_kabirs_jayanti_2"
+rule = "table"
+dates = { 2001 = "06-06", 2002 = "06-24", 2003 = "06-14", 2004 = "06-03", 2005 = "06-22", 2006 = "06-11", 2007 = "06-30", 2008 = "06-18", 2009 = "06-07", 2010 = "06-26", 2011 = "06-15", 2012 = "06-04", 2013 = "06-23", 2014 = "06-13", 2015 = "06-02", 2016 = "06-20", 2017 = "06-09", 2018 = "06-28", 2019 = "06-17", 2020 = "06-05", 2021 = "06-24", 2022 = "06-14", 2023 = "06-04", 2024 = "06-22", 2025 = "06-11", 2026 = "06-29", 2027 = "06-18", 2028 = "06-07", 2029 = "06-26", 2030 = "06-15", 2031 = "06-05", 2032 = "06-23", 2033 = "06-12", 2034 = "06-02", 2035 = "06-20" }
+kind = "optional"
+areas = ["IN-CH", "IN-MP"]
+name = { en = "Sant Kabir's Jayanti", hi = "संत कबीर जयंती" }
+
+[[day]]
+id = "as_bishnu_prasad_rabhas_death_anniversary"
+rule = "06-20"
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Bishnu Prasad Rabha's Death Anniversary", hi = "विष्णु प्रसाद राभा की पुण्यतिथि" }
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "veerangana_durgavatis_shaheedi_diwas"
+rule = "06-24"
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Veerangana Durgavati's Shaheedi Diwas", hi = "वीरांगना दुर्गावती शहीदी दिवस" }
+
+[[day]]
+id = "pb_maharaja_ranjit_singhs_death_anniversary"
+rule = "06-27"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Maharaja Ranjit Singh's Death Anniversary", hi = "महाराज रणजीत सिंह पुण्यतिथि" }
+
+[[day]]
+id = "jh_hul_diwas"
+rule = "06-30"
+kind = "government"
+areas = ["IN-JH"]
+name = { en = "Hul Diwas", hi = "हुल दिवस" }
+
+[[day]]
+id = "rath_yatra"
+rule = "table"
+dates = { 2001 = "06-23", 2002 = "07-12", 2003 = "07-01", 2004 = "06-19", 2005 = "07-08", 2006 = "06-27", 2007 = "07-16", 2008 = "07-04", 2009 = "06-24", 2010 = "07-13", 2011 = "07-03", 2012 = "06-21", 2013 = "07-10", 2014 = "06-29", 2015 = "07-18", 2016 = "07-06", 2017 = "06-25", 2018 = "07-14", 2019 = "07-04", 2020 = "06-23", 2021 = "07-12", 2022 = "07-01", 2023 = "06-20", 2024 = "07-07", 2025 = "06-27", 2026 = "07-16", 2027 = "07-05", 2028 = "06-24", 2029 = "07-13", 2030 = "07-02", 2031 = "06-22", 2032 = "07-09", 2033 = "06-28", 2034 = "07-17", 2035 = "07-07" }
+kind = "government"
+areas = ["IN-JH", "IN-MN", "IN-OD"]
+name = { en = "Rath Yatra", hi = "रथ यात्रा" }
+
+[[day]]
+id = "rath_yatra_2"
+rule = "table"
+dates = { 2001 = "06-23", 2002 = "07-12", 2003 = "07-01", 2004 = "06-19", 2005 = "07-08", 2006 = "06-27", 2007 = "07-16", 2008 = "07-04", 2009 = "06-24", 2010 = "07-13", 2011 = "07-03", 2012 = "06-21", 2013 = "07-10", 2014 = "06-29", 2015 = "07-18", 2016 = "07-06", 2017 = "06-25", 2018 = "07-14", 2019 = "07-04", 2020 = "06-23", 2021 = "07-12", 2022 = "07-01", 2023 = "06-20", 2024 = "07-07", 2025 = "06-27", 2026 = "07-16", 2027 = "07-05", 2028 = "06-24", 2029 = "07-13", 2030 = "07-02", 2031 = "06-22", 2032 = "07-09", 2033 = "06-28", 2034 = "07-17", 2035 = "07-07" }
+kind = "optional"
+except = ["IN-JH", "IN-MN", "IN-OD"]
+name = { en = "Rath Yatra", hi = "रथ यात्रा" }
+
+[[day]]
+id = "sk_the_dalai_lamas_jayanti"
+rule = "07-06"
+kind = "optional"
+areas = ["IN-SK"]
+name = { en = "The Dalai Lama's Jayanti", hi = "दलाई लामा जयंती" }
+
+[[day]]
+id = "ml_u_tirot_sings_death_anniversary"
+rule = "07-17"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "U Tirot Sing's Death Anniversary", hi = "यू तिरोत सिंह की पुण्यतिथि" }
+
+[[day]]
+id = "mp_guru_purnima"
+rule = "table"
+dates = { 2001 = "07-05", 2002 = "07-24", 2003 = "07-13", 2004 = "07-02", 2005 = "07-21", 2006 = "07-11", 2007 = "07-30", 2008 = "07-18", 2009 = "07-07", 2010 = "07-25", 2011 = "07-15", 2012 = "07-03", 2013 = "07-22", 2014 = "07-12", 2015 = "07-31", 2016 = "07-19", 2017 = "07-09", 2018 = "07-27", 2019 = "07-16", 2020 = "07-05", 2021 = "07-24", 2022 = "07-13", 2023 = "07-03", 2024 = "07-21", 2025 = "07-10", 2026 = "07-29", 2027 = "07-18", 2028 = "07-06", 2029 = "07-25", 2030 = "07-15", 2031 = "07-04", 2032 = "07-22", 2033 = "07-12", 2034 = "07-31", 2035 = "07-20" }
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Guru Purnima", hi = "गुरु पूर्णिमा" }
+
+[[day]]
+id = "br_chehlum"
+rule = "table"
+dates = { 2000 = "05-25", 2001 = "05-15", 2002 = "05-04", 2003 = "04-23", 2004 = "04-11", 2005 = "03-31", 2006 = "03-21", 2007 = "03-11", 2008 = "02-28", 2009 = "02-16", 2010 = "02-05", 2011 = "01-25", 2012 = "01-15", 2013 = "01-03", 2014 = "12-13", 2015 = "12-03", 2016 = "11-21", 2017 = "11-10", 2018 = "10-30", 2019 = "10-20", 2020 = "10-08", 2021 = "09-28", 2022 = "09-17", 2023 = "09-06", 2024 = "08-25", 2025 = "08-15", 2026 = "08-04", 2027 = "07-25", 2028 = "07-14", 2029 = "07-03", 2030 = "06-22", 2031 = "06-11", 2032 = "05-30", 2033 = "05-20", 2034 = "05-10", 2035 = "04-29", 2036 = "04-18", 2037 = "04-07", 2038 = "03-27", 2039 = "03-16", 2040 = "03-05", 2041 = "02-22", 2042 = "02-12", 2043 = "02-01", 2044 = "01-22", 2045 = "01-10", 2046 = "12-19", 2047 = "12-09", 2048 = "11-27", 2049 = "11-17", 2050 = "11-06" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "government"
+areas = ["IN-BR"]
+name = { en = "Chehlum", hi = "चेहल्लुम" }
+
+[[day]]
+id = "chehlum"
+rule = "table"
+dates = { 2000 = "05-25", 2001 = "05-15", 2002 = "05-04", 2003 = "04-23", 2004 = "04-11", 2005 = "03-31", 2006 = "03-21", 2007 = "03-11", 2008 = "02-28", 2009 = "02-16", 2010 = "02-05", 2011 = "01-25", 2012 = "01-15", 2013 = "01-03", 2014 = "12-13", 2015 = "12-03", 2016 = "11-21", 2017 = "11-10", 2018 = "10-30", 2019 = "10-20", 2020 = "10-08", 2021 = "09-28", 2022 = "09-17", 2023 = "09-06", 2024 = "08-25", 2025 = "08-15", 2026 = "08-04", 2027 = "07-25", 2028 = "07-14", 2029 = "07-03", 2030 = "06-22", 2031 = "06-11", 2032 = "05-30", 2033 = "05-20", 2034 = "05-10", 2035 = "04-29", 2036 = "04-18", 2037 = "04-07", 2038 = "03-27", 2039 = "03-16", 2040 = "03-05", 2041 = "02-22", 2042 = "02-12", 2043 = "02-01", 2044 = "01-22", 2045 = "01-10", 2046 = "12-19", 2047 = "12-09", 2048 = "11-27", 2049 = "11-17", 2050 = "11-06" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "optional"
+areas = ["IN-UK", "IN-UP"]
+name = { en = "Chehlum", hi = "चेहल्लुम" }
+
+[[day]]
+id = "sk_sarathi_diwas"
+rule = "07-27"
+kind = "optional"
+areas = ["IN-SK"]
+name = { en = "Sarathi Diwas", hi = "सारथी दिवस" }
+
+[[day]]
+id = "parsi_new_year_25"
+rule = "07-28"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2096-01-01
+until = 2099-12-31
+
+[[day]]
+id = "parsi_new_year_24"
+rule = "07-29"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2092-01-01
+until = 2095-12-31
+
+[[day]]
+id = "parsi_new_year_23"
+rule = "07-30"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2088-01-01
+until = 2091-12-31
+
+[[day]]
+id = "parsi_new_year_22"
+rule = "07-31"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2084-01-01
+until = 2087-12-31
+
+[[day]]
+id = "parsi_new_year_21"
+rule = "08-01"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2080-01-01
+until = 2083-12-31
+
+[[day]]
+id = "cg_hareli"
+rule = "table"
+dates = { 2001 = "07-20", 2002 = "08-08", 2003 = "07-29", 2004 = "07-17", 2005 = "08-05", 2006 = "07-25", 2007 = "08-12", 2008 = "08-01", 2009 = "07-22", 2010 = "08-10", 2011 = "07-30", 2012 = "07-19", 2013 = "08-06", 2014 = "07-26", 2015 = "08-14", 2016 = "08-02", 2017 = "07-23", 2018 = "08-11", 2019 = "08-01", 2020 = "07-20", 2021 = "08-08", 2022 = "07-28", 2023 = "07-17", 2024 = "08-04", 2025 = "07-24", 2026 = "08-12", 2027 = "08-02", 2028 = "07-22", 2029 = "08-10", 2030 = "07-30", 2031 = "07-19", 2032 = "08-06", 2033 = "07-26", 2034 = "08-14", 2035 = "08-03" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Hareli", hi = "हरेली" }
+
+[[day]]
+id = "parsi_new_year_20"
+rule = "08-02"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2076-01-01
+until = 2079-12-31
+
+[[day]]
+id = "ts_bonalu_2"
+rule = "table"
+dates = { 2018 = "08-06", 2021 = "08-02", 2026 = "08-10", 2027 = "08-02" }
+kind = "government"
+areas = ["IN-TS"]
+name = { en = "Bonalu", hi = "बोनालु" }
+
+[[day]]
+id = "parsi_new_year_19"
+rule = "08-03"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2072-01-01
+until = 2075-12-31
+
+[[day]]
+id = "parsi_new_year_18"
+rule = "08-04"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2068-01-01
+until = 2071-12-31
+
+[[day]]
+id = "parsi_new_year_17"
+rule = "08-05"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2064-01-01
+until = 2067-12-31
+
+[[day]]
+id = "naag_panchami"
+rule = "table"
+dates = { 2001 = "08-09", 2002 = "08-13", 2003 = "08-02", 2004 = "08-20", 2005 = "08-10", 2006 = "08-13", 2007 = "08-18", 2008 = "08-06", 2009 = "08-11", 2010 = "08-14", 2011 = "08-04", 2012 = "08-06", 2013 = "08-11", 2014 = "08-01", 2015 = "08-19", 2016 = "08-07", 2017 = "08-12", 2018 = "08-15", 2019 = "08-05", 2020 = "08-08", 2021 = "08-13", 2022 = "08-02", 2023 = "08-21", 2024 = "08-09", 2025 = "08-13", 2026 = "08-17", 2027 = "08-06", 2028 = "08-10", 2029 = "08-14", 2030 = "08-04", 2031 = "08-07", 2032 = "08-11", 2033 = "08-15", 2034 = "08-19", 2035 = "08-08" }
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Naag Panchami", hi = "नाग पंचमी" }
+
+[[day]]
+id = "parsi_new_year_16"
+rule = "08-06"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2060-01-01
+until = 2063-12-31
+
+[[day]]
+id = "parsi_new_year_15"
+rule = "08-07"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2056-01-01
+until = 2059-12-31
+
+[[day]]
+id = "mp_tulsidass_jayanti"
+rule = "table"
+dates = { 2001 = "07-26", 2002 = "08-14", 2003 = "08-04", 2004 = "08-22", 2005 = "08-12", 2006 = "08-01", 2007 = "08-20", 2008 = "08-08", 2009 = "07-28", 2010 = "08-16", 2011 = "08-05", 2012 = "07-25", 2013 = "08-13", 2014 = "08-03", 2015 = "08-22", 2016 = "08-10", 2017 = "07-30", 2018 = "08-17", 2019 = "08-07", 2020 = "07-27", 2021 = "08-15", 2022 = "08-04", 2023 = "08-23", 2024 = "08-11", 2025 = "07-31", 2026 = "08-19", 2027 = "08-08", 2028 = "07-28", 2029 = "08-16", 2030 = "08-06", 2031 = "07-26", 2032 = "08-13", 2033 = "08-02", 2034 = "08-21", 2035 = "08-10" }
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Tulsidas's Jayanti", hi = "तुलसीदास जयंती" }
+
+[[day]]
+id = "parsi_new_year_14"
+rule = "08-08"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2052-01-01
+until = 2055-12-31
+
+[[day]]
+id = "cg_international_day_of_adivasi_peoples"
+rule = "08-09"
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "International Day of Adivasi Peoples", hi = "आदिवासी लोगों का अंतर्राष्ट्रीय दिवस" }
+
+[[day]]
+id = "parsi_new_year_13"
+rule = "08-09"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2048-01-01
+until = 2051-12-31
+
+[[day]]
+id = "parsi_new_year_12"
+rule = "08-10"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2044-01-01
+until = 2047-12-31
+
+[[day]]
+id = "parsi_new_year_11"
+rule = "08-11"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2040-01-01
+until = 2043-12-31
+
+[[day]]
+id = "parsi_new_year_10"
+rule = "08-12"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2036-01-01
+until = 2039-12-31
+
+[[day]]
+id = "ap_varalakshmi_vratam_2"
+rule = "table"
+dates = { 2001 = "08-03", 2002 = "08-16", 2003 = "08-08", 2004 = "08-27", 2005 = "08-19", 2006 = "08-04", 2007 = "08-24", 2008 = "08-15", 2009 = "07-31", 2012 = "07-27", 2015 = "08-28", 2017 = "08-04", 2018 = "08-24", 2020 = "07-31", 2023 = "08-25", 2026 = "08-28", 2027 = "08-13", 2028 = "08-04", 2029 = "08-24", 2030 = "08-09", 2031 = "08-01", 2032 = "08-20", 2033 = "08-05", 2034 = "08-25", 2035 = "08-17" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Varalakshmi Vratam", hi = "वरलक्ष्मी व्रतम" }
+
+[[day]]
+id = "mn_patriots_day"
+rule = "08-13"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Patriot's Day", hi = "देशभक्त दिवस" }
+
+[[day]]
+id = "mp_durgadas_rathores_jayanti"
+rule = "08-13"
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Durgadas Rathore's Jayanti", hi = "दुर्गादास राठौड़ जयंती" }
+
+[[day]]
+id = "parsi_new_year_9"
+rule = "08-13"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2032-01-01
+until = 2035-12-31
+
+[[day]]
+id = "varalakshmi_vratam_2"
+rule = "table"
+dates = { 2001 = "08-03", 2002 = "08-16", 2003 = "08-08", 2004 = "08-27", 2005 = "08-19", 2006 = "08-04", 2007 = "08-24", 2008 = "08-15", 2009 = "07-31", 2012 = "07-27", 2015 = "08-28", 2017 = "08-04", 2018 = "08-24", 2020 = "07-31", 2023 = "08-25", 2026 = "08-28", 2027 = "08-13", 2028 = "08-04", 2029 = "08-24", 2030 = "08-09", 2031 = "08-01", 2032 = "08-20", 2033 = "08-05", 2034 = "08-25", 2035 = "08-17" }
+kind = "optional"
+areas = ["IN-KA", "IN-TS"]
+name = { en = "Varalakshmi Vratam", hi = "वरलक्ष्मी व्रतम" }
+
+[[day]]
+id = "parsi_new_year_8"
+rule = "08-14"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2028-01-01
+until = 2031-12-31
+
+[[day]]
+id = "parsi_new_year_7"
+rule = "08-15"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2024-01-01
+until = 2027-12-31
+
+[[day]]
+id = "parsi_new_year_6"
+rule = "08-16"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2020-01-01
+until = 2023-12-31
+
+[[day]]
+id = "cg_raksha_bandhan"
+rule = "table"
+dates = { 2001 = "08-04", 2002 = "08-22", 2003 = "08-12", 2004 = "08-29", 2005 = "08-19", 2006 = "08-09", 2007 = "08-28", 2008 = "08-16", 2009 = "08-05", 2010 = "08-24", 2011 = "08-13", 2012 = "08-02", 2013 = "08-20", 2014 = "08-10", 2015 = "08-29", 2016 = "08-18", 2017 = "08-07", 2018 = "08-26", 2019 = "08-15", 2020 = "08-03", 2021 = "08-22", 2022 = "08-11", 2023 = "08-30", 2024 = "08-19", 2025 = "08-09", 2026 = "08-28", 2027 = "08-17", 2028 = "08-05", 2029 = "08-23", 2030 = "08-13", 2031 = "08-02", 2032 = "08-20", 2033 = "08-10", 2034 = "08-29", 2035 = "08-18" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Raksha Bandhan", hi = "रक्षाबंधन" }
+
+[[day]]
+id = "parsi_new_year_5"
+rule = "08-17"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2016-01-01
+until = 2019-12-31
+
+[[day]]
+id = "raksha_bandhan_2"
+rule = "table"
+dates = { 2001 = "08-04", 2002 = "08-22", 2003 = "08-12", 2004 = "08-29", 2005 = "08-19", 2006 = "08-09", 2007 = "08-28", 2008 = "08-16", 2009 = "08-05", 2010 = "08-24", 2011 = "08-13", 2012 = "08-02", 2013 = "08-20", 2014 = "08-10", 2015 = "08-29", 2016 = "08-18", 2017 = "08-07", 2018 = "08-26", 2019 = "08-15", 2020 = "08-03", 2021 = "08-22", 2022 = "08-11", 2023 = "08-30", 2024 = "08-19", 2025 = "08-09", 2026 = "08-28", 2027 = "08-17", 2028 = "08-05", 2029 = "08-23", 2030 = "08-13", 2031 = "08-02", 2032 = "08-20", 2033 = "08-10", 2034 = "08-29", 2035 = "08-18" }
+kind = "optional"
+except = ["IN-CG", "IN-DH", "IN-GJ", "IN-HR", "IN-MP", "IN-RJ", "IN-UK", "IN-UP"]
+name = { en = "Raksha Bandhan", hi = "रक्षाबंधन" }
+
+[[day]]
+id = "parsi_new_year_4"
+rule = "08-18"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2012-01-01
+until = 2015-12-31
+
+[[day]]
+id = "parsi_new_year_3"
+rule = "08-19"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2008-01-01
+until = 2011-12-31
+
+[[day]]
+id = "ap_varalakshmi_vratam"
+rule = "08-14; if mon,tue,fri then none; if sun,thu then previous fri; if wed,sat then next fri"
+dates = { 2019 = "08-09" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Varalakshmi Vratam", hi = "वरलक्ष्मी व्रतम" }
+since = 2010-01-01
+until = 2025-12-31
+
+[[day]]
+id = "parsi_new_year_2"
+rule = "08-20"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2004-01-01
+until = 2007-12-31
+
+[[day]]
+id = "varalakshmi_vratam"
+rule = "08-14; if mon,tue,fri then none; if sun,thu then previous fri; if wed,sat then next fri"
+dates = { 2019 = "08-09" }
+kind = "optional"
+areas = ["IN-KA", "IN-TS"]
+name = { en = "Varalakshmi Vratam", hi = "वरलक्ष्मी व्रतम" }
+since = 2010-01-01
+until = 2025-12-31
+
+[[day]]
+id = "parsi_new_year"
+rule = "08-21"
+kind = "optional"
+name = { en = "Parsi New Year", hi = "पारसी नव वर्ष" }
+since = 2000-01-01
+until = 2003-12-31
+
+[[day]]
+id = "cg_harchath"
+rule = "table"
+dates = { 2001 = "08-10", 2002 = "08-29", 2003 = "08-18", 2004 = "09-04", 2005 = "08-25", 2006 = "08-14", 2007 = "09-02", 2008 = "08-22", 2009 = "08-12", 2010 = "08-31", 2011 = "08-20", 2012 = "08-08", 2013 = "08-26", 2014 = "08-16", 2015 = "09-03", 2016 = "08-23", 2017 = "08-13", 2018 = "09-01", 2019 = "08-21", 2020 = "08-09", 2021 = "08-28", 2022 = "08-17", 2023 = "09-05", 2024 = "08-24", 2025 = "08-14", 2026 = "09-02", 2027 = "08-23", 2028 = "08-11", 2029 = "08-30", 2030 = "08-19", 2031 = "08-08", 2032 = "08-26", 2033 = "08-16", 2034 = "09-04", 2035 = "08-24" }
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Harchath", hi = "हरछठ" }
+
+[[day]]
+id = "br_hartalika_teej"
+rule = "table"
+dates = { 2001 = "08-21", 2002 = "09-09", 2003 = "08-30", 2004 = "09-17", 2005 = "09-06", 2006 = "08-27", 2007 = "09-14", 2008 = "09-02", 2009 = "08-23", 2010 = "09-10", 2011 = "08-31", 2012 = "09-18", 2013 = "09-08", 2014 = "08-28", 2015 = "09-16", 2016 = "09-04", 2017 = "08-24", 2018 = "09-12", 2019 = "09-01", 2020 = "08-21", 2021 = "09-09", 2022 = "08-30", 2023 = "09-18", 2024 = "09-06", 2025 = "08-26", 2026 = "09-14", 2027 = "09-03", 2028 = "08-22", 2029 = "09-11", 2030 = "08-31", 2031 = "09-19", 2032 = "09-08", 2033 = "08-28", 2034 = "09-15", 2035 = "09-04" }
+kind = "optional"
+areas = ["IN-BR"]
+name = { en = "Hartalika Teej", hi = "हरतालिका तीज" }
+
+[[day]]
+id = "cg_hartalika_teej"
+rule = "table"
+dates = { 2001 = "08-21", 2002 = "09-09", 2003 = "08-30", 2004 = "09-17", 2005 = "09-06", 2006 = "08-27", 2007 = "09-14", 2008 = "09-02", 2009 = "08-23", 2010 = "09-10", 2011 = "08-31", 2012 = "09-18", 2013 = "09-08", 2014 = "08-28", 2015 = "09-16", 2016 = "09-04", 2017 = "08-24", 2018 = "09-12", 2019 = "09-01", 2020 = "08-21", 2021 = "09-09", 2022 = "08-30", 2023 = "09-18", 2024 = "09-06", 2025 = "08-26", 2026 = "09-14", 2027 = "09-03", 2028 = "08-22", 2029 = "09-11", 2030 = "08-31", 2031 = "09-19", 2032 = "09-08", 2033 = "08-28", 2034 = "09-15", 2035 = "09-04" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Hartalika Teej", hi = "हरतालिका तीज" }
+
+[[day]]
+id = "ganesh_chaturthi_2"
+rule = "table"
+dates = { 2001 = "08-22", 2002 = "09-10", 2003 = "08-31", 2004 = "09-18", 2005 = "09-07", 2006 = "08-27", 2007 = "09-15", 2008 = "09-03", 2009 = "08-23", 2010 = "09-11", 2011 = "09-01", 2012 = "09-19", 2013 = "09-09", 2014 = "08-29", 2015 = "09-17", 2016 = "09-05", 2017 = "08-25", 2018 = "09-13", 2019 = "09-02", 2020 = "08-22", 2021 = "09-10", 2022 = "08-31", 2023 = "09-19", 2024 = "09-07", 2025 = "08-27", 2026 = "09-14", 2027 = "09-04", 2028 = "08-23", 2029 = "09-11", 2030 = "09-01", 2031 = "09-20", 2032 = "09-08", 2033 = "08-28", 2034 = "09-16", 2035 = "09-05" }
+kind = "government"
+areas = ["IN-AP", "IN-MP", "IN-OD", "IN-TS"]
+name = { en = "Ganesh Chaturthi", hi = "गणेश चतुर्थी" }
+
+[[day]]
+id = "ganesh_chaturthi_vinayak_chaturthi"
+rule = "table"
+dates = { 2001 = "08-22", 2002 = "09-10", 2003 = "08-31", 2004 = "09-18", 2005 = "09-07", 2006 = "08-27", 2007 = "09-15", 2008 = "09-03", 2009 = "08-23", 2010 = "09-11", 2011 = "09-01", 2013 = "09-09", 2014 = "08-29", 2015 = "09-17", 2016 = "09-05", 2017 = "08-25", 2018 = "09-13", 2019 = "09-02", 2020 = "08-22", 2021 = "09-10", 2022 = "08-31", 2024 = "09-07", 2025 = "08-27", 2026 = "09-14", 2027 = "09-04", 2028 = "08-23", 2029 = "09-11", 2030 = "09-01", 2031 = "09-20", 2032 = "09-08", 2033 = "08-28", 2034 = "09-16", 2035 = "09-05" }
+kind = "optional"
+except = ["IN-DH", "IN-MH"]
+name = { en = "Ganesh Chaturthi / Vinayak Chaturthi", hi = "गणेश चतुर्थी / विनायक चतुर्थी" }
+
+[[day]]
+id = "pb_samvatsari_day"
+rule = "table"
+dates = { 2001 = "08-23", 2002 = "09-11", 2003 = "09-01", 2004 = "09-19", 2005 = "09-08", 2006 = "08-28", 2007 = "09-16", 2008 = "09-04", 2009 = "08-24", 2010 = "09-12", 2011 = "09-02", 2012 = "09-20", 2013 = "09-10", 2014 = "08-30", 2015 = "09-18", 2016 = "09-06", 2017 = "08-26", 2018 = "09-14", 2019 = "09-03", 2020 = "08-23", 2021 = "09-11", 2022 = "09-01", 2023 = "09-20", 2024 = "09-08", 2025 = "08-28", 2026 = "09-15", 2027 = "09-04", 2028 = "08-24", 2029 = "09-12", 2030 = "09-02", 2031 = "09-21", 2032 = "09-09", 2033 = "08-30", 2034 = "09-17", 2035 = "09-06" }
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Samvatsari Day", hi = "संवत्सरी दिवस" }
+
+[[day]]
+id = "mp_dol_gyaras"
+rule = "table"
+dates = { 2001 = "08-29", 2002 = "09-17", 2003 = "09-06", 2004 = "09-24", 2005 = "09-14", 2006 = "09-04", 2007 = "09-23", 2008 = "09-11", 2009 = "08-31", 2010 = "09-18", 2011 = "09-08", 2012 = "09-26", 2013 = "09-15", 2014 = "09-05", 2015 = "09-24", 2016 = "09-13", 2017 = "09-02", 2018 = "09-20", 2019 = "09-09", 2020 = "08-29", 2021 = "09-17", 2022 = "09-06", 2023 = "09-25", 2024 = "09-14", 2025 = "09-03", 2026 = "09-22", 2027 = "09-11", 2028 = "08-30", 2029 = "09-18", 2030 = "09-08", 2031 = "09-27", 2032 = "09-15", 2033 = "09-05", 2034 = "09-24", 2035 = "09-13" }
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Dol Gyaras", hi = "डोल ग्यारस" }
+
+[[day]]
+id = "onam_2"
+rule = "table"
+dates = { 2001 = "08-31", 2002 = "08-21", 2003 = "09-08", 2004 = "08-28", 2005 = "09-15", 2006 = "09-05", 2007 = "08-26", 2008 = "09-12", 2009 = "09-02", 2010 = "08-23", 2011 = "09-09", 2012 = "08-29", 2013 = "09-16", 2014 = "09-07", 2015 = "08-28", 2016 = "09-14", 2017 = "09-04", 2018 = "08-25", 2019 = "09-11", 2020 = "08-31", 2021 = "08-21", 2022 = "09-08", 2023 = "08-29", 2024 = "09-15", 2025 = "09-05", 2026 = "08-26", 2027 = "09-12", 2028 = "09-01", 2029 = "08-22", 2030 = "09-09", 2031 = "08-30", 2032 = "08-20", 2033 = "09-06", 2034 = "08-28", 2035 = "09-14" }
+kind = "optional"
+except = ["IN-AN", "IN-LD"]
+name = { en = "Onam", hi = "ओणम" }
+
+[[day]]
+id = "pb_saragarhi_day"
+rule = "09-12"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Saragarhi Day", hi = "सारागढ़ी दिवस" }
+
+[[day]]
+id = "anant_chaturdashi"
+rule = "table"
+dates = { 2001 = "09-01", 2002 = "09-20", 2003 = "09-09", 2004 = "09-27", 2005 = "09-17", 2006 = "09-07", 2007 = "09-26", 2008 = "09-14", 2009 = "09-03", 2010 = "09-22", 2011 = "09-11", 2012 = "09-29", 2013 = "09-18", 2014 = "09-08", 2015 = "09-27", 2016 = "09-15", 2017 = "09-05", 2018 = "09-24", 2019 = "09-13", 2020 = "09-01", 2021 = "09-20", 2022 = "09-09", 2023 = "09-28", 2024 = "09-17", 2025 = "09-06", 2026 = "09-25", 2027 = "09-14", 2028 = "09-02", 2029 = "09-21", 2030 = "09-11", 2031 = "09-29", 2032 = "09-18", 2033 = "09-08", 2034 = "09-27", 2035 = "09-16" }
+kind = "optional"
+areas = ["IN-BR", "IN-CG", "IN-KA", "IN-MP", "IN-PB", "IN-RJ", "IN-UK", "IN-UP"]
+name = { en = "Anant Chaturdashi", hi = "अनंत चतुर्दशी" }
+
+[[day]]
+id = "jh_vishwakarma_puja"
+rule = "09-17"
+dates = { 2004 = "09-16", 2008 = "09-16", 2012 = "09-16", 2016 = "09-16", 2020 = "09-16", 2024 = "09-16" }
+kind = "government"
+areas = ["IN-JH"]
+name = { en = "Vishwakarma Puja", hi = "विश्वकर्मा पूजा" }
+since = 2001-01-01
+until = 2035-12-31
+
+[[day]]
+id = "vishwakarma_puja"
+rule = "09-17"
+dates = { 2004 = "09-16", 2008 = "09-16", 2012 = "09-16", 2016 = "09-16", 2020 = "09-16", 2024 = "09-16" }
+kind = "optional"
+areas = ["IN-BR", "IN-KA", "IN-KL", "IN-MP", "IN-UP"]
+name = { en = "Vishwakarma Puja", hi = "विश्वकर्मा पूजा" }
+since = 2001-01-01
+until = 2035-12-31
+
+[[day]]
+id = "pb_bhagat_singhs_jayanti"
+rule = "09-28"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Bhagat Singh's Jayanti", hi = "भगत सिंह जयंती" }
+
+[[day]]
+id = "od_mahalaya"
+rule = "table"
+dates = { 2001 = "09-17", 2002 = "10-06", 2003 = "09-25", 2004 = "10-13", 2005 = "10-03", 2006 = "09-22", 2007 = "10-10", 2008 = "09-28", 2009 = "09-18", 2010 = "10-07", 2011 = "09-27", 2012 = "10-15", 2013 = "10-04", 2014 = "09-23", 2015 = "10-12", 2016 = "09-30", 2017 = "09-19", 2018 = "10-08", 2019 = "09-28", 2020 = "09-17", 2021 = "10-06", 2022 = "09-25", 2023 = "10-14", 2024 = "10-02", 2025 = "09-21", 2026 = "10-10", 2027 = "09-29", 2028 = "09-18", 2029 = "10-07", 2030 = "09-27", 2031 = "10-15", 2032 = "10-04", 2033 = "09-23", 2034 = "10-11", 2035 = "10-01" }
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Mahalaya", hi = "महालया" }
+
+[[day]]
+id = "sarva_pitra_moksha_amavasya"
+rule = "table"
+dates = { 2001 = "09-17", 2002 = "10-06", 2003 = "09-25", 2004 = "10-13", 2005 = "10-03", 2006 = "09-22", 2007 = "10-10", 2008 = "09-28", 2009 = "09-18", 2010 = "10-07", 2011 = "09-27", 2012 = "10-15", 2013 = "10-04", 2014 = "09-23", 2015 = "10-12", 2016 = "09-30", 2017 = "09-19", 2018 = "10-08", 2019 = "09-28", 2020 = "09-17", 2021 = "10-06", 2022 = "09-25", 2023 = "10-14", 2024 = "10-02", 2025 = "09-21", 2026 = "10-10", 2027 = "09-29", 2028 = "09-18", 2029 = "10-07", 2030 = "09-27", 2031 = "10-15", 2032 = "10-04", 2033 = "09-23", 2034 = "10-11", 2035 = "10-01" }
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Sarva Pitra Moksha Amavasya", hi = "सर्व पितृ मोक्ष अमावस्या" }
+
+[[day]]
+id = "ts_bathukamma"
+rule = "table"
+dates = { 2010 = "10-07", 2011 = "09-27", 2012 = "10-15", 2013 = "10-04", 2014 = "09-23", 2015 = "10-12", 2016 = "09-30", 2017 = "09-19", 2018 = "10-08", 2019 = "09-28", 2020 = "10-16", 2021 = "10-06", 2022 = "09-25", 2023 = "10-14", 2024 = "10-02", 2025 = "09-21", 2026 = "10-10", 2027 = "09-29", 2028 = "09-18", 2029 = "10-07", 2030 = "09-27", 2031 = "10-15", 2032 = "10-04", 2033 = "09-23", 2034 = "10-11", 2035 = "10-01" }
+kind = "government"
+areas = ["IN-TS"]
+name = { en = "Bathukamma", hi = "बथुकम्मा" }
+
+[[day]]
+id = "maharaj_agrasens_jayanti_2"
+rule = "table"
+dates = { 2001 = "10-17", 2002 = "10-07", 2003 = "09-26", 2004 = "10-14", 2005 = "10-04", 2006 = "09-23", 2007 = "10-12", 2008 = "09-30", 2009 = "09-19", 2010 = "10-08", 2011 = "09-28", 2012 = "10-16", 2013 = "10-05", 2014 = "09-25", 2015 = "10-13", 2016 = "10-01", 2017 = "09-21", 2018 = "10-10", 2019 = "09-29", 2020 = "10-17", 2021 = "10-07", 2022 = "09-26", 2023 = "10-15", 2024 = "10-03", 2025 = "09-22", 2026 = "10-11", 2027 = "09-30", 2028 = "09-19", 2029 = "10-08", 2030 = "09-28", 2031 = "10-17", 2032 = "10-05", 2033 = "09-24", 2034 = "10-13", 2035 = "10-02" }
+kind = "optional"
+areas = ["IN-CH", "IN-MP", "IN-UK", "IN-UP"]
+name = { en = "Maharaj Agrasen's Jayanti", hi = "महाराज अग्रसेन जयंती" }
+
+[[day]]
+id = "mn_mera_chaoren_houba"
+rule = "table"
+dates = { 2001 = "10-17", 2002 = "10-07", 2003 = "09-26", 2004 = "10-14", 2005 = "10-04", 2006 = "09-23", 2007 = "10-12", 2008 = "09-30", 2009 = "09-19", 2010 = "10-08", 2011 = "09-28", 2012 = "10-16", 2013 = "10-05", 2014 = "09-25", 2015 = "10-13", 2016 = "10-01", 2017 = "09-21", 2018 = "10-10", 2019 = "09-29", 2020 = "10-17", 2021 = "10-07", 2022 = "09-26", 2023 = "10-15", 2024 = "10-03", 2025 = "09-22", 2026 = "10-11", 2027 = "09-30", 2028 = "09-19", 2029 = "10-08", 2030 = "09-28", 2031 = "10-17", 2032 = "10-05", 2033 = "09-24", 2034 = "10-13", 2035 = "10-02" }
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Mera Chaoren Houba", hi = "मेरा चाओरेन हौबा" }
+
+[[day]]
+id = "dussehra_saptami"
+rule = "table"
+dates = { 2001 = "10-23", 2002 = "10-12", 2003 = "10-02", 2004 = "10-20", 2005 = "10-10", 2006 = "09-29", 2007 = "10-18", 2008 = "10-06", 2009 = "09-25", 2010 = "10-14", 2011 = "10-03", 2012 = "10-21", 2013 = "10-11", 2014 = "10-01", 2015 = "10-20", 2016 = "10-08", 2017 = "09-27", 2018 = "10-16", 2019 = "10-05", 2020 = "10-22", 2021 = "10-12", 2022 = "10-02", 2023 = "10-21", 2024 = "10-10", 2025 = "09-29", 2026 = "10-18", 2027 = "10-06", 2028 = "09-25", 2029 = "10-13", 2030 = "10-03", 2031 = "10-22", 2032 = "10-11", 2033 = "10-01", 2034 = "10-19", 2035 = "10-08" }
+kind = "optional"
+name = { en = "Dussehra (Saptami)", hi = "दशहरा (सप्तमी)" }
+
+[[day]]
+id = "mahasaptami_2"
+rule = "table"
+dates = { 2001 = "10-23", 2002 = "10-12", 2003 = "10-02", 2004 = "10-20", 2005 = "10-10", 2006 = "09-29", 2007 = "10-18", 2008 = "10-06", 2009 = "09-25", 2010 = "10-14", 2011 = "10-03", 2012 = "10-21", 2013 = "10-11", 2014 = "10-01", 2015 = "10-20", 2016 = "10-08", 2017 = "09-27", 2018 = "10-16", 2019 = "10-05", 2020 = "10-22", 2021 = "10-12", 2022 = "10-02", 2023 = "10-21", 2024 = "10-10", 2025 = "09-29", 2027 = "10-06", 2028 = "09-25", 2029 = "10-13", 2030 = "10-03", 2031 = "10-22", 2032 = "10-11", 2033 = "10-01", 2034 = "10-19", 2035 = "10-08" }
+kind = "government"
+areas = ["IN-BR", "IN-OD"]
+name = { en = "Mahasaptami", hi = "महासप्तमी" }
+
+[[day]]
+id = "ap_durgashtami"
+rule = "table"
+dates = { 2001 = "10-24", 2002 = "10-13", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "09-30", 2007 = "10-19", 2008 = "10-07", 2009 = "09-26", 2010 = "10-15", 2011 = "10-04", 2012 = "10-22", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-09", 2017 = "09-28", 2018 = "10-17", 2019 = "10-06", 2020 = "10-23", 2021 = "10-13", 2022 = "10-03", 2023 = "10-22", 2024 = "10-11", 2025 = "09-30", 2026 = "10-19", 2027 = "10-07", 2028 = "09-26", 2029 = "10-14", 2030 = "10-04", 2031 = "10-23", 2032 = "10-12", 2033 = "10-02", 2034 = "10-20", 2035 = "10-09" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Durgashtami", hi = "दुर्गाष्टमी" }
+
+[[day]]
+id = "dussehra_mahashtami"
+rule = "table"
+dates = { 2001 = "10-24", 2002 = "10-13", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "09-30", 2007 = "10-19", 2008 = "10-07", 2009 = "09-26", 2010 = "10-15", 2011 = "10-04", 2012 = "10-22", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-09", 2017 = "09-28", 2018 = "10-17", 2019 = "10-06", 2020 = "10-23", 2021 = "10-13", 2022 = "10-03", 2023 = "10-22", 2024 = "10-11", 2025 = "09-30", 2026 = "10-19", 2027 = "10-07", 2028 = "09-26", 2029 = "10-14", 2030 = "10-04", 2031 = "10-23", 2032 = "10-12", 2033 = "10-02", 2034 = "10-20", 2035 = "10-09" }
+kind = "optional"
+name = { en = "Dussehra (Mahashtami)", hi = "दशहरा (महाष्टमी)" }
+
+[[day]]
+id = "od_mahashtami"
+rule = "table"
+dates = { 2001 = "10-24", 2002 = "10-13", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "09-30", 2007 = "10-19", 2008 = "10-07", 2009 = "09-26", 2010 = "10-15", 2011 = "10-04", 2012 = "10-22", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-09", 2017 = "09-28", 2018 = "10-17", 2019 = "10-06", 2020 = "10-23", 2021 = "10-13", 2022 = "10-03", 2023 = "10-22", 2024 = "10-11", 2025 = "09-30", 2026 = "10-18", 2027 = "10-07", 2028 = "09-26", 2029 = "10-14", 2030 = "10-04", 2031 = "10-23", 2032 = "10-12", 2033 = "10-02", 2034 = "10-20", 2035 = "10-09" }
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Mahashtami", hi = "महाष्टमी" }
+
+[[day]]
+id = "dussehra_mahanavami_2"
+rule = "table"
+dates = { 2001 = "10-25", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "10-01", 2007 = "10-20", 2008 = "10-08", 2009 = "09-27", 2010 = "10-16", 2011 = "10-05", 2012 = "10-23", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-10", 2017 = "09-29", 2018 = "10-17", 2019 = "10-06", 2020 = "10-24", 2021 = "10-14", 2022 = "10-04", 2023 = "10-23", 2024 = "10-11", 2025 = "10-01", 2026 = "10-19", 2027 = "10-08", 2028 = "09-26", 2029 = "10-15", 2030 = "10-05", 2031 = "10-24", 2032 = "10-13", 2033 = "10-02", 2034 = "10-21", 2035 = "10-10" }
+kind = "optional"
+name = { en = "Dussehra (Mahanavami)", hi = "दशहरा (महानवमी)" }
+
+[[day]]
+id = "od_mahanavami"
+rule = "table"
+dates = { 2001 = "10-25", 2002 = "10-14", 2003 = "10-03", 2004 = "10-21", 2005 = "10-11", 2006 = "10-01", 2007 = "10-20", 2008 = "10-08", 2009 = "09-27", 2010 = "10-16", 2011 = "10-05", 2012 = "10-23", 2013 = "10-12", 2014 = "10-02", 2015 = "10-21", 2016 = "10-10", 2017 = "09-29", 2018 = "10-17", 2019 = "10-06", 2020 = "10-24", 2021 = "10-14", 2022 = "10-04", 2023 = "10-23", 2024 = "10-11", 2025 = "10-01", 2026 = "10-19", 2027 = "10-08", 2028 = "09-26", 2029 = "10-15", 2030 = "10-05", 2031 = "10-24", 2032 = "10-13", 2033 = "10-02", 2034 = "10-21", 2035 = "10-10" }
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Mahanavami", hi = "महानवमी" }
+
+[[day]]
+id = "maharaj_ajmodh_devs_jayanti"
+rule = "table"
+dates = { 2001 = "11-01", 2002 = "10-21", 2003 = "10-10", 2004 = "10-28", 2005 = "10-17", 2006 = "10-07", 2007 = "10-26", 2008 = "10-14", 2009 = "10-04", 2010 = "10-22", 2011 = "10-11", 2012 = "10-29", 2013 = "10-18", 2014 = "10-08", 2015 = "10-27", 2016 = "10-16", 2017 = "10-05", 2018 = "10-24", 2019 = "10-13", 2020 = "10-31", 2021 = "10-20", 2022 = "10-09", 2023 = "10-28", 2024 = "10-17", 2025 = "10-07", 2026 = "10-26", 2027 = "10-15", 2028 = "10-03", 2029 = "10-22", 2030 = "10-11", 2031 = "10-30", 2032 = "10-18", 2033 = "10-08", 2034 = "10-27", 2035 = "10-17" }
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Maharaj Ajmodh Dev's Jayanti" }
+
+[[day]]
+id = "maharshi_valmikis_jayanti_2"
+rule = "table"
+dates = { 2001 = "11-01", 2002 = "10-21", 2003 = "10-10", 2004 = "10-28", 2005 = "10-17", 2006 = "10-07", 2007 = "10-26", 2008 = "10-14", 2009 = "10-04", 2010 = "10-22", 2011 = "10-11", 2012 = "10-29", 2013 = "10-18", 2014 = "10-08", 2015 = "10-27", 2016 = "10-16", 2017 = "10-05", 2018 = "10-24", 2019 = "10-13", 2020 = "10-31", 2021 = "10-20", 2022 = "10-09", 2023 = "10-28", 2024 = "10-17", 2025 = "10-07", 2026 = "10-26", 2027 = "10-15", 2028 = "10-03", 2029 = "10-22", 2030 = "10-11", 2031 = "10-30", 2032 = "10-18", 2033 = "10-08", 2034 = "10-27", 2035 = "10-17" }
+kind = "optional"
+except = ["IN-CH", "IN-HP", "IN-HR", "IN-MP", "IN-PB", "IN-UK"]
+name = { en = "Maharshi Valmiki's Jayanti", hi = "महर्षि वाल्मीकि जयंती" }
+
+[[day]]
+id = "mp_maharshi_valmikis_jayanti"
+rule = "table"
+dates = { 2001 = "11-01", 2002 = "10-21", 2003 = "10-10", 2004 = "10-28", 2005 = "10-17", 2006 = "10-07", 2007 = "10-26", 2008 = "10-14", 2009 = "10-04", 2010 = "10-22", 2011 = "10-11", 2012 = "10-29", 2013 = "10-18", 2014 = "10-08", 2015 = "10-27", 2016 = "10-16", 2017 = "10-05", 2018 = "10-24", 2019 = "10-13", 2020 = "10-31", 2021 = "10-20", 2022 = "10-09", 2023 = "10-28", 2024 = "10-17", 2025 = "10-07", 2026 = "10-26", 2027 = "10-15", 2028 = "10-03", 2029 = "10-22", 2030 = "10-11", 2031 = "10-30", 2032 = "10-18", 2033 = "10-08", 2034 = "10-27", 2035 = "10-17" }
+kind = "government"
+areas = ["IN-MP"]
+name = { en = "Maharshi Valmiki's Jayanti", hi = "महर्षि वाल्मीकि जयंती" }
+
+[[day]]
+id = "sant_guru_tekchand_maharaj_samadhi_utsav"
+rule = "table"
+dates = { 2001 = "11-01", 2002 = "10-21", 2003 = "10-10", 2004 = "10-28", 2005 = "10-17", 2006 = "10-07", 2007 = "10-26", 2008 = "10-14", 2009 = "10-04", 2010 = "10-22", 2011 = "10-11", 2012 = "10-29", 2013 = "10-18", 2014 = "10-08", 2015 = "10-27", 2016 = "10-16", 2017 = "10-05", 2018 = "10-24", 2019 = "10-13", 2020 = "10-31", 2021 = "10-20", 2022 = "10-09", 2023 = "10-28", 2024 = "10-17", 2025 = "10-07", 2026 = "10-26", 2027 = "10-15", 2028 = "10-03", 2029 = "10-22", 2030 = "10-11", 2031 = "10-30", 2032 = "10-18", 2033 = "10-08", 2034 = "10-27", 2035 = "10-17" }
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Sant Guru Tekchand Maharaj Samadhi Utsav" }
+
+[[day]]
+id = "pb_baba_banda_singh_bahadurs_jayanti"
+rule = "10-16"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "Baba Banda Singh Bahadur's Jayanti", hi = "बाबा बंदा सिंह बहादुर जयंती" }
+
+[[day]]
+id = "hp_karwa_chouth"
+rule = "table"
+dates = { 2001 = "11-04", 2002 = "10-24", 2003 = "10-13", 2004 = "10-31", 2005 = "10-20", 2006 = "10-10", 2007 = "10-29", 2008 = "10-17", 2009 = "10-07", 2010 = "10-26", 2011 = "10-15", 2012 = "11-02", 2013 = "10-22", 2014 = "10-11", 2015 = "10-30", 2016 = "10-19", 2017 = "10-08", 2018 = "10-27", 2019 = "10-17", 2020 = "11-04", 2021 = "10-24", 2022 = "10-13", 2023 = "11-01", 2024 = "10-20", 2025 = "10-10", 2026 = "10-29", 2027 = "10-18", 2028 = "10-07", 2029 = "10-26", 2030 = "10-15", 2031 = "11-02", 2032 = "10-21", 2033 = "10-11", 2034 = "10-30", 2035 = "10-20" }
+kind = "optional"
+areas = ["IN-HP"]
+name = { en = "Karwa Chouth", hi = "करवा चौथ" }
+note = { en = "An optional day off for women." }
+
+[[day]]
+id = "karaka_chaturthi_karwa_chouth"
+rule = "table"
+dates = { 2012 = "11-02", 2013 = "10-22", 2014 = "10-11", 2015 = "10-30", 2016 = "10-19", 2017 = "10-08", 2018 = "10-27", 2019 = "10-17", 2020 = "11-04", 2021 = "10-24", 2022 = "10-13", 2023 = "11-01", 2024 = "10-20", 2025 = "10-10", 2026 = "10-29", 2027 = "10-18", 2028 = "10-07", 2029 = "10-26", 2030 = "10-15", 2031 = "11-02", 2032 = "10-21", 2033 = "10-11", 2034 = "10-30", 2035 = "10-20" }
+kind = "optional"
+name = { en = "Karaka Chaturthi (Karwa Chouth)", hi = "करक चतुर्थी (करवा चौथ)" }
+
+[[day]]
+id = "cg_deepavali_south_india"
+rule = "table"
+dates = { 2019 = "10-26", 2020 = "11-13", 2021 = "11-03", 2022 = "10-23", 2023 = "11-11", 2024 = "10-30", 2025 = "10-19", 2026 = "11-07", 2027 = "10-28", 2028 = "10-16", 2029 = "11-04", 2030 = "10-25", 2031 = "11-13", 2032 = "11-01", 2033 = "10-21", 2034 = "11-09", 2035 = "10-29" }
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Deepavali (South India)", hi = "दीपावली (दक्षिण भारत)" }
+
+[[day]]
+id = "naraka_chaturdashi"
+rule = "table"
+dates = { 2001 = "11-14", 2002 = "11-04", 2003 = "10-24", 2004 = "11-11", 2005 = "11-01", 2006 = "10-21", 2007 = "11-08", 2008 = "10-27", 2009 = "10-17", 2010 = "11-05", 2011 = "10-26", 2012 = "11-12", 2013 = "11-02", 2014 = "10-22", 2015 = "11-10", 2016 = "10-29", 2017 = "10-18", 2018 = "11-06", 2019 = "10-27", 2020 = "11-14", 2021 = "11-04", 2022 = "10-24", 2023 = "11-12", 2024 = "10-31", 2025 = "10-20", 2026 = "11-08", 2027 = "10-28", 2028 = "10-17", 2029 = "11-05", 2030 = "10-26", 2031 = "11-13", 2032 = "11-02", 2033 = "10-22", 2034 = "11-09", 2035 = "10-30" }
+kind = "optional"
+name = { en = "Naraka Chaturdashi", hi = "नरक चतुर्दशी" }
+
+[[day]]
+id = "govardhan_puja_2"
+rule = "table"
+dates = { 2001 = "11-15", 2002 = "11-05", 2003 = "10-26", 2004 = "11-13", 2005 = "11-02", 2006 = "10-22", 2007 = "11-10", 2008 = "10-29", 2009 = "10-18", 2010 = "11-06", 2011 = "10-27", 2012 = "11-14", 2013 = "11-04", 2014 = "10-24", 2015 = "11-12", 2016 = "10-31", 2017 = "10-20", 2018 = "11-08", 2019 = "10-28", 2020 = "11-15", 2021 = "11-05", 2022 = "10-25", 2023 = "11-13", 2024 = "11-02", 2025 = "10-22", 2026 = "11-10", 2027 = "10-30", 2028 = "10-18", 2029 = "11-06", 2030 = "10-27", 2031 = "11-15", 2032 = "11-03", 2033 = "10-23", 2034 = "11-11", 2035 = "10-31" }
+kind = "optional"
+except = ["IN-DH", "IN-JH", "IN-MP", "IN-RJ", "IN-UP"]
+name = { en = "Govardhan Puja", hi = "गोवर्धन पूजा" }
+
+[[day]]
+id = "jh_govardhan_puja"
+rule = "table"
+dates = { 2001 = "11-15", 2002 = "11-05", 2003 = "10-26", 2004 = "11-13", 2005 = "11-02", 2006 = "10-22", 2007 = "11-10", 2008 = "10-29", 2009 = "10-18", 2010 = "11-06", 2011 = "10-27", 2012 = "11-14", 2013 = "11-04", 2014 = "10-24", 2015 = "11-12", 2016 = "10-31", 2017 = "10-20", 2018 = "11-08", 2019 = "10-28", 2020 = "11-15", 2021 = "11-05", 2022 = "10-25", 2023 = "11-13", 2024 = "11-02", 2025 = "10-22", 2026 = "11-10", 2027 = "10-30", 2028 = "10-18", 2029 = "11-06", 2030 = "10-27", 2031 = "11-15", 2032 = "11-03", 2033 = "10-23", 2034 = "11-11", 2035 = "10-31" }
+kind = "government"
+areas = ["IN-JH"]
+name = { en = "Govardhan Puja", hi = "गोवर्धन पूजा" }
+
+[[day]]
+id = "bhai_duj_2"
+rule = "table"
+dates = { 2001 = "11-16", 2002 = "11-06", 2003 = "10-27", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "11-11", 2008 = "10-30", 2009 = "10-19", 2010 = "11-07", 2011 = "10-28", 2012 = "11-15", 2013 = "11-05", 2014 = "10-25", 2015 = "11-13", 2016 = "11-01", 2017 = "10-21", 2018 = "11-09", 2019 = "10-29", 2020 = "11-16", 2021 = "11-06", 2022 = "10-26", 2023 = "11-14", 2024 = "11-03", 2025 = "10-23", 2026 = "11-11", 2027 = "10-31", 2028 = "10-19", 2029 = "11-07", 2030 = "10-28", 2031 = "11-16", 2032 = "11-04", 2033 = "10-24", 2034 = "11-12", 2035 = "11-01" }
+kind = "optional"
+except = ["IN-GJ", "IN-JH", "IN-RJ", "IN-UP", "IN-WB"]
+name = { en = "Bhai Duj", hi = "भाई दूज" }
+
+[[day]]
+id = "jh_bhai_duj"
+rule = "table"
+dates = { 2001 = "11-16", 2002 = "11-06", 2003 = "10-27", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "11-11", 2008 = "10-30", 2009 = "10-19", 2010 = "11-07", 2011 = "10-28", 2012 = "11-15", 2013 = "11-05", 2014 = "10-25", 2015 = "11-13", 2016 = "11-01", 2017 = "10-21", 2018 = "11-09", 2019 = "10-29", 2020 = "11-16", 2021 = "11-06", 2022 = "10-26", 2023 = "11-14", 2024 = "11-03", 2025 = "10-23", 2026 = "11-11", 2027 = "10-31", 2028 = "10-19", 2029 = "11-07", 2030 = "10-28", 2031 = "11-16", 2032 = "11-04", 2033 = "10-24", 2034 = "11-12", 2035 = "11-01" }
+kind = "government"
+areas = ["IN-JH"]
+name = { en = "Bhai Duj", hi = "भाई दूज" }
+
+[[day]]
+id = "up_acharya_narendra_devs_jayanti"
+rule = "10-31"
+kind = "optional"
+areas = ["IN-UP"]
+name = { en = "Acharya Narendra Dev's Jayanti", hi = "आचार्य नरेंद्र देव जयंती" }
+
+[[day]]
+id = "up_sardar_vallabhbhai_patels_jayanti"
+rule = "10-31"
+kind = "optional"
+areas = ["IN-UP"]
+name = { en = "Sardar Vallabhbhai Patel's Jayanti", hi = "सरदार वल्लभभाई पटेल जयंती" }
+
+[[day]]
+id = "as_kut"
+rule = "11-01"
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Kut", hi = "कुट" }
+
+[[day]]
+id = "mn_kut"
+rule = "11-01"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Kut", hi = "कुट" }
+
+[[day]]
+id = "pb_new_punjab_day"
+rule = "11-01"
+kind = "optional"
+areas = ["IN-PB"]
+name = { en = "New Punjab Day", hi = "नया पंजाब दिवस" }
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "optional"
+areas = ["IN-GA", "IN-ML", "IN-PY"]
+name = { en = "All Souls' Day", hi = "सर्व आत्माओं का दिवस" }
+
+[[day]]
+id = "chhath_puja_2"
+rule = "table"
+dates = { 2001 = "11-21", 2002 = "11-10", 2003 = "10-30", 2004 = "11-17", 2005 = "11-07", 2006 = "10-28", 2007 = "11-16", 2008 = "11-04", 2009 = "10-24", 2010 = "11-11", 2011 = "11-01", 2012 = "11-19", 2013 = "11-08", 2014 = "10-29", 2015 = "11-17", 2016 = "11-06", 2017 = "10-26", 2018 = "11-13", 2019 = "11-02", 2020 = "11-20", 2021 = "11-10", 2022 = "10-30", 2023 = "11-19", 2024 = "11-07", 2025 = "10-28", 2026 = "11-15", 2027 = "11-04", 2028 = "10-23", 2029 = "11-11", 2030 = "11-01", 2031 = "11-20", 2032 = "11-09", 2033 = "10-29", 2034 = "11-17", 2035 = "11-06" }
+kind = "government"
+areas = ["IN-BR", "IN-CG"]
+name = { en = "Chhath Puja", hi = "छठ पूजा" }
+
+[[day]]
+id = "pratihar_shashthi_or_surya_shashthi_chhath_p"
+rule = "table"
+dates = { 2011 = "11-01", 2012 = "11-19", 2013 = "11-08", 2014 = "10-29", 2015 = "11-17", 2016 = "11-06", 2017 = "10-26", 2018 = "11-13", 2019 = "11-02", 2020 = "11-20", 2021 = "11-10", 2022 = "10-30", 2023 = "11-19", 2024 = "11-07", 2025 = "10-28", 2026 = "11-15", 2027 = "11-04", 2028 = "10-23", 2029 = "11-11", 2030 = "11-01", 2031 = "11-20", 2032 = "11-09", 2033 = "10-29", 2034 = "11-17", 2035 = "11-06" }
+kind = "optional"
+except = ["IN-DH"]
+name = { en = "Pratihar Shashthi or Surya Shashthi (Chhath Puja)", hi = "प्रतिहार षष्ठी या सूर्य षष्ठी (छठ पूजा)" }
+
+[[day]]
+id = "sk_chhath_puja"
+rule = "table"
+dates = { 2001 = "11-21", 2002 = "11-10", 2003 = "10-30", 2004 = "11-17", 2005 = "11-07", 2006 = "10-28", 2007 = "11-16", 2008 = "11-04", 2009 = "10-24", 2010 = "11-11", 2011 = "11-01", 2012 = "11-19", 2013 = "11-08", 2014 = "10-29", 2015 = "11-17", 2016 = "11-06", 2017 = "10-26", 2018 = "11-13", 2019 = "11-02", 2020 = "11-20", 2021 = "11-10", 2022 = "10-30", 2023 = "11-19", 2024 = "11-07", 2025 = "10-28", 2026 = "11-15", 2027 = "11-04", 2028 = "10-23", 2029 = "11-11", 2030 = "11-01", 2031 = "11-20", 2032 = "11-09", 2033 = "10-29", 2034 = "11-17", 2035 = "11-06" }
+kind = "optional"
+areas = ["IN-SK"]
+name = { en = "Chhath Puja", hi = "छठ पूजा" }
+
+[[day]]
+id = "as_wangala_festival"
+rule = "2nd fri in nov"
+dates = { 2025 = "11-07" }
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Wangala Festival", hi = "वांगला उत्सव" }
+
+[[day]]
+id = "ml_wangala_festival"
+rule = "2nd fri in nov"
+dates = { 2025 = "11-07" }
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "Wangala Festival", hi = "वांगला उत्सव" }
+
+[[day]]
+id = "gj_dev_diwali"
+rule = "table"
+dates = { 2001 = "11-30", 2002 = "11-19", 2003 = "11-08", 2004 = "11-26", 2005 = "11-15", 2006 = "11-05", 2007 = "11-24", 2008 = "11-12", 2009 = "11-02", 2010 = "11-21", 2011 = "11-10", 2012 = "11-28", 2013 = "11-17", 2014 = "11-06", 2015 = "11-25", 2016 = "11-14", 2017 = "11-03", 2018 = "11-22", 2019 = "11-12", 2020 = "11-29", 2021 = "11-18", 2022 = "11-07", 2023 = "11-26", 2024 = "11-15", 2025 = "11-05", 2026 = "11-24", 2027 = "11-13", 2028 = "11-01", 2029 = "11-20", 2030 = "11-09", 2031 = "11-28", 2032 = "11-16", 2033 = "11-06", 2034 = "11-25", 2035 = "11-15" }
+kind = "optional"
+areas = ["IN-GJ"]
+name = { en = "Dev Diwali", hi = "देव दीपावली" }
+
+[[day]]
+id = "mp_janjatiya_gaurav_divas"
+rule = "11-15"
+kind = "government"
+areas = ["IN-MP"]
+name = { en = "Janjatiya Gaurav Divas", hi = "जनजातीय गौरव दिवस" }
+
+[[day]]
+id = "up_veerangana_uda_devis_shaheedi_diwas"
+rule = "11-16"
+kind = "optional"
+areas = ["IN-UP"]
+name = { en = "Veerangana Uda Devi's Shaheedi Diwas", hi = "वीरांगना ऊदा देवी शहीदी दिवस" }
+
+[[day]]
+id = "ml_seng_kut_snem"
+rule = "11-23"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "Seng Kut Snem", hi = "सेंग कुट स्नेम" }
+
+[[day]]
+id = "sk_satya_sai_baba_of_puttaparthis_jayanti"
+rule = "11-23"
+kind = "optional"
+areas = ["IN-SK"]
+name = { en = "Satya Sai Baba of Puttaparthi's Jayanti", hi = "पुट्टपर्थी के सत्य साई बाबा जयंती" }
+
+[[day]]
+id = "guru_tegh_bahadurs_shaheedi_diwas_3"
+rule = "11-24"
+kind = "optional"
+except = ["IN-PB", "IN-UK"]
+name = { en = "Guru Tegh Bahadur's Shaheedi Diwas", hi = "गुरु तेग बहादुर का शहीदी दिवस" }
+since = 2004-01-01
+
+[[day]]
+id = "cg_shaheed_veer_narayan_singhs_shaheedi_diwa"
+rule = "12-01"
+kind = "optional"
+areas = ["IN-CG"]
+name = { en = "Shaheed Veer Narayan Singh's Shaheedi Diwas", hi = "शहीद वीर नारायण सिंह शहीदी दिवस" }
+
+[[day]]
+id = "br_rajendra_prasads_jayanti"
+rule = "12-03"
+kind = "optional"
+areas = ["IN-BR"]
+name = { en = "Rajendra Prasad's Jayanti", hi = "राजेंद्र प्रसाद जयंती" }
+
+[[day]]
+id = "mp_vishva_divyang_divas"
+rule = "12-03"
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Vishva Divyang Divas", hi = "विश्व दिव्यांग दिवस" }
+
+[[day]]
+id = "feast_of_immaculate_conception_of_mary"
+rule = "12-08"
+kind = "optional"
+areas = ["IN-GA", "IN-PY"]
+name = { en = "Feast of Immaculate Conception of Mary", hi = "मरियम के निष्कलंक गर्भाधान का पर्व" }
+
+[[day]]
+id = "as_shaheedi_divas"
+rule = "12-10"
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Shaheedi Divas", hi = "शहीदी दिवस" }
+
+[[day]]
+id = "hazarat_alis_birthday"
+rule = "table"
+dates = { 2000 = "10-11", 2001 = "10-01", 2002 = "09-21", 2003 = "09-10", 2004 = "08-30", 2005 = "08-19", 2006 = "08-08", 2007 = "07-28", 2008 = "07-17", 2009 = "07-07", 2010 = "06-26", 2011 = "06-16", 2012 = "06-04", 2013 = "05-24", 2014 = "05-13", 2015 = "05-03", 2016 = "04-21", 2017 = "04-11", 2018 = "04-01", 2019 = "03-21", 2020 = "03-09", 2021 = "02-26", 2022 = "02-15", 2023 = "02-05", 2024 = "01-25", 2025 = "01-14", 2026 = "01-03", 2027 = "12-12", 2028 = "12-01", 2029 = "11-20", 2030 = "11-10", 2031 = "10-30", 2032 = "10-19", 2033 = "10-08", 2034 = "09-27", 2035 = "09-16", 2036 = "09-05", 2037 = "08-25", 2038 = "08-15", 2039 = "08-04", 2040 = "07-23", 2041 = "07-12", 2042 = "07-02", 2043 = "06-21", 2044 = "06-10", 2045 = "05-31", 2046 = "05-20", 2047 = "05-09", 2048 = "04-27", 2049 = "04-16", 2050 = "04-06" }
+estimated = [2000, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "optional"
+name = { en = "Hazarat Ali's Birthday", hi = "हज़रत अली का जन्मदिन" }
+
+[[day]]
+id = "ml_pa_togan_nengminja_sangmas_death_annivers"
+rule = "12-12"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "Pa Togan Nengminja Sangma's Death Anniversary", hi = "पा टोगन नेंगमिंजा संगमा की पुण्यतिथि" }
+
+[[day]]
+id = "mn_nupi_lal"
+rule = "12-12"
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Nupi-Lal", hi = "नूपी-लाल" }
+
+[[day]]
+id = "dattatreyas_jayanti"
+rule = "table"
+dates = { 2001 = "12-29", 2002 = "12-19", 2003 = "12-08", 2004 = "12-26", 2005 = "12-15", 2006 = "12-04", 2007 = "12-23", 2008 = "12-12", 2009 = "12-01", 2010 = "12-20", 2011 = "12-10", 2012 = "12-27", 2013 = "12-16", 2014 = "12-06", 2015 = "12-24", 2016 = "12-13", 2017 = "12-03", 2018 = "12-22", 2019 = "12-11", 2020 = "12-29", 2021 = "12-18", 2022 = "12-07", 2023 = "12-26", 2024 = "12-14", 2025 = "12-04", 2026 = "12-23", 2027 = "12-13", 2028 = "12-01", 2029 = "12-20", 2030 = "12-09", 2031 = "12-28", 2032 = "12-16", 2033 = "12-05", 2034 = "12-24", 2035 = "12-14" }
+kind = "optional"
+areas = ["IN-CG", "IN-MP"]
+name = { en = "Dattatreya's Jayanti", hi = "दत्तात्रेय जयंती" }
+
+[[day]]
+id = "cg_guru_ghasidass_jayanti"
+rule = "12-18"
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Guru Ghasidas's Jayanti", hi = "गुरु घासीदास जयंती" }
+
+[[day]]
+id = "ml_u_soso_thamas_death_anniversary"
+rule = "12-18"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "U Soso Thama's Death Anniversary", hi = "यू सोसो थामा की पुण्यतिथि" }
+
+[[day]]
+id = "mp_guru_ghasidass_jayanti"
+rule = "12-18"
+kind = "optional"
+areas = ["IN-MP"]
+name = { en = "Guru Ghasidas's Jayanti", hi = "गुरु घासीदास जयंती" }
+
+[[day]]
+id = "up_chaudhary_charan_singhs_jayanti"
+rule = "12-23"
+kind = "optional"
+areas = ["IN-UP"]
+name = { en = "Chaudhary Charan Singh's Jayanti", hi = "चौधरी चरण सिंह जयंती" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "optional"
+except = ["IN-MZ"]
+name = { en = "Christmas Eve", hi = "क्रिसमस की पूर्व संध्या" }
+since = 2003-01-01
+
+[[day]]
+id = "ml_christmas_festival"
+rule = "12-24"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "Christmas Festival", hi = "क्रिसमस पर्व" }
+
+[[day]]
+id = "ap_boxing_day"
+rule = "12-26"
+kind = "optional"
+areas = ["IN-AP"]
+name = { en = "Boxing Day", hi = "बॉक्सिंग डे" }
+
+[[day]]
+id = "ar_lingri_niki_sii_donyi_polo_yullo"
+rule = "12-26"
+kind = "optional"
+areas = ["IN-AR"]
+name = { en = "Lingri Niki Sii Donyi Polo Yullo", hi = "लिंगरी निकी सी डोनी पोलो युल्लो" }
+
+[[day]]
+id = "ch_jor_mela_fatehgarh_sahib"
+rule = "12-26"
+kind = "optional"
+areas = ["IN-CH"]
+name = { en = "Jor Mela Fatehgarh Sahib", hi = "जोड़ मेला फतेहगढ़ साहिब" }
+
+[[day]]
+id = "hr_shaheed_udham_singhs_jayanti"
+rule = "12-26"
+kind = "optional"
+areas = ["IN-HR"]
+name = { en = "Shaheed Udham Singh's Jayanti", hi = "शहीद ऊधम सिंह जयंती" }
+
+[[day]]
+id = "ml_christmas_festival_2"
+rule = "12-26"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "Christmas Festival", hi = "क्रिसमस पर्व" }
+
+[[day]]
+id = "mn_post_christmas"
+rule = "12-26"
+kind = "optional"
+areas = ["IN-MN"]
+name = { en = "Post Christmas", hi = "क्रिसमस के बाद का दिन" }
+
+[[day]]
+id = "shab_i_miraj_2"
+rule = "table"
+dates = { 2027 = "12-26" }
+estimated = [2027]
+kind = "optional"
+areas = ["IN-AP", "IN-LA", "IN-LD", "IN-TS"]
+name = { en = "Shab-I-Miraj", hi = "शब-ए-मेराज" }
+
+[[day]]
+id = "ts_boxing_day"
+rule = "12-26"
+kind = "government"
+areas = ["IN-TS"]
+name = { en = "Boxing Day", hi = "बॉक्सिंग डे" }
+
+[[day]]
+id = "ch_jor_mela_fatehgarh_sahib_2"
+rule = "12-27"
+kind = "optional"
+areas = ["IN-CH"]
+name = { en = "Jor Mela Fatehgarh Sahib", hi = "जोड़ मेला फतेहगढ़ साहिब" }
+
+[[day]]
+id = "ml_christmas_festival_3"
+rule = "12-27"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "Christmas Festival", hi = "क्रिसमस पर्व" }
+
+[[day]]
+id = "mz_post_christmas_day_3"
+rule = "12-27"
+kind = "optional"
+areas = ["IN-MZ"]
+name = { en = "Post Christmas (Day 3)", hi = "क्रिसमस के बाद का दिन (तीसरा दिन)" }
+
+[[day]]
+id = "ch_jor_mela_fatehgarh_sahib_3"
+rule = "12-28"
+kind = "optional"
+areas = ["IN-CH"]
+name = { en = "Jor Mela Fatehgarh Sahib", hi = "जोड़ मेला फतेहगढ़ साहिब" }
+
+[[day]]
+id = "mz_post_christmas_day_4"
+rule = "12-28"
+kind = "optional"
+areas = ["IN-MZ"]
+name = { en = "Post Christmas (Day 4)", hi = "क्रिसमस के बाद का दिन (चौथा दिन)" }
+
+[[day]]
+id = "an_first_flag_hoisting_of_independent_india_"
+rule = "12-30"
+kind = "optional"
+areas = ["IN-AN"]
+name = { en = "First Flag Hoisting of Independent India by Netaji Subhas Chandra Bose", hi = "नेताजी सुभाष चंद्र बोस द्वारा स्वतंत्र भारत में प्रथम ध्वजारोहण" }
+
+[[day]]
+id = "ml_u_kiang_nongbahs_death_anniversary"
+rule = "12-30"
+kind = "government"
+areas = ["IN-ML"]
+name = { en = "U Kiang Nongbah's Death Anniversary", hi = "यू कियांग नोंगबह की पुण्यतिथि" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "optional"
+areas = ["IN-GA", "IN-MN"]
+name = { en = "New Year's Eve", hi = "नववर्ष की पूर्व संध्या" }
+
+[[day]]
+id = "ap_bhogi_3"
+rule = "table"
+dates = { 2007 = "01-14", 2008 = "01-14", 2009 = "01-13", 2010 = "01-13", 2011 = "01-14", 2012 = "01-14", 2013 = "01-13", 2014 = "01-13", 2035 = "01-14" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Bhogi", hi = "भोगी" }
+
+[[day]]
+id = "ap_kanuma_3"
+rule = "table"
+dates = { 2007 = "01-16", 2008 = "01-16", 2009 = "01-15", 2010 = "01-15", 2011 = "01-16", 2012 = "01-16", 2013 = "01-15", 2014 = "01-15", 2035 = "01-16" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Kanuma", hi = "कनुमा" }
+
+[[day]]
+id = "ap_maha_shivaratri"
+rule = "table"
+dates = { 2003 = "03-01", 2009 = "02-23", 2010 = "02-12", 2013 = "03-10", 2014 = "02-27", 2015 = "02-17", 2016 = "03-07", 2020 = "02-21", 2021 = "03-11", 2023 = "02-18", 2024 = "03-08", 2026 = "02-15" }
+kind = "government"
+areas = ["IN-AP"]
+name = { en = "Maha Shivaratri", hi = "महाशिवरात्रि" }
+
+[[day]]
+id = "as_sati_sadhani_divas_3"
+rule = "table"
+dates = { 2018 = "04-21", 2019 = "04-21" }
+kind = "optional"
+areas = ["IN-AS"]
+name = { en = "Sati Sadhani Divas", hi = "सती साधनी दिवस" }
+
+[[day]]
+id = "basant_panchami"
+rule = "table"
+dates = { 2013 = "02-15" }
+kind = "optional"
+name = { en = "Basant Panchami", hi = "बसंत पंचमी" }
+
+[[day]]
+id = "br_chehlum_2"
+rule = "table"
+dates = { 2013 = "12-24", 2045 = "12-30" }
+estimated = [2013, 2045]
+kind = "government"
+areas = ["IN-BR"]
+name = { en = "Chehlum", hi = "चेहल्लुम" }
+
+[[day]]
+id = "br_mahasaptami"
+rule = "table"
+dates = { 2026 = "10-18" }
+kind = "government"
+areas = ["IN-BR"]
+name = { en = "Mahasaptami", hi = "महासप्तमी" }
+
+[[day]]
+id = "cg_cherchera_2"
+rule = "table"
+dates = { 2009 = "12-31", 2028 = "12-31" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Cherchera" }
+
+[[day]]
+id = "cg_maa_shakambharis_jayanti_2"
+rule = "table"
+dates = { 2009 = "12-31", 2028 = "12-31" }
+kind = "government"
+areas = ["IN-CG"]
+name = { en = "Maa Shakambhari's Jayanti" }
+
+[[day]]
+id = "chehlum_2"
+rule = "table"
+dates = { 2013 = "12-24", 2045 = "12-30" }
+estimated = [2013, 2045]
+kind = "optional"
+areas = ["IN-UK", "IN-UP"]
+name = { en = "Chehlum", hi = "चेहल्लुम" }
+
+[[day]]
+id = "deepavali_south_india"
+rule = "table"
+dates = { 2001 = "11-13", 2002 = "11-03", 2003 = "10-24", 2004 = "11-11", 2005 = "10-31", 2006 = "10-20", 2007 = "11-08", 2008 = "10-27", 2009 = "10-16", 2010 = "11-04", 2011 = "10-25", 2012 = "11-12", 2013 = "11-02", 2014 = "10-22", 2015 = "11-10", 2016 = "10-29", 2017 = "10-18", 2018 = "11-06" }
+kind = "optional"
+name = { en = "Deepavali (South India)", hi = "दीपावली (दक्षिण भारत)" }
+
+[[day]]
+id = "eid_e_ghadeer_2"
+rule = "table"
+dates = { 2007 = "12-29", 2040 = "12-23" }
+estimated = [2007, 2040]
+kind = "optional"
+areas = ["IN-AP", "IN-LA", "IN-TS"]
+name = { en = "Eid-e-Ghadeer", hi = "ईद-ए-गदीर" }
+
+[[day]]
+id = "ganesh_chaturthi_3"
+rule = "table"
+dates = { 2012 = "09-19", 2023 = "09-19" }
+kind = "optional"
+except = ["IN-AP", "IN-GA", "IN-KA", "IN-LD", "IN-MH", "IN-MP", "IN-OD", "IN-PY", "IN-TN", "IN-TS"]
+name = { en = "Ganesh Chaturthi", hi = "गणेश चतुर्थी" }
+
+[[day]]
+id = "gj_vassi_uttarayan_3"
+rule = "table"
+dates = { 2007 = "01-16", 2008 = "01-16", 2009 = "01-15", 2010 = "01-15", 2011 = "01-16", 2012 = "01-16", 2013 = "01-15", 2014 = "01-15", 2035 = "01-16" }
+kind = "optional"
+areas = ["IN-GJ"]
+name = { en = "Vassi Uttarayan", hi = "वासी उत्तरायण" }
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_6"
+rule = "table"
+dates = { 2017 = "12-25", 2022 = "12-29", 2025 = "12-27", 2030 = "12-31" }
+kind = "optional"
+except = ["IN-CH", "IN-PB"]
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_7"
+rule = "table"
+dates = { 2011 = "01-05" }
+kind = "optional"
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+
+[[day]]
+id = "guru_gobind_singhs_jayanti_8"
+rule = "table"
+dates = { 2011 = "12-31" }
+kind = "optional"
+name = { en = "Guru Gobind Singh's Jayanti", hi = "गुरु गोविंद सिंह का जन्मदिन" }
+
+[[day]]
+id = "guru_rabindranaths_jayanti_2"
+rule = "table"
+dates = { 2008 = "05-08" }
+kind = "optional"
+name = { en = "Guru Rabindranath's Jayanti", hi = "गुरु रवींद्रनाथ जयंती" }
+
+[[day]]
+id = "guru_tegh_bahadurs_shaheedi_diwas_4"
+rule = "table"
+dates = { 2002 = "12-08", 2003 = "11-28" }
+kind = "optional"
+except = ["IN-PB", "IN-UK"]
+name = { en = "Guru Tegh Bahadur's Shaheedi Diwas", hi = "गुरु तेग बहादुर का शहीदी दिवस" }
+
+[[day]]
+id = "hazarat_alis_birthday_2"
+rule = "table"
+dates = { 2026 = "12-23" }
+kind = "optional"
+name = { en = "Hazarat Ali's Birthday", hi = "हज़रत अली का जन्मदिन" }
+
+[[day]]
+id = "holi_3"
+rule = "table"
+dates = { 2002 = "03-29", 2011 = "03-20" }
+kind = "optional"
+except = ["IN-MH"]
+name = { en = "Holi", hi = "होली" }
+
+[[day]]
+id = "jamat_ul_vida_2"
+rule = "table"
+dates = { 2000 = "12-22", 2032 = "12-31" }
+estimated = [2000, 2032]
+kind = "optional"
+name = { en = "Jamat-Ul-Vida", hi = "जमात-उल-विदा" }
+
+[[day]]
+id = "janmashtami_smarta"
+rule = "table"
+dates = { 2007 = "09-03", 2008 = "08-28", 2020 = "08-11", 2021 = "08-30", 2022 = "08-18", 2023 = "09-06", 2025 = "08-15" }
+kind = "optional"
+name = { en = "Janmashtami (Smarta)", hi = "जन्माष्टमी (स्मार्त)" }
+
+[[day]]
+id = "janmashtami_vaishnava_2"
+rule = "table"
+dates = { 2008 = "08-24", 2017 = "08-15" }
+kind = "optional"
+name = { en = "Janmashtami (Vaishnava)", hi = "जन्माष्टमी (वैष्णव)" }
+
+[[day]]
+id = "kanuma_3"
+rule = "table"
+dates = { 2007 = "01-16", 2008 = "01-16", 2009 = "01-15", 2010 = "01-15", 2011 = "01-16", 2012 = "01-16", 2013 = "01-15", 2014 = "01-15", 2035 = "01-16" }
+kind = "optional"
+areas = ["IN-PY", "IN-TS"]
+name = { en = "Kanuma", hi = "कनुमा" }
+
+[[day]]
+id = "la_eid_e_ghadeer"
+rule = "table"
+dates = { 2026 = "06-04" }
+kind = "optional"
+areas = ["IN-LA"]
+name = { en = "Eid-e-Ghadeer", hi = "ईद-ए-गदीर" }
+
+[[day]]
+id = "lohri"
+rule = "table"
+dates = { 2020 = "01-14", 2021 = "01-13", 2022 = "01-13", 2024 = "01-13" }
+kind = "optional"
+name = { en = "Lohri", hi = "लोहड़ी" }
+
+[[day]]
+id = "magh_bihu_6"
+rule = "table"
+dates = { 2021 = "01-14", 2022 = "01-14", 2029 = "01-14" }
+kind = "optional"
+except = ["IN-AS", "IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+
+[[day]]
+id = "magh_bihu_7"
+rule = "table"
+dates = { 2023 = "01-14" }
+kind = "optional"
+except = ["IN-DH"]
+name = { en = "Magh Bihu", hi = "माघ बिहू" }
+
+[[day]]
+id = "maha_shivaratri_2"
+rule = "table"
+dates = { 2003 = "03-01", 2009 = "02-23", 2010 = "02-12", 2013 = "03-10", 2014 = "02-27", 2015 = "02-17", 2016 = "03-07", 2020 = "02-21", 2021 = "03-11", 2023 = "02-18", 2024 = "03-08", 2026 = "02-15" }
+kind = "optional"
+except = ["IN-AP"]
+name = { en = "Maha Shivaratri", hi = "महाशिवरात्रि" }
+
+[[day]]
+id = "makar_sankranti_6"
+rule = "table"
+dates = { 2007 = "01-15", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2035 = "01-15" }
+kind = "government"
+areas = ["IN-AP", "IN-JH"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+
+[[day]]
+id = "makar_sankranti_9"
+rule = "table"
+dates = { 2007 = "01-15", 2008 = "01-15", 2009 = "01-14", 2010 = "01-14", 2011 = "01-15", 2012 = "01-15", 2013 = "01-14", 2014 = "01-14", 2035 = "01-15" }
+kind = "optional"
+except = ["IN-AP", "IN-DH", "IN-JH", "IN-KA", "IN-LD", "IN-SK"]
+name = { en = "Makar Sankranti", hi = "मकर संक्रांति" }
+
+[[day]]
+id = "mn_gaan_ngai_2"
+rule = "table"
+dates = { 2009 = "12-30", 2017 = "12-31", 2028 = "12-29" }
+kind = "government"
+areas = ["IN-MN"]
+name = { en = "Gaan-Ngai", hi = "गान-ङ्गाई" }
+
+[[day]]
+id = "od_mahasaptami"
+rule = "table"
+dates = { 2026 = "10-17" }
+kind = "government"
+areas = ["IN-OD"]
+name = { en = "Mahasaptami", hi = "महासप्तमी" }
+
+[[day]]
+id = "pongal_8"
+rule = "table"
+dates = { 2026 = "01-14" }
+kind = "optional"
+except = ["IN-DH"]
+name = { en = "Pongal", hi = "पोंगल" }
+
+[[day]]
+id = "py_kanuma"
+rule = "table"
+dates = { 2026 = "01-16" }
+kind = "optional"
+areas = ["IN-PY"]
+name = { en = "Kanuma", hi = "कनुमा" }
+
+[[day]]
+id = "ram_navami_3"
+rule = "table"
+dates = { 2002 = "04-21", 2012 = "04-01", 2018 = "03-25", 2022 = "04-10", 2025 = "04-06", 2029 = "04-22" }
+kind = "optional"
+name = { en = "Ram Navami", hi = "रामनवमी" }
+
+[[day]]
+id = "shri_panchami"
+rule = "table"
+dates = { 2013 = "02-14" }
+kind = "optional"
+name = { en = "Shri Panchami", hi = "श्री पंचमी" }
+
+[[day]]
+id = "ts_bonalu"
+rule = "07-23; if fri then none; if sun,wed,thu then previous mon; if tue,sat then next mon"
+kind = "government"
+areas = ["IN-TS"]
+name = { en = "Bonalu", hi = "बोनालु" }
+since = 2019-01-01
+until = 2025-12-31
+
+[[day]]
+id = "ts_kanuma"
+rule = "table"
+dates = { 2026 = "01-15" }
+kind = "optional"
+areas = ["IN-TS"]
+name = { en = "Kanuma", hi = "कनुमा" }
+
+[[day]]
+id = "vaisakhi_4"
+rule = "table"
+dates = { 2001 = "04-13" }
+kind = "optional"
+except = ["IN-HR", "IN-PB"]
+name = { en = "Vaisakhi", hi = "वैसाखी" }
+
+[[day]]
+id = "vinayak_chaturthi"
+rule = "table"
+dates = { 2012 = "08-21", 2023 = "08-20" }
+kind = "optional"
+except = ["IN-MH"]
+name = { en = "Vinayak Chaturthi", hi = "विनायक चतुर्थी" }

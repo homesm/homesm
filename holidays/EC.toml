@@ -1,0 +1,163 @@
+# The holidays of Ecuador, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Ecuador
+# - https://web.archive.org/web/20250428092005/https://biblioteca.defensoria.gob.ec/bitstream/37000/3364/1/Código%20de%20Trabajo%20(04-11-2021)
+# - https://web.archive.org/web/20260104133956/https://files.eluniverso.com/archivos/2017/05/ro-sup-906-ref-serv-pub-cod-tra-20-12-2016.pdf
+# - https://web.archive.org/web/20181231193947/https://www.turismo.gob.ec/wp-content/uploads/2018/06/CALENDARIO-FERIADOS2018.pdf
+# - https://web.archive.org/web/20220707173738/https://www.turismo.gob.ec/wp-content/uploads/2019/01/FERIADOS-2019.pdf
+# - https://web.archive.org/web/20210425014244/https://www.turismo.gob.ec/wp-content/uploads/2020/03/CALENDARIO-DE-FERIADOS.pdf
+# - https://web.archive.org/web/20220127234055/https://www.turismo.gob.ec/wp-content/uploads/2022/01/FERIADOS-NACIONALES_2022.pdf
+# - https://web.archive.org/web/20250806025223/https://www.turismo.gob.ec/wp-content/uploads/2023/12/CALENDARIO-FERIADOS-2023-2025-06-12-2022-.pdf
+
+format = 1
+country = "EC"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20250428092005/https://biblioteca.defensoria.gob.ec/bitstream/37000/3364/1/Código%20de%20Trabajo%20(04-11-2021)"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "EC"
+name = { es = "Ecuador", en = "Ecuador" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "carnival"
+rule = "easter -48"
+kind = "public"
+name = { es = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "carnival_2"
+rule = "easter -47"
+kind = "public"
+name = { es = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-05; if tue,fri then none; if sun,mon,wed then previous fri; if thu,sat then previous mon"
+kind = "public"
+name = { es = "Día del Trabajo (observado)", en = "Labour Day (observed)" }
+since = 2018-01-01
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "the_battle_of_pichincha"
+rule = "05-24"
+kind = "public"
+name = { es = "Batalla de Pichincha", en = "The Battle of Pichincha" }
+
+[[day]]
+id = "declaration_of_independence_of_quito_observe"
+rule = "08-14; if tue,fri then none; if sun,mon,wed then previous fri; if thu,sat then previous mon"
+kind = "public"
+name = { es = "Primer Grito de Independencia (observado)", en = "Declaration of Independence of Quito (observed)" }
+since = 2017-01-01
+
+[[day]]
+id = "declaration_of_independence_of_quito"
+rule = "08-10"
+kind = "public"
+name = { es = "Primer Grito de Independencia", en = "Declaration of Independence of Quito" }
+
+[[day]]
+id = "independence_of_guayaquil_observed"
+rule = "10-05; if mon,thu then none; if wed,fri then next mon; if sun,tue,sat then next fri"
+kind = "public"
+name = { es = "Independencia de Guayaquil (observado)", en = "Independence of Guayaquil (observed)" }
+since = 2018-01-01
+
+[[day]]
+id = "independence_of_guayaquil"
+rule = "10-09"
+kind = "public"
+name = { es = "Independencia de Guayaquil", en = "Independence of Guayaquil" }
+
+[[day]]
+id = "independence_of_cuenca_observed"
+rule = "11-01; if sun,tue,wed,sat then none; if fri then +3"
+kind = "public"
+name = { es = "Independencia de Cuenca (observado)", en = "Independence of Cuenca (observed)" }
+since = 2018-01-01
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "public"
+name = { es = "Día de Difuntos", en = "All Souls' Day" }
+
+[[day]]
+id = "independence_of_cuenca"
+rule = "11-03"
+kind = "public"
+name = { es = "Independencia de Cuenca", en = "Independence of Cuenca" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { es = "Navidad (observado)", en = "Christmas Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { es = "Año Nuevo (observado)", en = "New Year's Day (observed)" }
+since = 2016-01-01
+
+[[day]]
+id = "all_souls_day_observed"
+rule = "11-01; if sun,mon,wed,thu then none; if tue,sat then +3"
+kind = "public"
+name = { es = "Día de Difuntos (observado)", en = "All Souls' Day (observed)" }
+since = 2019-01-01
+
+[[day]]
+id = "the_battle_of_pichincha_observed"
+rule = "05-21; if tue,fri then none; if sun,mon,wed then next fri; if thu,sat then next mon"
+kind = "public"
+name = { es = "Batalla de Pichincha (observado)", en = "The Battle of Pichincha (observed)" }
+since = 2017-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { es = "Día del Padre", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

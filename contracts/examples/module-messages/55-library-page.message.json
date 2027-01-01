@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 81,
+  "result": {
+    "container": "1$4",
+    "total": 3,
+    "start": 0,
+    "items": [
+      { "id": "1$4$12", "title": "Kind of Blue", "folder": true, "count": 5 },
+      { "id": "1$4$13", "title": "So What", "folder": false, "kind": "audio", "url": "http://192.168.1.40:50002/m/MP3/13.mp3", "mime": "audio/mpeg", "artist": "Miles Davis", "album": "Kind of Blue", "duration_s": 562 },
+      { "id": "1$4$14", "title": "Holiday 2026", "folder": false, "kind": "video", "url": "http://192.168.1.40:50002/v/MP4/14.mp4", "mime": "video/mp4" }
+    ]
+  }
+}

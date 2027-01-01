@@ -1,0 +1,11 @@
+{
+  "id": "c_447",
+  "at": "2026-11-28T16:20:05.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "energy_settings.changed",
+  "subject": { "kind": "energy_settings", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": { "format": 1, "phases_apart": false },
+  "after": { "format": 1, "phases_apart": false, "main_fuse": { "amps": 25, "phases": 3, "volts": 230 } }
+}

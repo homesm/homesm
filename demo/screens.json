@@ -1,0 +1,3383 @@
+[
+  {
+    "at": "setup",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/system/screen",
+        "body": {
+          "format": 2,
+          "look": { "mode": "light" },
+          "favourites": ["sim:living_ceiling", "sim:reading_lamp", "sim:kitchen_lamp", "sim:front_door_lock", "sim:living_speaker"],
+          "rooms": { "move": [{ "id": "{garden}", "after": "{first_floor}" }] }
+        }
+      },
+      { "method": "PUT", "path": "/people/{eva}/multihome", "body": { "on": true } }
+    ]
+  },
+  {
+    "at": "-117d 21:20",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/menu/presets",
+        "body": {
+          "name": "Children",
+          "menu": ["energy", "places", "automation", "devices"],
+          "settings": ["technical", "networks", "tokens", "signin", "assistants"],
+          "home_screen": ["edit", "more_options"],
+          "groups": ["g_young_ones"]
+        },
+        "keep": "menu_children"
+      },
+      {
+        "method": "POST",
+        "path": "/menu/presets",
+        "body": {
+          "name": "Simple",
+          "menu": ["plan", "energy", "places", "automation", "devices", "people"],
+          "settings": ["technical", "networks", "backup", "connection", "tokens", "assistants"],
+          "home_screen": ["more_options"],
+          "groups": ["g_inner_circle", "g_guests"]
+        },
+        "keep": "menu_simple"
+      },
+      {
+        "method": "PUT",
+        "path": "/menu",
+        "body": {
+          "order": ["home", "homes", "calendar", "lists", "chat", "energy", "plan", "automation", "places", "devices", "people", "settings"],
+          "screens": { "phone": { "hidden": ["places", "devices"], "order": ["home", "calendar", "lists", "chat", "plan"] } }
+        }
+      }
+    ]
+  },
+  {
+    "at": "-106d 20:35",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/panels",
+        "body": { "name": "Kitchen", "start": "calendar", "calendar": { "days": 5, "chores": true, "reminders": true, "view": "board" }, "clock": true },
+        "keep": "panel_kitchen"
+      },
+      {
+        "method": "PUT",
+        "path": "/panels/{panel_kitchen}/screen",
+        "body": {
+          "format": 2,
+          "favourites": [
+            { "id": "c_devh0", "type": "device", "device": "{day_note.id}", "size": "wide" },
+            { "id": "c_fch1", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+            { "id": "c_devh2", "type": "device", "device": "{dinner_button.id}" },
+            { "id": "c_devh3", "type": "device", "device": "sim:kitchen_lamp" },
+            { "id": "c_devh4", "type": "device", "device": "sim:counter_strip" },
+            { "id": "c_lih5", "type": "list", "device": "{shopping.id}", "size": "large" },
+            { "id": "c_agqh6", "type": "agenda", "size": "large", "options": { "days": 2 } },
+            { "id": "c_meh7", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+            { "id": "c_devh8", "type": "device", "device": "sim:coffee_maker" },
+            { "id": "c_devh9", "type": "device", "device": "sim:dishwasher" },
+            { "id": "c_devha", "type": "device", "device": "sim:kitchen_kettle" }
+          ],
+          "page_order": { "move": [{ "id": "children" }], "hide": ["energy", "guests"] }
+        }
+      },
+      { "method": "POST", "path": "/panels", "body": { "name": "Hall", "start": "home", "clock": true }, "keep": "panel_hall" },
+      {
+        "method": "PUT",
+        "path": "/panels/{panel_hall}/screen",
+        "body": {
+          "format": 2,
+          "pages": [
+            {
+              "id": "door",
+              "name": "By the door",
+              "icon": "door",
+              "add": [
+                { "id": "c_clhhb", "type": "clock", "size": "wide" },
+                { "id": "c_fchc", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+                { "id": "c_devhd", "type": "device", "device": "sim:front_door_lock" },
+                { "id": "c_devhe", "type": "device", "device": "sim:alarm" },
+                { "id": "c_aghhf", "type": "agenda", "size": "large", "options": { "days": 1 } },
+                { "id": "c_camhg", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "large", "name": "Front door" },
+                {
+                  "id": "c_fihh",
+                  "type": "filter",
+                  "place": "p_home",
+                  "name": "Still open",
+                  "options": { "kind": "contact_sensor", "state": "open" }
+                },
+                { "id": "c_gphi", "type": "group", "place": "p_home", "name": "All lights", "options": { "kind": "light" } },
+                { "id": "c_devhj", "type": "device", "device": "{guest_mode.id}" },
+                { "id": "c_devhk", "type": "device", "device": "sim:gate" },
+                { "id": "c_devhl", "type": "device", "device": "sim:garage_door" },
+                { "id": "c_devhm", "type": "device", "device": "sim:hall_lamp" },
+                { "id": "c_runhn", "type": "button", "name": "Good night", "options": { "routine": "good_night" } }
+              ]
+            }
+          ],
+          "page_order": { "move": [{ "id": "door" }], "hide": ["energy"] }
+        }
+      },
+      { "method": "PATCH", "path": "/panels/{panel_hall}", "body": { "start": "page", "page": "door" } }
+    ]
+  },
+  {
+    "at": "-104d 21:05",
+    "as": "mark",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/menu",
+        "body": { "folded": true, "technical": true, "order": ["home", "energy", "plan", "automation", "devices"] }
+      },
+      {
+        "method": "PUT",
+        "path": "/people/{mark}/screen",
+        "body": {
+          "format": 2,
+          "favourites": [
+            { "id": "c_enmf9", "type": "energy", "size": "wide" },
+            {
+              "id": "c_devfa",
+              "type": "device",
+              "device": "sim:car",
+              "size": "wide",
+              "options": { "show": [{ "capability": "vehicle", "value": "charge_level" }, { "capability": "vehicle", "value": "range" }] }
+            },
+            {
+              "id": "c_gafb",
+              "type": "gauge",
+              "device": "sim:home_battery",
+              "part": "main",
+              "name": "Battery",
+              "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+            },
+            { "id": "c_devfc", "type": "device", "device": "sim:garage_door" },
+            { "id": "c_devfd", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+            { "id": "c_life", "type": "list", "device": "{house.id}", "size": "wide" },
+            { "id": "c_devff", "type": "device", "device": "sim:speed_test", "name": "Internet" },
+            { "id": "c_devfg", "type": "device", "device": "sim:nas" },
+            { "id": "c_devfh", "type": "device", "device": "sim:front_door_lock" },
+            { "id": "c_tomfi", "type": "today", "size": "wide" },
+            { "id": "c_fifj", "type": "filter", "name": "Not answering", "options": { "state": "offline" } }
+          ],
+          "page_order": { "move": [{ "id": "energy" }] }
+        }
+      }
+    ]
+  },
+  {
+    "at": "-88d 21:15",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/system/screen",
+        "body": {
+          "format": 2,
+          "look": { "mode": "light" },
+          "favourites": [
+            {
+              "id": "c_txt6",
+              "type": "text",
+              "size": "full",
+              "options": { "text": "Nobody is home. The alarm and the heating look after the house.", "style": "note" },
+              "when": { "people": "nobody_home" }
+            },
+            { "id": "c_pln7", "type": "plan", "place": "{ground_floor}", "size": "large" },
+            { "id": "c_cam8", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "wide", "name": "Front door" },
+            { "id": "c_dev9", "type": "device", "device": "sim:living_thermostat", "name": "Warmth" },
+            { "id": "c_cama", "type": "camera", "device": "sim:garden_camera", "part": "main", "size": "wide", "name": "Garden" },
+            { "id": "c_devb", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+            { "id": "c_fcc", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+            { "id": "c_med", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+            { "id": "c_deve", "type": "device", "device": "sim:coffee_maker" },
+            { "id": "c_entf", "type": "energy", "size": "large", "name": "Energy now", "tap": { "action": "page", "page": "energy" } },
+            { "id": "c_agtg", "type": "agenda", "size": "wide", "options": { "days": 2 } },
+            {
+              "id": "c_gah",
+              "type": "gauge",
+              "device": "sim:home_battery",
+              "part": "main",
+              "name": "Battery",
+              "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+            },
+            { "id": "c_todi", "type": "today", "size": "wide" },
+            {
+              "id": "c_gaj",
+              "type": "gauge",
+              "device": "sim:car",
+              "part": "main",
+              "name": "Car",
+              "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+            },
+            { "id": "c_lik", "type": "list", "device": "{shopping.id}", "size": "wide" },
+            { "id": "c_actl", "type": "activity", "size": "wide", "place": "{kitchen}", "name": "In the kitchen, just now" },
+            {
+              "id": "c_gam",
+              "type": "gauge",
+              "device": "sim:bedroom_air",
+              "part": "main",
+              "name": "Air in the bedroom",
+              "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+            },
+            {
+              "id": "c_devn",
+              "type": "device",
+              "device": "sim:washer",
+              "name": "Washing machine",
+              "options": {
+                "show": [
+                  { "capability": "operational_state", "value": "ends_at" },
+                  { "capability": "operational_state", "value": "phase" },
+                  { "capability": "operational_state", "value": "progress" }
+                ]
+              },
+              "when": { "value": { "device": "sim:washer", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+            },
+            {
+              "id": "c_devo",
+              "type": "device",
+              "device": "sim:dryer",
+              "options": {
+                "show": [
+                  { "capability": "operational_state", "value": "ends_at" },
+                  { "capability": "operational_state", "value": "phase" },
+                  { "capability": "operational_state", "value": "progress" }
+                ]
+              },
+              "when": { "value": { "device": "sim:dryer", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+            },
+            {
+              "id": "c_devp",
+              "type": "device",
+              "device": "sim:dishwasher",
+              "options": {
+                "show": [
+                  { "capability": "operational_state", "value": "ends_at" },
+                  { "capability": "operational_state", "value": "phase" },
+                  { "capability": "operational_state", "value": "progress" }
+                ]
+              },
+              "when": { "value": { "device": "sim:dishwasher", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+            },
+            {
+              "id": "c_devq",
+              "type": "device",
+              "device": "sim:robot_vacuum",
+              "when": { "value": { "device": "sim:robot_vacuum", "part": "main", "capability": "vacuum", "value": "state", "equals": "cleaning" } }
+            },
+            {
+              "id": "c_devr",
+              "type": "device",
+              "device": "{mail_waiting.id}",
+              "when": { "value": { "device": "{mail_waiting.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+            },
+            {
+              "id": "c_devs",
+              "type": "device",
+              "device": "{parcel_expected.id}",
+              "when": { "value": { "device": "{parcel_expected.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+            },
+            { "id": "c_devt", "type": "device", "device": "{day_note.id}", "size": "wide", "when": { "time": { "from": "05:00", "to": "12:00" } } },
+            { "id": "c_runu", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+            { "id": "c_runv", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+            { "id": "c_runw", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+            { "id": "c_runx", "type": "button", "name": "Bright", "options": { "scene": "living_bright" } },
+            { "id": "c_devy", "type": "device", "device": "sim:front_door_lock" },
+            { "id": "c_devz", "type": "device", "device": "sim:reading_lamp" },
+            { "id": "c_dev10", "type": "device", "device": "sim:living_strip" },
+            { "id": "c_dev11", "type": "device", "device": "sim:kitchen_lamp" },
+            { "id": "c_dev12", "type": "device", "device": "sim:counter_strip" },
+            { "id": "c_dev13", "type": "device", "device": "sim:hall_lamp" },
+            {
+              "id": "c_fi14",
+              "type": "filter",
+              "place": "p_home",
+              "name": "Lights still on",
+              "when": { "any": [{ "people": "nobody_home" }, { "mode": "night" }] },
+              "options": { "kind": "light", "state": "on" }
+            }
+          ],
+          "status_lines": true,
+          "room_cards": true,
+          "badges": ["mode", "people", "alarm", "weather", "energy", "alerts"],
+          "badges_when": { "alarm": { "any": [{ "mode": "away" }, { "mode": "night" }, { "screen": "panel" }, { "screen": "wide" }] } },
+          "rooms": { "move": [{ "id": "{garden}", "after": "{first_floor}" }] },
+          "places": {
+            "p_home": {
+              "status": ["water", "smoke", "unlocked", "open", "lights", "playing"],
+              "hide": [
+                "sim:voice",
+                "sim:assistant",
+                "sim:family_channel",
+                "sim:power_grid",
+                "sim:mia_watch",
+                "sim:leo_watch",
+                "sim:eva_phone",
+                "sim:mark_phone",
+                "sim:car_tracker",
+                "sim:weather",
+                "{workday.id}",
+                "{open_doors.id}",
+                "{mail_waiting.id}",
+                "{parcel_expected.id}"
+              ],
+              "change": { "sim:energy_price": { "device": "sim:energy_price", "type": "device", "name": "Electricity price" } },
+              "move": [
+                { "id": "{downstairs_lights.id}" },
+                { "id": "{all_shutters.id}", "after": "{downstairs_lights.id}" },
+                { "id": "{guest_mode.id}", "after": "{all_shutters.id}" },
+                { "id": "{average_temperature.id}", "after": "{guest_mode.id}" }
+              ],
+              "add": [{ "id": "c_fi15", "type": "filter", "name": "Batteries to change", "options": { "state": "battery", "below": 20 } }]
+            },
+            "{living_room}": {
+              "status": ["temperature", "humidity", "lights", "open", "playing"],
+              "add": [
+                { "id": "c_gp16", "type": "group", "place": "{living_room}", "name": "All lights", "options": { "kind": "light" } },
+                { "id": "c_run17", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                { "id": "c_run18", "type": "button", "name": "Bright", "options": { "scene": "living_bright" } },
+                {
+                  "id": "c_gr19",
+                  "type": "graph",
+                  "device": "sim:living_climate",
+                  "part": "main",
+                  "size": "full",
+                  "name": "Temperatures",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [
+                      { "device": "sim:bedroom_air", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+                      { "device": "sim:kids_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+                    ]
+                  }
+                }
+              ],
+              "change": {
+                "sim:living_speaker": { "device": "sim:living_speaker", "type": "media", "size": "wide" },
+                "sim:living_tv": { "device": "sim:living_tv", "type": "device", "hold": { "action": "page", "page": "evening" } },
+                "sim:living_radar": { "device": "sim:living_radar", "type": "device", "name": "Someone in the living room" },
+                "{films.id}": { "type": "list", "device": "{films.id}", "size": "large" }
+              },
+              "hide": ["sim:amplifier", "sim:living_remote", "{cal_family.id}", "{cal_birthdays.id}", "{cal_cabin.id}", "{party.id}", "{with_grandma.id}"],
+              "move": [
+                { "id": "sim:living_ceiling" },
+                { "id": "sim:reading_lamp", "after": "sim:living_ceiling" },
+                { "id": "sim:living_strip", "after": "sim:reading_lamp" },
+                { "id": "sim:living_thermostat", "after": "sim:living_strip" },
+                { "id": "sim:living_speaker", "after": "sim:living_thermostat" },
+                { "id": "sim:living_tv", "after": "sim:living_speaker" },
+                { "id": "sim:living_shutter", "after": "sim:living_tv" },
+                { "id": "sim:terrace_door", "after": "sim:living_shutter" }
+              ]
+            },
+            "{kitchen}": {
+              "status": ["water", "open", "temperature", "humidity", "lights", "playing"],
+              "change": {
+                "sim:kitchen_climate": {
+                  "device": "sim:kitchen_climate",
+                  "type": "device",
+                  "options": {
+                    "show": [
+                      { "capability": "temperature_measurement", "value": "temperature" },
+                      { "capability": "humidity_measurement", "value": "humidity" }
+                    ]
+                  }
+                },
+                "sim:kitchen_kettle": { "device": "sim:kitchen_kettle", "type": "device", "options": { "show": [{ "capability": "power_measurement", "value": "power" }] } },
+                "sim:kitchen_radio": { "device": "sim:kitchen_radio", "type": "device" },
+                "{day_note.id}": { "type": "device", "device": "{day_note.id}", "size": "wide" }
+              },
+              "hide": ["{shopping.id}"],
+              "add": [
+                {
+                  "id": "c_txt1a",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The dishwasher runs. It is done when Family hears about it.", "style": "note" },
+                  "when": {
+                    "value": { "device": "sim:dishwasher", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" }
+                  }
+                },
+                { "id": "c_li1b", "type": "list", "device": "{shopping.id}", "size": "large" },
+                { "id": "c_ako1c", "type": "activity", "size": "wide", "place": "{kitchen}", "name": "Just now" },
+                {
+                  "id": "c_ga1d",
+                  "type": "gauge",
+                  "device": "sim:kitchen_climate",
+                  "part": "main",
+                  "name": "Warmth",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                {
+                  "id": "c_gr1e",
+                  "type": "graph",
+                  "device": "sim:kitchen_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Kitchen and garden today",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                  }
+                },
+                {
+                  "id": "c_ga1f",
+                  "type": "gauge",
+                  "device": "sim:kitchen_climate",
+                  "part": "main",
+                  "name": "Humidity",
+                  "options": { "capability": "humidity_measurement", "value": "humidity", "min": 0, "max": 100 }
+                }
+              ],
+              "move": [
+                { "id": "sim:kitchen_lamp" },
+                { "id": "sim:counter_strip", "after": "sim:kitchen_lamp" },
+                { "id": "{day_note.id}", "after": "sim:counter_strip" },
+                { "id": "sim:kitchen_climate", "after": "{day_note.id}" },
+                { "id": "sim:kitchen_kettle", "after": "sim:kitchen_climate" }
+              ]
+            },
+            "{hall}": {
+              "status": ["unlocked", "open", "smoke", "lights"],
+              "add": [{ "id": "c_act1g", "type": "activity", "size": "full", "place": "{hall}", "name": "At the door" }],
+              "change": { "sim:doorbell": { "device": "sim:doorbell", "type": "camera", "size": "large" } },
+              "hide": ["sim:hall_switch"],
+              "move": [
+                { "id": "sim:front_door_lock" },
+                { "id": "sim:front_door", "after": "sim:front_door_lock" },
+                { "id": "sim:doorbell", "after": "sim:front_door" },
+                { "id": "sim:alarm", "after": "sim:doorbell" },
+                { "id": "sim:hall_lamp", "after": "sim:alarm" }
+              ]
+            },
+            "{office}": {
+              "status": ["temperature", "open", "lights"],
+              "change": {
+                "sim:office_climate": {
+                  "device": "sim:office_climate",
+                  "type": "device",
+                  "size": "wide",
+                  "options": {
+                    "show": [
+                      { "capability": "co2_measurement", "value": "co2" },
+                      { "capability": "temperature_measurement", "value": "temperature" },
+                      { "capability": "humidity_measurement", "value": "humidity" }
+                    ]
+                  }
+                },
+                "sim:speed_test": {
+                  "device": "sim:speed_test",
+                  "type": "device",
+                  "options": { "show": [{ "capability": "speed_test", "value": "download" }, { "capability": "speed_test", "value": "upload" }] }
+                }
+              },
+              "hide": ["{cal_eva.id}", "{cal_mark.id}", "{todo.id}", "{house.id}"],
+              "move": [
+                { "id": "sim:desk_lamp" },
+                { "id": "sim:desk_plug", "after": "sim:desk_lamp" },
+                { "id": "sim:office_climate", "after": "sim:desk_plug" }
+              ],
+              "add": [
+                { "id": "c_li1h", "type": "list", "device": "{todo.id}", "size": "large" },
+                { "id": "c_li1i", "type": "list", "device": "{house.id}", "size": "large" },
+                {
+                  "id": "c_ga1j",
+                  "type": "gauge",
+                  "device": "sim:office_climate",
+                  "part": "main",
+                  "name": "Warmth",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                {
+                  "id": "c_ga1k",
+                  "type": "gauge",
+                  "device": "sim:office_climate",
+                  "part": "main",
+                  "name": "Air",
+                  "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                }
+              ]
+            },
+            "{garage}": {
+              "change": {
+                "sim:car": {
+                  "device": "sim:car",
+                  "type": "device",
+                  "size": "wide",
+                  "options": { "show": [{ "capability": "vehicle", "value": "charge_level" }, { "capability": "vehicle", "value": "range" }] }
+                },
+                "sim:ev_charger": {
+                  "device": "sim:ev_charger",
+                  "type": "device",
+                  "size": "wide",
+                  "options": {
+                    "show": [
+                      { "capability": "ev_charger", "value": "state" },
+                      { "capability": "ev_charger", "value": "power" },
+                      { "capability": "ev_charger", "value": "mode" }
+                    ]
+                  }
+                }
+              },
+              "hide": ["{cal_bins.id}"],
+              "move": [{ "id": "sim:car" }, { "id": "sim:ev_charger", "after": "sim:car" }, { "id": "sim:garage_door", "after": "sim:ev_charger" }]
+            },
+            "{bedroom}": {
+              "add": [{ "id": "c_run1l", "type": "button", "name": "Reading", "options": { "scene": "bedroom_reading" } }],
+              "hide": ["sim:bedside_remote"],
+              "move": [
+                { "id": "{wake_alarm.id}" },
+                { "id": "sim:left_bedside", "after": "{wake_alarm.id}" },
+                { "id": "sim:right_bedside", "after": "sim:left_bedside" },
+                { "id": "sim:bedroom_curtains", "after": "sim:right_bedside" }
+              ]
+            },
+            "{childrens_room}": {
+              "add": [
+                { "id": "c_run1m", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                { "id": "c_run1n", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                { "id": "c_cho1o", "type": "chores", "device": "{chores.id}", "size": "large" }
+              ],
+              "change": { "sim:kids_speaker": { "device": "sim:kids_speaker", "type": "media", "size": "wide" } },
+              "hide": ["{cal_school.id}"],
+              "move": [
+                { "id": "sim:kids_lamp" },
+                { "id": "sim:night_light", "after": "sim:kids_lamp" },
+                { "id": "sim:kids_radiator", "after": "sim:night_light" }
+              ]
+            },
+            "{landing}": { "hide": ["{chores.id}"] },
+            "{bathroom}": {
+              "status": ["water", "humidity", "temperature"],
+              "add": [
+                {
+                  "id": "c_gr1p",
+                  "type": "graph",
+                  "device": "sim:bathroom_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Humidity",
+                  "when": {
+                    "value": { "device": "sim:bathroom_climate", "part": "main", "capability": "humidity_measurement", "value": "humidity", "above": 65 }
+                  },
+                  "options": { "capability": "humidity_measurement", "value": "humidity", "period": "PT6H" }
+                }
+              ],
+              "move": [
+                { "id": "sim:bathroom_lamp" },
+                { "id": "sim:bathroom_radiator", "after": "sim:bathroom_lamp" },
+                { "id": "sim:bathroom_fan", "after": "sim:bathroom_radiator" }
+              ]
+            },
+            "{laundry}": {
+              "status": ["water", "humidity", "lights"],
+              "move": [
+                { "id": "sim:washer" },
+                { "id": "sim:dryer", "after": "sim:washer" },
+                { "id": "{laundry_timer.id}", "after": "sim:dryer" },
+                { "id": "sim:washer_valve", "after": "{laundry_timer.id}" },
+                { "id": "sim:laundry_leak", "after": "sim:washer_valve" }
+              ]
+            },
+            "{technical_room}": {
+              "status": ["water", "lights"],
+              "change": {
+                "sim:home_battery": {
+                  "device": "sim:home_battery",
+                  "type": "device",
+                  "size": "wide",
+                  "options": { "show": [{ "capability": "energy_storage", "value": "level" }, { "capability": "power_measurement", "value": "power" }] }
+                },
+                "sim:solar_inverter": {
+                  "device": "sim:solar_inverter",
+                  "type": "device",
+                  "options": {
+                    "show": [{ "capability": "power_measurement", "value": "power" }, { "capability": "energy_meter", "value": "exported", "total": "today" }]
+                  }
+                }
+              },
+              "move": [
+                { "id": "sim:home_battery" },
+                { "id": "sim:solar_inverter", "after": "sim:home_battery" },
+                { "id": "sim:grid_meter", "after": "sim:solar_inverter" },
+                { "id": "sim:heat_pump", "after": "sim:grid_meter" }
+              ]
+            },
+            "{terrace}": {
+              "change": {
+                "sim:terrace_speaker": { "device": "sim:terrace_speaker", "type": "media", "size": "wide" },
+                "sim:garden_camera": { "device": "sim:garden_camera", "type": "camera", "size": "large" }
+              },
+              "move": [
+                { "id": "sim:garden_camera" },
+                { "id": "sim:terrace_lamp", "after": "sim:garden_camera" },
+                { "id": "sim:awning", "after": "sim:terrace_lamp" }
+              ]
+            },
+            "{front_garden}": {
+              "change": { "sim:front_camera": { "device": "sim:front_camera", "type": "camera", "size": "large" } },
+              "move": [
+                { "id": "sim:front_camera" },
+                { "id": "sim:gate", "after": "sim:front_camera" },
+                { "id": "sim:porch_lamp", "after": "sim:gate" },
+                { "id": "sim:letterbox", "after": "sim:porch_lamp" }
+              ]
+            }
+          },
+          "pages": [
+            {
+              "id": "evening",
+              "name": "Evening",
+              "icon": "moon",
+              "add": [
+                { "id": "c_run1q", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+                { "id": "c_run1r", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+                { "id": "c_run1s", "type": "button", "name": "Dinner", "options": { "scene": "dinner" } },
+                { "id": "c_run1t", "type": "button", "name": "Good night", "options": { "routine": "good_night" } },
+                { "id": "c_run1u", "type": "button", "name": "Sunset", "options": { "scene": "living_sunset" } },
+                { "id": "c_me1v", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                { "id": "c_dev1w", "type": "device", "device": "sim:living_strip" },
+                { "id": "c_dev1x", "type": "device", "device": "sim:reading_lamp" },
+                { "id": "c_dev1y", "type": "device", "device": "sim:living_thermostat", "name": "Warmth" },
+                { "id": "c_dev1z", "type": "device", "device": "sim:living_tv" },
+                { "id": "c_dev20", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+                { "id": "c_dev21", "type": "device", "device": "sim:kitchen_lamp" },
+                { "id": "c_dev22", "type": "device", "device": "sim:counter_strip" },
+                { "id": "c_dev23", "type": "device", "device": "sim:porch_lamp" },
+                { "id": "c_agd24", "type": "agenda", "size": "wide", "name": "Today and tomorrow", "options": { "days": 2 } },
+                { "id": "c_tde25", "type": "today", "size": "wide" },
+                {
+                  "id": "c_ga26",
+                  "type": "gauge",
+                  "device": "sim:bedroom_air",
+                  "part": "main",
+                  "name": "Air in the bedroom",
+                  "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                },
+                { "id": "c_dev27", "type": "device", "device": "{all_shutters.id}", "size": "wide" },
+                { "id": "c_dev28", "type": "device", "device": "sim:front_door_lock" },
+                { "id": "c_gp29", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                { "id": "c_run2a", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                {
+                  "id": "c_fi2b",
+                  "type": "filter",
+                  "place": "p_home",
+                  "name": "Still on",
+                  "when": { "time": { "from": "21:00", "to": "05:00" } },
+                  "options": { "kind": "light", "state": "on" }
+                },
+                {
+                  "id": "c_txt2c",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The porch lamp goes off by itself at eleven.", "style": "note" },
+                  "when": {
+                    "all": [
+                      { "sun": "down" },
+                      { "value": { "device": "sim:porch_lamp", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "energy",
+              "name": "Energy",
+              "icon": "meter",
+              "add": [
+                { "id": "c_en2d", "type": "energy", "size": "full", "name": "The house now" },
+                {
+                  "id": "c_ga2e",
+                  "type": "gauge",
+                  "device": "sim:home_battery",
+                  "part": "main",
+                  "name": "Battery",
+                  "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+                },
+                {
+                  "id": "c_ga2f",
+                  "type": "gauge",
+                  "device": "sim:car",
+                  "part": "main",
+                  "name": "Car",
+                  "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+                },
+                {
+                  "id": "c_ga2g",
+                  "type": "gauge",
+                  "device": "sim:grid_meter",
+                  "part": "main",
+                  "name": "Grid",
+                  "options": { "capability": "power_measurement", "value": "power", "min": -6000, "max": 11000 }
+                },
+                {
+                  "id": "c_ga2h",
+                  "type": "gauge",
+                  "device": "sim:energy_price",
+                  "part": "main",
+                  "name": "Price now",
+                  "options": { "capability": "electricity_price", "value": "price", "min": 0, "max": 0.4 }
+                },
+                {
+                  "id": "c_dev2i",
+                  "type": "device",
+                  "device": "sim:heat_pump",
+                  "options": {
+                    "show": [{ "capability": "power_measurement", "value": "power" }, { "capability": "energy_meter", "value": "imported", "total": "today" }]
+                  }
+                },
+                {
+                  "id": "c_gr2j",
+                  "type": "graph",
+                  "device": "sim:grid_meter",
+                  "part": "main",
+                  "size": "full",
+                  "name": "Grid, roof and battery",
+                  "options": {
+                    "capability": "power_measurement",
+                    "value": "power",
+                    "period": "P1D",
+                    "more": [
+                      { "device": "sim:solar_inverter", "part": "main", "capability": "power_measurement", "value": "power" },
+                      { "device": "sim:home_battery", "part": "main", "capability": "power_measurement", "value": "power" }
+                    ]
+                  }
+                },
+                { "id": "c_fc2k", "type": "forecast", "device": "sim:solar_forecast", "size": "wide", "options": { "view": "days", "count": 3 } },
+                {
+                  "id": "c_dev2l",
+                  "type": "device",
+                  "device": "sim:ev_charger",
+                  "options": { "show": [{ "capability": "ev_charger", "value": "state" }, { "capability": "ev_charger", "value": "power" }] }
+                },
+                {
+                  "id": "c_dev2m",
+                  "type": "device",
+                  "device": "sim:car",
+                  "options": { "show": [{ "capability": "vehicle", "value": "range" }, { "capability": "vehicle", "value": "charging" }] }
+                },
+                { "id": "c_dev2n", "type": "device", "device": "sim:water_heater" },
+                { "id": "c_dev2o", "type": "device", "device": "{plugs_power.id}", "size": "wide" },
+                {
+                  "id": "c_dev2p",
+                  "type": "device",
+                  "device": "{water_month.id}",
+                  "options": { "show": [{ "capability": "water_meter", "value": "volume" }] }
+                },
+                { "id": "c_dev2q", "type": "device", "device": "sim:dishwasher" },
+                { "id": "c_dev2r", "type": "device", "device": "sim:washer" },
+                { "id": "c_dev2s", "type": "device", "device": "{tariff.id}", "size": "wide" },
+                { "id": "c_dev2t", "type": "device", "device": "sim:zigbee_socket", "name": "Freezer" },
+                { "id": "c_dev2u", "type": "device", "device": "sim:nas" },
+                { "id": "c_dev2v", "type": "device", "device": "sim:ups" },
+                {
+                  "id": "c_txt2w",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The roof makes more than the house needs: a good time for the washing.", "style": "note" },
+                  "when": { "value": { "device": "sim:grid_meter", "part": "main", "capability": "power_measurement", "value": "power", "below": -800 } }
+                }
+              ]
+            },
+            {
+              "id": "children",
+              "name": "Children",
+              "icon": "star",
+              "add": [
+                { "id": "c_chp2x", "type": "chores", "device": "{chores.id}", "size": "large" },
+                { "id": "c_li2y", "type": "list", "device": "{with_grandma.id}", "size": "large", "when": { "group": "g_inner_circle" } },
+                {
+                  "id": "c_agk2z",
+                  "type": "agenda",
+                  "size": "large",
+                  "name": "School and clubs",
+                  "options": { "days": 2, "calendars": ["{cal_school.id}", "{cal_family.id}"] }
+                },
+                {
+                  "id": "c_ga30",
+                  "type": "gauge",
+                  "device": "sim:kids_climate",
+                  "part": "main",
+                  "name": "Children’s room",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+                },
+                {
+                  "id": "c_ga31",
+                  "type": "gauge",
+                  "device": "sim:garden_climate",
+                  "part": "main",
+                  "name": "Outside",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                },
+                { "id": "c_run32", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                { "id": "c_run33", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                { "id": "c_dev34", "type": "device", "device": "{dino_roars.id}" },
+                {
+                  "id": "c_dev35",
+                  "type": "device",
+                  "device": "{tv_time.id}",
+                  "options": { "show": [{ "capability": "state_time", "value": "time" }] }
+                },
+                { "id": "c_run36", "type": "button", "name": "Birthday morning", "options": { "scene": "birthday" } },
+                { "id": "c_me37", "type": "media", "device": "sim:kids_speaker", "size": "wide" },
+                { "id": "c_dev38", "type": "device", "device": "sim:night_light" },
+                { "id": "c_dev39", "type": "device", "device": "sim:kids_lamp" },
+                { "id": "c_dev3a", "type": "device", "device": "sim:kids_shutter" },
+                { "id": "c_li3b", "type": "list", "device": "{party.id}", "size": "large" },
+                { "id": "c_ack3c", "type": "activity", "size": "wide", "place": "{childrens_room}", "name": "In our room" },
+                {
+                  "id": "c_ga3d",
+                  "type": "gauge",
+                  "device": "sim:kids_climate",
+                  "part": "main",
+                  "name": "Humidity",
+                  "options": { "capability": "humidity_measurement", "value": "humidity", "min": 20, "max": 80 }
+                },
+                {
+                  "id": "c_gr3e",
+                  "type": "graph",
+                  "device": "sim:kids_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Warm or cold?",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                  }
+                },
+                {
+                  "id": "c_ga3f",
+                  "type": "gauge",
+                  "device": "sim:bathroom_climate",
+                  "part": "main",
+                  "name": "Bathroom",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                {
+                  "id": "c_txt3g",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "Time for teeth and pyjamas.", "style": "note" },
+                  "when": { "time": { "from": "19:15", "to": "20:00" } }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "at": "-79d 20:50",
+    "home": "cabin",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/system/screen",
+        "body": {
+          "format": 2,
+          "look": { "mode": "light" },
+          "room_cards": false,
+          "badges": ["weather", "alerts"],
+          "favourites": [
+            { "id": "c_camhx", "type": "camera", "device": "sim:cb_camera", "part": "main", "size": "large", "name": "The lake" },
+            { "id": "c_plnhy", "type": "plan", "place": "{cabin}", "size": "large" },
+            { "id": "c_devhz", "type": "device", "device": "sim:cb_lock" },
+            { "id": "c_devi0", "type": "device", "device": "sim:cb_valve", "name": "Water" },
+            { "id": "c_fci1", "type": "forecast", "device": "sim:cb_weather", "size": "wide", "options": { "view": "days", "count": 4 } },
+            {
+              "id": "c_gai2",
+              "type": "gauge",
+              "device": "sim:cb_climate",
+              "part": "main",
+              "name": "Inside",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "min": 0, "max": 25 }
+            },
+            {
+              "id": "c_gri3",
+              "type": "graph",
+              "device": "sim:cb_climate",
+              "part": "main",
+              "size": "wide",
+              "name": "Inside and outside today",
+              "options": {
+                "capability": "temperature_measurement",
+                "value": "temperature",
+                "period": "P1D",
+                "more": [{ "device": "sim:cb_weather", "part": "now", "capability": "weather", "value": "temperature" }]
+              }
+            },
+            {
+              "id": "c_devi4",
+              "type": "device",
+              "device": "{cal_cabin_stays.id}",
+              "size": "wide",
+              "options": { "show": [{ "capability": "calendar", "value": "next_event" }, { "capability": "calendar", "value": "next_starts" }] }
+            },
+            { "id": "c_thi5", "type": "thermostat", "device": "sim:cb_heater", "size": "wide" },
+            { "id": "c_devi6", "type": "device", "device": "sim:cb_porch_lamp" },
+            { "id": "c_runi7", "type": "button", "name": "By the fire", "options": { "scene": "fireside" }, "when": { "people": "someone_home" } },
+            {
+              "id": "c_txti8",
+              "type": "text",
+              "size": "full",
+              "options": { "text": "Below 5 °C the heating opens by itself.", "style": "note" },
+              "when": { "value": { "device": "sim:cb_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature", "below": 7 } }
+            }
+          ],
+          "places": {
+            "{cabin_main_room}": {
+              "status": ["water", "smoke", "temperature", "open", "lights"],
+              "change": { "sim:cb_speaker": { "device": "sim:cb_speaker", "type": "media", "size": "wide" } },
+              "move": [{ "id": "sim:cb_lamp" }, { "id": "sim:cb_strip", "after": "sim:cb_lamp" }, { "id": "sim:cb_heater", "after": "sim:cb_strip" }]
+            },
+            "{cabin_porch}": { "hide": ["sim:cb_camera"] }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "at": "-72d 17:30",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/people/groups/{cleaners}/screen",
+        "body": {
+          "format": 2,
+          "badges": ["alerts"],
+          "status_lines": false,
+          "favourites": [
+            {
+              "id": "c_txtgc",
+              "type": "text",
+              "size": "full",
+              "options": { "text": "Thursdays from nine to twelve. Cloths and detergent are in the laundry; the vacuum starts with one tap.", "style": "note" }
+            },
+            { "id": "c_devgd", "type": "device", "device": "sim:robot_vacuum", "size": "wide" },
+            { "id": "c_devge", "type": "device", "device": "{day_note.id}", "size": "wide" },
+            { "id": "c_devgf", "type": "device", "device": "sim:front_door_lock" },
+            { "id": "c_devgg", "type": "device", "device": "sim:hall_lamp" },
+            { "id": "c_devgh", "type": "device", "device": "sim:kitchen_lamp" },
+            { "id": "c_devgi", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+            { "id": "c_devgj", "type": "device", "device": "sim:landing_lamp" },
+            { "id": "c_devgk", "type": "device", "device": "sim:bathroom_lamp" },
+            { "id": "c_devgl", "type": "device", "device": "sim:guest_lamp" },
+            { "id": "c_devgm", "type": "device", "device": "sim:laundry_lamp" },
+            { "id": "c_devgn", "type": "device", "device": "sim:coffee_maker" },
+            { "id": "c_devgo", "type": "device", "device": "sim:dishwasher" },
+            { "id": "c_devgp", "type": "device", "device": "sim:kitchen_kettle" },
+            { "id": "c_devgq", "type": "device", "device": "sim:alarm" },
+            { "id": "c_devgr", "type": "device", "device": "sim:front_door" },
+            { "id": "c_devgs", "type": "device", "device": "sim:kitchen_window" },
+            { "id": "c_devgt", "type": "device", "device": "sim:hood" },
+            { "id": "c_devgu", "type": "device", "device": "sim:kitchen_leak" },
+            { "id": "c_ligv", "type": "list", "device": "{shopping.id}", "size": "large" },
+            { "id": "c_actgw", "type": "activity", "size": "wide", "place": "{kitchen}", "name": "In the kitchen, just now" },
+            {
+              "id": "c_gagx",
+              "type": "gauge",
+              "device": "sim:kitchen_climate",
+              "part": "main",
+              "name": "Kitchen",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+            },
+            {
+              "id": "c_grgy",
+              "type": "graph",
+              "device": "sim:kitchen_climate",
+              "part": "main",
+              "size": "wide",
+              "name": "The kitchen today",
+              "options": {
+                "capability": "temperature_measurement",
+                "value": "temperature",
+                "period": "P1D",
+                "more": [{ "device": "sim:kitchen_climate", "part": "main", "capability": "humidity_measurement", "value": "humidity" }]
+              }
+            },
+            {
+              "id": "c_gagz",
+              "type": "gauge",
+              "device": "sim:kitchen_climate",
+              "part": "main",
+              "name": "Humidity",
+              "options": { "capability": "humidity_measurement", "value": "humidity", "min": 0, "max": 100 }
+            }
+          ],
+          "page_order": { "hide": ["evening", "energy", "children", "garden"] }
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/people/groups/g_young_ones/screen",
+        "body": {
+          "format": 2,
+          "badges": ["people", "weather"],
+          "status_lines": false,
+          "favourites": [
+            { "id": "c_chyfk", "type": "chores", "device": "{chores.id}", "size": "large" },
+            { "id": "c_agyfl", "type": "agenda", "size": "wide", "options": { "days": 2 } },
+            {
+              "id": "c_gafm",
+              "type": "gauge",
+              "device": "sim:kids_climate",
+              "part": "main",
+              "name": "Our room",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+            },
+            { "id": "c_devfn", "type": "device", "device": "sim:kids_lamp" },
+            { "id": "c_devfo", "type": "device", "device": "sim:night_light" },
+            { "id": "c_devfp", "type": "device", "device": "{tv_time.id}", "options": { "show": [{ "capability": "state_time", "value": "time" }] } },
+            { "id": "c_mefq", "type": "media", "device": "sim:kids_speaker", "size": "wide" },
+            { "id": "c_fcfr", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "days", "count": 3 } },
+            { "id": "c_runfs", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } }
+          ],
+          "page_order": { "move": [{ "id": "children" }], "hide": ["energy", "evening"] }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/panels",
+        "body": { "name": "Children’s room", "start": "calendar", "calendar": { "view": "kids", "chores": true }, "clock": true },
+        "keep": "panel_children"
+      },
+      {
+        "method": "PUT",
+        "path": "/panels/{panel_children}/screen",
+        "body": {
+          "format": 2,
+          "badges": ["people", "weather"],
+          "favourites": [
+            { "id": "c_chwho", "type": "chores", "device": "{chores.id}", "size": "large" },
+            { "id": "c_clchp", "type": "clock", "size": "wide" },
+            { "id": "c_runhq", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+            { "id": "c_runhr", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+            { "id": "c_devhs", "type": "device", "device": "sim:kids_lamp" },
+            { "id": "c_devht", "type": "device", "device": "sim:night_light" },
+            { "id": "c_mehu", "type": "media", "device": "sim:kids_speaker", "size": "wide" },
+            { "id": "c_devhv", "type": "device", "device": "sim:kids_shutter" },
+            { "id": "c_fchw", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } }
+          ],
+          "page_order": { "move": [{ "id": "children" }], "hide": ["energy", "evening", "garden", "guests"] }
+        }
+      }
+    ]
+  },
+  {
+    "at": "-59d 17:10",
+    "home": "grandma",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/system/screen",
+        "body": {
+          "format": 2,
+          "look": { "mode": "light" },
+          "room_cards": false,
+          "badges": ["alerts"],
+          "favourites": [
+            { "id": "c_plni9", "type": "plan", "place": "{grandma}", "size": "large" },
+            {
+              "id": "c_devia",
+              "type": "device",
+              "device": "{grandma_home_now.id}",
+              "size": "wide",
+              "name": "In the living room today",
+              "options": { "show": [{ "capability": "state_time", "value": "time" }] }
+            },
+            { "id": "c_devib", "type": "device", "device": "sim:gm_ceiling" },
+            {
+              "id": "c_devic",
+              "type": "device",
+              "device": "sim:gm_kettle",
+              "size": "wide",
+              "name": "Kettle",
+              "options": {
+                "show": [{ "capability": "power_measurement", "value": "power" }, { "capability": "energy_meter", "value": "imported", "total": "today" }]
+              }
+            },
+            { "id": "c_devid", "type": "device", "device": "sim:gm_reading" },
+            { "id": "c_thie", "type": "thermostat", "device": "sim:gm_radiator", "size": "wide" },
+            { "id": "c_devif", "type": "device", "device": "sim:gm_tv" },
+            { "id": "c_devig", "type": "device", "device": "sim:gm_night_light" },
+            { "id": "c_devih", "type": "device", "device": "sim:gm_blind" },
+            { "id": "c_aggii", "type": "agenda", "size": "wide", "name": "Vera", "options": { "days": 2, "calendars": ["{cal_grandma.id}"] } },
+            { "id": "c_devij", "type": "device", "device": "sim:gm_button", "name": "Call Eva" },
+            { "id": "c_devik", "type": "device", "device": "sim:gm_lock" },
+            { "id": "c_runil", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+            { "id": "c_liim", "type": "list", "device": "{grandma_shopping.id}", "size": "wide" },
+            { "id": "c_agyin", "type": "activity", "size": "wide", "name": "Just now" },
+            {
+              "id": "c_gaio",
+              "type": "gauge",
+              "device": "sim:gm_climate",
+              "part": "main",
+              "name": "Living room",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+            },
+            {
+              "id": "c_grip",
+              "type": "graph",
+              "device": "sim:gm_climate",
+              "part": "main",
+              "size": "full",
+              "name": "Temperature today",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "period": "P1D" }
+            }
+          ],
+          "pages": [
+            {
+              "id": "well",
+              "name": "All is well",
+              "icon": "heart",
+              "add": [
+                {
+                  "id": "c_txtiq",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The rule “The kettle was not used” asks Eva and Mark to call when the morning is too quiet.", "style": "note" }
+                },
+                {
+                  "id": "c_grir",
+                  "type": "graph",
+                  "device": "sim:gm_kettle",
+                  "part": "main",
+                  "size": "full",
+                  "name": "The kettle, this week",
+                  "options": { "capability": "power_measurement", "value": "power", "period": "P7D" }
+                },
+                { "id": "c_devis", "type": "device", "device": "sim:gm_motion" },
+                { "id": "c_devit", "type": "device", "device": "sim:gm_radar" },
+                { "id": "c_deviu", "type": "device", "device": "sim:gm_front_door" },
+                { "id": "c_deviv", "type": "device", "device": "sim:gm_smoke" },
+                { "id": "c_deviw", "type": "device", "device": "sim:gm_leak" },
+                { "id": "c_devix", "type": "device", "device": "sim:gm_cooktop" },
+                { "id": "c_deviy", "type": "device", "device": "sim:gm_button", "name": "Call Eva" },
+                { "id": "c_deviz", "type": "device", "device": "sim:gm_bath_leak" },
+                { "id": "c_devj0", "type": "device", "device": "sim:gm_bath_climate" },
+                { "id": "c_devj1", "type": "device", "device": "sim:gm_climate" },
+                { "id": "c_acwj2", "type": "activity", "size": "full", "options": { "items": 8 } }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "at": "-59d 17:25",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/people/groups/g_inner_circle/screen",
+        "body": {
+          "format": 2,
+          "badges": ["people", "alerts"],
+          "favourites": [
+            { "id": "c_lift", "type": "list", "device": "{shopping.id}", "size": "large" },
+            { "id": "c_agvfu", "type": "agenda", "size": "wide", "options": { "days": 2 } },
+            {
+              "id": "c_gafv",
+              "type": "gauge",
+              "device": "sim:kids_climate",
+              "part": "main",
+              "name": "Children’s room",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+            },
+            { "id": "c_tovfw", "type": "today", "size": "wide" },
+            {
+              "id": "c_gafx",
+              "type": "gauge",
+              "device": "sim:living_climate",
+              "part": "main",
+              "name": "Living room",
+              "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+            },
+            { "id": "c_devfy", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+            { "id": "c_devfz", "type": "device", "device": "sim:kitchen_lamp" },
+            { "id": "c_devg0", "type": "device", "device": "sim:hall_lamp" },
+            { "id": "c_devg1", "type": "device", "device": "sim:kids_lamp" },
+            { "id": "c_devg2", "type": "device", "device": "sim:night_light" },
+            { "id": "c_meg3", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+            { "id": "c_devg4", "type": "device", "device": "sim:coffee_maker" },
+            { "id": "c_devg5", "type": "device", "device": "sim:front_door_lock" },
+            { "id": "c_devg6", "type": "device", "device": "sim:kids_shutter" },
+            { "id": "c_rung7", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+            { "id": "c_rung8", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+            { "id": "c_rung9", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+            { "id": "c_runga", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+            { "id": "c_rungb", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } }
+          ],
+          "page_order": { "hide": ["energy", "garden"] }
+        }
+      }
+    ]
+  },
+  {
+    "at": "-51d 20:35",
+    "do": [
+      { "method": "POST", "path": "/cards", "file": "cards/lamp_wall.card.html" },
+      { "method": "POST", "path": "/screen/pictures", "file": "pictures/screens/garden.webp", "keep": "garden_photo" }
+    ]
+  },
+  {
+    "at": "-51d 20:40",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/system/screen",
+        "body": {
+          "format": 2,
+          "look": { "mode": "light" },
+          "favourites": [
+            {
+              "id": "c_txt45",
+              "type": "text",
+              "size": "full",
+              "options": { "text": "Nobody is home. The alarm and the heating look after the house.", "style": "note" },
+              "when": { "people": "nobody_home" }
+            },
+            { "id": "c_pln46", "type": "plan", "place": "{ground_floor}", "size": "large" },
+            { "id": "c_map60", "type": "map", "size": "large" },
+            {
+              "id": "c_pic61", "type": "picture", "size": "large", "name": "In the garden",
+              "options": {
+                "picture": "{garden_photo.picture}",
+                "items": [
+                  { "x": 35, "y": 38, "device": "sim:awning", "name": "Awning" },
+                  { "x": 12, "y": 52, "device": "sim:terrace_lamp", "name": "Terrace lamp" },
+                  { "x": 46, "y": 72, "device": "sim:terrace_speaker", "name": "Terrace speaker" },
+                  { "x": 32, "y": 15, "device": "sim:kids_shutter", "name": "Children's room" },
+                  { "x": 86, "y": 10, "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+                ]
+              }
+            },
+            { "id": "c_cam47", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "wide", "name": "Front door" },
+            { "id": "c_fc4b", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+            {
+              "id": "c_wal62", "type": "marketplace", "size": "large", "name": "Lights",
+              "options": {
+                "item": "my_home.lamp_wall",
+                "devices": {
+                  "lamps": [
+                    { "device": "sim:living_ceiling" },
+                    { "device": "sim:living_strip" },
+                    { "device": "sim:reading_lamp" },
+                    { "device": "sim:kitchen_lamp" },
+                    { "device": "sim:counter_strip" },
+                    { "device": "sim:hall_lamp" },
+                    { "device": "sim:desk_lamp" },
+                    { "device": "sim:left_bedside" },
+                    { "device": "sim:right_bedside" },
+                    { "device": "sim:kids_lamp" },
+                    { "device": "sim:night_light" },
+                    { "device": "sim:bathroom_lamp" },
+                    { "device": "sim:terrace_lamp" },
+                    { "device": "sim:porch_lamp" }
+                  ]
+                }
+              }
+            },
+            { "id": "c_ent4e", "type": "energy", "size": "large", "name": "Energy now", "tap": { "action": "page", "page": "energy" } },
+            { "id": "c_me4c", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+            { "id": "c_agt4f", "type": "agenda", "size": "wide", "options": { "days": 2 } },
+            { "id": "c_tod4h", "type": "today", "size": "wide" },
+            { "id": "c_dev48", "type": "device", "device": "sim:living_thermostat", "name": "Warmth" },
+            {
+              "id": "c_ga4g",
+              "type": "gauge",
+              "device": "sim:home_battery",
+              "part": "main",
+              "name": "Battery",
+              "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+            },
+            {
+              "id": "c_ga4i",
+              "type": "gauge",
+              "device": "sim:car",
+              "part": "main",
+              "name": "Car",
+              "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+            },
+            {
+              "id": "c_ga4l",
+              "type": "gauge",
+              "device": "sim:bedroom_air",
+              "part": "main",
+              "name": "Air in the bedroom",
+              "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+            },
+            { "id": "c_dev4d", "type": "device", "device": "sim:coffee_maker" },
+            { "id": "c_dev4x", "type": "device", "device": "sim:front_door_lock" },
+            { "id": "c_li4j", "type": "list", "device": "{shopping.id}", "size": "wide" },
+            { "id": "c_roo63", "type": "room", "place": "{childrens_room}", "size": "wide" },
+            { "id": "c_act4k", "type": "activity", "size": "wide", "place": "{kitchen}", "name": "In the kitchen, just now" },
+            {
+              "id": "c_dev4m",
+              "type": "device",
+              "device": "sim:washer",
+              "name": "Washing machine",
+              "options": {
+                "show": [
+                  { "capability": "operational_state", "value": "ends_at" },
+                  { "capability": "operational_state", "value": "phase" },
+                  { "capability": "operational_state", "value": "progress" }
+                ]
+              },
+              "when": { "value": { "device": "sim:washer", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+            },
+            {
+              "id": "c_dev4n",
+              "type": "device",
+              "device": "sim:dryer",
+              "options": {
+                "show": [
+                  { "capability": "operational_state", "value": "ends_at" },
+                  { "capability": "operational_state", "value": "phase" },
+                  { "capability": "operational_state", "value": "progress" }
+                ]
+              },
+              "when": { "value": { "device": "sim:dryer", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+            },
+            {
+              "id": "c_dev4o",
+              "type": "device",
+              "device": "sim:dishwasher",
+              "options": {
+                "show": [
+                  { "capability": "operational_state", "value": "ends_at" },
+                  { "capability": "operational_state", "value": "phase" },
+                  { "capability": "operational_state", "value": "progress" }
+                ]
+              },
+              "when": { "value": { "device": "sim:dishwasher", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+            },
+            {
+              "id": "c_dev4p",
+              "type": "device",
+              "device": "sim:robot_vacuum",
+              "when": { "value": { "device": "sim:robot_vacuum", "part": "main", "capability": "vacuum", "value": "state", "equals": "cleaning" } }
+            },
+            {
+              "id": "c_dev4q",
+              "type": "device",
+              "device": "{mail_waiting.id}",
+              "when": { "value": { "device": "{mail_waiting.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+            },
+            {
+              "id": "c_dev4r",
+              "type": "device",
+              "device": "{parcel_expected.id}",
+              "when": { "value": { "device": "{parcel_expected.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+            },
+            { "id": "c_dev4s", "type": "device", "device": "{day_note.id}", "size": "wide", "when": { "time": { "from": "05:00", "to": "12:00" } } },
+            { "id": "c_run4t", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+            { "id": "c_run4u", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+            { "id": "c_run4v", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+            { "id": "c_run4w", "type": "button", "name": "Bright", "options": { "scene": "living_bright" } },
+            {
+              "id": "c_fi53",
+              "type": "filter",
+              "place": "p_home",
+              "name": "Lights still on",
+              "when": { "any": [{ "people": "nobody_home" }, { "mode": "night" }] },
+              "options": { "kind": "light", "state": "on" }
+            }
+          ],
+          "status_lines": true,
+          "room_cards": true,
+          "badges": ["mode", "people", "alarm", "weather", "energy", "alerts"],
+          "badges_when": { "alarm": { "any": [{ "mode": "away" }, { "mode": "night" }, { "screen": "panel" }, { "screen": "wide" }] } },
+          "rooms": { "move": [{ "id": "{garden}", "after": "{first_floor}" }] },
+          "places": {
+            "p_home": {
+              "status": ["water", "smoke", "unlocked", "open", "lights", "playing"],
+              "hide": [
+                "sim:voice",
+                "sim:assistant",
+                "sim:family_channel",
+                "sim:power_grid",
+                "sim:mia_watch",
+                "sim:leo_watch",
+                "sim:eva_phone",
+                "sim:mark_phone",
+                "sim:car_tracker",
+                "sim:weather",
+                "{workday.id}",
+                "{open_doors.id}",
+                "{mail_waiting.id}",
+                "{parcel_expected.id}"
+              ],
+              "change": { "sim:energy_price": { "device": "sim:energy_price", "type": "device", "name": "Electricity price" } },
+              "move": [
+                { "id": "{downstairs_lights.id}" },
+                { "id": "{all_shutters.id}", "after": "{downstairs_lights.id}" },
+                { "id": "{guest_mode.id}", "after": "{all_shutters.id}" },
+                { "id": "{average_temperature.id}", "after": "{guest_mode.id}" }
+              ],
+              "add": [{ "id": "c_fi54", "type": "filter", "name": "Batteries to change", "options": { "state": "battery", "below": 20 } }]
+            },
+            "{living_room}": {
+              "status": ["temperature", "humidity", "lights", "open", "playing"],
+              "add": [
+                { "id": "c_gp55", "type": "group", "place": "{living_room}", "name": "All lights", "options": { "kind": "light" } },
+                { "id": "c_run56", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                { "id": "c_run57", "type": "button", "name": "Bright", "options": { "scene": "living_bright" } },
+                {
+                  "id": "c_gr58",
+                  "type": "graph",
+                  "device": "sim:living_climate",
+                  "part": "main",
+                  "size": "full",
+                  "name": "Temperatures",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [
+                      { "device": "sim:bedroom_air", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+                      { "device": "sim:kids_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+                    ]
+                  }
+                }
+              ],
+              "change": {
+                "sim:living_speaker": { "device": "sim:living_speaker", "type": "media", "size": "wide" },
+                "sim:living_tv": { "device": "sim:living_tv", "type": "device", "hold": { "action": "page", "page": "evening" } },
+                "sim:living_radar": { "device": "sim:living_radar", "type": "device", "name": "Someone in the living room" },
+                "{films.id}": { "type": "list", "device": "{films.id}", "size": "large" }
+              },
+              "hide": ["sim:amplifier", "sim:living_remote", "{cal_family.id}", "{cal_birthdays.id}", "{cal_cabin.id}", "{party.id}", "{with_grandma.id}"],
+              "move": [
+                { "id": "sim:living_ceiling" },
+                { "id": "sim:reading_lamp", "after": "sim:living_ceiling" },
+                { "id": "sim:living_strip", "after": "sim:reading_lamp" },
+                { "id": "sim:living_thermostat", "after": "sim:living_strip" },
+                { "id": "sim:living_speaker", "after": "sim:living_thermostat" },
+                { "id": "sim:living_tv", "after": "sim:living_speaker" },
+                { "id": "sim:living_shutter", "after": "sim:living_tv" },
+                { "id": "sim:terrace_door", "after": "sim:living_shutter" }
+              ]
+            },
+            "{kitchen}": {
+              "status": ["water", "open", "temperature", "humidity", "lights", "playing"],
+              "change": {
+                "sim:kitchen_climate": {
+                  "device": "sim:kitchen_climate",
+                  "type": "device",
+                  "options": {
+                    "show": [
+                      { "capability": "temperature_measurement", "value": "temperature" },
+                      { "capability": "humidity_measurement", "value": "humidity" }
+                    ]
+                  }
+                },
+                "sim:kitchen_kettle": { "device": "sim:kitchen_kettle", "type": "device", "options": { "show": [{ "capability": "power_measurement", "value": "power" }] } },
+                "sim:kitchen_radio": { "device": "sim:kitchen_radio", "type": "device" },
+                "{day_note.id}": { "type": "device", "device": "{day_note.id}", "size": "wide" }
+              },
+              "hide": ["{shopping.id}"],
+              "add": [
+                {
+                  "id": "c_txt59",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The dishwasher runs. It is done when Family hears about it.", "style": "note" },
+                  "when": {
+                    "value": { "device": "sim:dishwasher", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" }
+                  }
+                },
+                { "id": "c_li5a", "type": "list", "device": "{shopping.id}", "size": "large" },
+                { "id": "c_ako5b", "type": "activity", "size": "wide", "place": "{kitchen}", "name": "Just now" },
+                {
+                  "id": "c_ga5c",
+                  "type": "gauge",
+                  "device": "sim:kitchen_climate",
+                  "part": "main",
+                  "name": "Warmth",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                {
+                  "id": "c_gr5d",
+                  "type": "graph",
+                  "device": "sim:kitchen_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Kitchen and garden today",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                  }
+                },
+                {
+                  "id": "c_ga5e",
+                  "type": "gauge",
+                  "device": "sim:kitchen_climate",
+                  "part": "main",
+                  "name": "Humidity",
+                  "options": { "capability": "humidity_measurement", "value": "humidity", "min": 0, "max": 100 }
+                }
+              ],
+              "move": [
+                { "id": "sim:kitchen_lamp" },
+                { "id": "sim:counter_strip", "after": "sim:kitchen_lamp" },
+                { "id": "{day_note.id}", "after": "sim:counter_strip" },
+                { "id": "sim:kitchen_climate", "after": "{day_note.id}" },
+                { "id": "sim:kitchen_kettle", "after": "sim:kitchen_climate" }
+              ]
+            },
+            "{hall}": {
+              "status": ["unlocked", "open", "smoke", "lights"],
+              "add": [{ "id": "c_act5f", "type": "activity", "size": "full", "place": "{hall}", "name": "At the door" }],
+              "change": { "sim:doorbell": { "device": "sim:doorbell", "type": "camera", "size": "large" } },
+              "hide": ["sim:hall_switch"],
+              "move": [
+                { "id": "sim:front_door_lock" },
+                { "id": "sim:front_door", "after": "sim:front_door_lock" },
+                { "id": "sim:doorbell", "after": "sim:front_door" },
+                { "id": "sim:alarm", "after": "sim:doorbell" },
+                { "id": "sim:hall_lamp", "after": "sim:alarm" }
+              ]
+            },
+            "{office}": {
+              "status": ["temperature", "open", "lights"],
+              "change": {
+                "sim:office_climate": {
+                  "device": "sim:office_climate",
+                  "type": "device",
+                  "size": "wide",
+                  "options": {
+                    "show": [
+                      { "capability": "co2_measurement", "value": "co2" },
+                      { "capability": "temperature_measurement", "value": "temperature" },
+                      { "capability": "humidity_measurement", "value": "humidity" }
+                    ]
+                  }
+                },
+                "sim:speed_test": {
+                  "device": "sim:speed_test",
+                  "type": "device",
+                  "options": { "show": [{ "capability": "speed_test", "value": "download" }, { "capability": "speed_test", "value": "upload" }] }
+                }
+              },
+              "hide": ["{cal_eva.id}", "{cal_mark.id}", "{todo.id}", "{house.id}"],
+              "move": [
+                { "id": "sim:desk_lamp" },
+                { "id": "sim:desk_plug", "after": "sim:desk_lamp" },
+                { "id": "sim:office_climate", "after": "sim:desk_plug" }
+              ],
+              "add": [
+                { "id": "c_li5g", "type": "list", "device": "{todo.id}", "size": "large" },
+                { "id": "c_li5h", "type": "list", "device": "{house.id}", "size": "large" },
+                {
+                  "id": "c_ga5i",
+                  "type": "gauge",
+                  "device": "sim:office_climate",
+                  "part": "main",
+                  "name": "Warmth",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                {
+                  "id": "c_ga5j",
+                  "type": "gauge",
+                  "device": "sim:office_climate",
+                  "part": "main",
+                  "name": "Air",
+                  "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                }
+              ]
+            },
+            "{garage}": {
+              "change": {
+                "sim:car": {
+                  "device": "sim:car",
+                  "type": "device",
+                  "size": "wide",
+                  "options": { "show": [{ "capability": "vehicle", "value": "charge_level" }, { "capability": "vehicle", "value": "range" }] }
+                },
+                "sim:ev_charger": {
+                  "device": "sim:ev_charger",
+                  "type": "device",
+                  "size": "wide",
+                  "options": {
+                    "show": [
+                      { "capability": "ev_charger", "value": "state" },
+                      { "capability": "ev_charger", "value": "power" },
+                      { "capability": "ev_charger", "value": "mode" }
+                    ]
+                  }
+                }
+              },
+              "hide": ["{cal_bins.id}"],
+              "move": [{ "id": "sim:car" }, { "id": "sim:ev_charger", "after": "sim:car" }, { "id": "sim:garage_door", "after": "sim:ev_charger" }]
+            },
+            "{bedroom}": {
+              "add": [{ "id": "c_run5k", "type": "button", "name": "Reading", "options": { "scene": "bedroom_reading" } }],
+              "hide": ["sim:bedside_remote"],
+              "move": [
+                { "id": "{wake_alarm.id}" },
+                { "id": "sim:left_bedside", "after": "{wake_alarm.id}" },
+                { "id": "sim:right_bedside", "after": "sim:left_bedside" },
+                { "id": "sim:bedroom_curtains", "after": "sim:right_bedside" }
+              ]
+            },
+            "{childrens_room}": {
+              "add": [
+                { "id": "c_run5l", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                { "id": "c_run5m", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                { "id": "c_cho5n", "type": "chores", "device": "{chores.id}", "size": "large" }
+              ],
+              "change": { "sim:kids_speaker": { "device": "sim:kids_speaker", "type": "media", "size": "wide" } },
+              "hide": ["{cal_school.id}"],
+              "move": [
+                { "id": "sim:kids_lamp" },
+                { "id": "sim:night_light", "after": "sim:kids_lamp" },
+                { "id": "sim:kids_radiator", "after": "sim:night_light" }
+              ]
+            },
+            "{landing}": { "hide": ["{chores.id}"] },
+            "{bathroom}": {
+              "status": ["water", "humidity", "temperature"],
+              "add": [
+                {
+                  "id": "c_gr5o",
+                  "type": "graph",
+                  "device": "sim:bathroom_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Humidity",
+                  "when": {
+                    "value": { "device": "sim:bathroom_climate", "part": "main", "capability": "humidity_measurement", "value": "humidity", "above": 65 }
+                  },
+                  "options": { "capability": "humidity_measurement", "value": "humidity", "period": "PT6H" }
+                }
+              ],
+              "move": [
+                { "id": "sim:bathroom_lamp" },
+                { "id": "sim:bathroom_radiator", "after": "sim:bathroom_lamp" },
+                { "id": "sim:bathroom_fan", "after": "sim:bathroom_radiator" }
+              ]
+            },
+            "{laundry}": {
+              "status": ["water", "humidity", "lights"],
+              "move": [
+                { "id": "sim:washer" },
+                { "id": "sim:dryer", "after": "sim:washer" },
+                { "id": "{laundry_timer.id}", "after": "sim:dryer" },
+                { "id": "sim:washer_valve", "after": "{laundry_timer.id}" },
+                { "id": "sim:laundry_leak", "after": "sim:washer_valve" }
+              ]
+            },
+            "{technical_room}": {
+              "status": ["water", "lights"],
+              "change": {
+                "sim:home_battery": {
+                  "device": "sim:home_battery",
+                  "type": "device",
+                  "size": "wide",
+                  "options": { "show": [{ "capability": "energy_storage", "value": "level" }, { "capability": "power_measurement", "value": "power" }] }
+                },
+                "sim:solar_inverter": {
+                  "device": "sim:solar_inverter",
+                  "type": "device",
+                  "options": {
+                    "show": [{ "capability": "power_measurement", "value": "power" }, { "capability": "energy_meter", "value": "exported", "total": "today" }]
+                  }
+                }
+              },
+              "move": [
+                { "id": "sim:home_battery" },
+                { "id": "sim:solar_inverter", "after": "sim:home_battery" },
+                { "id": "sim:grid_meter", "after": "sim:solar_inverter" },
+                { "id": "sim:heat_pump", "after": "sim:grid_meter" }
+              ]
+            },
+            "{terrace}": {
+              "change": {
+                "sim:terrace_speaker": { "device": "sim:terrace_speaker", "type": "media", "size": "wide" },
+                "sim:garden_camera": { "device": "sim:garden_camera", "type": "camera", "size": "large" }
+              },
+              "move": [
+                { "id": "sim:garden_camera" },
+                { "id": "sim:terrace_lamp", "after": "sim:garden_camera" },
+                { "id": "sim:awning", "after": "sim:terrace_lamp" }
+              ]
+            },
+            "{front_garden}": {
+              "change": { "sim:front_camera": { "device": "sim:front_camera", "type": "camera", "size": "large" } },
+              "move": [
+                { "id": "sim:front_camera" },
+                { "id": "sim:gate", "after": "sim:front_camera" },
+                { "id": "sim:porch_lamp", "after": "sim:gate" },
+                { "id": "sim:letterbox", "after": "sim:porch_lamp" }
+              ]
+            }
+          },
+          "pages": [
+            {
+              "id": "evening",
+              "name": "Evening",
+              "icon": "moon",
+              "add": [
+                { "id": "c_run5p", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+                { "id": "c_run5q", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+                { "id": "c_run5r", "type": "button", "name": "Dinner", "options": { "scene": "dinner" } },
+                { "id": "c_run5s", "type": "button", "name": "Good night", "options": { "routine": "good_night" } },
+                { "id": "c_run5t", "type": "button", "name": "Sunset", "options": { "scene": "living_sunset" } },
+                { "id": "c_me5u", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                { "id": "c_dev5v", "type": "device", "device": "sim:living_strip" },
+                { "id": "c_dev5w", "type": "device", "device": "sim:reading_lamp" },
+                { "id": "c_dev5x", "type": "device", "device": "sim:living_thermostat", "name": "Warmth" },
+                { "id": "c_dev5y", "type": "device", "device": "sim:living_tv" },
+                { "id": "c_dev5z", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+                { "id": "c_dev60", "type": "device", "device": "sim:kitchen_lamp" },
+                { "id": "c_dev61", "type": "device", "device": "sim:counter_strip" },
+                { "id": "c_dev62", "type": "device", "device": "sim:porch_lamp" },
+                { "id": "c_agd63", "type": "agenda", "size": "wide", "name": "Today and tomorrow", "options": { "days": 2 } },
+                { "id": "c_tde64", "type": "today", "size": "wide" },
+                {
+                  "id": "c_ga65",
+                  "type": "gauge",
+                  "device": "sim:bedroom_air",
+                  "part": "main",
+                  "name": "Air in the bedroom",
+                  "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                },
+                { "id": "c_dev66", "type": "device", "device": "{all_shutters.id}", "size": "wide" },
+                { "id": "c_dev67", "type": "device", "device": "sim:front_door_lock" },
+                { "id": "c_gp68", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                { "id": "c_run69", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                {
+                  "id": "c_fi6a",
+                  "type": "filter",
+                  "place": "p_home",
+                  "name": "Still on",
+                  "when": { "time": { "from": "21:00", "to": "05:00" } },
+                  "options": { "kind": "light", "state": "on" }
+                },
+                {
+                  "id": "c_txt6b",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The porch lamp goes off by itself at eleven.", "style": "note" },
+                  "when": {
+                    "all": [
+                      { "sun": "down" },
+                      { "value": { "device": "sim:porch_lamp", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "energy",
+              "name": "Energy",
+              "icon": "meter",
+              "add": [
+                { "id": "c_en6c", "type": "energy", "size": "full", "name": "The house now" },
+                {
+                  "id": "c_ga6d",
+                  "type": "gauge",
+                  "device": "sim:home_battery",
+                  "part": "main",
+                  "name": "Battery",
+                  "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+                },
+                {
+                  "id": "c_ga6e",
+                  "type": "gauge",
+                  "device": "sim:car",
+                  "part": "main",
+                  "name": "Car",
+                  "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+                },
+                {
+                  "id": "c_ga6f",
+                  "type": "gauge",
+                  "device": "sim:grid_meter",
+                  "part": "main",
+                  "name": "Grid",
+                  "options": { "capability": "power_measurement", "value": "power", "min": -6000, "max": 11000 }
+                },
+                {
+                  "id": "c_ga6g",
+                  "type": "gauge",
+                  "device": "sim:energy_price",
+                  "part": "main",
+                  "name": "Price now",
+                  "options": { "capability": "electricity_price", "value": "price", "min": 0, "max": 0.4 }
+                },
+                {
+                  "id": "c_dev6h",
+                  "type": "device",
+                  "device": "sim:heat_pump",
+                  "options": {
+                    "show": [{ "capability": "power_measurement", "value": "power" }, { "capability": "energy_meter", "value": "imported", "total": "today" }]
+                  }
+                },
+                {
+                  "id": "c_gr6i",
+                  "type": "graph",
+                  "device": "sim:grid_meter",
+                  "part": "main",
+                  "size": "full",
+                  "name": "Grid, roof and battery",
+                  "options": {
+                    "capability": "power_measurement",
+                    "value": "power",
+                    "period": "P1D",
+                    "more": [
+                      { "device": "sim:solar_inverter", "part": "main", "capability": "power_measurement", "value": "power" },
+                      { "device": "sim:home_battery", "part": "main", "capability": "power_measurement", "value": "power" }
+                    ]
+                  }
+                },
+                { "id": "c_fc6j", "type": "forecast", "device": "sim:solar_forecast", "size": "wide", "options": { "view": "days", "count": 3 } },
+                {
+                  "id": "c_dev6k",
+                  "type": "device",
+                  "device": "sim:ev_charger",
+                  "options": { "show": [{ "capability": "ev_charger", "value": "state" }, { "capability": "ev_charger", "value": "power" }] }
+                },
+                {
+                  "id": "c_dev6l",
+                  "type": "device",
+                  "device": "sim:car",
+                  "options": { "show": [{ "capability": "vehicle", "value": "range" }, { "capability": "vehicle", "value": "charging" }] }
+                },
+                { "id": "c_dev6m", "type": "device", "device": "sim:water_heater" },
+                { "id": "c_dev6n", "type": "device", "device": "{plugs_power.id}", "size": "wide" },
+                {
+                  "id": "c_dev6o",
+                  "type": "device",
+                  "device": "{water_month.id}",
+                  "options": { "show": [{ "capability": "water_meter", "value": "volume" }] }
+                },
+                { "id": "c_dev6p", "type": "device", "device": "sim:dishwasher" },
+                { "id": "c_dev6q", "type": "device", "device": "sim:washer" },
+                { "id": "c_dev6r", "type": "device", "device": "{tariff.id}", "size": "wide" },
+                { "id": "c_dev6s", "type": "device", "device": "sim:zigbee_socket", "name": "Freezer" },
+                { "id": "c_dev6t", "type": "device", "device": "sim:nas" },
+                { "id": "c_dev6u", "type": "device", "device": "sim:ups" },
+                {
+                  "id": "c_txt6v",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "The roof makes more than the house needs: a good time for the washing.", "style": "note" },
+                  "when": { "value": { "device": "sim:grid_meter", "part": "main", "capability": "power_measurement", "value": "power", "below": -800 } }
+                }
+              ]
+            },
+            {
+              "id": "children",
+              "name": "Children",
+              "icon": "star",
+              "add": [
+                { "id": "c_chp6w", "type": "chores", "device": "{chores.id}", "size": "large" },
+                { "id": "c_li6x", "type": "list", "device": "{with_grandma.id}", "size": "large", "when": { "group": "g_inner_circle" } },
+                {
+                  "id": "c_agk6y",
+                  "type": "agenda",
+                  "size": "large",
+                  "name": "School and clubs",
+                  "options": { "days": 2, "calendars": ["{cal_school.id}", "{cal_family.id}"] }
+                },
+                {
+                  "id": "c_ga6z",
+                  "type": "gauge",
+                  "device": "sim:kids_climate",
+                  "part": "main",
+                  "name": "Children’s room",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+                },
+                {
+                  "id": "c_ga70",
+                  "type": "gauge",
+                  "device": "sim:garden_climate",
+                  "part": "main",
+                  "name": "Outside",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                },
+                { "id": "c_run71", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                { "id": "c_run72", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                { "id": "c_dev73", "type": "device", "device": "{dino_roars.id}" },
+                {
+                  "id": "c_dev74",
+                  "type": "device",
+                  "device": "{tv_time.id}",
+                  "options": { "show": [{ "capability": "state_time", "value": "time" }] }
+                },
+                { "id": "c_run75", "type": "button", "name": "Birthday morning", "options": { "scene": "birthday" } },
+                { "id": "c_me76", "type": "media", "device": "sim:kids_speaker", "size": "wide" },
+                { "id": "c_dev77", "type": "device", "device": "sim:night_light" },
+                { "id": "c_dev78", "type": "device", "device": "sim:kids_lamp" },
+                { "id": "c_dev79", "type": "device", "device": "sim:kids_shutter" },
+                { "id": "c_li7a", "type": "list", "device": "{party.id}", "size": "large" },
+                { "id": "c_ack7b", "type": "activity", "size": "wide", "place": "{childrens_room}", "name": "In our room" },
+                {
+                  "id": "c_ga7c",
+                  "type": "gauge",
+                  "device": "sim:kids_climate",
+                  "part": "main",
+                  "name": "Humidity",
+                  "options": { "capability": "humidity_measurement", "value": "humidity", "min": 20, "max": 80 }
+                },
+                {
+                  "id": "c_gr7d",
+                  "type": "graph",
+                  "device": "sim:kids_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Warm or cold?",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                  }
+                },
+                {
+                  "id": "c_ga7e",
+                  "type": "gauge",
+                  "device": "sim:bathroom_climate",
+                  "part": "main",
+                  "name": "Bathroom",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                {
+                  "id": "c_txt7f",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "Time for teeth and pyjamas.", "style": "note" },
+                  "when": { "time": { "from": "19:15", "to": "20:00" } }
+                }
+              ]
+            },
+            {
+              "id": "garden",
+              "name": "Garden",
+              "icon": "sun",
+              "add": [
+                {
+                  "id": "c_pic67", "type": "picture", "size": "large", "name": "In the garden",
+                  "options": {
+                    "picture": "{garden_photo.picture}",
+                    "items": [
+                      { "x": 35, "y": 38, "device": "sim:awning", "name": "Awning" },
+                      { "x": 12, "y": 52, "device": "sim:terrace_lamp", "name": "Terrace lamp" },
+                      { "x": 46, "y": 72, "device": "sim:terrace_speaker", "name": "Terrace speaker" },
+                      { "x": 32, "y": 15, "device": "sim:kids_shutter", "name": "Children's room" },
+                      { "x": 86, "y": 10, "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+                    ]
+                  }
+                },
+                { "id": "c_cam7g", "type": "camera", "device": "sim:garden_camera", "part": "main", "size": "wide" },
+                {
+                  "id": "c_fc7h",
+                  "type": "forecast",
+                  "device": "sim:weather",
+                  "size": "large",
+                  "name": "The week",
+                  "options": { "view": "days", "count": 6 }
+                },
+                { "id": "c_dev7i", "type": "device", "device": "sim:irrigation" },
+                { "id": "c_dev7j", "type": "device", "device": "{watering.id}" },
+                {
+                  "id": "c_txt7k",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "It is windy: the awning stays in.", "style": "note" },
+                  "when": { "value": { "device": "sim:weather", "part": "now", "capability": "weather", "value": "wind_speed", "above": 8 } }
+                },
+                {
+                  "id": "c_fc7l",
+                  "type": "forecast",
+                  "device": "sim:weather",
+                  "size": "wide",
+                  "name": "The next hours",
+                  "options": { "view": "hours" }
+                },
+                { "id": "c_me7m", "type": "media", "device": "sim:terrace_speaker", "size": "wide" },
+                { "id": "c_dev7n", "type": "device", "device": "sim:awning" },
+                { "id": "c_cam7o", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "wide" },
+                { "id": "c_dev7p", "type": "device", "device": "sim:gate" },
+                { "id": "c_dev7q", "type": "device", "device": "sim:porch_lamp" },
+                { "id": "c_dev7r", "type": "device", "device": "sim:terrace_lamp" },
+                { "id": "c_acg7s", "type": "activity", "size": "wide", "place": "{garden}", "name": "In the garden" },
+                {
+                  "id": "c_gr7t",
+                  "type": "graph",
+                  "device": "sim:garden_climate",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "Garden and kitchen today",
+                  "options": {
+                    "capability": "temperature_measurement",
+                    "value": "temperature",
+                    "period": "P1D",
+                    "more": [{ "device": "sim:kitchen_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                  }
+                },
+                {
+                  "id": "c_ga7u",
+                  "type": "gauge",
+                  "device": "sim:garden_climate",
+                  "part": "main",
+                  "name": "Outside",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                }
+              ]
+            },
+            {
+              "id": "guests",
+              "name": "Guests",
+              "icon": "heart",
+              "add": [
+                {
+                  "id": "c_txt7v",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "Welcome! The Wi-Fi card hangs on the board in the hall.", "style": "note" }
+                },
+                { "id": "c_dev7w", "type": "device", "device": "sim:guest_lamp" },
+                { "id": "c_gp7x", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                { "id": "c_me7y", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                { "id": "c_dev7z", "type": "device", "device": "sim:coffee_maker" },
+                { "id": "c_dev80", "type": "device", "device": "sim:hall_lamp" },
+                { "id": "c_dev81", "type": "device", "device": "sim:living_tv" },
+                { "id": "c_dev82", "type": "device", "device": "sim:towel_heater" },
+                { "id": "c_fc83", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "days", "count": 3 } }
+              ],
+              "when": {
+                "any": [
+                  { "people": "visitors_home" },
+                  { "value": { "device": "{guest_mode.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                ]
+              }
+            }
+          ],
+          "screens": {
+            "phone": {
+              "favourites": [
+                {
+                  "id": "c_txt84",
+                  "type": "text",
+                  "size": "full",
+                  "options": { "text": "Nobody is home. The alarm and the heating look after the house.", "style": "note" },
+                  "when": { "people": "nobody_home" }
+                },
+                { "id": "c_pln85", "type": "plan", "place": "{ground_floor}", "size": "large" },
+                {
+                  "id": "c_wal64", "type": "marketplace", "size": "full", "name": "Lights",
+                  "options": {
+                    "item": "my_home.lamp_wall",
+                    "devices": {
+                      "lamps": [
+                        { "device": "sim:living_ceiling" },
+                        { "device": "sim:living_strip" },
+                        { "device": "sim:reading_lamp" },
+                        { "device": "sim:kitchen_lamp" },
+                        { "device": "sim:counter_strip" },
+                        { "device": "sim:hall_lamp" },
+                        { "device": "sim:desk_lamp" },
+                        { "device": "sim:left_bedside" },
+                        { "device": "sim:right_bedside" },
+                        { "device": "sim:kids_lamp" },
+                        { "device": "sim:night_light" },
+                        { "device": "sim:bathroom_lamp" },
+                        { "device": "sim:terrace_lamp" },
+                        { "device": "sim:porch_lamp" }
+                      ]
+                    }
+                  }
+                },
+                { "id": "c_cam86", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "wide", "name": "Front door" },
+                { "id": "c_fc87", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+                { "id": "c_map65", "type": "map", "size": "large" },
+                { "id": "c_enp88", "type": "energy", "size": "wide", "tap": { "action": "page", "page": "energy" } },
+                {
+                  "id": "c_pic66", "type": "picture", "size": "large", "name": "In the garden",
+                  "options": {
+                    "picture": "{garden_photo.picture}",
+                    "items": [
+                      { "x": 35, "y": 38, "device": "sim:awning", "name": "Awning" },
+                      { "x": 12, "y": 52, "device": "sim:terrace_lamp", "name": "Terrace lamp" },
+                      { "x": 46, "y": 72, "device": "sim:terrace_speaker", "name": "Terrace speaker" },
+                      { "x": 32, "y": 15, "device": "sim:kids_shutter", "name": "Children's room" },
+                      { "x": 86, "y": 10, "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+                    ]
+                  }
+                },
+                {
+                  "id": "c_dev89",
+                  "type": "device",
+                  "device": "sim:washer",
+                  "name": "Washing machine",
+                  "options": {
+                    "show": [
+                      { "capability": "operational_state", "value": "ends_at" },
+                      { "capability": "operational_state", "value": "phase" },
+                      { "capability": "operational_state", "value": "progress" }
+                    ]
+                  },
+                  "when": { "value": { "device": "sim:washer", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+                },
+                {
+                  "id": "c_dev8a",
+                  "type": "device",
+                  "device": "sim:dryer",
+                  "options": {
+                    "show": [
+                      { "capability": "operational_state", "value": "ends_at" },
+                      { "capability": "operational_state", "value": "phase" },
+                      { "capability": "operational_state", "value": "progress" }
+                    ]
+                  },
+                  "when": { "value": { "device": "sim:dryer", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" } }
+                },
+                {
+                  "id": "c_dev8b",
+                  "type": "device",
+                  "device": "sim:dishwasher",
+                  "options": {
+                    "show": [
+                      { "capability": "operational_state", "value": "ends_at" },
+                      { "capability": "operational_state", "value": "phase" },
+                      { "capability": "operational_state", "value": "progress" }
+                    ]
+                  },
+                  "when": {
+                    "value": { "device": "sim:dishwasher", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" }
+                  }
+                },
+                {
+                  "id": "c_dev8c",
+                  "type": "device",
+                  "device": "sim:robot_vacuum",
+                  "when": { "value": { "device": "sim:robot_vacuum", "part": "main", "capability": "vacuum", "value": "state", "equals": "cleaning" } }
+                },
+                {
+                  "id": "c_dev8d",
+                  "type": "device",
+                  "device": "{mail_waiting.id}",
+                  "when": { "value": { "device": "{mail_waiting.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                },
+                {
+                  "id": "c_dev8e",
+                  "type": "device",
+                  "device": "{parcel_expected.id}",
+                  "when": { "value": { "device": "{parcel_expected.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                },
+                { "id": "c_agp8f", "type": "agenda", "size": "wide", "options": { "days": 2 } },
+                { "id": "c_dev8h", "type": "device", "device": "sim:front_door_lock" },
+                { "id": "c_run8i", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+                { "id": "c_run8j", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+                { "id": "c_me8k", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                { "id": "c_top8l", "type": "today", "size": "wide" },
+                { "id": "c_li8m", "type": "list", "device": "{shopping.id}", "size": "wide" }
+              ],
+              "status_lines": true,
+              "room_cards": true,
+              "badges": ["mode", "people", "alarm", "alerts"],
+              "badges_when": { "alarm": { "any": [{ "mode": "away" }, { "mode": "night" }, { "screen": "panel" }, { "screen": "wide" }] } },
+              "rooms": { "move": [{ "id": "{garden}", "after": "{first_floor}" }] },
+              "places": {
+                "p_home": {
+                  "status": ["water", "smoke", "unlocked", "open", "lights", "playing"],
+                  "hide": [
+                    "sim:voice",
+                    "sim:assistant",
+                    "sim:family_channel",
+                    "sim:power_grid",
+                    "sim:mia_watch",
+                    "sim:leo_watch",
+                    "sim:eva_phone",
+                    "sim:mark_phone",
+                    "sim:car_tracker",
+                    "sim:weather",
+                    "{workday.id}",
+                    "{open_doors.id}",
+                    "{mail_waiting.id}",
+                    "{parcel_expected.id}"
+                  ],
+                  "change": { "sim:energy_price": { "device": "sim:energy_price", "type": "device", "name": "Electricity price" } },
+                  "move": [
+                    { "id": "{downstairs_lights.id}" },
+                    { "id": "{all_shutters.id}", "after": "{downstairs_lights.id}" },
+                    { "id": "{guest_mode.id}", "after": "{all_shutters.id}" },
+                    { "id": "{average_temperature.id}", "after": "{guest_mode.id}" }
+                  ],
+                  "add": [{ "id": "c_fi8n", "type": "filter", "name": "Batteries to change", "options": { "state": "battery", "below": 20 } }]
+                },
+                "{living_room}": {
+                  "status": ["temperature", "humidity", "lights", "open", "playing"],
+                  "add": [
+                    { "id": "c_gp8o", "type": "group", "place": "{living_room}", "name": "All lights", "options": { "kind": "light" } },
+                    { "id": "c_run8p", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                    { "id": "c_run8q", "type": "button", "name": "Bright", "options": { "scene": "living_bright" } },
+                    {
+                      "id": "c_gr8r",
+                      "type": "graph",
+                      "device": "sim:living_climate",
+                      "part": "main",
+                      "size": "full",
+                      "name": "Temperatures",
+                      "options": {
+                        "capability": "temperature_measurement",
+                        "value": "temperature",
+                        "period": "P1D",
+                        "more": [
+                          { "device": "sim:bedroom_air", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+                          { "device": "sim:kids_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+                        ]
+                      }
+                    }
+                  ],
+                  "change": {
+                    "sim:living_speaker": { "device": "sim:living_speaker", "type": "media", "size": "wide" },
+                    "sim:living_tv": { "device": "sim:living_tv", "type": "device", "hold": { "action": "page", "page": "evening" } },
+                    "sim:living_radar": { "device": "sim:living_radar", "type": "device", "name": "Someone in the living room" },
+                    "{films.id}": { "type": "list", "device": "{films.id}", "size": "large" }
+                  },
+                  "hide": ["sim:amplifier", "sim:living_remote", "{cal_family.id}", "{cal_birthdays.id}", "{cal_cabin.id}", "{party.id}", "{with_grandma.id}"],
+                  "move": [
+                    { "id": "sim:living_ceiling" },
+                    { "id": "sim:reading_lamp", "after": "sim:living_ceiling" },
+                    { "id": "sim:living_strip", "after": "sim:reading_lamp" },
+                    { "id": "sim:living_thermostat", "after": "sim:living_strip" },
+                    { "id": "sim:living_speaker", "after": "sim:living_thermostat" },
+                    { "id": "sim:living_tv", "after": "sim:living_speaker" },
+                    { "id": "sim:living_shutter", "after": "sim:living_tv" },
+                    { "id": "sim:terrace_door", "after": "sim:living_shutter" }
+                  ]
+                },
+                "{kitchen}": {
+                  "status": ["water", "open", "temperature", "humidity", "lights", "playing"],
+                  "change": {
+                    "sim:kitchen_climate": {
+                      "device": "sim:kitchen_climate",
+                      "type": "device",
+                      "options": {
+                        "show": [
+                          { "capability": "temperature_measurement", "value": "temperature" },
+                          { "capability": "humidity_measurement", "value": "humidity" }
+                        ]
+                      }
+                    },
+                    "sim:kitchen_kettle": {
+                      "device": "sim:kitchen_kettle",
+                      "type": "device",
+                      "options": { "show": [{ "capability": "power_measurement", "value": "power" }] }
+                    },
+                    "sim:kitchen_radio": { "device": "sim:kitchen_radio", "type": "device" },
+                    "{day_note.id}": { "type": "device", "device": "{day_note.id}", "size": "wide" }
+                  },
+                  "hide": ["{shopping.id}"],
+                  "add": [
+                    {
+                      "id": "c_txt8s",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "The dishwasher runs. It is done when Family hears about it.", "style": "note" },
+                      "when": {
+                        "value": { "device": "sim:dishwasher", "part": "main", "capability": "operational_state", "value": "state", "equals": "running" }
+                      }
+                    },
+                    { "id": "c_li8t", "type": "list", "device": "{shopping.id}", "size": "large" },
+                    { "id": "c_ako8u", "type": "activity", "size": "wide", "place": "{kitchen}", "name": "Just now" },
+                    {
+                      "id": "c_ga8v",
+                      "type": "gauge",
+                      "device": "sim:kitchen_climate",
+                      "part": "main",
+                      "name": "Warmth",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                    },
+                    {
+                      "id": "c_gr8w",
+                      "type": "graph",
+                      "device": "sim:kitchen_climate",
+                      "part": "main",
+                      "size": "wide",
+                      "name": "Kitchen and garden today",
+                      "options": {
+                        "capability": "temperature_measurement",
+                        "value": "temperature",
+                        "period": "P1D",
+                        "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                      }
+                    },
+                    {
+                      "id": "c_ga8x",
+                      "type": "gauge",
+                      "device": "sim:kitchen_climate",
+                      "part": "main",
+                      "name": "Humidity",
+                      "options": { "capability": "humidity_measurement", "value": "humidity", "min": 0, "max": 100 }
+                    }
+                  ],
+                  "move": [
+                    { "id": "sim:kitchen_lamp" },
+                    { "id": "sim:counter_strip", "after": "sim:kitchen_lamp" },
+                    { "id": "{day_note.id}", "after": "sim:counter_strip" },
+                    { "id": "sim:kitchen_climate", "after": "{day_note.id}" },
+                    { "id": "sim:kitchen_kettle", "after": "sim:kitchen_climate" }
+                  ]
+                },
+                "{hall}": {
+                  "status": ["unlocked", "open", "smoke", "lights"],
+                  "add": [{ "id": "c_act8y", "type": "activity", "size": "full", "place": "{hall}", "name": "At the door" }],
+                  "change": { "sim:doorbell": { "device": "sim:doorbell", "type": "camera", "size": "large" } },
+                  "hide": ["sim:hall_switch"],
+                  "move": [
+                    { "id": "sim:front_door_lock" },
+                    { "id": "sim:front_door", "after": "sim:front_door_lock" },
+                    { "id": "sim:doorbell", "after": "sim:front_door" },
+                    { "id": "sim:alarm", "after": "sim:doorbell" },
+                    { "id": "sim:hall_lamp", "after": "sim:alarm" }
+                  ]
+                },
+                "{office}": {
+                  "status": ["temperature", "open", "lights"],
+                  "change": {
+                    "sim:office_climate": {
+                      "device": "sim:office_climate",
+                      "type": "device",
+                      "size": "wide",
+                      "options": {
+                        "show": [
+                          { "capability": "co2_measurement", "value": "co2" },
+                          { "capability": "temperature_measurement", "value": "temperature" },
+                          { "capability": "humidity_measurement", "value": "humidity" }
+                        ]
+                      }
+                    },
+                    "sim:speed_test": {
+                      "device": "sim:speed_test",
+                      "type": "device",
+                      "options": { "show": [{ "capability": "speed_test", "value": "download" }, { "capability": "speed_test", "value": "upload" }] }
+                    }
+                  },
+                  "hide": ["{cal_eva.id}", "{cal_mark.id}", "{todo.id}", "{house.id}"],
+                  "move": [
+                    { "id": "sim:desk_lamp" },
+                    { "id": "sim:desk_plug", "after": "sim:desk_lamp" },
+                    { "id": "sim:office_climate", "after": "sim:desk_plug" }
+                  ],
+                  "add": [
+                    { "id": "c_li8z", "type": "list", "device": "{todo.id}", "size": "large" },
+                    { "id": "c_li90", "type": "list", "device": "{house.id}", "size": "large" },
+                    {
+                      "id": "c_ga91",
+                      "type": "gauge",
+                      "device": "sim:office_climate",
+                      "part": "main",
+                      "name": "Warmth",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                    },
+                    {
+                      "id": "c_ga92",
+                      "type": "gauge",
+                      "device": "sim:office_climate",
+                      "part": "main",
+                      "name": "Air",
+                      "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                    }
+                  ]
+                },
+                "{garage}": {
+                  "change": {
+                    "sim:car": {
+                      "device": "sim:car",
+                      "type": "device",
+                      "size": "wide",
+                      "options": { "show": [{ "capability": "vehicle", "value": "charge_level" }, { "capability": "vehicle", "value": "range" }] }
+                    },
+                    "sim:ev_charger": {
+                      "device": "sim:ev_charger",
+                      "type": "device",
+                      "size": "wide",
+                      "options": {
+                        "show": [
+                          { "capability": "ev_charger", "value": "state" },
+                          { "capability": "ev_charger", "value": "power" },
+                          { "capability": "ev_charger", "value": "mode" }
+                        ]
+                      }
+                    }
+                  },
+                  "hide": ["{cal_bins.id}"],
+                  "move": [{ "id": "sim:car" }, { "id": "sim:ev_charger", "after": "sim:car" }, { "id": "sim:garage_door", "after": "sim:ev_charger" }]
+                },
+                "{bedroom}": {
+                  "add": [{ "id": "c_run93", "type": "button", "name": "Reading", "options": { "scene": "bedroom_reading" } }],
+                  "hide": ["sim:bedside_remote"],
+                  "move": [
+                    { "id": "{wake_alarm.id}" },
+                    { "id": "sim:left_bedside", "after": "{wake_alarm.id}" },
+                    { "id": "sim:right_bedside", "after": "sim:left_bedside" },
+                    { "id": "sim:bedroom_curtains", "after": "sim:right_bedside" }
+                  ]
+                },
+                "{childrens_room}": {
+                  "add": [
+                    { "id": "c_run94", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                    { "id": "c_run95", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                    { "id": "c_cho96", "type": "chores", "device": "{chores.id}", "size": "large" }
+                  ],
+                  "change": { "sim:kids_speaker": { "device": "sim:kids_speaker", "type": "media", "size": "wide" } },
+                  "hide": ["{cal_school.id}"],
+                  "move": [
+                    { "id": "sim:kids_lamp" },
+                    { "id": "sim:night_light", "after": "sim:kids_lamp" },
+                    { "id": "sim:kids_radiator", "after": "sim:night_light" }
+                  ]
+                },
+                "{landing}": { "hide": ["{chores.id}"] },
+                "{bathroom}": {
+                  "status": ["water", "humidity", "temperature"],
+                  "add": [
+                    {
+                      "id": "c_gr97",
+                      "type": "graph",
+                      "device": "sim:bathroom_climate",
+                      "part": "main",
+                      "size": "wide",
+                      "name": "Humidity",
+                      "when": {
+                        "value": { "device": "sim:bathroom_climate", "part": "main", "capability": "humidity_measurement", "value": "humidity", "above": 65 }
+                      },
+                      "options": { "capability": "humidity_measurement", "value": "humidity", "period": "PT6H" }
+                    }
+                  ],
+                  "move": [
+                    { "id": "sim:bathroom_lamp" },
+                    { "id": "sim:bathroom_radiator", "after": "sim:bathroom_lamp" },
+                    { "id": "sim:bathroom_fan", "after": "sim:bathroom_radiator" }
+                  ]
+                },
+                "{laundry}": {
+                  "status": ["water", "humidity", "lights"],
+                  "move": [
+                    { "id": "sim:washer" },
+                    { "id": "sim:dryer", "after": "sim:washer" },
+                    { "id": "{laundry_timer.id}", "after": "sim:dryer" },
+                    { "id": "sim:washer_valve", "after": "{laundry_timer.id}" },
+                    { "id": "sim:laundry_leak", "after": "sim:washer_valve" }
+                  ]
+                },
+                "{technical_room}": {
+                  "status": ["water", "lights"],
+                  "change": {
+                    "sim:home_battery": {
+                      "device": "sim:home_battery",
+                      "type": "device",
+                      "size": "wide",
+                      "options": { "show": [{ "capability": "energy_storage", "value": "level" }, { "capability": "power_measurement", "value": "power" }] }
+                    },
+                    "sim:solar_inverter": {
+                      "device": "sim:solar_inverter",
+                      "type": "device",
+                      "options": {
+                        "show": [
+                          { "capability": "power_measurement", "value": "power" },
+                          { "capability": "energy_meter", "value": "exported", "total": "today" }
+                        ]
+                      }
+                    }
+                  },
+                  "move": [
+                    { "id": "sim:home_battery" },
+                    { "id": "sim:solar_inverter", "after": "sim:home_battery" },
+                    { "id": "sim:grid_meter", "after": "sim:solar_inverter" },
+                    { "id": "sim:heat_pump", "after": "sim:grid_meter" }
+                  ]
+                },
+                "{terrace}": {
+                  "change": {
+                    "sim:terrace_speaker": { "device": "sim:terrace_speaker", "type": "media", "size": "wide" },
+                    "sim:garden_camera": { "device": "sim:garden_camera", "type": "camera", "size": "large" }
+                  },
+                  "move": [
+                    { "id": "sim:garden_camera" },
+                    { "id": "sim:terrace_lamp", "after": "sim:garden_camera" },
+                    { "id": "sim:awning", "after": "sim:terrace_lamp" }
+                  ]
+                },
+                "{front_garden}": {
+                  "change": { "sim:front_camera": { "device": "sim:front_camera", "type": "camera", "size": "large" } },
+                  "move": [
+                    { "id": "sim:front_camera" },
+                    { "id": "sim:gate", "after": "sim:front_camera" },
+                    { "id": "sim:porch_lamp", "after": "sim:gate" },
+                    { "id": "sim:letterbox", "after": "sim:porch_lamp" }
+                  ]
+                }
+              },
+              "pages": [
+                {
+                  "id": "evening",
+                  "name": "Evening",
+                  "icon": "moon",
+                  "add": [
+                    { "id": "c_run98", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+                    { "id": "c_run99", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+                    { "id": "c_run9a", "type": "button", "name": "Dinner", "options": { "scene": "dinner" } },
+                    { "id": "c_run9b", "type": "button", "name": "Good night", "options": { "routine": "good_night" } },
+                    { "id": "c_run9c", "type": "button", "name": "Sunset", "options": { "scene": "living_sunset" } },
+                    { "id": "c_me9d", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                    { "id": "c_dev9e", "type": "device", "device": "sim:living_strip" },
+                    { "id": "c_dev9f", "type": "device", "device": "sim:reading_lamp" },
+                    { "id": "c_dev9g", "type": "device", "device": "sim:living_thermostat", "name": "Warmth" },
+                    { "id": "c_dev9h", "type": "device", "device": "sim:living_tv" },
+                    { "id": "c_dev9i", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+                    { "id": "c_dev9j", "type": "device", "device": "sim:kitchen_lamp" },
+                    { "id": "c_dev9k", "type": "device", "device": "sim:counter_strip" },
+                    { "id": "c_dev9l", "type": "device", "device": "sim:porch_lamp" },
+                    { "id": "c_agd9m", "type": "agenda", "size": "wide", "name": "Today and tomorrow", "options": { "days": 2 } },
+                    { "id": "c_tde9n", "type": "today", "size": "wide" },
+                    {
+                      "id": "c_ga9o",
+                      "type": "gauge",
+                      "device": "sim:bedroom_air",
+                      "part": "main",
+                      "name": "Air in the bedroom",
+                      "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                    },
+                    { "id": "c_dev9p", "type": "device", "device": "{all_shutters.id}", "size": "wide" },
+                    { "id": "c_dev9q", "type": "device", "device": "sim:front_door_lock" },
+                    { "id": "c_gp9r", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                    { "id": "c_run9s", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                    {
+                      "id": "c_fi9t",
+                      "type": "filter",
+                      "place": "p_home",
+                      "name": "Still on",
+                      "when": { "time": { "from": "21:00", "to": "05:00" } },
+                      "options": { "kind": "light", "state": "on" }
+                    },
+                    {
+                      "id": "c_txt9u",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "The porch lamp goes off by itself at eleven.", "style": "note" },
+                      "when": {
+                        "all": [
+                          { "sun": "down" },
+                          { "value": { "device": "sim:porch_lamp", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "energy",
+                  "name": "Energy",
+                  "icon": "meter",
+                  "add": [
+                    { "id": "c_en9v", "type": "energy", "size": "full", "name": "The house now" },
+                    {
+                      "id": "c_ga9w",
+                      "type": "gauge",
+                      "device": "sim:home_battery",
+                      "part": "main",
+                      "name": "Battery",
+                      "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+                    },
+                    {
+                      "id": "c_ga9x",
+                      "type": "gauge",
+                      "device": "sim:car",
+                      "part": "main",
+                      "name": "Car",
+                      "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+                    },
+                    {
+                      "id": "c_ga9y",
+                      "type": "gauge",
+                      "device": "sim:grid_meter",
+                      "part": "main",
+                      "name": "Grid",
+                      "options": { "capability": "power_measurement", "value": "power", "min": -6000, "max": 11000 }
+                    },
+                    {
+                      "id": "c_ga9z",
+                      "type": "gauge",
+                      "device": "sim:energy_price",
+                      "part": "main",
+                      "name": "Price now",
+                      "options": { "capability": "electricity_price", "value": "price", "min": 0, "max": 0.4 }
+                    },
+                    {
+                      "id": "c_deva0",
+                      "type": "device",
+                      "device": "sim:heat_pump",
+                      "options": {
+                        "show": [
+                          { "capability": "power_measurement", "value": "power" },
+                          { "capability": "energy_meter", "value": "imported", "total": "today" }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "c_gra1",
+                      "type": "graph",
+                      "device": "sim:grid_meter",
+                      "part": "main",
+                      "size": "full",
+                      "name": "Grid, roof and battery",
+                      "options": {
+                        "capability": "power_measurement",
+                        "value": "power",
+                        "period": "P1D",
+                        "more": [
+                          { "device": "sim:solar_inverter", "part": "main", "capability": "power_measurement", "value": "power" },
+                          { "device": "sim:home_battery", "part": "main", "capability": "power_measurement", "value": "power" }
+                        ]
+                      }
+                    },
+                    { "id": "c_fca2", "type": "forecast", "device": "sim:solar_forecast", "size": "wide", "options": { "view": "days", "count": 3 } },
+                    {
+                      "id": "c_deva3",
+                      "type": "device",
+                      "device": "sim:ev_charger",
+                      "options": { "show": [{ "capability": "ev_charger", "value": "state" }, { "capability": "ev_charger", "value": "power" }] }
+                    },
+                    {
+                      "id": "c_deva4",
+                      "type": "device",
+                      "device": "sim:car",
+                      "options": { "show": [{ "capability": "vehicle", "value": "range" }, { "capability": "vehicle", "value": "charging" }] }
+                    },
+                    { "id": "c_deva5", "type": "device", "device": "sim:water_heater" },
+                    { "id": "c_deva6", "type": "device", "device": "{plugs_power.id}", "size": "wide" },
+                    {
+                      "id": "c_deva7",
+                      "type": "device",
+                      "device": "{water_month.id}",
+                      "options": { "show": [{ "capability": "water_meter", "value": "volume" }] }
+                    },
+                    { "id": "c_deva8", "type": "device", "device": "sim:dishwasher" },
+                    { "id": "c_deva9", "type": "device", "device": "sim:washer" },
+                    { "id": "c_devaa", "type": "device", "device": "{tariff.id}", "size": "wide" },
+                    { "id": "c_devab", "type": "device", "device": "sim:zigbee_socket", "name": "Freezer" },
+                    { "id": "c_devac", "type": "device", "device": "sim:nas" },
+                    { "id": "c_devad", "type": "device", "device": "sim:ups" },
+                    {
+                      "id": "c_txtae",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "The roof makes more than the house needs: a good time for the washing.", "style": "note" },
+                      "when": { "value": { "device": "sim:grid_meter", "part": "main", "capability": "power_measurement", "value": "power", "below": -800 } }
+                    }
+                  ]
+                },
+                {
+                  "id": "children",
+                  "name": "Children",
+                  "icon": "star",
+                  "add": [
+                    { "id": "c_chpaf", "type": "chores", "device": "{chores.id}", "size": "large" },
+                    { "id": "c_liag", "type": "list", "device": "{with_grandma.id}", "size": "large", "when": { "group": "g_inner_circle" } },
+                    {
+                      "id": "c_agkah",
+                      "type": "agenda",
+                      "size": "large",
+                      "name": "School and clubs",
+                      "options": { "days": 2, "calendars": ["{cal_school.id}", "{cal_family.id}"] }
+                    },
+                    {
+                      "id": "c_gaai",
+                      "type": "gauge",
+                      "device": "sim:kids_climate",
+                      "part": "main",
+                      "name": "Children’s room",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+                    },
+                    {
+                      "id": "c_gaaj",
+                      "type": "gauge",
+                      "device": "sim:garden_climate",
+                      "part": "main",
+                      "name": "Outside",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                    },
+                    { "id": "c_runak", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                    { "id": "c_runal", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                    { "id": "c_devam", "type": "device", "device": "{dino_roars.id}" },
+                    {
+                      "id": "c_devan",
+                      "type": "device",
+                      "device": "{tv_time.id}",
+                      "options": { "show": [{ "capability": "state_time", "value": "time" }] }
+                    },
+                    { "id": "c_runao", "type": "button", "name": "Birthday morning", "options": { "scene": "birthday" } },
+                    { "id": "c_meap", "type": "media", "device": "sim:kids_speaker", "size": "wide" },
+                    { "id": "c_devaq", "type": "device", "device": "sim:night_light" },
+                    { "id": "c_devar", "type": "device", "device": "sim:kids_lamp" },
+                    { "id": "c_devas", "type": "device", "device": "sim:kids_shutter" },
+                    { "id": "c_liat", "type": "list", "device": "{party.id}", "size": "large" },
+                    { "id": "c_ackau", "type": "activity", "size": "wide", "place": "{childrens_room}", "name": "In our room" },
+                    {
+                      "id": "c_gaav",
+                      "type": "gauge",
+                      "device": "sim:kids_climate",
+                      "part": "main",
+                      "name": "Humidity",
+                      "options": { "capability": "humidity_measurement", "value": "humidity", "min": 20, "max": 80 }
+                    },
+                    {
+                      "id": "c_graw",
+                      "type": "graph",
+                      "device": "sim:kids_climate",
+                      "part": "main",
+                      "size": "wide",
+                      "name": "Warm or cold?",
+                      "options": {
+                        "capability": "temperature_measurement",
+                        "value": "temperature",
+                        "period": "P1D",
+                        "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                      }
+                    },
+                    {
+                      "id": "c_gaax",
+                      "type": "gauge",
+                      "device": "sim:bathroom_climate",
+                      "part": "main",
+                      "name": "Bathroom",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                    },
+                    {
+                      "id": "c_txtay",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "Time for teeth and pyjamas.", "style": "note" },
+                      "when": { "time": { "from": "19:15", "to": "20:00" } }
+                    }
+                  ]
+                },
+                {
+                  "id": "garden",
+                  "name": "Garden",
+                  "icon": "sun",
+                  "add": [
+                    { "id": "c_camaz", "type": "camera", "device": "sim:garden_camera", "part": "main", "size": "large" },
+                    {
+                      "id": "c_fcb0",
+                      "type": "forecast",
+                      "device": "sim:weather",
+                      "size": "large",
+                      "name": "The week",
+                      "options": { "view": "days", "count": 6 }
+                    },
+                    { "id": "c_devb1", "type": "device", "device": "sim:irrigation" },
+                    { "id": "c_devb2", "type": "device", "device": "{watering.id}" },
+                    {
+                      "id": "c_txtb3",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "It is windy: the awning stays in.", "style": "note" },
+                      "when": { "value": { "device": "sim:weather", "part": "now", "capability": "weather", "value": "wind_speed", "above": 8 } }
+                    },
+                    {
+                      "id": "c_fcb4",
+                      "type": "forecast",
+                      "device": "sim:weather",
+                      "size": "wide",
+                      "name": "The next hours",
+                      "options": { "view": "hours" }
+                    },
+                    { "id": "c_meb5", "type": "media", "device": "sim:terrace_speaker", "size": "wide" },
+                    { "id": "c_devb6", "type": "device", "device": "sim:awning" },
+                    { "id": "c_camb7", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "wide" },
+                    { "id": "c_devb8", "type": "device", "device": "sim:gate" },
+                    { "id": "c_devb9", "type": "device", "device": "sim:porch_lamp" },
+                    { "id": "c_devba", "type": "device", "device": "sim:terrace_lamp" },
+                    { "id": "c_acgbb", "type": "activity", "size": "wide", "place": "{garden}", "name": "In the garden" },
+                    {
+                      "id": "c_grbc",
+                      "type": "graph",
+                      "device": "sim:garden_climate",
+                      "part": "main",
+                      "size": "wide",
+                      "name": "Garden and kitchen today",
+                      "options": {
+                        "capability": "temperature_measurement",
+                        "value": "temperature",
+                        "period": "P1D",
+                        "more": [{ "device": "sim:kitchen_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                      }
+                    },
+                    {
+                      "id": "c_gabd",
+                      "type": "gauge",
+                      "device": "sim:garden_climate",
+                      "part": "main",
+                      "name": "Outside",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                    }
+                  ]
+                },
+                {
+                  "id": "guests",
+                  "name": "Guests",
+                  "icon": "heart",
+                  "add": [
+                    {
+                      "id": "c_txtbe",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "Welcome! The Wi-Fi card hangs on the board in the hall.", "style": "note" }
+                    },
+                    { "id": "c_devbf", "type": "device", "device": "sim:guest_lamp" },
+                    { "id": "c_gpbg", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                    { "id": "c_mebh", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                    { "id": "c_devbi", "type": "device", "device": "sim:coffee_maker" },
+                    { "id": "c_devbj", "type": "device", "device": "sim:hall_lamp" },
+                    { "id": "c_devbk", "type": "device", "device": "sim:living_tv" },
+                    { "id": "c_devbl", "type": "device", "device": "sim:towel_heater" },
+                    { "id": "c_fcbm", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "days", "count": 3 } }
+                  ],
+                  "when": {
+                    "any": [
+                      { "people": "visitors_home" },
+                      { "value": { "device": "{guest_mode.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                    ]
+                  }
+                }
+              ]
+            },
+            "panel": {
+              "favourites": [
+                { "id": "c_clkbn", "type": "clock", "size": "wide" },
+                { "id": "c_fcbo", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+                { "id": "c_aglbp", "type": "agenda", "size": "large", "options": { "days": 1 } },
+                { "id": "c_toqbq", "type": "today", "size": "large" },
+                { "id": "c_devbr", "type": "device", "device": "sim:kitchen_lamp" },
+                { "id": "c_devbs", "type": "device", "device": "sim:living_ceiling" },
+                { "id": "c_mebt", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                { "id": "c_runbu", "type": "button", "name": "Good night", "options": { "routine": "good_night" } }
+              ],
+              "status_lines": true,
+              "room_cards": true,
+              "badges": ["people", "weather", "alarm", "alerts"],
+              "badges_when": { "alarm": { "any": [{ "mode": "away" }, { "mode": "night" }, { "screen": "panel" }, { "screen": "wide" }] } },
+              "rooms": { "move": [{ "id": "{garden}", "after": "{first_floor}" }] },
+              "pages": [
+                {
+                  "id": "evening",
+                  "name": "Evening",
+                  "icon": "moon",
+                  "add": [
+                    { "id": "c_runcg", "type": "button", "name": "Film night", "options": { "scene": "film_night" } },
+                    { "id": "c_runch", "type": "button", "name": "Evening", "options": { "scene": "evening" } },
+                    { "id": "c_runci", "type": "button", "name": "Dinner", "options": { "scene": "dinner" } },
+                    { "id": "c_runcj", "type": "button", "name": "Good night", "options": { "routine": "good_night" } },
+                    { "id": "c_runck", "type": "button", "name": "Sunset", "options": { "scene": "living_sunset" } },
+                    { "id": "c_mecl", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                    { "id": "c_devcm", "type": "device", "device": "sim:living_strip" },
+                    { "id": "c_devcn", "type": "device", "device": "sim:reading_lamp" },
+                    { "id": "c_devco", "type": "device", "device": "sim:living_thermostat", "name": "Warmth" },
+                    { "id": "c_devcp", "type": "device", "device": "sim:living_tv" },
+                    { "id": "c_devcq", "type": "device", "device": "sim:living_ceiling", "name": "Living room" },
+                    { "id": "c_devcr", "type": "device", "device": "sim:kitchen_lamp" },
+                    { "id": "c_devcs", "type": "device", "device": "sim:counter_strip" },
+                    { "id": "c_devct", "type": "device", "device": "sim:porch_lamp" },
+                    { "id": "c_agdcu", "type": "agenda", "size": "wide", "name": "Today and tomorrow", "options": { "days": 2 } },
+                    { "id": "c_tdecv", "type": "today", "size": "wide" },
+                    {
+                      "id": "c_gacw",
+                      "type": "gauge",
+                      "device": "sim:bedroom_air",
+                      "part": "main",
+                      "name": "Air in the bedroom",
+                      "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                    },
+                    { "id": "c_devcx", "type": "device", "device": "{all_shutters.id}", "size": "wide" },
+                    { "id": "c_devcy", "type": "device", "device": "sim:front_door_lock" },
+                    { "id": "c_gpcz", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                    { "id": "c_rund0", "type": "button", "name": "Cosy", "options": { "scene": "living_cosy" } },
+                    {
+                      "id": "c_fid1",
+                      "type": "filter",
+                      "place": "p_home",
+                      "name": "Still on",
+                      "when": { "time": { "from": "21:00", "to": "05:00" } },
+                      "options": { "kind": "light", "state": "on" }
+                    },
+                    {
+                      "id": "c_txtd2",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "The porch lamp goes off by itself at eleven.", "style": "note" },
+                      "when": {
+                        "all": [
+                          { "sun": "down" },
+                          { "value": { "device": "sim:porch_lamp", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "energy",
+                  "name": "Energy",
+                  "icon": "meter",
+                  "add": [
+                    { "id": "c_end3", "type": "energy", "size": "full", "name": "The house now" },
+                    {
+                      "id": "c_gad4",
+                      "type": "gauge",
+                      "device": "sim:home_battery",
+                      "part": "main",
+                      "name": "Battery",
+                      "options": { "capability": "energy_storage", "value": "level", "min": 0, "max": 100 }
+                    },
+                    {
+                      "id": "c_gad5",
+                      "type": "gauge",
+                      "device": "sim:car",
+                      "part": "main",
+                      "name": "Car",
+                      "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+                    },
+                    {
+                      "id": "c_gad6",
+                      "type": "gauge",
+                      "device": "sim:grid_meter",
+                      "part": "main",
+                      "name": "Grid",
+                      "options": { "capability": "power_measurement", "value": "power", "min": -6000, "max": 11000 }
+                    },
+                    {
+                      "id": "c_gad7",
+                      "type": "gauge",
+                      "device": "sim:energy_price",
+                      "part": "main",
+                      "name": "Price now",
+                      "options": { "capability": "electricity_price", "value": "price", "min": 0, "max": 0.4 }
+                    },
+                    {
+                      "id": "c_devd8",
+                      "type": "device",
+                      "device": "sim:heat_pump",
+                      "options": {
+                        "show": [
+                          { "capability": "power_measurement", "value": "power" },
+                          { "capability": "energy_meter", "value": "imported", "total": "today" }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "c_grd9",
+                      "type": "graph",
+                      "device": "sim:grid_meter",
+                      "part": "main",
+                      "size": "full",
+                      "name": "Grid, roof and battery",
+                      "options": {
+                        "capability": "power_measurement",
+                        "value": "power",
+                        "period": "P1D",
+                        "more": [
+                          { "device": "sim:solar_inverter", "part": "main", "capability": "power_measurement", "value": "power" },
+                          { "device": "sim:home_battery", "part": "main", "capability": "power_measurement", "value": "power" }
+                        ]
+                      }
+                    },
+                    { "id": "c_fcda", "type": "forecast", "device": "sim:solar_forecast", "size": "wide", "options": { "view": "days", "count": 3 } },
+                    {
+                      "id": "c_devdb",
+                      "type": "device",
+                      "device": "sim:ev_charger",
+                      "options": { "show": [{ "capability": "ev_charger", "value": "state" }, { "capability": "ev_charger", "value": "power" }] }
+                    },
+                    {
+                      "id": "c_devdc",
+                      "type": "device",
+                      "device": "sim:car",
+                      "options": { "show": [{ "capability": "vehicle", "value": "range" }, { "capability": "vehicle", "value": "charging" }] }
+                    },
+                    { "id": "c_devdd", "type": "device", "device": "sim:water_heater" },
+                    { "id": "c_devde", "type": "device", "device": "{plugs_power.id}", "size": "wide" },
+                    {
+                      "id": "c_devdf",
+                      "type": "device",
+                      "device": "{water_month.id}",
+                      "options": { "show": [{ "capability": "water_meter", "value": "volume" }] }
+                    },
+                    { "id": "c_devdg", "type": "device", "device": "sim:dishwasher" },
+                    { "id": "c_devdh", "type": "device", "device": "sim:washer" },
+                    { "id": "c_devdi", "type": "device", "device": "{tariff.id}", "size": "wide" },
+                    { "id": "c_devdj", "type": "device", "device": "sim:zigbee_socket", "name": "Freezer" },
+                    { "id": "c_devdk", "type": "device", "device": "sim:nas" },
+                    { "id": "c_devdl", "type": "device", "device": "sim:ups" },
+                    {
+                      "id": "c_txtdm",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "The roof makes more than the house needs: a good time for the washing.", "style": "note" },
+                      "when": { "value": { "device": "sim:grid_meter", "part": "main", "capability": "power_measurement", "value": "power", "below": -800 } }
+                    }
+                  ]
+                },
+                {
+                  "id": "children",
+                  "name": "Children",
+                  "icon": "star",
+                  "add": [
+                    { "id": "c_chpdn", "type": "chores", "device": "{chores.id}", "size": "large" },
+                    { "id": "c_lido", "type": "list", "device": "{with_grandma.id}", "size": "large", "when": { "group": "g_inner_circle" } },
+                    {
+                      "id": "c_agkdp",
+                      "type": "agenda",
+                      "size": "large",
+                      "name": "School and clubs",
+                      "options": { "days": 2, "calendars": ["{cal_school.id}", "{cal_family.id}"] }
+                    },
+                    {
+                      "id": "c_gadq",
+                      "type": "gauge",
+                      "device": "sim:kids_climate",
+                      "part": "main",
+                      "name": "Children’s room",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+                    },
+                    {
+                      "id": "c_gadr",
+                      "type": "gauge",
+                      "device": "sim:garden_climate",
+                      "part": "main",
+                      "name": "Outside",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                    },
+                    { "id": "c_runds", "type": "button", "name": "Ocean", "options": { "scene": "childrens_ocean" } },
+                    { "id": "c_rundt", "type": "button", "name": "Jungle", "options": { "scene": "childrens_jungle" } },
+                    { "id": "c_devdu", "type": "device", "device": "{dino_roars.id}" },
+                    {
+                      "id": "c_devdv",
+                      "type": "device",
+                      "device": "{tv_time.id}",
+                      "options": { "show": [{ "capability": "state_time", "value": "time" }] }
+                    },
+                    { "id": "c_rundw", "type": "button", "name": "Birthday morning", "options": { "scene": "birthday" } },
+                    { "id": "c_medx", "type": "media", "device": "sim:kids_speaker", "size": "wide" },
+                    { "id": "c_devdy", "type": "device", "device": "sim:night_light" },
+                    { "id": "c_devdz", "type": "device", "device": "sim:kids_lamp" },
+                    { "id": "c_deve0", "type": "device", "device": "sim:kids_shutter" },
+                    { "id": "c_lie1", "type": "list", "device": "{party.id}", "size": "large" },
+                    { "id": "c_acke2", "type": "activity", "size": "wide", "place": "{childrens_room}", "name": "In our room" },
+                    {
+                      "id": "c_gae3",
+                      "type": "gauge",
+                      "device": "sim:kids_climate",
+                      "part": "main",
+                      "name": "Humidity",
+                      "options": { "capability": "humidity_measurement", "value": "humidity", "min": 20, "max": 80 }
+                    },
+                    {
+                      "id": "c_gre4",
+                      "type": "graph",
+                      "device": "sim:kids_climate",
+                      "part": "main",
+                      "size": "wide",
+                      "name": "Warm or cold?",
+                      "options": {
+                        "capability": "temperature_measurement",
+                        "value": "temperature",
+                        "period": "P1D",
+                        "more": [{ "device": "sim:garden_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                      }
+                    },
+                    {
+                      "id": "c_gae5",
+                      "type": "gauge",
+                      "device": "sim:bathroom_climate",
+                      "part": "main",
+                      "name": "Bathroom",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                    },
+                    {
+                      "id": "c_txte6",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "Time for teeth and pyjamas.", "style": "note" },
+                      "when": { "time": { "from": "19:15", "to": "20:00" } }
+                    }
+                  ]
+                },
+                {
+                  "id": "garden",
+                  "name": "Garden",
+                  "icon": "sun",
+                  "add": [
+                    { "id": "c_came7", "type": "camera", "device": "sim:garden_camera", "part": "main", "size": "large" },
+                    {
+                      "id": "c_fce8",
+                      "type": "forecast",
+                      "device": "sim:weather",
+                      "size": "large",
+                      "name": "The week",
+                      "options": { "view": "days", "count": 6 }
+                    },
+                    { "id": "c_deve9", "type": "device", "device": "sim:irrigation" },
+                    { "id": "c_devea", "type": "device", "device": "{watering.id}" },
+                    {
+                      "id": "c_txteb",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "It is windy: the awning stays in.", "style": "note" },
+                      "when": { "value": { "device": "sim:weather", "part": "now", "capability": "weather", "value": "wind_speed", "above": 8 } }
+                    },
+                    {
+                      "id": "c_fcec",
+                      "type": "forecast",
+                      "device": "sim:weather",
+                      "size": "wide",
+                      "name": "The next hours",
+                      "options": { "view": "hours" }
+                    },
+                    { "id": "c_meed", "type": "media", "device": "sim:terrace_speaker", "size": "wide" },
+                    { "id": "c_devee", "type": "device", "device": "sim:awning" },
+                    { "id": "c_camef", "type": "camera", "device": "sim:front_camera", "part": "main", "size": "wide" },
+                    { "id": "c_deveg", "type": "device", "device": "sim:gate" },
+                    { "id": "c_deveh", "type": "device", "device": "sim:porch_lamp" },
+                    { "id": "c_devei", "type": "device", "device": "sim:terrace_lamp" },
+                    { "id": "c_acgej", "type": "activity", "size": "wide", "place": "{garden}", "name": "In the garden" },
+                    {
+                      "id": "c_grek",
+                      "type": "graph",
+                      "device": "sim:garden_climate",
+                      "part": "main",
+                      "size": "wide",
+                      "name": "Garden and kitchen today",
+                      "options": {
+                        "capability": "temperature_measurement",
+                        "value": "temperature",
+                        "period": "P1D",
+                        "more": [{ "device": "sim:kitchen_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }]
+                      }
+                    },
+                    {
+                      "id": "c_gael",
+                      "type": "gauge",
+                      "device": "sim:garden_climate",
+                      "part": "main",
+                      "name": "Outside",
+                      "options": { "capability": "temperature_measurement", "value": "temperature", "min": -10, "max": 35 }
+                    }
+                  ]
+                },
+                {
+                  "id": "guests",
+                  "name": "Guests",
+                  "icon": "heart",
+                  "add": [
+                    {
+                      "id": "c_txtem",
+                      "type": "text",
+                      "size": "full",
+                      "options": { "text": "Welcome! The Wi-Fi card hangs on the board in the hall.", "style": "note" }
+                    },
+                    { "id": "c_deven", "type": "device", "device": "sim:guest_lamp" },
+                    { "id": "c_gpeo", "type": "group", "place": "{living_room}", "name": "Living room lights", "options": { "kind": "light" } },
+                    { "id": "c_meep", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                    { "id": "c_deveq", "type": "device", "device": "sim:coffee_maker" },
+                    { "id": "c_dever", "type": "device", "device": "sim:hall_lamp" },
+                    { "id": "c_deves", "type": "device", "device": "sim:living_tv" },
+                    { "id": "c_devet", "type": "device", "device": "sim:towel_heater" },
+                    { "id": "c_fceu", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "days", "count": 3 } }
+                  ],
+                  "when": {
+                    "any": [
+                      { "people": "visitors_home" },
+                      { "value": { "device": "{guest_mode.id}", "part": "main", "capability": "onoff", "value": "on", "equals": true } }
+                    ]
+                  }
+                }
+              ],
+              "page_order": { "hide": ["energy"] }
+            }
+          }
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/people/{eva}/screen",
+        "body": {
+          "format": 2,
+          "often_used": true,
+          "pages": [
+            {
+              "id": "mornings",
+              "name": "My morning",
+              "icon": "cloudsun",
+              "add": [
+                {
+                  "id": "c_clzev",
+                  "type": "clock",
+                  "size": "wide",
+                  "options": { "zones": [{ "zone": "home" }, { "zone": "Europe/Paris", "label": "Nina" }, { "zone": "Asia/Tokyo", "label": "Tokyo client" }] }
+                },
+                { "id": "c_devew", "type": "device", "device": "{wake_alarm.id}" },
+                { "id": "c_devex", "type": "device", "device": "sim:coffee_maker" },
+                { "id": "c_devey", "type": "device", "device": "sim:front_door_lock" },
+                { "id": "c_ageez", "type": "agenda", "size": "large", "options": { "days": 1 } },
+                { "id": "c_chaf0", "type": "chat", "size": "large", "options": { "conversation": "{ask.id}" } },
+                {
+                  "id": "c_gaf1",
+                  "type": "gauge",
+                  "device": "sim:car",
+                  "part": "main",
+                  "name": "Car",
+                  "options": { "capability": "vehicle", "value": "charge_level", "min": 0, "max": 100 }
+                },
+                {
+                  "id": "c_gaf2",
+                  "type": "gauge",
+                  "device": "sim:bathroom_climate",
+                  "part": "main",
+                  "name": "Bathroom",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 28 }
+                },
+                { "id": "c_fcf3", "type": "forecast", "device": "sim:weather", "size": "wide", "options": { "view": "hours" } },
+                { "id": "c_mef4", "type": "media", "device": "sim:living_speaker", "size": "wide" },
+                { "id": "c_devf5", "type": "device", "device": "sim:bathroom_radiator" },
+                { "id": "c_tdmf6", "type": "today", "size": "wide" },
+                { "id": "c_enxf7", "type": "energy", "size": "wide", "tap": { "action": "page", "page": "energy" } },
+                {
+                  "id": "c_gaf8",
+                  "type": "gauge",
+                  "device": "sim:living_climate",
+                  "part": "main",
+                  "name": "Living room",
+                  "options": { "capability": "temperature_measurement", "value": "temperature", "min": 16, "max": 26 }
+                }
+              ]
+            }
+          ],
+          "page_order": { "move": [{ "id": "mornings" }] }
+        }
+      }
+    ]
+  },
+  {
+    "at": "-43d 11:30",
+    "home": "studio",
+    "do": [
+      {
+        "method": "PUT",
+        "path": "/system/screen",
+        "body": {
+          "format": 2,
+          "look": { "mode": "light" },
+          "room_cards": false,
+          "badges": ["alerts"],
+          "favourites": [
+            {
+              "id": "c_devj3",
+              "type": "device",
+              "device": "{cal_studio.id}",
+              "size": "wide",
+              "options": {
+                "show": [
+                  { "capability": "calendar", "value": "next_event" },
+                  { "capability": "calendar", "value": "next_starts" },
+                  { "capability": "calendar", "value": "today" }
+                ]
+              }
+            },
+            {
+              "id": "c_grj4",
+              "type": "graph",
+              "device": "sim:st_air",
+              "part": "main",
+              "size": "wide",
+              "name": "CO₂ today",
+              "options": { "capability": "co2_measurement", "value": "co2", "period": "PT12H" }
+            },
+            {
+              "id": "c_gaj5",
+              "type": "gauge",
+              "device": "sim:st_air",
+              "part": "main",
+              "name": "Air",
+              "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+            },
+            { "id": "c_lij6", "type": "list", "device": "{studio_supplies.id}", "size": "large" },
+            { "id": "c_devj7", "type": "device", "device": "sim:st_ceiling" },
+            { "id": "c_devj8", "type": "device", "device": "sim:st_blind" },
+            { "id": "c_devj9", "type": "device", "device": "sim:st_ac" },
+            { "id": "c_devja", "type": "device", "device": "sim:st_coffee", "size": "wide" },
+            { "id": "c_devjb", "type": "device", "device": "sim:st_meet_lamp" },
+            { "id": "c_devjc", "type": "device", "device": "sim:st_lock" },
+            { "id": "c_runjd", "type": "button", "name": "Meeting", "options": { "scene": "meeting" } },
+            { "id": "c_devje", "type": "device", "device": "{studio_hours.id}" },
+            { "id": "c_devjf", "type": "device", "device": "sim:st_door" },
+            { "id": "c_devjg", "type": "device", "device": "sim:st_window" }
+          ],
+          "pages": [
+            {
+              "id": "meeting",
+              "name": "Meeting room",
+              "icon": "users",
+              "add": [
+                {
+                  "id": "c_devjh",
+                  "type": "device",
+                  "device": "{cal_studio.id}",
+                  "size": "wide",
+                  "options": {
+                    "show": [
+                      { "capability": "calendar", "value": "next_event" },
+                      { "capability": "calendar", "value": "next_starts" },
+                      { "capability": "calendar", "value": "today" }
+                    ]
+                  }
+                },
+                {
+                  "id": "c_grji",
+                  "type": "graph",
+                  "device": "sim:st_meet_air",
+                  "part": "main",
+                  "size": "wide",
+                  "name": "CO₂ today",
+                  "options": { "capability": "co2_measurement", "value": "co2", "period": "PT12H" }
+                },
+                {
+                  "id": "c_gajj",
+                  "type": "gauge",
+                  "device": "sim:st_meet_air",
+                  "part": "main",
+                  "name": "Air",
+                  "options": { "capability": "co2_measurement", "value": "co2", "min": 400, "max": 2000 }
+                },
+                { "id": "c_devjk", "type": "device", "device": "sim:st_meet_lamp" },
+                { "id": "c_devjl", "type": "device", "device": "sim:st_blind" },
+                { "id": "c_devjm", "type": "device", "device": "sim:st_ac" },
+                { "id": "c_devjn", "type": "device", "device": "sim:st_coffee", "size": "wide" },
+                { "id": "c_runjo", "type": "button", "name": "Meeting", "options": { "scene": "meeting" } },
+                { "id": "c_devjp", "type": "device", "device": "sim:st_screen" },
+                { "id": "c_devjq", "type": "device", "device": "sim:st_meet_radar" },
+                { "id": "c_devjr", "type": "device", "device": "sim:st_lock" },
+                { "id": "c_devjs", "type": "device", "device": "sim:st_window" }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,150 @@
+/* The rain radar's page and sections (radar/RadarPanel.tsx) and its card
+ * (home/cards/radar.tsx). */
+
+.radar-page .radar-map {
+  block-size: min(62vh, 560px);
+  min-block-size: 300px;
+}
+
+.radar-player {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+}
+
+.radar-line {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+
+.radar-range {
+  inline-size: 100%;
+  accent-color: var(--accent);
+  margin: 0;
+}
+
+.radar-ends {
+  display: flex;
+  justify-content: space-between;
+}
+
+.radar-at {
+  min-inline-size: 5ch;
+  text-align: end;
+  font-weight: 600;
+}
+
+.radar-none-title {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-weight: 600;
+}
+
+.radar-has {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--s-1);
+}
+
+.radar-rules {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+}
+
+.radar-rules p {
+  flex: 1 1 16rem;
+  margin: 0;
+}
+
+/* The cards of a still map, the radar's and the household's (home/cards/radar.tsx, map.tsx): the map fills it, its name and time over the top, play below. */
+.radar-card {
+  position: relative;
+  overflow: hidden;
+  min-block-size: 112px;
+}
+
+.radar-card .map-view {
+  position: absolute;
+  inset: 0;
+}
+
+.radar-card-head {
+  position: absolute;
+  inset-block-start: var(--s-2);
+  inset-inline: var(--s-2);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  pointer-events: none;
+}
+
+.radar-card-name,
+.radar-card-at,
+.radar-card-play {
+  pointer-events: auto;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  box-shadow: var(--shadow-1);
+}
+
+.radar-card-name {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  padding: 4px 10px 4px 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-inline-size: 0;
+}
+
+.radar-card-name span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.radar-card-at {
+  margin-inline-start: auto;
+  padding: 4px 10px;
+  font-size: var(--fs-sm);
+}
+
+.radar-card-play {
+  position: absolute;
+  inset-block-end: var(--s-2);
+  inset-inline-start: var(--s-2);
+  z-index: 2;
+  inline-size: 40px;
+  block-size: 40px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.radar-card-play:focus-visible,
+.radar-card-name:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* The household's map over the whole width is no strip. */
+.cell.t-map.c-full .radar-card {
+  min-block-size: 280px;
+}
+
+/* Leaflet's credit stays readable over the map, clear of the play button. */
+.radar-card .leaflet-bottom.leaflet-right {
+  max-inline-size: calc(100% - 56px);
+}

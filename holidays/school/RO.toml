@@ -1,0 +1,309 @@
+# The school holidays of RO, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+# After OpenHolidays' last day (2026-09-06): The minister's order 3194 of 9
+# February 2026 on the school year 2026-2027 (Monitorul Oficial 126 of 16
+# February 2026). Its week of holidays between 15 February and 7 March 2027,
+# which each county sets, is not in it.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "RO"
+updated = 2026-12-30
+languages = ["ro", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2027-09-05
+
+[[area]]
+id = "RO-AB"
+name = { ro = "Alba", en = "Alba", de = "Alba" }
+
+[[area]]
+id = "RO-AG"
+name = { ro = "Argeș", en = "Argeș", de = "Argeș" }
+
+[[area]]
+id = "RO-AR"
+name = { ro = "Arad", en = "Arad", de = "Arad" }
+
+[[area]]
+id = "RO-B"
+name = { ro = "București", en = "Bucharest", de = "Bukarest" }
+
+[[area]]
+id = "RO-BC"
+name = { ro = "Bacău", en = "Bacău", de = "Bacău" }
+
+[[area]]
+id = "RO-BH"
+name = { ro = "Bihor", en = "Bihor", de = "Bihor" }
+
+[[area]]
+id = "RO-BN"
+name = { ro = "Bistrița-Năsăud", en = "Bistrița-Năsăud", de = "Bistritz-Năsăud" }
+
+[[area]]
+id = "RO-BR"
+name = { ro = "Brăila", en = "Brăila", de = "Brăila" }
+
+[[area]]
+id = "RO-BT"
+name = { ro = "Botoșani", en = "Botoșani", de = "Botoșani" }
+
+[[area]]
+id = "RO-BV"
+name = { ro = "Brașov", en = "Brașov", de = "Brașov" }
+
+[[area]]
+id = "RO-BZ"
+name = { ro = "Buzău", en = "Buzău", de = "Buzău" }
+
+[[area]]
+id = "RO-CJ"
+name = { ro = "Cluj", en = "Cluj", de = "Cluj" }
+
+[[area]]
+id = "RO-CL"
+name = { ro = "Călărași", en = "Călărași", de = "Călărași" }
+
+[[area]]
+id = "RO-CS"
+name = { ro = "Caraș-Severin", en = "Caraș-Severin", de = "Caraș-Severin" }
+
+[[area]]
+id = "RO-CT"
+name = { ro = "Constanța", en = "Constanța", de = "Constanța" }
+
+[[area]]
+id = "RO-CV"
+name = { ro = "Covasna", en = "Covasna", de = "Covasna" }
+
+[[area]]
+id = "RO-DB"
+name = { ro = "Dâmbovița", en = "Dâmbovița", de = "Dâmbovița" }
+
+[[area]]
+id = "RO-DJ"
+name = { ro = "Dolj", en = "Dolj", de = "Dolj" }
+
+[[area]]
+id = "RO-GJ"
+name = { ro = "Gorj", en = "Gorj", de = "Gorj" }
+
+[[area]]
+id = "RO-GL"
+name = { ro = "Galați", en = "Galați", de = "Galați" }
+
+[[area]]
+id = "RO-GR"
+name = { ro = "Giurgiu", en = "Giurgiu", de = "Giurgiu" }
+
+[[area]]
+id = "RO-HD"
+name = { ro = "Hunedoara", en = "Hunedoara", de = "Hunedoara" }
+
+[[area]]
+id = "RO-HR"
+name = { ro = "Harghita", en = "Harghita", de = "Harghita" }
+
+[[area]]
+id = "RO-IF"
+name = { ro = "Ilfov", en = "Ilfov", de = "Ilfov" }
+
+[[area]]
+id = "RO-IL"
+name = { ro = "Ialomița", en = "Ialomița", de = "Ialomița" }
+
+[[area]]
+id = "RO-IS"
+name = { ro = "Iași", en = "Iași", de = "Iași" }
+
+[[area]]
+id = "RO-MH"
+name = { ro = "Mehedinți", en = "Mehedinți", de = "Mehedinți" }
+
+[[area]]
+id = "RO-MM"
+name = { ro = "Maramureș", en = "Maramureș", de = "Maramureș" }
+
+[[area]]
+id = "RO-MS"
+name = { ro = "Mureș", en = "Mureș", de = "Mureș" }
+
+[[area]]
+id = "RO-NT"
+name = { ro = "Neamț", en = "Neamț", de = "Neamț" }
+
+[[area]]
+id = "RO-OT"
+name = { ro = "Olt", en = "Olt", de = "Olt" }
+
+[[area]]
+id = "RO-PH"
+name = { ro = "Prahova", en = "Prahova", de = "Prahova" }
+
+[[area]]
+id = "RO-SB"
+name = { ro = "Sibiu", en = "Sibiu", de = "Sibiu" }
+
+[[area]]
+id = "RO-SJ"
+name = { ro = "Sălaj", en = "Sălaj", de = "Sălaj" }
+
+[[area]]
+id = "RO-SM"
+name = { ro = "Satu Mare", en = "Satu Mare", de = "Satu Mare" }
+
+[[area]]
+id = "RO-SV"
+name = { ro = "Suceava", en = "Suceava", de = "Suceava" }
+
+[[area]]
+id = "RO-TL"
+name = { ro = "Tulcea", en = "Tulcea", de = "Tulcea" }
+
+[[area]]
+id = "RO-TM"
+name = { ro = "Timiș", en = "Timiș", de = "Timiș" }
+
+[[area]]
+id = "RO-TR"
+name = { ro = "Teleorman", en = "Teleorman", de = "Teleorman" }
+
+[[area]]
+id = "RO-VL"
+name = { ro = "Vâlcea", en = "Vâlcea", de = "Vâlcea" }
+
+[[area]]
+id = "RO-VN"
+name = { ro = "Vrancea", en = "Vrancea", de = "Vrancea" }
+
+[[area]]
+id = "RO-VS"
+name = { ro = "Vaslui", en = "Vaslui", de = "Vaslui" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-07
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de iarnă", de = "Winterferien", en = "Winter holidays" }
+
+[[period]]
+from = 2025-02-10
+until = 2025-02-14
+areas = ["RO-BN"]
+kind = "school"
+name = { ro = "Vacanţa de schi", de = "Skiferien", en = "Ski holidays" }
+
+[[period]]
+from = 2025-02-17
+until = 2025-02-21
+areas = ["RO-IF", "RO-DB", "RO-B", "RO-IL", "RO-PH", "RO-HD", "RO-AG", "RO-CL", "RO-CS", "RO-CJ", "RO-VS", "RO-VL", "RO-VN", "RO-TM", "RO-BH", "RO-MH", "RO-TR", "RO-BZ", "RO-OT", "RO-SJ", "RO-BR", "RO-GJ", "RO-GR"]
+kind = "school"
+name = { ro = "Vacanţa de schi", de = "Skiferien", en = "Ski holidays" }
+
+[[period]]
+from = 2025-02-24
+until = 2025-02-28
+areas = ["RO-BC", "RO-HR", "RO-AR", "RO-NT", "RO-SB", "RO-IS", "RO-AB", "RO-MS", "RO-BV", "RO-SM", "RO-CT", "RO-GL", "RO-MM", "RO-BT", "RO-CV", "RO-SV", "RO-DJ", "RO-TL"]
+kind = "school"
+name = { ro = "Vacanţa de schi", de = "Skiferien", en = "Ski holidays" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-04-27
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de primăvară", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-06-21
+until = 2025-09-07
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de vară", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-10-25
+until = 2025-11-01
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de toamnă", de = "Herbstferien", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-07
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de iarnă", de = "Winterferien", en = "Winter holidays" }
+
+[[period]]
+from = 2026-02-09
+until = 2026-02-13
+areas = ["RO-CJ", "RO-TM", "RO-BN"]
+kind = "school"
+name = { ro = "Vacanţa de schi", de = "Skiferien", en = "Ski holidays" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-02-20
+areas = ["RO-IF", "RO-DB", "RO-B", "RO-IL", "RO-AR", "RO-PH", "RO-HD", "RO-IS", "RO-AG", "RO-CL", "RO-CS", "RO-VL", "RO-BH", "RO-BV", "RO-MH", "RO-TR", "RO-BZ", "RO-OT", "RO-SJ", "RO-DJ", "RO-GJ", "RO-TL"]
+kind = "school"
+name = { ro = "Vacanţa de schi", de = "Skiferien", en = "Ski holidays" }
+
+[[period]]
+from = 2026-02-23
+until = 2026-02-27
+areas = ["RO-BC", "RO-HR", "RO-NT", "RO-SB", "RO-VS", "RO-AB", "RO-VN", "RO-MS", "RO-SM", "RO-CT", "RO-GL", "RO-MM", "RO-BT", "RO-BR", "RO-CV", "RO-SV", "RO-GR"]
+kind = "school"
+name = { ro = "Vacanţa de schi", de = "Skiferien", en = "Ski holidays" }
+
+[[period]]
+from = 2026-04-04
+until = 2026-04-14
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de primăvară", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-06-20
+until = 2026-09-06
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de vară", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-10-24
+until = 2026-11-01
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de toamnă", de = "Herbstferien", en = "Autumn holidays" }
+source = "https://www.edu.ro/node/8561"
+
+[[period]]
+from = 2026-12-23
+until = 2027-01-10
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de iarnă", de = "Winterferien", en = "Winter holidays" }
+source = "https://www.edu.ro/node/8561"
+
+[[period]]
+from = 2027-04-24
+until = 2027-05-04
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de primăvară", de = "Frühlingsferien", en = "Spring holidays" }
+source = "https://www.edu.ro/node/8561"
+
+[[period]]
+from = 2027-06-19
+until = 2027-09-05
+areas = ["RO"]
+kind = "school"
+name = { ro = "Vacanţa de vară", de = "Sommerferien", en = "Summer holidays" }
+source = "https://www.edu.ro/node/8561"

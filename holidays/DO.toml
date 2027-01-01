@@ -1,0 +1,102 @@
+# The holidays of Dominican Republic, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20220314033234/http://ojd.org.do/Normativas/LABORAL/Leyes/Ley%20No.%20%20139-97.pdf
+# - https://es.wikipedia.org/wiki/República_Dominicana#Días_festivos_nacionales
+
+format = 1
+country = "DO"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20220314033234/http://ojd.org.do/Normativas/LABORAL/Leyes/Ley%20No.%20%20139-97.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "DO"
+name = { es = "República Dominicana", en = "Dominican Republic" }
+since = 1998-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06; if tue,wed then previous mon; if thu,fri then next mon"
+kind = "public"
+name = { es = "Día de los Santos Reyes", en = "Epiphany" }
+
+[[day]]
+id = "lady_of_altagracia"
+rule = "01-21"
+kind = "public"
+name = { es = "Día de la Altagracia", en = "Lady of Altagracia" }
+
+[[day]]
+id = "juan_pablo_duarte_day"
+rule = "01-24; if sun,tue,wed,sat then next mon; if thu,fri then +2"
+kind = "public"
+name = { es = "Día de Duarte", en = "Juan Pablo Duarte Day" }
+
+[[day]]
+id = "national_independence_day"
+rule = "02-27"
+kind = "public"
+name = { es = "Día de la Independencia Nacional", en = "National Independence Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01; if sun,thu,fri then next mon; if tue,wed then previous mon"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { es = "Corpus Christi", en = "Corpus Christi" }
+
+[[day]]
+id = "restoration_day"
+rule = "08-14; if sun,tue,wed,sat then next mon; if thu,fri then +2"
+dates = { 2000 = "08-16", 2012 = "08-16", 2016 = "08-16", 2024 = "08-16", 2028 = "08-16", 2040 = "08-16", 2044 = "08-16" }
+kind = "public"
+name = { es = "Día de la Restauración", en = "Restoration Day" }
+
+[[day]]
+id = "our_lady_of_mercedes_day"
+rule = "09-24"
+kind = "public"
+name = { es = "Día de las Mercedes", en = "Our Lady of Mercedes Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "11-04; if sun,tue,wed,sat then next mon; if thu,fri then +2"
+kind = "public"
+name = { es = "Día de la Constitución", en = "Constitution Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Día de Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

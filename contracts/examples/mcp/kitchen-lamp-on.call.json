@@ -1,0 +1,9 @@
+{
+  "name": "send_command",
+  "arguments": {
+    "device": "d_kitchen_lamp",
+    "capability": "level",
+    "command": "set_level",
+    "args": { "level": 60, "transition": "PT2S" }
+  }
+}

@@ -1,0 +1,10 @@
+/* Water running now (energy/Water.tsx). */
+.energy-media-running {
+  font-weight: var(--fw-medium);
+}
+
+/* The Gas and Water tabs' meters (energy/media.tsx): the parts under a meter, and its rest, indented under it. */
+.energy-media-under {
+  padding-inline-start: var(--s-5);
+  border-block-start: 1px solid var(--border);
+}

@@ -1,0 +1,48 @@
+{
+  "jsonrpc": "2.0",
+  "method": "calendar.horizon",
+  "params": {
+    "calendar": "google_amy_7k2m",
+    "version": 18,
+    "from": 1795392000000,
+    "to": 1798675200000,
+    "upsert": [
+      {
+        "occurrence": "3q8tqj1k0m2v9f6s~20261124T073000Z",
+        "event": "3q8tqj1k0m2v9f6s",
+        "uid": "3q8tqj1k0m2v9f6s@google.com",
+        "starts": 1795505400000,
+        "ends": 1795508100000,
+        "zone": "Europe/London",
+        "title": "School run",
+        "tags": ["kids"],
+        "repeats": true,
+        "reminders": [10]
+      },
+      {
+        "occurrence": "h5w1c0p8",
+        "event": "h5w1c0p8",
+        "starts": 1795795200000,
+        "ends": 1795798800000,
+        "title": "Team lunch",
+        "place": "Canteen",
+        "meeting": true,
+        "declined": true,
+        "colour": "teal",
+        "attendees": ["acc_ben_r2"]
+      },
+      {
+        "occurrence": "e2z6r4",
+        "event": "e2z6r4",
+        "starts": 1796515200000,
+        "ends": 1796601600000,
+        "all_day": true,
+        "zone": "Europe/London",
+        "title": "Swimming gala",
+        "copy_of": "k2f9w3q1b7x0m4d8@homesm",
+        "origin": { "by": "rule", "id": "school_events", "parent": "op_run_51ab" }
+      }
+    ],
+    "remove": ["d9n0q2"]
+  }
+}

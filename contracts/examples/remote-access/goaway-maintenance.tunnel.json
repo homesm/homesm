@@ -1,0 +1,5 @@
+{
+  "type": "goaway",
+  "reason": "maintenance",
+  "within_s": 300
+}

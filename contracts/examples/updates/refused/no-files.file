@@ -1,0 +1,12 @@
+{
+  "kind": "channel",
+  "channel": "dev",
+  "version": "0.1.0",
+  "build": "5728ccb",
+  "made": 1794560400,
+  "released": 1794560400,
+  "issued": 1794560400,
+  "notes": "https://github.com/homesm/homesm/releases/tag/v0.1.0",
+  "changes": "A first release to try at home.\n\n- Rooms, devices, rules and energy on one page each.\n- Lights, switches, sensors and heating over Zigbee, Matter, Thread and Wi-Fi.",
+  "files": []
+}

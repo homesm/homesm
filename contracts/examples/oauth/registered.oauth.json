@@ -1,0 +1,9 @@
+{
+  "client_id": "oc_k3m9q2rt7x4wn8bz",
+  "client_id_issued_at": 1794528000,
+  "client_name": "Claude",
+  "redirect_uris": ["https://claude.ai/api/mcp/auth_callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}

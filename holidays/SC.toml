@@ -1,0 +1,268 @@
+# The holidays of Seychelles, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20240312030952/https://www.psb.gov.sc/public-holidays
+# - https://web.archive.org/web/20250413193316/https://www.cbs.sc/PublicHolidays.html
+# - https://web.archive.org/web/20250414175740/https://seylii.org/akn/sc/act/1976/19/eng@2012-06-30
+# - https://web.archive.org/web/20240908070851/https://seylii.org/akn/sc/act/2014/11/eng@2014-08-04
+# - https://web.archive.org/web/20240920163119/https://seylii.org/akn/sc/act/2017/3/eng@2017-04-12
+
+format = 1
+country = "SC"
+updated = 2026-12-30
+languages = ["en", "fr"]
+source = "https://web.archive.org/web/20240312030952/https://www.psb.gov.sc/public-holidays"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "SC"
+name = { en = "Seychelles", fr = "Seychelles" }
+since = 1994-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day", fr = "Jour de l'an" }
+
+[[day]]
+id = "new_year_holiday"
+rule = "01-02"
+kind = "public"
+name = { en = "New Year Holiday", fr = "Congé du Nouvel An" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday", fr = "Vendredi saint" }
+
+[[day]]
+id = "easter_saturday"
+rule = "easter -1"
+kind = "public"
+name = { en = "Easter Saturday", fr = "Samedi saint" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday", fr = "Lundi de Pâques" }
+since = 2017-01-01
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day", fr = "Fête du Travail" }
+
+[[day]]
+id = "the_fete_dieu"
+rule = "easter +60"
+kind = "public"
+name = { en = "The Fete Dieu", fr = "Fête-Dieu" }
+
+[[day]]
+id = "liberation_day"
+rule = "06-05"
+kind = "public"
+name = { en = "Liberation Day", fr = "Journée de la Libération" }
+until = 2016-12-31
+
+[[day]]
+id = "constitution_day"
+rule = "06-18"
+kind = "public"
+name = { en = "Constitution Day", fr = "Jour de la Constitution" }
+since = 2015-01-01
+
+[[day]]
+id = "national_day"
+rule = "06-18"
+kind = "public"
+name = { en = "National Day", fr = "Fête nationale" }
+until = 2014-12-31
+
+[[day]]
+id = "independence_day"
+rule = "06-29"
+kind = "public"
+name = { en = "Independence Day", fr = "Jour de l'indépendance" }
+until = 2014-12-31
+
+[[day]]
+id = "independence_national_day"
+rule = "06-29"
+kind = "public"
+name = { en = "Independence (National) Day", fr = "Jour de l'indépendance (Fête nationale)" }
+since = 2015-01-01
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { en = "Assumption Day", fr = "Assomption" }
+
+[[day]]
+id = "assumption_day_observed"
+rule = "08-16; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Assumption Day (observed)", fr = "Assomption (observé)" }
+
+[[day]]
+id = "all_saints_day"
+rule = "11-01"
+kind = "public"
+name = { en = "All Saints Day", fr = "Toussaint" }
+
+[[day]]
+id = "the_feast_of_the_immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { en = "The Feast of the Immaculate Conception", fr = "Immaculée Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day", fr = "Noël" }
+
+[[day]]
+id = "abolition_of_slavery_day"
+rule = "table"
+dates = { 2026 = "02-01" }
+kind = "public"
+name = { en = "Abolition of Slavery Day", fr = "Journée de l'abolition de l'esclavage" }
+
+[[day]]
+id = "abolition_of_slavery_day_observed"
+rule = "table"
+dates = { 2026 = "02-02" }
+kind = "public"
+name = { en = "Abolition of Slavery Day (observed)", fr = "Journée de l'abolition de l'esclavage (observé)" }
+
+[[day]]
+id = "all_saints_day_observed"
+rule = "11-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "All Saints Day (observed)", fr = "Toussaint (observé)" }
+
+[[day]]
+id = "bridge_public_holiday"
+rule = "table"
+dates = { 2020 = "01-03", 2025 = "10-13" }
+kind = "public"
+name = { en = "Bridge Public Holiday", fr = "Jour férié de pont" }
+
+[[day]]
+id = "bridge_public_holiday_2"
+rule = "table"
+dates = { 2020 = "10-26", 2025 = "10-27" }
+kind = "public"
+name = { en = "Bridge Public Holiday", fr = "Jour férié de pont" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)", fr = "Noël (observé)" }
+
+[[day]]
+id = "constitution_day_observed"
+rule = "06-19; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Constitution Day (observed)", fr = "Jour de la Constitution (observé)" }
+since = 2017-01-01
+
+[[day]]
+id = "day_50th_anniversary_of_independence"
+rule = "table"
+dates = { 2026 = "06-30" }
+kind = "public"
+name = { en = "50th Anniversary of Independence", fr = "50e anniversaire de l'indépendance" }
+
+[[day]]
+id = "funeral_of_the_former_president_france_alber"
+rule = "table"
+dates = { 2019 = "03-07" }
+kind = "public"
+name = { en = "Funeral of the Former President France Albert René", fr = "Funérailles de l'ancien président France Albert René" }
+
+[[day]]
+id = "general_election_day"
+rule = "table"
+dates = { 2020 = "10-24", 2025 = "09-27" }
+kind = "public"
+name = { en = "General Election Day", fr = "Jour des élections générales" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "06-30; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)", fr = "Jour de l'indépendance (observé)" }
+until = 2014-12-31
+
+[[day]]
+id = "independence_national_day_observed"
+rule = "06-30; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence (National) Day (observed)", fr = "Jour de l'indépendance (Fête nationale) (observé)" }
+since = 2025-01-01
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Labour Day (observed)", fr = "Fête du Travail (observé)" }
+
+[[day]]
+id = "liberation_day_observed"
+rule = "06-06; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Liberation Day (observed)", fr = "Journée de la Libération (observé)" }
+until = 2016-12-31
+
+[[day]]
+id = "national_day_observed"
+rule = "table"
+dates = { 2000 = "06-19", 2006 = "06-19" }
+kind = "public"
+name = { en = "National Day (observed)", fr = "Fête nationale (observé)" }
+
+[[day]]
+id = "new_year_holiday_observed"
+rule = "01-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year Holiday (observed)", fr = "Congé du Nouvel An (observé)" }
+
+[[day]]
+id = "parliamentary_election_day"
+rule = "table"
+dates = { 2011 = "10-01", 2016 = "09-10" }
+kind = "public"
+name = { en = "Parliamentary Election Day", fr = "Jour des élections législatives" }
+
+[[day]]
+id = "presidential_election_day"
+rule = "table"
+dates = { 2007 = "05-12", 2011 = "05-21", 2015 = "12-05", 2025 = "10-11" }
+kind = "public"
+name = { en = "Presidential Election Day", fr = "Jour de l'élection présidentielle" }
+
+[[day]]
+id = "presidential_election_day_2"
+rule = "table"
+dates = { 2015 = "12-18" }
+kind = "public"
+name = { en = "Presidential Election Day", fr = "Jour de l'élection présidentielle" }
+
+[[day]]
+id = "the_feast_of_the_immaculate_conception_obser"
+rule = "12-09; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "The Feast of the Immaculate Conception (observed)", fr = "Immaculée Conception (observé)" }

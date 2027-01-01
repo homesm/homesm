@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 133,
+  "method": "calendar.configure",
+  "params": {
+    "calendar": "google_amy_7k2m",
+    "every": 15,
+    "edit": false,
+    "zone": "Europe/London"
+  }
+}

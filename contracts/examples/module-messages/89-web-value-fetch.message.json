@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 91,
+  "method": "command",
+  "params": {
+    "op": "op_3b8f20",
+    "device": "web_q81zce",
+    "part": "main",
+    "capability": "web_value",
+    "command": "fetch",
+    "deadline_ms": 10000,
+    "cause": { "by": "person", "id": "u_amy" }
+  }
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<root xmlns="urn:dslforum-org:device-1-0">
+<specVersion><major>1</major><minor>0</minor></specVersion>
+<systemVersion><HW>247</HW><Major>7</Major><Minor>29</Minor><Patch>0</Patch><Buildnumber>101227</Buildnumber><Display>256.07.29</Display></systemVersion>
+<device>
+<deviceType>urn:dslforum-org:device:InternetGatewayDevice:1</deviceType>
+<friendlyName>FRITZ!Box 7530 AX</friendlyName>
+<manufacturer>AVM</manufacturer>
+<manufacturerURL>http://www.avm.de</manufacturerURL>
+<modelDescription>FRITZ!Box 7530 AX</modelDescription>
+<modelName>FRITZ!Box 7530 AX</modelName>
+<modelNumber>avm</modelNumber>
+<UDN>uuid:739f2409-bccb-40e7-8e6c-1CED6F123411</UDN>
+<serviceList>
+<service><serviceType>urn:dslforum-org:service:DeviceInfo:1</serviceType><serviceId>urn:DeviceInfo-com:serviceId:DeviceInfo1</serviceId><controlURL>/upnp/control/deviceinfo</controlURL><eventSubURL>/upnp/control/deviceinfo</eventSubURL><SCPDURL>/deviceinfoSCPD.xml</SCPDURL></service>
+<service><serviceType>urn:dslforum-org:service:DeviceConfig:1</serviceType><serviceId>urn:DeviceConfig-com:serviceId:DeviceConfig1</serviceId><controlURL>/upnp/control/deviceconfig</controlURL><eventSubURL>/upnp/control/deviceconfig</eventSubURL><SCPDURL>/deviceconfigSCPD.xml</SCPDURL></service>
+<service><serviceType>urn:dslforum-org:service:LANConfigSecurity:1</serviceType><serviceId>urn:LANConfigSecurity-com:serviceId:LANConfigSecurity1</serviceId><controlURL>/upnp/control/lanconfigsecurity</controlURL><eventSubURL>/upnp/control/lanconfigsecurity</eventSubURL><SCPDURL>/lanconfigsecuritySCPD.xml</SCPDURL></service>
+</serviceList>
+<deviceList>
+<device>
+<deviceType>urn:dslforum-org:device:LANDevice:1</deviceType>
+<friendlyName>FRITZ!Box 7530 AX</friendlyName>
+<serviceList>
+<service><serviceType>urn:dslforum-org:service:WLANConfiguration:1</serviceType><serviceId>urn:WLANConfiguration-com:serviceId:WLANConfiguration1</serviceId><controlURL>/upnp/control/wlanconfig1</controlURL><eventSubURL>/upnp/control/wlanconfig1</eventSubURL><SCPDURL>/wlanconfigSCPD.xml</SCPDURL></service>
+<service><serviceType>urn:dslforum-org:service:WLANConfiguration:2</serviceType><serviceId>urn:WLANConfiguration-com:serviceId:WLANConfiguration2</serviceId><controlURL>/upnp/control/wlanconfig2</controlURL><eventSubURL>/upnp/control/wlanconfig2</eventSubURL><SCPDURL>/wlanconfigSCPD.xml</SCPDURL></service>
+<service><serviceType>urn:dslforum-org:service:WLANConfiguration:3</serviceType><serviceId>urn:WLANConfiguration-com:serviceId:WLANConfiguration3</serviceId><controlURL>/upnp/control/wlanconfig3</controlURL><eventSubURL>/upnp/control/wlanconfig3</eventSubURL><SCPDURL>/wlanconfigSCPD.xml</SCPDURL></service>
+<service><serviceType>urn:dslforum-org:service:Hosts:1</serviceType><serviceId>urn:LanDeviceHosts-com:serviceId:Hosts1</serviceId><controlURL>/upnp/control/hosts</controlURL><eventSubURL>/upnp/control/hosts</eventSubURL><SCPDURL>/hostsSCPD.xml</SCPDURL></service>
+</serviceList>
+</device>
+<device>
+<deviceType>urn:dslforum-org:device:WANDevice:1</deviceType>
+<friendlyName>FRITZ!Box 7530 AX</friendlyName>
+<serviceList>
+<service><serviceType>urn:dslforum-org:service:WANCommonInterfaceConfig:1</serviceType><serviceId>urn:WANCIfConfig-com:serviceId:WANCommonInterfaceConfig1</serviceId><controlURL>/upnp/control/wancommonifconfig1</controlURL><eventSubURL>/upnp/control/wancommonifconfig1</eventSubURL><SCPDURL>/wancommonifconfigSCPD.xml</SCPDURL></service>
+</serviceList>
+<deviceList>
+<device>
+<deviceType>urn:dslforum-org:device:WANConnectionDevice:1</deviceType>
+<friendlyName>FRITZ!Box 7530 AX</friendlyName>
+<serviceList>
+<service><serviceType>urn:dslforum-org:service:WANPPPConnection:1</serviceType><serviceId>urn:WANPPPConnection-com:serviceId:WANPPPConnection1</serviceId><controlURL>/upnp/control/wanpppconn1</controlURL><eventSubURL>/upnp/control/wanpppconn1</eventSubURL><SCPDURL>/wanpppconnSCPD.xml</SCPDURL></service>
+</serviceList>
+</device>
+</deviceList>
+</device>
+</deviceList>
+<presentationURL>http://fritz.box</presentationURL>
+</device>
+</root>

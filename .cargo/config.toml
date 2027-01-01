@@ -1,0 +1,19 @@
+# Settings of mimalloc, the allocator of the musl builds (crates/homesm/src/main.rs), for a small
+# machine, compiled into its C code (the `cc` crate reads CFLAGS_<target>; no other C code of the
+# program knows these names):
+# - the room it reserves is committed as it is used (ARENA_EAGER_COMMIT=0), so that a module's
+#   memory cap, a limit on its data segment (RLIMIT_DATA), counts what the allocator uses and not
+#   the room it set aside; the core asks the same for the pages of larger blocks of the modules it
+#   starts from this program (crates/homesm-core/src/host.rs, an option with no compiled default),
+#   and the phones module's service files ask it for that module (packaging/);
+# - room is reserved 32 MiB at a time (ARENA_RESERVE, in KiB: mimalloc's smallest), not 1 GiB;
+# - no transparent huge pages for the process (ALLOW_THP=0): on a machine whose kernel gives them
+#   to every mapping, a few small blocks would hold 2 MiB.
+# Large OS pages and huge page reservations are off by mimalloc's own defaults, and memory that is
+# freed goes back to the system once a second has passed (its purge delay), at the allocator's next
+# work after that: mimalloc has no thread or timer of its own, so a process that allocates nothing
+# keeps it until it does.
+[env]
+CFLAGS_riscv64gc_unknown_linux_musl = "-DMI_DEFAULT_ARENA_EAGER_COMMIT=0 -DMI_DEFAULT_ARENA_RESERVE=32768 -DMI_DEFAULT_ALLOW_THP=0"
+CFLAGS_x86_64_unknown_linux_musl = "-DMI_DEFAULT_ARENA_EAGER_COMMIT=0 -DMI_DEFAULT_ARENA_RESERVE=32768 -DMI_DEFAULT_ALLOW_THP=0"
+CFLAGS_aarch64_unknown_linux_musl = "-DMI_DEFAULT_ARENA_EAGER_COMMIT=0 -DMI_DEFAULT_ARENA_RESERVE=32768 -DMI_DEFAULT_ALLOW_THP=0"

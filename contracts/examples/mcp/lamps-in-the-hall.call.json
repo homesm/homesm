@@ -1,0 +1,4 @@
+{
+  "name": "list_devices",
+  "arguments": { "place": "p_hall", "kind": "lamp" }
+}

@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocol": 1,
+    "module": {
+      "id": "zigbee",
+      "name": "Zigbee",
+      "version": "0.4.2",
+      "offers": ["setup", "pairing", "remove", "interview", "firmware", "diagnostics", "descriptions"],
+      "setup": [
+        { "id": "network", "title": "Set up the Zigbee network", "purpose": "network" },
+        { "id": "install_code", "title": "Add a device with an install code", "purpose": "add" }
+      ],
+      "connects": ["zigbee"],
+      "brands": ["Aqara", "IKEA", "Philips Hue", "Tuya", "Sonoff", "Xiaomi"]
+    }
+  }
+}

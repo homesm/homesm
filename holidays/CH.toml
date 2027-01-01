@@ -1,0 +1,502 @@
+# The holidays of Switzerland, for HomeSM (docs/contracts/holidays.md).
+#
+# Federal law makes 1 August a holiday; every other day is the cantons'.
+# New Year's Day, Ascension and Christmas Day are the days every canton keeps,
+# and stand here for the whole country. The cantons' days follow the Federal
+# Office of Justice's list of the days the cantons' laws make holidays or treat
+# as such (Stand 1 January 2011; parts a and b alike), but for the canton of
+# Zurich, whose nine legal days are those of its own page (the canton says the
+# federal list confuses: Berchtoldstag is no legal day there, and is optional
+# here). Days a list gives for some municipalities only (Solothurn's patron
+# saints, Fete-Dieu in Le Landeron, St Joseph in eight municipalities of
+# Solothurn) are not here. The city of Zurich (BFS 261) keeps the afternoons
+# of Sechselaeuten, Knabenschiessen and 24 December.
+
+format = 1
+country = "CH"
+updated = 2026-12-30
+languages = ["de", "fr", "it", "rm"]
+source = "https://www.bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf"
+
+[[area]]
+id = "CH"
+name = { de = "Schweiz", fr = "Suisse", it = "Svizzera", en = "Switzerland" }
+
+[[area]]
+id = "CH-AG"
+name = { de = "Aargau", fr = "Argovie", it = "Argovia", en = "Aargau" }
+
+[[area]]
+id = "CH-AI"
+name = { de = "Appenzell Innerrhoden", fr = "Appenzell Rhodes-Intérieures", it = "Appenzello Interno", en = "Appenzell Innerrhoden" }
+
+[[area]]
+id = "CH-AR"
+name = { de = "Appenzell Ausserrhoden", fr = "Appenzell Rhodes-Extérieures", it = "Appenzello Esterno", en = "Appenzell Ausserrhoden" }
+
+[[area]]
+id = "CH-BE"
+name = { de = "Bern", fr = "Berne", it = "Berna", en = "Bern" }
+
+[[area]]
+id = "CH-BL"
+name = { de = "Basel-Landschaft", fr = "Bâle-Campagne", it = "Basilea Campagna", en = "Basel-Landschaft" }
+
+[[area]]
+id = "CH-BS"
+name = { de = "Basel-Stadt", fr = "Bâle-Ville", it = "Basilea Città", en = "Basel-Stadt" }
+
+[[area]]
+id = "CH-FR"
+name = { de = "Freiburg", fr = "Fribourg", it = "Friburgo", en = "Fribourg" }
+
+[[area]]
+id = "CH-GE"
+name = { de = "Genf", fr = "Genève", it = "Ginevra", en = "Geneva" }
+
+[[area]]
+id = "CH-GL"
+name = { de = "Glarus", fr = "Glaris", it = "Glarona", en = "Glarus" }
+
+[[area]]
+id = "CH-GR"
+name = { de = "Graubünden", fr = "Grisons", it = "Grigioni", en = "Grisons" }
+
+[[area]]
+id = "CH-JU"
+name = { de = "Jura", fr = "Jura", it = "Giura", en = "Jura" }
+
+[[area]]
+id = "CH-LU"
+name = { de = "Luzern", fr = "Lucerne", it = "Lucerna", en = "Lucerne" }
+
+[[area]]
+id = "CH-NE"
+name = { de = "Neuenburg", fr = "Neuchâtel", it = "Neuchâtel", en = "Neuchâtel" }
+
+[[area]]
+id = "CH-NW"
+name = { de = "Nidwalden", fr = "Nidwald", it = "Nidvaldo", en = "Nidwalden" }
+
+[[area]]
+id = "CH-OW"
+name = { de = "Obwalden", fr = "Obwald", it = "Obvaldo", en = "Obwalden" }
+
+[[area]]
+id = "CH-SG"
+name = { de = "St. Gallen", fr = "Saint-Gall", it = "San Gallo", en = "St. Gallen" }
+
+[[area]]
+id = "CH-SH"
+name = { de = "Schaffhausen", fr = "Schaffhouse", it = "Sciaffusa", en = "Schaffhausen" }
+
+[[area]]
+id = "CH-SO"
+name = { de = "Solothurn", fr = "Soleure", it = "Soletta", en = "Solothurn" }
+
+[[area]]
+id = "CH-SZ"
+name = { de = "Schwyz", fr = "Schwytz", it = "Svitto", en = "Schwyz" }
+
+[[area]]
+id = "CH-TG"
+name = { de = "Thurgau", fr = "Thurgovie", it = "Turgovia", en = "Thurgau" }
+
+[[area]]
+id = "CH-TI"
+name = { de = "Tessin", fr = "Tessin", it = "Ticino", en = "Ticino" }
+
+[[area]]
+id = "CH-UR"
+name = { de = "Uri", fr = "Uri", it = "Uri", en = "Uri" }
+
+[[area]]
+id = "CH-VD"
+name = { de = "Waadt", fr = "Vaud", it = "Vaud", en = "Vaud" }
+
+[[area]]
+id = "CH-VS"
+name = { de = "Wallis", fr = "Valais", it = "Vallese", en = "Valais" }
+
+[[area]]
+id = "CH-ZG"
+name = { de = "Zug", fr = "Zoug", it = "Zugo", en = "Zug" }
+
+[[area]]
+id = "CH-ZH"
+name = { de = "Zürich", fr = "Zurich", it = "Zurigo", en = "Zurich" }
+source = "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+
+[[area]]
+id = "CH-ZH:261"
+name = { de = "Stadt Zürich", fr = "Ville de Zurich", it = "Città di Zurigo", en = "City of Zurich" }
+source = "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/gut-zu-wissen/ferien-urlaub/feiertage-betriebsferientage-bft.html"
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { de = "Neujahrstag", fr = "Nouvel an", it = "Capodanno", en = "New Year’s Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { de = "Auffahrt", fr = "Ascension", it = "Ascensione", en = "Ascension Day" }
+
+[[day]]
+id = "national_day"
+rule = "08-01"
+kind = "public"
+name = { de = "Bundesfeiertag", fr = "Fête nationale", it = "Festa nazionale", en = "Swiss National Day" }
+source = "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { de = "Weihnachtstag", fr = "Noël", it = "Natale", en = "Christmas Day" }
+
+[[day]]
+id = "berchtold"
+rule = "01-02"
+kind = "public"
+areas = ["CH-BE", "CH-LU", "CH-OW", "CH-NW", "CH-GL", "CH-ZG", "CH-FR", "CH-SO", "CH-SH", "CH-SG", "CH-AG", "CH-TG", "CH-VD", "CH-VS", "CH-JU"]
+name = { de = "Berchtoldstag", fr = "2 janvier", it = "San Basilio", en = "St Berchtold’s Day" }
+
+[[day]]
+id = "berchtold_optional"
+rule = "01-02"
+kind = "optional"
+areas = ["CH-ZH"]
+name = { de = "Berchtoldstag", fr = "2 janvier", it = "San Basilio", en = "St Berchtold’s Day" }
+note = { de = "Kein gesetzlicher Feiertag: bezahlt frei nur, wenn es vereinbart ist.", en = "Not a public holiday: a paid day off only where it is agreed." }
+source = "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+
+[[day]]
+id = "new_year_monday"
+rule = "01-02; if tue,wed,thu,fri,sat,sun then none"
+kind = "public"
+areas = ["CH-NE"]
+name = { de = "2. Januar", fr = "2 janvier", it = "2 gennaio", en = "2 January" }
+note = { fr = "Seulement lorsque le 1er janvier est un dimanche.", en = "Only when 1 January is a Sunday." }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+areas = ["CH-UR", "CH-SZ", "CH-TI"]
+name = { de = "Heilige Drei Könige", fr = "Épiphanie", it = "Epifania", en = "Epiphany" }
+
+[[day]]
+id = "republic_day"
+rule = "03-01"
+kind = "public"
+areas = ["CH-NE"]
+name = { de = "Jahrestag der Ausrufung der Republik", fr = "Instauration de la République", it = "Proclamazione della Repubblica", en = "Republic Day" }
+
+[[day]]
+id = "st_joseph"
+rule = "03-19"
+kind = "public"
+areas = ["CH-UR", "CH-SZ", "CH-NW", "CH-TI", "CH-VS"]
+name = { de = "Josefstag", fr = "Saint-Joseph", it = "San Giuseppe", en = "St Joseph’s Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+areas = ["CH-AG", "CH-AI", "CH-AR", "CH-BE", "CH-BL", "CH-BS", "CH-FR", "CH-GE", "CH-GL", "CH-GR", "CH-JU", "CH-LU", "CH-NE", "CH-NW", "CH-OW", "CH-SG", "CH-SH", "CH-SO", "CH-SZ", "CH-TG", "CH-UR", "CH-VD", "CH-ZG", "CH-ZH"]
+name = { de = "Karfreitag", fr = "Vendredi saint", it = "Venerdì santo", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+areas = ["CH-AG", "CH-AI", "CH-AR", "CH-BE", "CH-BL", "CH-BS", "CH-FR", "CH-GE", "CH-GL", "CH-GR", "CH-JU", "CH-LU", "CH-NW", "CH-OW", "CH-SG", "CH-SH", "CH-SO", "CH-SZ", "CH-TG", "CH-TI", "CH-UR", "CH-VD", "CH-VS", "CH-ZG", "CH-ZH"]
+name = { de = "Ostermontag", fr = "Lundi de Pâques", it = "Lunedì di Pasqua", en = "Easter Monday" }
+
+[[day]]
+id = "naefelser_fahrt"
+rule = "1st thu in apr; if easter -3 then +7"
+kind = "public"
+areas = ["CH-GL"]
+name = { de = "Näfelser Fahrt", fr = "Fahrtsfest", it = "Fahrtsfest", en = "Näfels Pilgrimage" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+areas = ["CH-ZH", "CH-BS", "CH-BL", "CH-SH", "CH-AG", "CH-TG", "CH-TI", "CH-NE", "CH-JU"]
+name = { de = "Tag der Arbeit", fr = "Fête du travail", it = "Festa dei lavoratori", en = "Labour Day" }
+
+[[day]]
+id = "labour_day_afternoon"
+rule = "05-01"
+kind = "public"
+areas = ["CH-SO"]
+name = { de = "Tag der Arbeit", fr = "Fête du travail", it = "Festa dei lavoratori", en = "Labour Day" }
+part = { from = "12:00" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+areas = ["CH-AG", "CH-AI", "CH-AR", "CH-BE", "CH-BL", "CH-BS", "CH-FR", "CH-GE", "CH-GL", "CH-GR", "CH-JU", "CH-LU", "CH-NW", "CH-OW", "CH-SG", "CH-SH", "CH-SO", "CH-SZ", "CH-TG", "CH-TI", "CH-UR", "CH-VD", "CH-VS", "CH-ZG", "CH-ZH"]
+name = { de = "Pfingstmontag", fr = "Lundi de Pentecôte", it = "Lunedì di Pentecoste", en = "Whit Monday" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+areas = ["CH-LU", "CH-UR", "CH-SZ", "CH-OW", "CH-NW", "CH-ZG", "CH-FR", "CH-SO", "CH-AI", "CH-AG", "CH-TI", "CH-VS", "CH-JU"]
+name = { de = "Fronleichnam", fr = "Fête-Dieu", it = "Corpus Domini", en = "Corpus Christi" }
+
+[[day]]
+id = "jura_plebiscite"
+rule = "06-23"
+kind = "public"
+areas = ["CH-JU"]
+name = { de = "Fest der Unabhängigkeit", fr = "Commémoration du plébiscite jurassien", it = "Commemorazione del plebiscito giurassiano", en = "Jura Plebiscite Day" }
+
+[[day]]
+id = "peter_paul"
+rule = "06-29"
+kind = "public"
+areas = ["CH-TI"]
+name = { de = "Peter und Paul", fr = "Saint-Pierre et Paul", it = "San Pietro e Paolo", en = "Saints Peter and Paul" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+areas = ["CH-LU", "CH-UR", "CH-SZ", "CH-OW", "CH-NW", "CH-ZG", "CH-FR", "CH-SO", "CH-AI", "CH-AG", "CH-TI", "CH-VS", "CH-JU"]
+name = { de = "Mariä Himmelfahrt", fr = "Assomption", it = "Assunzione", en = "Assumption Day" }
+
+[[day]]
+id = "geneva_fast"
+rule = "thu >= 09-05"
+kind = "public"
+areas = ["CH-GE"]
+name = { de = "Genfer Bettag", fr = "Jeûne genevois", it = "Digiuno ginevrino", en = "Geneva Fast" }
+
+[[day]]
+id = "federal_fast_monday"
+rule = "mon >= 09-16"
+kind = "public"
+areas = ["CH-VD"]
+name = { de = "Bettagsmontag", fr = "Lundi du Jeûne fédéral", it = "Lunedì del Digiuno federale", en = "Federal Fast Monday" }
+
+[[day]]
+id = "mauritius"
+rule = "09-22"
+kind = "public"
+areas = ["CH-AI"]
+name = { de = "Mauritiustag", fr = "Saint-Maurice", it = "San Maurizio", en = "St Maurice’s Day" }
+note = { de = "Nur im inneren Landesteil.", en = "Only in the inner part of the canton." }
+
+[[day]]
+id = "bruder_klaus"
+rule = "09-25"
+kind = "public"
+areas = ["CH-OW"]
+name = { de = "Bruderklausenfest", fr = "Fête de saint Nicolas de Flüe", it = "San Nicolao della Flüe", en = "St Nicholas of Flüe" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+areas = ["CH-LU", "CH-UR", "CH-SZ", "CH-OW", "CH-NW", "CH-GL", "CH-ZG", "CH-FR", "CH-SO", "CH-AI", "CH-SG", "CH-AG", "CH-TI", "CH-VS", "CH-JU"]
+name = { de = "Allerheiligen", fr = "Toussaint", it = "Ognissanti", en = "All Saints’ Day" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+areas = ["CH-LU", "CH-UR", "CH-SZ", "CH-OW", "CH-NW", "CH-ZG", "CH-FR", "CH-AI", "CH-AG", "CH-TI", "CH-VS"]
+name = { de = "Mariä Empfängnis", fr = "Immaculée Conception", it = "Immacolata", en = "Immaculate Conception" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+areas = ["CH-ZH", "CH-BE", "CH-LU", "CH-SZ", "CH-OW", "CH-NW", "CH-GL", "CH-ZG", "CH-FR", "CH-SO", "CH-BS", "CH-BL", "CH-SH", "CH-SG", "CH-GR", "CH-AG", "CH-TG", "CH-TI", "CH-VS"]
+name = { de = "Stephanstag", fr = "Saint-Étienne", it = "Santo Stefano", en = "St Stephen’s Day" }
+
+[[day]]
+id = "st_stephen_unless_monday_friday"
+rule = "12-26; if tue,sat then none"
+kind = "public"
+areas = ["CH-UR", "CH-AR", "CH-AI"]
+name = { de = "Stephanstag", fr = "Saint-Étienne", it = "Santo Stefano", en = "St Stephen’s Day" }
+note = { de = "Nicht, wenn der Weihnachtstag auf einen Montag oder Freitag fällt.", en = "Not when Christmas Day falls on a Monday or a Friday." }
+
+[[day]]
+id = "st_stephen_monday"
+rule = "12-26; if tue,wed,thu,fri,sat,sun then none"
+kind = "public"
+areas = ["CH-NE"]
+name = { de = "Stephanstag", fr = "Saint-Étienne", it = "Santo Stefano", en = "St Stephen’s Day" }
+note = { fr = "Seulement lorsque le 25 décembre est un dimanche.", en = "Only when 25 December is a Sunday." }
+
+[[day]]
+id = "restoration_geneva"
+rule = "12-31"
+kind = "public"
+areas = ["CH-GE"]
+name = { de = "Wiederherstellung der Republik", fr = "Restauration de la République", it = "Restaurazione della Repubblica", en = "Restoration of the Republic" }
+
+# The city of Zurich: the afternoons its staff and many offices have off.
+[[day]]
+id = "sechselaeuten"
+rule = "3rd mon in apr; if in easter -6..0 then -7; if easter +1 then +7"
+kind = "local"
+part = { from = "12:00" }
+areas = ["CH-ZH:261"]
+name = { de = "Sechseläuten", fr = "Sechseläuten", it = "Sechseläuten", en = "Sechseläuten" }
+note = { de = "Nachmittag", fr = "Après-midi", it = "Pomeriggio", en = "Afternoon" }
+source = "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/gut-zu-wissen/ferien-urlaub/feiertage-betriebsferientage-bft.html"
+
+[[day]]
+id = "knabenschiessen"
+rule = "mon >= 09-09"
+kind = "local"
+part = { from = "12:00" }
+areas = ["CH-ZH:261"]
+name = { de = "Knabenschiessen", fr = "Knabenschiessen", it = "Knabenschiessen", en = "Knabenschiessen" }
+note = { de = "Nachmittag", fr = "Après-midi", it = "Pomeriggio", en = "Afternoon" }
+source = "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/gut-zu-wissen/ferien-urlaub/feiertage-betriebsferientage-bft.html"
+
+[[day]]
+id = "christmas_eve_afternoon"
+rule = "12-24"
+kind = "local"
+part = { from = "12:00" }
+areas = ["CH-ZH:261"]
+name = { de = "Heiligabend", fr = "Veille de Noël", it = "Vigilia di Natale", en = "Christmas Eve" }
+note = { de = "Nachmittag", fr = "Après-midi", it = "Pomeriggio", en = "Afternoon" }
+source = "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/gut-zu-wissen/ferien-urlaub/feiertage-betriebsferientage-bft.html"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { de = "Muttertag", fr = "Fête des mères", it = "Festa della mamma", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "1st sun in jun"
+kind = "observance"
+name = { de = "Vatertag", fr = "Fête des pères", it = "Festa del papà", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+# Test vectors: the canton of Zurich's lists of 2026 and 2027 from its page;
+# Sechselaeuten 2024 to 2035 as the guilds' central committee publishes it.
+[[test]]
+area = "CH-ZH"
+year = 2026
+off = ["01-01", "04-03", "04-06", "05-01", "05-14", "05-25", "08-01", "12-25", "12-26"]
+source = "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2026
+off = ["01-01", "04-03", "04-06", "05-01", "05-14", "05-25", "08-01", "12-25", "12-26"]
+source = "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+
+[[test]]
+area = "CH-ZH"
+year = 2027
+off = ["01-01", "03-26", "03-29", "05-01", "05-06", "05-17", "08-01", "12-25", "12-26"]
+source = "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2027
+off = ["01-01", "03-26", "03-29", "05-01", "05-06", "05-17", "08-01", "12-25", "12-26"]
+source = "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2024
+day = "sechselaeuten"
+half = ["04-15"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2025
+day = "sechselaeuten"
+half = ["04-28"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2026
+day = "sechselaeuten"
+half = ["04-20"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2027
+day = "sechselaeuten"
+half = ["04-19"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2028
+day = "sechselaeuten"
+half = ["04-24"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2029
+day = "sechselaeuten"
+half = ["04-16"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2030
+day = "sechselaeuten"
+half = ["04-08"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2031
+day = "sechselaeuten"
+half = ["04-21"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2032
+day = "sechselaeuten"
+half = ["04-19"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2033
+day = "sechselaeuten"
+half = ["04-25"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2034
+day = "sechselaeuten"
+half = ["04-17"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+
+[[test]]
+area = "CH-ZH:261"
+year = 2035
+day = "sechselaeuten"
+half = ["04-16"]
+source = "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"

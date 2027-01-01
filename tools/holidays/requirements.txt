@@ -1,0 +1,7 @@
+# python-holidays, for the comparison (tools/holidays/oracle.sh) and for the
+# files seeded from it (tools/holidays/seed.sh): pinned, each file by its
+# SHA-256, installed with pip --require-hashes in an official Python image. A
+# maintainer moves the pin, and the allow-list with it.
+holidays==0.112.dev20261230035700 --hash=sha256:b8c0441f48217c5aa955c905d166ae3a8afbc78f4fd493a5137f883bfb92b8f1
+python-dateutil==2.9.0.post0 --hash=sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
+six==1.17.0 --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274

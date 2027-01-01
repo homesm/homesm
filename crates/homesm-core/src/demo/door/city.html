@@ -1,0 +1,10 @@
+<div class="named">
+<button type="button" id="source" aria-expanded="false" aria-controls="note"><span id="city-name">{{city}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.3v3.9M8 4.7v.1"/></svg></button>
+<p id="note" hidden><a href="https://www.geonames.org/">{{city_source}}</a></p>
+</div>
+<div class="pick">
+<input id="city" type="text" role="combobox" aria-labelledby="city-name" aria-expanded="false" aria-autocomplete="list" aria-controls="cities" aria-describedby="none follows" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" maxlength="60">
+<ul id="cities" role="listbox" aria-label="{{city}}" hidden></ul>
+</div>
+<p id="none" role="status"></p>
+<p id="follows">{{city_follows}}</p>

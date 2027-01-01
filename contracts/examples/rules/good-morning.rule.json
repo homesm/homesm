@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "good_morning",
+  "name": "Good morning",
+  "description": "On weekday mornings three paths at once: the blind opens, the bedside lamp comes up, and the coffee machine makes coffee. The radio plays once two of them are done, without waiting for the coffee, which finishes in the background: a message when it is ready, and the machine off.",
+  "enabled": true,
+  "when": [
+    { "id": "morning", "kind": "time", "at": "06:45", "days": ["mon", "tue", "wed", "thu", "fri"] }
+  ],
+  "if": { "fn": "anyone_home" },
+  "then": [
+    {
+      "id": "together",
+      "do": "parallel",
+      "continue_after": 2,
+      "branches": [
+        [
+          { "id": "blind", "do": "command", "target": { "device": "d_bedroom_blind", "part": "main" }, "capability": "window_covering", "command": "open" }
+        ],
+        [
+          {
+            "id": "lamp",
+            "do": "command",
+            "target": { "device": "d_bedside_lamp", "part": "main" },
+            "capability": "level",
+            "command": "set_level",
+            "args": { "level": { "number": 40, "unit": "percent" }, "transition": { "duration": "PT1M" } }
+          }
+        ],
+        [
+          { "id": "coffee", "do": "command", "target": { "device": "d_coffee_machine", "part": "main" }, "capability": "onoff", "command": "turn_on" },
+          { "id": "brewing", "do": "delay", "for": { "duration": "PT8M" } },
+          { "id": "ready", "do": "notify", "to": "everyone_home", "message": [ { "text": "The coffee is ready." } ] },
+          { "id": "coffee_off", "do": "command", "target": { "device": "d_coffee_machine", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+        ]
+      ]
+    },
+    {
+      "id": "volume",
+      "do": "command",
+      "target": { "device": "d_kitchen_speaker", "part": "main" },
+      "capability": "volume",
+      "command": "set_volume",
+      "args": { "volume": { "number": 20, "unit": "percent" } }
+    },
+    {
+      "id": "radio",
+      "do": "command",
+      "target": { "device": "d_kitchen_speaker", "part": "main" },
+      "capability": "media_playback",
+      "command": "play_url",
+      "args": { "url": { "text": "http://radio.example:8000/high" } }
+    }
+  ]
+}

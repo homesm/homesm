@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 89,
+  "method": "device.remove",
+  "params": { "device": "a4c1388e2f1d0b77" }
+}

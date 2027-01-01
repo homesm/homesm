@@ -1,0 +1,11 @@
+{
+  "about": "The language a tag means among HomeSM's: read by the core's test (src/tests.rs) and the app's (ui/tests/languages.test.mjs).",
+  "languages": ["en", "bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "hr", "hu", "it", "ja", "ko", "lt", "lv", "nb", "nl", "pl", "pt", "ro", "sk", "sl", "sr-Latn", "sv", "th", "uk", "zh-Hans"],
+  "tags": {
+    "en-GB": "en", "de-AT": "de", "DE": "de", "hr-BA": "hr", "pt-BR": "pt", "es-419": "es",
+    "no": "nb", "nn": "nb", "nb-NO": "nb", "nn-NO": "nb",
+    "sr": "sr-Latn", "sr-RS": "sr-Latn", "sr-Latn": "sr-Latn", "sr-latn-rs": "sr-Latn", "sr-Cyrl": "sr-Latn", "sr_ME": "sr-Latn",
+    "zh": "zh-Hans", "zh-CN": "zh-Hans", "zh-TW": "zh-Hans", "zh-Hans": "zh-Hans", "zh-hans-sg": "zh-Hans", "zh-Hant-HK": "zh-Hans",
+    "iw": null, "he": null, "tr": null, "fil": null, "eng": null, "": null, "-": null
+  }
+}

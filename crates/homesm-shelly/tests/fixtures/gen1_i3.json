@@ -1,0 +1,216 @@
+{
+ "shelly": {
+  "type": "SHIX3-1",
+  "mac": "A4CF12B3C4D5",
+  "auth": false,
+  "fw": "20230913-112054/v1.14.0-gcb84623",
+  "longid": 1,
+  "num_inputs": 3
+ },
+ "settings": {
+  "device": {
+   "type": "SHIX3-1",
+   "mac": "A4CF12B3C4D5",
+   "hostname": "shellyix3-A4CF12B3C4D5"
+  },
+  "name": "Hall buttons",
+  "login": {
+   "enabled": false,
+   "unprotected": false,
+   "username": "admin"
+  },
+  "coiot": {
+   "enabled": true,
+   "update_period": 15,
+   "peer": ""
+  },
+  "inputs": [
+   {
+    "name": "Up",
+    "btn_type": "momentary"
+   },
+   {
+    "name": "Down",
+    "btn_type": "momentary"
+   },
+   {
+    "name": null,
+    "btn_type": "momentary"
+   }
+  ]
+ },
+ "status": {
+  "inputs": [
+   {
+    "input": 0,
+    "event": "",
+    "event_cnt": 2
+   },
+   {
+    "input": 0,
+    "event": "",
+    "event_cnt": 6
+   },
+   {
+    "input": 0,
+    "event": "",
+    "event_cnt": 0
+   }
+  ]
+ },
+ "cit_d": {
+  "blk": [
+   {
+    "I": 1,
+    "D": "input_0"
+   },
+   {
+    "I": 2,
+    "D": "input_1"
+   },
+   {
+    "I": 3,
+    "D": "input_2"
+   },
+   {
+    "I": 4,
+    "D": "device"
+   }
+  ],
+  "sen": [
+   {
+    "I": 9103,
+    "T": "EVC",
+    "D": "cfgChanged",
+    "R": "U16",
+    "L": 4
+   },
+   {
+    "I": 2101,
+    "T": "S",
+    "D": "input",
+    "R": "0/1",
+    "L": 1
+   },
+   {
+    "I": 2102,
+    "T": "EV",
+    "D": "inputEvent",
+    "R": [
+     "S/L/SS/SSS/SL/LS",
+     ""
+    ],
+    "L": 1
+   },
+   {
+    "I": 2103,
+    "T": "EVC",
+    "D": "inputEventCnt",
+    "R": "U16",
+    "L": 1
+   },
+   {
+    "I": 2201,
+    "T": "S",
+    "D": "input",
+    "R": "0/1",
+    "L": 2
+   },
+   {
+    "I": 2202,
+    "T": "EV",
+    "D": "inputEvent",
+    "R": [
+     "S/L/SS/SSS/SL/LS",
+     ""
+    ],
+    "L": 2
+   },
+   {
+    "I": 2203,
+    "T": "EVC",
+    "D": "inputEventCnt",
+    "R": "U16",
+    "L": 2
+   },
+   {
+    "I": 2301,
+    "T": "S",
+    "D": "input",
+    "R": "0/1",
+    "L": 3
+   },
+   {
+    "I": 2302,
+    "T": "EV",
+    "D": "inputEvent",
+    "R": [
+     "S/L/SS/SSS/SL/LS",
+     ""
+    ],
+    "L": 3
+   },
+   {
+    "I": 2303,
+    "T": "EVC",
+    "D": "inputEventCnt",
+    "R": "U16",
+    "L": 3
+   }
+  ]
+ },
+ "cit_s": {
+  "G": [
+   [
+    0,
+    9103,
+    0
+   ],
+   [
+    0,
+    2101,
+    0
+   ],
+   [
+    0,
+    2102,
+    "S"
+   ],
+   [
+    0,
+    2103,
+    3
+   ],
+   [
+    0,
+    2201,
+    0
+   ],
+   [
+    0,
+    2202,
+    "SS"
+   ],
+   [
+    0,
+    2203,
+    7
+   ],
+   [
+    0,
+    2301,
+    0
+   ],
+   [
+    0,
+    2302,
+    ""
+   ],
+   [
+    0,
+    2303,
+    0
+   ]
+  ]
+ }
+}

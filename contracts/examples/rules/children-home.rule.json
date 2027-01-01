@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "children_home",
+  "name": "The children are home",
+  "description": "When Mia or Leo comes home on a school day, whoever lives here and is away is told who it was.",
+  "enabled": true,
+  "when": [
+    { "id": "kid", "kind": "presence", "who": ["u_mia", "u_leo"], "change": "arrives", "place": "p_home" }
+  ],
+  "if": { "fn": "is_weekday" },
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": ["u_amy", "u_bo"],
+      "message": [ { "expr": { "trigger": "person" } }, { "text": " is home." } ]
+    }
+  ]
+}

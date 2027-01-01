@@ -1,0 +1,124 @@
+# The public holidays of Denmark, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs).
+
+format = 1
+country = "DK"
+updated = 2026-12-30
+languages = ["da"]
+source = "https://www.norden.org/en/info-norden/public-holidays-denmark"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "DK"
+name = { en = "Denmark", da = "Danmark" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { da = "Nytårsdag", en = "New Year’s Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { da = "Skærtorsdag", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { da = "Langfredag", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { da = "Påskedag", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { da = "2. påskedag", en = "Easter Monday" }
+
+[[day]]
+id = "great_prayer_day"
+rule = "easter +26"
+kind = "public"
+name = { da = "Store bededag", en = "Great Prayer Day" }
+until = 2023-12-31
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { da = "Kristi himmelfartsdag", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { da = "Pinsedag", en = "Whit Sunday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { da = "2. pinsedag", en = "Whit Monday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { da = "Juledag", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { da = "2. juledag", en = "Second Day of Christmas" }
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+dates = { 2008 = false, 2015 = false }
+kind = "optional"
+name = { da = "Arbejdernes kampdag", en = "Workers' Day" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Denmark"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { da = "Mors dag", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "constitution_day"
+rule = "06-05"
+dates = { 2006 = false, 2017 = false, 2022 = false, 2028 = false, 2033 = false, 2044 = false }
+kind = "optional"
+name = { da = "Grundlovsdag", en = "Constitution Day" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Denmark"
+
+[[day]]
+id = "fathers_day"
+rule = "06-05"
+kind = "observance"
+name = { da = "Fars dag", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "optional"
+name = { da = "Juleaftensdag", en = "Christmas Eve" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Denmark"
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "optional"
+name = { da = "Nytårsaften", en = "New Year's Eve" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Denmark"

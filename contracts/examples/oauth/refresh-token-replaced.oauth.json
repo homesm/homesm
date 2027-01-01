@@ -1,0 +1,4 @@
+{
+  "error": "invalid_grant",
+  "error_description": "the refresh token was replaced by a newer one: the connection is ended"
+}

@@ -1,0 +1,649 @@
+# The holidays of Mongolia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250327062440/https://legalinfo.mn/mn/detail/399
+# - https://web.archive.org/web/20250421093230/https://legalinfo.mn/mn/detail?lawId=16230709635751
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia
+# - https://web.archive.org/web/20230412171012/https://www.math.mcgill.ca/gantumur/cal/index_mn.html
+# - https://web.archive.org/web/20250613054645/https://www.timeanddate.com/holidays/mongolia/
+# - https://web.archive.org/web/20250429110535/https://investmongolia.gov.mn/mongolia-at-a-glance/
+
+format = 1
+country = "MN"
+updated = 2026-12-30
+languages = ["mn"]
+source = "https://web.archive.org/web/20250421093230/https://legalinfo.mn/mn/detail?lawId=16230709635751"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MN"
+name = { mn = "Монгол", en = "Mongolia" }
+since = 2004-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { mn = "Шинэ жил", en = "New Year's Day" }
+
+[[day]]
+id = "lunar_new_year"
+rule = "table"
+dates = { 2004 = "02-21", 2005 = "02-09", 2006 = "01-30", 2007 = "02-18", 2008 = "02-08", 2009 = "02-25", 2010 = "02-14", 2011 = "02-03", 2012 = "02-22", 2013 = "02-11", 2014 = "01-31", 2015 = "02-19", 2016 = "02-09", 2017 = "02-27", 2018 = "02-16", 2019 = "02-05", 2020 = "02-24", 2021 = "02-12", 2022 = "02-02", 2023 = "02-21", 2024 = "02-10", 2025 = "03-01", 2026 = "02-18", 2027 = "02-07", 2028 = "02-26", 2029 = "02-14", 2030 = "02-03", 2031 = "02-22", 2032 = "02-12", 2033 = "01-31", 2034 = "02-19", 2035 = "02-09", 2036 = "02-28", 2037 = "02-16", 2038 = "02-05", 2039 = "02-24", 2040 = "02-13", 2041 = "02-02", 2042 = "02-21", 2043 = "02-10", 2044 = "02-29", 2045 = "02-17", 2046 = "02-06", 2047 = "02-25", 2048 = "02-14", 2049 = "02-03", 2050 = "02-22" }
+kind = "public"
+name = { mn = "Цагаан сар", en = "Lunar New Year" }
+
+[[day]]
+id = "lunar_new_year_2"
+rule = "table"
+dates = { 2004 = "02-22", 2005 = "02-10", 2006 = "01-31", 2007 = "02-19", 2008 = "02-09", 2009 = "02-26", 2010 = "02-15", 2011 = "02-04", 2012 = "02-23", 2013 = "02-12", 2014 = "02-01", 2015 = "02-20", 2016 = "02-10", 2017 = "02-28", 2018 = "02-17", 2019 = "02-06", 2020 = "02-25", 2021 = "02-13", 2022 = "02-03", 2023 = "02-22", 2024 = "02-11", 2025 = "03-02", 2026 = "02-19", 2027 = "02-08", 2028 = "02-27", 2029 = "02-15", 2030 = "02-04", 2031 = "02-23", 2032 = "02-13", 2033 = "02-01", 2034 = "02-20", 2035 = "02-10", 2036 = "02-29", 2037 = "02-17", 2038 = "02-06", 2039 = "02-25", 2040 = "02-14", 2041 = "02-03", 2042 = "02-22", 2043 = "02-11", 2044 = "03-01", 2045 = "02-18", 2046 = "02-07", 2047 = "02-26", 2048 = "02-15", 2049 = "02-04", 2050 = "02-23" }
+kind = "public"
+name = { mn = "Цагаан сар", en = "Lunar New Year" }
+
+[[day]]
+id = "lunar_new_year_3"
+rule = "table"
+dates = { 2014 = "02-02", 2015 = "02-21", 2016 = "02-11", 2017 = "03-01", 2018 = "02-18", 2019 = "02-07", 2020 = "02-26", 2021 = "02-14", 2022 = "02-04", 2023 = "02-23", 2024 = "02-12", 2025 = "03-03", 2026 = "02-20", 2027 = "02-09", 2028 = "02-28", 2029 = "02-16", 2030 = "02-05", 2031 = "02-24", 2032 = "02-14", 2033 = "02-02", 2034 = "02-21", 2035 = "02-11", 2036 = "03-01", 2037 = "02-18", 2038 = "02-07", 2039 = "02-26", 2040 = "02-15", 2041 = "02-04", 2042 = "02-23", 2043 = "02-12", 2044 = "03-02", 2045 = "02-19", 2046 = "02-08", 2047 = "02-27", 2048 = "02-16", 2049 = "02-05", 2050 = "02-24" }
+kind = "public"
+name = { mn = "Цагаан сар", en = "Lunar New Year" }
+
+[[day]]
+id = "international_womens_day"
+rule = "03-08"
+kind = "public"
+name = { mn = "Олон улсын эмэгтэйчүүдийн өдөр", en = "International Women's Day" }
+
+[[day]]
+id = "the_buddhas_birthday"
+rule = "table"
+dates = { 2020 = "06-05", 2021 = "05-26", 2022 = "06-14", 2023 = "06-04", 2024 = "05-23", 2025 = "06-11", 2026 = "05-31", 2027 = "05-20", 2028 = "06-07", 2029 = "05-27", 2030 = "05-17", 2031 = "06-05", 2032 = "05-25", 2033 = "06-12", 2034 = "06-02", 2035 = "05-22", 2036 = "06-08", 2037 = "05-29", 2038 = "05-18", 2039 = "06-06", 2040 = "05-26", 2041 = "06-14", 2042 = "06-03", 2043 = "05-23", 2044 = "06-10", 2045 = "05-30", 2046 = "05-20", 2047 = "06-08", 2048 = "05-27", 2049 = "05-17", 2050 = "06-05" }
+kind = "public"
+name = { mn = "Бурхан багшийн Их дүйчин өдөр", en = "The Buddha's Birthday" }
+
+[[day]]
+id = "childrens_day"
+rule = "06-01"
+kind = "public"
+name = { mn = "Хүүхдийн баяр", en = "Children's Day" }
+
+[[day]]
+id = "national_festival_and_peoples_revolution_ann_6"
+rule = "07-10"
+kind = "public"
+name = { mn = "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр", en = "National Festival and People's Revolution Anniversary" }
+since = 2023-01-01
+
+[[day]]
+id = "national_festival_and_peoples_revolution_ann"
+rule = "07-11"
+kind = "public"
+name = { mn = "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр", en = "National Festival and People's Revolution Anniversary" }
+
+[[day]]
+id = "national_festival_and_peoples_revolution_ann_2"
+rule = "07-12"
+kind = "public"
+name = { mn = "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр", en = "National Festival and People's Revolution Anniversary" }
+
+[[day]]
+id = "national_festival_and_peoples_revolution_ann_3"
+rule = "07-13"
+kind = "public"
+name = { mn = "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр", en = "National Festival and People's Revolution Anniversary" }
+
+[[day]]
+id = "national_festival_and_peoples_revolution_ann_4"
+rule = "07-14"
+kind = "public"
+name = { mn = "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр", en = "National Festival and People's Revolution Anniversary" }
+since = 2014-01-01
+
+[[day]]
+id = "national_festival_and_peoples_revolution_ann_5"
+rule = "07-15"
+kind = "public"
+name = { mn = "Үндэсний их баяр наадам, Ардын хувьсгалын ойн баяр", en = "National Festival and People's Revolution Anniversary" }
+since = 2014-01-01
+
+[[day]]
+id = "republic_day"
+rule = "11-26"
+kind = "public"
+name = { mn = "Бүгд Найрамдах Улс тунхагласан өдөр", en = "Republic Day" }
+since = 2016-01-01
+
+[[day]]
+id = "republic_holiday"
+rule = "11-26"
+kind = "public"
+name = { mn = "Бүгд Найрамдах Улс тунхагласны баяр", en = "Republic Holiday" }
+until = 2011-12-31
+
+[[day]]
+id = "genghis_khans_birthday"
+rule = "table"
+dates = { 2012 = "11-14", 2013 = "11-04", 2014 = "11-23", 2015 = "11-12", 2016 = "10-31", 2017 = "11-19", 2018 = "11-08", 2019 = "11-27", 2020 = "11-16", 2021 = "11-05", 2022 = "11-24", 2023 = "11-14", 2024 = "11-02", 2025 = "11-21", 2026 = "11-10", 2027 = "11-29", 2028 = "11-17", 2029 = "11-07", 2030 = "11-26", 2031 = "11-15", 2032 = "11-04", 2033 = "11-22", 2034 = "11-11", 2035 = "11-30", 2036 = "11-18", 2037 = "11-08", 2038 = "11-27", 2039 = "11-17", 2040 = "11-05", 2041 = "11-24", 2042 = "11-13", 2043 = "11-02", 2044 = "11-20", 2045 = "11-09", 2046 = "11-28", 2047 = "11-18", 2048 = "11-07", 2049 = "11-26", 2050 = "11-15" }
+kind = "public"
+name = { mn = "Их Эзэн Чингис хааны өдөр", en = "Genghis Khan's Birthday" }
+
+[[day]]
+id = "national_freedom_and_independence_day"
+rule = "12-29"
+kind = "public"
+name = { mn = "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр", en = "National Freedom and Independence Day" }
+since = 2011-01-01
+
+[[day]]
+id = "constitution_day"
+rule = "01-13"
+kind = "observance"
+name = { mn = "Монгол Улсын Үндсэн хуулийн өдөр", en = "Constitution Day" }
+
+[[day]]
+id = "patriots_day"
+rule = "03-01"
+kind = "observance"
+name = { mn = "Эх орончдын өдөр", en = "Patriots' Day" }
+since = 2005-01-01
+
+[[day]]
+id = "armed_forces_day"
+rule = "03-18"
+kind = "observance"
+name = { mn = "Зэвсэгт хүчний өдөр", en = "Armed Forces Day" }
+until = 2010-12-31
+
+[[day]]
+id = "military_day"
+rule = "03-18"
+kind = "observance"
+name = { mn = "Монгол цэргийн өдөр", en = "Military Day" }
+since = 2011-01-01
+
+[[day]]
+id = "health_protection_day"
+rule = "04-07"
+kind = "observance"
+name = { mn = "Эрүүл мэндийг хамгаалах өдөр", en = "Health Protection Day" }
+
+[[day]]
+id = "intellectual_property_protection_day"
+rule = "04-26"
+kind = "observance"
+name = { mn = "Оюуны өмчийг хамгаалах өдөр", en = "Intellectual Property Protection Day" }
+
+[[day]]
+id = "family_day"
+rule = "05-15"
+kind = "observance"
+name = { mn = "Гэр бүлийн өдөр", en = "Family Day" }
+
+[[day]]
+id = "national_literary_cultural_and_book_days_4"
+rule = "sat >= 05-14"
+kind = "observance"
+name = { mn = "Үндэсний бичиг соёл, номын өдрүүд", en = "National Literary, Cultural and Book Days" }
+since = 2022-01-01
+
+[[day]]
+id = "national_literary_cultural_and_book_days_3"
+rule = "sun <= 05-21"
+kind = "observance"
+name = { mn = "Үндэсний бичиг соёл, номын өдрүүд", en = "National Literary, Cultural and Book Days" }
+since = 2022-01-01
+
+[[day]]
+id = "national_flag_day"
+rule = "07-10"
+kind = "observance"
+name = { mn = "Монгол Улсын төрийн далбааны өдөр", en = "National Flag Day" }
+since = 2009-01-01
+
+[[day]]
+id = "youth_day"
+rule = "08-25"
+kind = "observance"
+name = { mn = "Залуучуудын өдөр", en = "Youth Day" }
+
+[[day]]
+id = "new_harvest_days"
+rule = "09-05"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_2"
+rule = "09-06"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_3"
+rule = "09-07"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_4"
+rule = "09-08"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_5"
+rule = "09-09"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "memorial_day_of_political_victims"
+rule = "09-10"
+kind = "observance"
+name = { mn = "Улс төрийн хэлмэгдэгсдийн дурсгалын өдөр", en = "Memorial Day of Political Victims" }
+
+[[day]]
+id = "new_harvest_days_6"
+rule = "09-10"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_7"
+rule = "09-11"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_8"
+rule = "09-12"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_9"
+rule = "09-13"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_10"
+rule = "09-14"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_11"
+rule = "09-15"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_12"
+rule = "09-16"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_13"
+rule = "09-17"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "national_literary_cultural_and_book_days"
+rule = "sat >= 09-14"
+kind = "observance"
+name = { mn = "Үндэсний бичиг соёл, номын өдрүүд", en = "National Literary, Cultural and Book Days" }
+since = 2021-01-01
+
+[[day]]
+id = "new_harvest_days_14"
+rule = "09-18"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "national_literary_cultural_and_book_days_2"
+rule = "3rd sun in sep"
+kind = "observance"
+name = { mn = "Үндэсний бичиг соёл, номын өдрүүд", en = "National Literary, Cultural and Book Days" }
+since = 2021-01-01
+
+[[day]]
+id = "new_harvest_days_15"
+rule = "09-19"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days_7"
+rule = "09-21; if sun then none; if mon then +6; if tue,wed,thu,fri then previous mon; if sat then -4"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_16"
+rule = "09-20"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days_5"
+rule = "09-21; if thu,fri,sat then previous wed; if sun then +5"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_17"
+rule = "09-21"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days"
+rule = "09-22"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_18"
+rule = "09-22"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days_2"
+rule = "09-23; if mon then -2"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_19"
+rule = "09-23"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days_3"
+rule = "09-24; if mon,tue then previous fri"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_20"
+rule = "09-24"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days_4"
+rule = "09-25; if mon,tue,wed then previous thu"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_21"
+rule = "09-25"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "environmental_protection_days_6"
+rule = "09-24; if tue then none; if sun,mon,sat then previous tue; if wed,thu then next sat; if fri then +2"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "new_harvest_days_22"
+rule = "09-26"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_23"
+rule = "09-27"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_24"
+rule = "09-28"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_25"
+rule = "09-29"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_26"
+rule = "09-30"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "elders_day"
+rule = "10-01"
+kind = "observance"
+name = { mn = "Ахмадын өдөр", en = "Elders' Day" }
+
+[[day]]
+id = "new_harvest_days_27"
+rule = "10-01"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_28"
+rule = "10-02"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_29"
+rule = "10-03"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_30"
+rule = "10-04"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_31"
+rule = "10-05"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_32"
+rule = "10-06"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_33"
+rule = "10-07"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_34"
+rule = "10-08"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_35"
+rule = "10-09"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_36"
+rule = "10-10"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_37"
+rule = "10-11"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_38"
+rule = "10-12"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_39"
+rule = "10-13"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_40"
+rule = "10-14"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_41"
+rule = "10-15"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_42"
+rule = "10-16"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_43"
+rule = "10-17"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_44"
+rule = "10-18"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_45"
+rule = "10-19"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "new_harvest_days_46"
+rule = "10-20"
+kind = "observance"
+name = { mn = "Шинэ ургацын өдрүүд", en = "New Harvest Days" }
+since = 2007-01-01
+
+[[day]]
+id = "capital_city_day"
+rule = "10-29"
+kind = "observance"
+name = { mn = "Монгол Улсын нийслэл хотын өдөр", en = "Capital City Day" }
+since = 2021-01-01
+
+[[day]]
+id = "capital_day"
+rule = "10-29"
+kind = "observance"
+name = { mn = "Монгол Улсын Нийслэлийн өдөр", en = "Capital Day" }
+until = 2020-12-31
+
+[[day]]
+id = "republic_day_2"
+rule = "11-26"
+kind = "observance"
+name = { mn = "Бүгд Найрамдах Улс тунхагласан өдөр", en = "Republic Day" }
+since = 2012-01-01
+until = 2015-12-31
+
+[[day]]
+id = "democracy_and_human_rights_day"
+rule = "12-10"
+kind = "observance"
+name = { mn = "Ардчилал, хүний эрхийн өдөр", en = "Democracy and Human Rights Day" }
+
+[[day]]
+id = "national_freedom_day"
+rule = "12-29"
+kind = "observance"
+name = { mn = "Үндэсний эрх чөлөөний өдөр", en = "National Freedom Day" }
+since = 2007-01-01
+until = 2010-12-31
+
+[[day]]
+id = "environmental_protection_days_8"
+rule = "09-28; if mon,tue,wed,thu,fri,sat then none"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }
+
+[[day]]
+id = "environmental_protection_days_9"
+rule = "09-16; if sun,tue,wed,thu,fri,sat then none"
+kind = "observance"
+name = { mn = "Байгаль орчныг хамгаалах өдрүүд", en = "Environmental Protection Days" }

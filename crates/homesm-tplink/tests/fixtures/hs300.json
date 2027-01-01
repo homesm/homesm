@@ -1,0 +1,32 @@
+{
+  "system": {
+    "get_sysinfo": {
+      "sw_ver": "1.0.21 Build 210524 Rel.161309",
+      "hw_ver": "2.0",
+      "model": "HS300(US)",
+      "deviceId": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F8",
+      "oemId": "32BD0B21AA9BF8E84737D1DB1C66E883",
+      "hwId": "955F433CBA24823A248A59AA64571A73",
+      "rssi": -48,
+      "latitude_i": 0,
+      "longitude_i": 0,
+      "alias": "TP-LINK_Power Strip_C3D4",
+      "status": "new",
+      "mic_type": "IOT.SMARTPLUGSWITCH",
+      "feature": "TIM:ENE",
+      "mac": "B0:A7:B9:00:00:01",
+      "updating": 0,
+      "led_off": 0,
+      "children": [
+        {"id": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F800", "state": 1, "alias": "Lamp", "on_time": 3016, "next_action": {"type": -1}},
+        {"id": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F801", "state": 0, "alias": "Kettle", "on_time": 0, "next_action": {"type": -1}},
+        {"id": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F802", "state": 0, "alias": "Plug 3", "on_time": 0, "next_action": {"type": -1}},
+        {"id": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F803", "state": 0, "alias": "Plug 4", "on_time": 0, "next_action": {"type": -1}},
+        {"id": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F804", "state": 0, "alias": "Plug 5", "on_time": 0, "next_action": {"type": -1}},
+        {"id": "8006A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7F805", "state": 1, "alias": "Router", "on_time": 90061, "next_action": {"type": -1}}
+      ],
+      "child_num": 6,
+      "err_code": 0
+    }
+  }
+}

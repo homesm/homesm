@@ -1,0 +1,199 @@
+# The holidays of Montserrat, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Montserrat
+# - https://web.archive.org/web/20240619074948/http://agc.gov.ms/wp-content/uploads/2011/10/Act-No.-3-of-2017-Public-Holidays-Amendment-Act-20171.pdf
+# - https://web.archive.org/web/20241025070627/https://www.gov.ms/wp-content/uploads/2020/06/Public-Holidays-Act.pdf
+# - https://web.archive.org/web/20220809144840/https://www.gov.ms/2021/07/16/wednesday-july-21-2021-public-holiday-national-day-of-prayer-thanksgiving/
+# - https://web.archive.org/web/20220816124619/https://www.gov.ms/2022/07/19/public-holiday-for-national-day-of-prayer-and-thanksgiving-to-be-held-on-july-20-2022/
+# - https://web.archive.org/web/20240711221313/https://www.gov.ms/wp-content/uploads/2023/05/SRO-No.-15-of-2023-Public-Holidays-Amendment-of-Schedule-Order.pdf
+# - https://web.archive.org/web/20250711160439/https://www.gov.ms/tag/public-holidays/
+# - https://web.archive.org/web/20220809030551/https://www.gov.ms/wp-content/uploads/2021/12/Public-Holidays-2022-1.jpeg
+# - https://web.archive.org/web/20241126232715/https://www.gov.ms/wp-content/uploads/2023/02/Public-Holidays-Montserrat-2023_page-0001.jpg
+# - https://web.archive.org/web/20240421112540/https://www.gov.ms/wp-content/uploads/2023/12/Public-Holidays-Montserrat-2024.docx.pdf
+# - https://web.archive.org/web/20250711202228/https://parliament.ms/wp-content/uploads/2024/09/SRO-No.-18-of-2024-PROCOLAMATION-APPOINTING-MONDAY-17-JUNE-2024-AS-A-PUBLIC-HOLIDAY.pdf
+# - https://web.archive.org/web/20250711160324/https://www.gov.ms/wp-content/uploads/2025/01/2025-Public-Holidays-on-Montserrat.pdf
+
+format = 1
+country = "MS"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20240619074948/http://agc.gov.ms/wp-content/uploads/2011/10/Act-No.-3-of-2017-Public-Holidays-Amendment-Act-20171.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MS"
+name = { en = "Montserrat" }
+since = 2017-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "saint_patricks_day"
+rule = "03-17"
+kind = "public"
+name = { en = "Saint Patrick's Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "1st mon in may"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "kings_birthday"
+rule = "mon >= 06-10"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2025-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "06-12; if tue,wed then previous mon; if fri,sat then next mon"
+kind = "public"
+name = { en = "Queen's Birthday" }
+until = 2021-12-31
+
+[[day]]
+id = "day_of_prayer_and_thanksgiving"
+rule = "2nd wed in jul"
+kind = "public"
+name = { en = "Day of Prayer and Thanksgiving" }
+since = 2024-01-01
+
+[[day]]
+id = "emancipation_day"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "Emancipation Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "festival_day"
+rule = "12-31"
+kind = "public"
+name = { en = "Festival Day" }
+
+[[day]]
+id = "coronation_of_king_charles_iii"
+rule = "table"
+dates = { 2023 = "05-06" }
+kind = "public"
+name = { en = "Coronation of King Charles III" }
+
+[[day]]
+id = "festival_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Festival Day (observed)" }
+
+[[day]]
+id = "kings_birthday_2"
+rule = "table"
+dates = { 2023 = "06-19", 2024 = "06-17" }
+kind = "public"
+name = { en = "King's Birthday" }
+
+[[day]]
+id = "national_day_of_mourning"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+name = { en = "National Day of Mourning" }
+
+[[day]]
+id = "national_day_of_prayer_and_thanksgiving"
+rule = "table"
+dates = { 2021 = "07-21", 2022 = "07-20", 2023 = "07-12" }
+kind = "public"
+name = { en = "National Day of Prayer and Thanksgiving" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if wed,thu,fri,sat then none; if sun,mon then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "platinum_jubilee_of_elizabeth_ii"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Platinum Jubilee of Elizabeth II" }
+
+[[day]]
+id = "queens_birthday_2"
+rule = "table"
+dates = { 2022 = "06-02" }
+kind = "public"
+name = { en = "Queen's Birthday" }
+
+[[day]]
+id = "saint_patricks_day_observed"
+rule = "03-24; if mon,tue,wed,thu,fri then none; if sun,sat then previous mon"
+kind = "public"
+name = { en = "Saint Patrick's Day (observed)" }
+
+[[day]]
+id = "special_public_holiday"
+rule = "table"
+dates = { 2018 = "09-14", 2019 = "05-10", 2020 = "07-15", 2023 = "04-12" }
+kind = "public"
+name = { en = "Special Public Holiday" }
+
+[[day]]
+id = "whit_monday_observed"
+rule = "table"
+dates = { 2019 = "06-11", 2030 = "06-11", 2038 = "06-15", 2041 = "06-11" }
+kind = "public"
+name = { en = "Whit Monday (observed)" }

@@ -1,0 +1,237 @@
+/* A wall panel: one page, full screen, larger cards and touch targets, no menus. */
+html.is-panel {
+  font-size: 112.5%;
+}
+.panel-main {
+  max-inline-size: none;
+  padding: var(--s-5) var(--s-5) var(--s-6);
+}
+.is-panel .tiles {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--s-4);
+}
+.is-panel .tile,
+.is-panel .cell {
+  min-block-size: 136px;
+}
+.is-panel .c-large {
+  min-block-size: calc(272px + var(--s-4));
+}
+.is-panel .tile-icon {
+  inline-size: 48px;
+  block-size: 48px;
+}
+/* Nothing that leads away from the page: editing, adding, a device's page, a room's, other pages, drawing the plan; the Energy page's in the box that drifts too. */
+.is-panel .home-head .btn,
+.is-panel .panel-main > .page > .page-head .page-actions,
+.is-panel .panel-main > .panel-drift > .page > .page-head .page-actions,
+.is-panel .panel-main .empty-action,
+.is-panel .tile-open,
+.is-panel .new-devices,
+.is-panel .page-tabs,
+.is-panel .dlg a[href^='/device/'] {
+  display: none;
+}
+.is-panel .room-name a {
+  pointer-events: none;
+}
+/* The night: the screen dimmed, a tap brightens it for a minute. */
+.panel-dim {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  border: 0;
+  background: rgb(0 0 0 / 0.62);
+  cursor: pointer;
+}
+/* The way out: a lock in the corner, held for two seconds. */
+.panel-exit {
+  position: fixed;
+  inset-block-end: max(12px, env(safe-area-inset-bottom));
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  z-index: 41;
+  display: grid;
+  place-items: center;
+  inline-size: 48px;
+  block-size: 48px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-3);
+  opacity: 0.4;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.panel-exit.is-holding {
+  opacity: 1;
+  color: var(--accent-text);
+  box-shadow: 0 0 0 0 var(--accent);
+  animation: panel-hold 2s linear forwards;
+}
+/* In a demo: a button that leads back, over whatever the panel shows. */
+.panel-back {
+  position: fixed;
+  inset-block-end: max(16px, env(safe-area-inset-bottom));
+  inset-inline-end: max(16px, env(safe-area-inset-right));
+  z-index: 41;
+  box-shadow: var(--shadow-3);
+  border-radius: var(--r-md);
+}
+@keyframes panel-hold {
+  to {
+    box-shadow: 0 0 0 10px var(--accent-soft);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-exit.is-holding {
+    animation: none;
+    box-shadow: 0 0 0 6px var(--accent-soft);
+  }
+}
+/* Idle: the time and the date, large; at night faint on the dark. A tap brings the screen back. */
+.panel-clock {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.panel-clock-face {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-2);
+}
+.panel-clock-time {
+  font-size: clamp(4rem, 18vw, 12rem);
+  font-weight: var(--fw-semibold);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.panel-clock-date {
+  font-size: clamp(1.25rem, 4vw, 2.5rem);
+  color: var(--text-2);
+}
+.panel-clock.is-night {
+  background: #000;
+  color: rgb(255 120 100 / 0.45);
+}
+.panel-clock.is-night .panel-clock-date {
+  color: rgb(255 120 100 / 0.32);
+}
+/* The home's photos behind it: the clock small in a corner, white on a shade that keeps it readable on a white photo too (4.5:1). */
+.panel-photos,
+.panel-photo,
+.panel-photo img {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.panel-photos {
+  overflow: hidden;
+}
+.panel-photo {
+  background: #000;
+  animation: photo-in 1.5s ease both;
+}
+.panel-photo-img {
+  object-fit: contain;
+}
+.panel-photo-img.is-filling,
+.panel-photo-behind {
+  object-fit: cover;
+}
+.panel-photo-behind {
+  filter: blur(32px) brightness(0.6);
+  /* The blur's own soft edge stays outside the screen. */
+  transform: scale(1.12);
+}
+.panel-clock.has-photo {
+  place-items: end start;
+  color: #fff;
+}
+.panel-clock.has-photo.at-top {
+  place-items: start;
+}
+.panel-clock.has-photo.at-top-end {
+  place-items: start end;
+}
+.panel-clock.has-photo .panel-clock-face {
+  position: relative;
+  justify-items: start;
+  gap: var(--s-1);
+  margin: clamp(16px, 4vmin, 48px);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-lg);
+  background: rgb(0 0 0 / 0.55);
+}
+.panel-clock.has-photo .panel-clock-time {
+  font-size: clamp(2.5rem, 8vmin, 5rem);
+}
+.panel-clock.has-photo .panel-clock-date {
+  font-size: clamp(1rem, 2.6vmin, 1.5rem);
+  color: #fff;
+}
+@keyframes photo-in {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-photo {
+    animation: none;
+  }
+}
+/* What a card opened, over the panel's screen: its own heading is the dialog's. */
+.panel-over .page-head {
+  display: none;
+}
+.panel-over .page {
+  padding: 0;
+}
+/* The PIN, on large keys. */
+.pin-pad {
+  align-items: stretch;
+}
+.pin-dots {
+  display: block;
+  min-block-size: 2.5rem;
+  font-size: 1.25rem;
+  text-align: center;
+}
+.pin-dots.is-typed {
+  font-size: 1.75rem;
+  letter-spacing: 0.3em;
+}
+.pin-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-2);
+}
+.pin-key {
+  display: grid;
+  place-items: center;
+  min-block-size: 64px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.pin-key.is-ok {
+  background: var(--accent);
+  color: #fff;
+}
+.pin-key:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

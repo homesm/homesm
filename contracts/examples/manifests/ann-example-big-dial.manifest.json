@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "ann-example.big_dial",
+  "name": "Big dial",
+  "summary": "One temperature on a large dial.",
+  "version": "1.0.0",
+  "item": "card",
+  "publisher": {
+    "id": "ann-example",
+    "name": "ann-example"
+  },
+  "licence": "Apache-2.0",
+  "homesm": ">=1.0.0",
+  "languages": [
+    "en"
+  ],
+  "files": [
+    {
+      "path": "big_dial.card.html",
+      "sha256": "0cabb61b7523e705557af49522bb5c5389df72ee4c6316befec3fc4270888f1e"
+    }
+  ],
+  "card": {
+    "entry": "big_dial.card.html",
+    "card_interface": 1,
+    "reads": [
+      "temperature_measurement"
+    ]
+  }
+}

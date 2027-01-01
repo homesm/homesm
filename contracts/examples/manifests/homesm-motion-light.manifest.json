@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "homesm.motion_light",
+  "name": "Light on with motion",
+  "summary": "Lights come on when someone walks in and go off when the room is empty.",
+  "version": "1.0.0",
+  "item": "recipe",
+  "publisher": {
+    "id": "homesm",
+    "name": "HomeSM"
+  },
+  "licence": "Apache-2.0",
+  "homesm": ">=0.2.0",
+  "languages": [
+    "en",
+    "de",
+    "uk"
+  ],
+  "files": [
+    {
+      "path": "motion-light.recipe.json",
+      "sha256": "fcde2b2edba56bf408601fb721fe9b5c338d10ee429ea04fae5511b68fbf8fb9"
+    }
+  ]
+}

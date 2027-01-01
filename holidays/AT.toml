@@ -1,0 +1,225 @@
+# The public holidays of Austria, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs).
+
+format = 1
+country = "AT"
+updated = 2026-12-30
+languages = ["de"]
+source = "https://www.ris.bka.gv.at/Dokumente/BgblPdf/1957_153_0/1957_153_0.pdf"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "AT"
+name = { en = "Austria", de = "Österreich" }
+
+[[area]]
+id = "AT-1"
+name = { de = "Burgenland", en = "Burgenland" }
+
+[[area]]
+id = "AT-2"
+name = { de = "Kärnten", en = "Carinthia" }
+
+[[area]]
+id = "AT-3"
+name = { de = "Niederösterreich", en = "Lower Austria" }
+
+[[area]]
+id = "AT-4"
+name = { de = "Oberösterreich", en = "Upper Austria" }
+
+[[area]]
+id = "AT-5"
+name = { de = "Salzburg", en = "Salzburg" }
+
+[[area]]
+id = "AT-6"
+name = { de = "Steiermark", en = "Styria" }
+
+[[area]]
+id = "AT-7"
+name = { de = "Tirol", en = "Tyrol" }
+
+[[area]]
+id = "AT-8"
+name = { de = "Vorarlberg", en = "Vorarlberg" }
+
+[[area]]
+id = "AT-9"
+name = { de = "Wien", en = "Vienna" }
+
+[[area]]
+id = "AT:protestant"
+name = { en = "Austria: Protestant community", de = "Österreich: Evangelische" }
+group = true
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { de = "Neujahr", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { de = "Heilige Drei Könige", en = "Epiphany" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { de = "Ostermontag", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { de = "Staatsfeiertag", en = "National Holiday (Labour Day)" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { de = "Christi Himmelfahrt", en = "Ascension Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { de = "Pfingstmontag", en = "Whit Monday" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { de = "Fronleichnam", en = "Corpus Christi" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { de = "Mariä Himmelfahrt", en = "Assumption Day" }
+
+[[day]]
+id = "national_day"
+rule = "10-26"
+kind = "public"
+name = { de = "Nationalfeiertag", en = "National Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { de = "Allerheiligen", en = "All Saints’ Day" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { de = "Mariä Empfängnis", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { de = "Christtag", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { de = "Stefanitag", en = "St Stephen’s Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+areas = ["AT:protestant"]
+name = { de = "Karfreitag", en = "Good Friday" }
+until = 2018-12-31
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "saint_josephs_day"
+rule = "03-19"
+kind = "bank"
+areas = ["AT-2", "AT-6", "AT-7", "AT-8"]
+name = { de = "Hl. Josef", en = "Saint Joseph's Day" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "good_friday_2"
+rule = "easter -2"
+kind = "bank"
+name = { de = "Karfreitag", en = "Good Friday" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "r4_saint_florians_day"
+rule = "05-04"
+kind = "bank"
+areas = ["AT-4"]
+name = { de = "Hl. Florian", en = "Saint Florian's Day" }
+since = 2004-01-01
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { de = "Muttertag", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in jun"
+kind = "observance"
+name = { de = "Vatertag", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "r5_saint_ruperts_day"
+rule = "09-24"
+kind = "bank"
+areas = ["AT-5"]
+name = { de = "Hl. Rupert", en = "Saint Rupert's Day" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "r2_day_1920_carinthian_plebiscite"
+rule = "10-10"
+kind = "bank"
+areas = ["AT-2"]
+name = { de = "Tag der Volksabstimmung", en = "1920 Carinthian plebiscite" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "r1_saint_martins_day"
+rule = "11-11"
+kind = "bank"
+areas = ["AT-1"]
+name = { de = "Hl. Martin", en = "Saint Martin's Day" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "saint_leopolds_day"
+rule = "11-15"
+kind = "bank"
+areas = ["AT-3", "AT-9"]
+name = { de = "Hl. Leopold", en = "Saint Leopold's Day" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "bank"
+name = { de = "Heiliger Abend", en = "Christmas Eve" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "bank"
+name = { de = "Silvester", en = "New Year's Eve" }
+source = "http://archive.today/2026.04.08-130337/https://alex.onb.ac.at/cgi-content/alex?apm=0&aid=bgb&datum=19330004&seite=00000103&size=45"

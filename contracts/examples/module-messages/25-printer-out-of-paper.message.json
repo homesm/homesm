@@ -1,0 +1,29 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "c41d09", "seq": 7 },
+    "readings": [
+      {
+        "device": "printer_4509a3207ab24c5c8f8a6c2b8e7d1f30", "part": "main", "capability": "printer", "value": "state",
+        "data": "stopped", "at": 1783343400000, "quality": "fresh"
+      },
+      {
+        "device": "printer_4509a3207ab24c5c8f8a6c2b8e7d1f30", "part": "main", "capability": "printer", "value": "reasons",
+        "data": "Out of paper; Ink or toner low", "at": 1783343400000, "quality": "fresh"
+      },
+      {
+        "device": "printer_4509a3207ab24c5c8f8a6c2b8e7d1f30", "part": "supply_1", "capability": "supply_level", "value": "level",
+        "data": 8, "at": 1783343400000, "quality": "fresh"
+      },
+      {
+        "device": "printer_4509a3207ab24c5c8f8a6c2b8e7d1f30", "part": "supply_1", "capability": "supply_level", "value": "state",
+        "data": "low", "at": 1783343400000, "quality": "fresh"
+      },
+      {
+        "device": "printer_4509a3207ab24c5c8f8a6c2b8e7d1f30", "part": "supply_2", "capability": "supply_level", "value": "state",
+        "data": "ok", "at": 1783343400000, "quality": "fresh"
+      }
+    ]
+  }
+}

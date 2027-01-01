@@ -1,0 +1,254 @@
+# The school holidays of BG, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+# After OpenHolidays' last day (2026-09-14): The minister's order on the school
+# year 2026/2027 of 31 August 2026. The spring holidays are those of classes 1
+# to 11; the summer begins when every class has ended (class 7 to 11), the
+# younger ones' earlier.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "BG"
+updated = 2026-12-30
+languages = ["bg", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2027-09-14
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-02
+areas = ["BG"]
+kind = "school"
+name = { bg = "Коледна ваканция", de = "Weihnachtsferien", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-02-05
+until = 2025-02-05
+areas = ["BG"]
+kind = "school"
+name = { bg = "Междусрочна ваканция", de = "Winterferien", en = "Winter holidays" }
+
+[[period]]
+from = 2025-03-29
+until = 2025-04-06
+areas = ["BG"]
+kind = "school"
+name = { bg = "Пролетна ваканция", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-04
+until = 2025-04-06
+areas = ["BG"]
+kind = "school"
+name = { bg = "Пролетна ваканция", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-05-16
+until = 2025-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-06-03
+until = 2025-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-06-17
+until = 2025-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-01
+until = 2025-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-01
+until = 2025-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-10-31
+until = 2025-11-03
+areas = ["BG"]
+kind = "school"
+name = { bg = "Есенна ваканция", de = "Herbstferien", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-04
+areas = ["BG"]
+kind = "school"
+name = { bg = "Коледна ваканция", de = "Weihnachtsferien", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-01-31
+until = 2026-02-02
+areas = ["BG"]
+kind = "school"
+name = { bg = "Междусрочна ваканция", de = "Winterferien", en = "Winter holidays" }
+
+[[period]]
+from = 2026-03-02
+until = 2026-03-02
+areas = ["BG"]
+kind = "school"
+name = { bg = "Свободен от училище", de = "Schulfrei", en = "No school" }
+
+[[period]]
+from = 2026-04-04
+until = 2026-04-13
+areas = ["BG"]
+kind = "school"
+name = { bg = "Пролетна ваканция", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-08
+until = 2026-04-13
+areas = ["BG"]
+kind = "school"
+name = { bg = "Пролетна ваканция", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-05-16
+until = 2026-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-05-30
+until = 2026-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-06-13
+until = 2026-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-01
+until = 2026-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-01
+until = 2026-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-10-31
+until = 2026-11-02
+areas = ["BG"]
+kind = "school"
+name = { bg = "Есенна ваканция", de = "Herbstferien", en = "Autumn holidays" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-03
+areas = ["BG"]
+kind = "school"
+name = { bg = "Коледна ваканция", de = "Weihnachtsferien", en = "Christmas holidays" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-01-30
+until = 2027-02-02
+areas = ["BG"]
+kind = "school"
+name = { bg = "Междусрочна ваканция", de = "Winterferien", en = "Winter holidays" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-04-03
+until = 2027-04-11
+areas = ["BG"]
+kind = "school"
+name = { bg = "Пролетна ваканция", de = "Frühlingsferien", en = "Spring holidays" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-05-05
+until = 2027-05-05
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-05-07
+until = 2027-05-07
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-05-19
+until = 2027-05-19
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-05-21
+until = 2027-05-21
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-05-25
+until = 2027-05-25
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-06-18
+until = 2027-06-18
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-06-21
+until = 2027-06-21
+areas = ["BG"]
+kind = "school"
+name = { bg = "Неучебен ден", de = "Schulfrei", en = "No school" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"
+
+[[period]]
+from = 2027-07-03
+until = 2027-09-14
+areas = ["BG"]
+kind = "school"
+name = { bg = "Лятна ваканция", de = "Sommerferien", en = "Summer holidays" }
+source = "https://prepodavame.bg/wp-content/uploads/2026/08/4-zapoved_grafik-na-uchebno-vreme-2026-2027-31082026.pdf"

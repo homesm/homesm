@@ -1,0 +1,42 @@
+{
+  "jsonrpc": "2.0",
+  "method": "inventory.changed",
+  "params": {
+    "cursor": {
+      "session": "s7f3",
+      "seq": 518
+    },
+    "updated": [
+      {
+        "device": "a4c1388e2f1d0b77",
+        "identifiers": [
+          {
+            "scheme": "zigbee_ieee",
+            "value": "a4:c1:38:8e:2f:1d:0b:77"
+          }
+        ],
+        "maker": "IKEA",
+        "model": "TRETAKT smart plug",
+        "model_id": "E22x4",
+        "kind": "plug",
+        "network": "6f1c2b7e-4d0a-4f7b-9a51-2f3c8e1d0b42",
+        "joined_at": 1762590112000,
+        "left_at": 1762603811000,
+        "availability": "offline",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              },
+              {
+                "capability": "identify"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

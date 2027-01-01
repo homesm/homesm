@@ -1,0 +1,33 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellyproem50-08f9e0e5f1c2",
+    "mac": "08F9E0E5F1C2",
+    "slot": 0,
+    "model": "SPEM-002CEBEU50",
+    "gen": 2,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "ProEM",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "em1:0": {"id": 0, "name": "Grid", "reverse": false, "ct_type": "50A"},
+    "em1:1": {"id": 1, "name": "Solar", "reverse": false, "ct_type": "50A"},
+    "em1data:0": {},
+    "em1data:1": {},
+    "switch:0": {"id": 0, "name": null, "initial_state": "off", "auto_on": false, "auto_on_delay": 60.00, "auto_off": false, "auto_off_delay": 60.00},
+    "sys": {"device": {"name": null, "mac": "08F9E0E5F1C2", "discoverable": true}, "cfg_rev": 2}
+  },
+  "status": {
+    "em1:0": {"id": 0, "current": 2.904, "voltage": 231.0, "act_power": 650.2, "aprt_power": 670.8, "pf": 0.97, "freq": 50, "calibration": "factory"},
+    "em1:1": {"id": 1, "current": 5.2, "voltage": 231.0, "act_power": -1180.4, "aprt_power": 1201.2, "pf": -0.98, "freq": 50, "calibration": "factory"},
+    "em1data:0": {"id": 0, "total_act_energy": 30411.08, "total_act_ret_energy": 9120.5},
+    "em1data:1": {"id": 1, "total_act_energy": 41.2, "total_act_ret_energy": 51870.0},
+    "switch:0": {"id": 0, "source": "init", "output": false},
+    "eth": {"ip": "192.168.1.83"},
+    "sys": {"mac": "08F9E0E5F1C2", "restart_required": false, "uptime": 600, "cfg_rev": 2},
+    "wifi": {"sta_ip": "192.168.1.84", "status": "got ip", "ssid": "Home", "rssi": -55}
+  }
+}

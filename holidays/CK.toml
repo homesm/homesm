@@ -1,0 +1,294 @@
+# The holidays of Cook Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Cook_Islands
+# - https://web.archive.org/web/20250530101809/https://cookislandslaws.gov.ck/#/Laws-as-Made?id=414&name=Public%20Holidays%20Amendment%20Act%201970-71%20No%2029
+# - https://web.archive.org/web/20250530120928/https://cookislandslaws.gov.ck/#/Laws-as-Made?id=1241&name=Public%20Holidays%20Act%201999%20No%2017
+# - https://web.archive.org/web/20250530121249/https://parliament.gov.ck/wp-content/uploads/2022/07/Public-Holidays-Aitutaki-Gospel-Day-Order-1990-No.-9.pdf
+# - https://web.archive.org/web/20250530101809/https://cookislandslaws.gov.ck/#/InternalConsolidatedLaws?legalId=LOCI.PHA99&parent_id=Public%20Holidays%20Act%201999
+# - https://web.archive.org/web/20110928152006/http://www.cookislands.org.uk/gospelday.html
+# - https://web.archive.org/web/20250530101809/https://cookislandslaws.gov.ck/#/Laws-as-Made?id=1553&name=Public%20Holidays%20(Ra%20o%20te%20Ui%20Ariki)
+# - https://web.archive.org/web/20250530122050/https://parliament.gov.ck/wp-content/uploads/2020/02/Public-Holidays-Ra-o-te-Ui-Ariki-No.-4.pdf
+# - https://web.archive.org/web/20090326004400/http://www.cook-islands.gov.ck/view_release.php?release_id=429
+# - https://web.archive.org/web/20090326003301/http://www.stats.gov.ck/NewsEvents/PublicHolidays.pdf
+
+format = 1
+country = "CK"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250530101809/https://cookislandslaws.gov.ck/#/Laws-as-Made?id=414&name=Public%20Holidays%20Amendment%20Act%201970-71%20No%2029"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "CK"
+name = { en = "Cook Islands" }
+since = 2000-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "day_after_new_years_day"
+rule = "01-02"
+kind = "public"
+name = { en = "Day after New Year's Day" }
+
+[[day]]
+id = "day_after_new_years_day_observed"
+rule = "01-04; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Day after New Year's Day (observed)" }
+
+[[day]]
+id = "penrhyn_gospel_day"
+rule = "03-13"
+kind = "public"
+name = { en = "Penrhyn Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "anzac_day"
+rule = "04-25"
+kind = "public"
+name = { en = "Anzac Day" }
+
+[[day]]
+id = "palmerston_gospel_day"
+rule = "05-25"
+kind = "public"
+name = { en = "Palmerston Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "sovereigns_birthday"
+rule = "1st mon in jun"
+kind = "public"
+name = { en = "Sovereign's Birthday" }
+
+[[day]]
+id = "mangaia_gospel_day"
+rule = "06-15"
+kind = "public"
+name = { en = "Mangaia Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "ra_o_te_ui_ariki"
+rule = "1st fri in jul"
+kind = "public"
+name = { en = "Ra o te Ui Ariki" }
+since = 2013-01-01
+
+[[day]]
+id = "atiu_gospel_day"
+rule = "07-20"
+kind = "public"
+name = { en = "Atiu Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "mitiaro_gospel_day"
+rule = "07-21"
+kind = "public"
+name = { en = "Mitiaro Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "mauke_gospel_day"
+rule = "07-23"
+kind = "public"
+name = { en = "Mauke Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "rarotonga_gospel_day"
+rule = "07-25"
+kind = "public"
+name = { en = "Rarotonga Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "constitution_day"
+rule = "08-04"
+kind = "public"
+name = { en = "Constitution Day" }
+
+[[day]]
+id = "manihiki_gospel_day"
+rule = "08-08"
+kind = "public"
+name = { en = "Manihiki Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "rakahanga_gospel_day"
+rule = "08-15"
+kind = "public"
+name = { en = "Rakahanga Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "cook_islands_gospel_day"
+rule = "10-26"
+kind = "public"
+name = { en = "Cook Islands Gospel Day" }
+
+[[day]]
+id = "aitutaki_gospel_day"
+rule = "10-27"
+kind = "public"
+name = { en = "Aitutaki Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "pukapuka_gospel_day"
+rule = "12-08"
+kind = "public"
+name = { en = "Pukapuka Gospel Day" }
+until = 2011-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "aitutaki_gospel_day_observed"
+rule = "table"
+dates = { 2001 = "10-29", 2002 = "10-28", 2007 = "10-29" }
+kind = "public"
+name = { en = "Aitutaki Gospel Day (observed)" }
+
+[[day]]
+id = "atiu_gospel_day_observed"
+rule = "table"
+dates = { 2002 = "07-22", 2003 = "07-21", 2008 = "07-21" }
+kind = "public"
+name = { en = "Atiu Gospel Day (observed)" }
+
+[[day]]
+id = "constitution_day_observed"
+rule = "08-08; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { en = "Constitution Day (observed)" }
+
+[[day]]
+id = "cook_islands_gospel_day_observed"
+rule = "11-01; if sun,mon,tue,wed,thu then none; if fri,sat then previous mon"
+kind = "public"
+name = { en = "Cook Islands Gospel Day (observed)" }
+
+[[day]]
+id = "mangaia_gospel_day_observed"
+rule = "table"
+dates = { 2002 = "06-17", 2003 = "06-16", 2008 = "06-16" }
+kind = "public"
+name = { en = "Mangaia Gospel Day (observed)" }
+
+[[day]]
+id = "manihiki_gospel_day_observed"
+rule = "table"
+dates = { 2004 = "08-09", 2009 = "08-10", 2010 = "08-09" }
+kind = "public"
+name = { en = "Manihiki Gospel Day (observed)" }
+
+[[day]]
+id = "mauke_gospel_day_observed"
+rule = "table"
+dates = { 2000 = "07-24", 2005 = "07-26", 2006 = "07-24", 2011 = "07-26" }
+kind = "public"
+name = { en = "Mauke Gospel Day (observed)" }
+
+[[day]]
+id = "mitiaro_gospel_day_observed"
+rule = "table"
+dates = { 2001 = "07-23", 2002 = "07-22", 2007 = "07-23" }
+kind = "public"
+name = { en = "Mitiaro Gospel Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "palmerston_gospel_day_observed"
+rule = "table"
+dates = { 2002 = "05-27", 2003 = "05-26", 2008 = "05-26" }
+kind = "public"
+name = { en = "Palmerston Gospel Day (observed)" }
+
+[[day]]
+id = "penrhyn_gospel_day_observed"
+rule = "table"
+dates = { 2004 = "03-15", 2005 = "03-14", 2010 = "03-15", 2011 = "03-14" }
+kind = "public"
+name = { en = "Penrhyn Gospel Day (observed)" }
+
+[[day]]
+id = "pukapuka_gospel_day_observed"
+rule = "table"
+dates = { 2001 = "12-10", 2002 = "12-09", 2007 = "12-10" }
+kind = "public"
+name = { en = "Pukapuka Gospel Day (observed)" }
+
+[[day]]
+id = "ra_o_te_ui_ariki_2"
+rule = "table"
+dates = { 2012 = "06-06" }
+kind = "public"
+name = { en = "Ra o te Ui Ariki" }
+
+[[day]]
+id = "rakahanga_gospel_day_observed"
+rule = "table"
+dates = { 2004 = "08-16", 2009 = "08-17", 2010 = "08-16" }
+kind = "public"
+name = { en = "Rakahanga Gospel Day (observed)" }
+
+[[day]]
+id = "rarotonga_gospel_day_observed"
+rule = "table"
+dates = { 2004 = "07-26", 2009 = "07-27", 2010 = "07-26" }
+kind = "public"
+name = { en = "Rarotonga Gospel Day (observed)" }

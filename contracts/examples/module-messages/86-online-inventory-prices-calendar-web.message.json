@@ -1,0 +1,54 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "5e20a1", "seq": 40 },
+    "devices": [
+      {
+        "device": "prices_k3x9qa",
+        "identifiers": [{ "scheme": "vendor", "value": "online:prices_k3x9qa" }],
+        "maker": "Energy-Charts",
+        "model": "Electricity prices",
+        "kind": "power_grid",
+        "description": "The day-ahead market's prices for Belgium (BE), with a surcharge of 0.12 €/kWh and 6 % VAT: data from energy-charts.info, CC BY 4.0.",
+        "availability": "online",
+        "parts": [
+          { "part": "now", "label": "Now", "capabilities": [{ "capability": "electricity_price", "values": ["starts", "currency"] }] },
+          { "part": "hour_1", "label": "In 1 hour", "capabilities": [{ "capability": "electricity_price", "values": ["starts", "currency"] }] },
+          { "part": "hour_2", "label": "In 2 hours", "capabilities": [{ "capability": "electricity_price", "values": ["starts", "currency"] }] }
+        ]
+      },
+      {
+        "device": "calendar_7hd2ma",
+        "identifiers": [{ "scheme": "vendor", "value": "online:calendar_7hd2ma" }],
+        "maker": "Google Calendar",
+        "model": "Calendar from a shared link",
+        "kind": "calendar",
+        "description": "The calendar shared at calendar.google.com, read every 15 minutes.",
+        "availability": "online",
+        "parts": [{ "part": "main", "capabilities": [{ "capability": "calendar" }] }]
+      },
+      {
+        "device": "web_q81zce",
+        "identifiers": [{ "scheme": "vendor", "value": "online:web_q81zce" }],
+        "maker": "api.example.org",
+        "model": "Value from a web address",
+        "kind": "web_value",
+        "description": "A value from api.example.org (the field /data/0/price), read every 60 minutes.",
+        "availability": "online",
+        "parts": [{ "part": "main", "capabilities": [{ "capability": "web_value" }] }]
+      },
+      {
+        "device": "web_h2m4ka",
+        "identifiers": [{ "scheme": "vendor", "value": "online:web_h2m4ka" }],
+        "maker": "192.168.1.40",
+        "model": "Value from a web address",
+        "kind": "web_value",
+        "local": true,
+        "description": "A value from 192.168.1.40 (the field /total_power), read every 5 minutes.",
+        "availability": "online",
+        "parts": [{ "part": "main", "capabilities": [{ "capability": "web_value" }] }]
+      }
+    ]
+  }
+}

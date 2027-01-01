@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellyplus2pm-80646fe1a2b3",
+    "mac": "80646FE1A2B3",
+    "slot": 0,
+    "model": "SNSW-102P16EU",
+    "gen": 2,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "Plus2PM",
+    "profile": "cover",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "cover:0": {
+      "id": 0, "name": "Living room", "motor": {"idle_power_thr": 2.0, "idle_confirm_period": 0.25},
+      "maxtime_open": 60.0, "maxtime_close": 60.0, "initial_state": "stopped", "invert_directions": false,
+      "in_mode": "dual", "swap_inputs": false, "safety_switch": {"enable": false, "direction": "both", "action": "stop", "allowed_move": null},
+      "power_limit": 2800, "voltage_limit": 280, "undervoltage_limit": 0, "current_limit": 10.000,
+      "obstruction_detection": {"enable": false, "direction": "both", "action": "stop", "power_thr": 1000, "holdoff": 1.00},
+      "slat": {"enable": false, "open_time": 1.5, "close_time": 1.5, "step": 20, "retain_pos": false, "precise_ctl": false}
+    },
+    "input:0": {"id": 0, "name": null, "type": "switch", "enable": true, "invert": false, "factory_reset": true},
+    "input:1": {"id": 1, "name": null, "type": "switch", "enable": true, "invert": false},
+    "sys": {"device": {"name": null, "mac": "80646FE1A2B3", "discoverable": true, "profile": "cover"}, "cfg_rev": 21}
+  },
+  "status": {
+    "cover:0": {
+      "id": 0, "source": "limit_switch", "state": "open", "apower": 0.0, "voltage": 231.0, "current": 0.000,
+      "pf": 0.00, "freq": 50.0,
+      "aenergy": {"total": 48.996, "by_minute": [0.000, 0.000, 0.000], "minute_ts": 1731012000},
+      "temperature": {"tC": 45.1, "tF": 113.2},
+      "pos_control": true, "last_direction": "open", "current_pos": 100
+    },
+    "input:0": {"id": 0, "state": false},
+    "input:1": {"id": 1, "state": false},
+    "sys": {"mac": "80646FE1A2B3", "restart_required": false, "uptime": 4000, "cfg_rev": 21},
+    "wifi": {"sta_ip": "192.168.1.78", "status": "got ip", "ssid": "Home", "rssi": -59}
+  }
+}

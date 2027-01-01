@@ -1,0 +1,36 @@
+/* An event's sheet, its repeat editor and the sets dialog. */
+.cal-dot { inline-size: 10px; block-size: 10px; border-radius: 50%; background: var(--av); flex: none; }
+.cal-form .cal-person, .cal-sheet .cal-person { padding: 2px var(--s-3) 2px 2px; }
+.cal-sheet-when { font-weight: var(--fw-medium); margin: 0; }
+.cal-notes { white-space: pre-wrap; margin: 0; }
+.cal-note { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); background: var(--surface-3); color: var(--text-2); }
+/* What a time clashes with, in the warning's tone, a line each. */
+.cal-note.is-clash { flex-wrap: nowrap; align-items: start; background: var(--warn-soft); color: var(--warn-text); }
+.cal-note.is-clash > svg { flex: none; }
+.cal-note.is-clash ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.cal-clash-status:empty { display: none; }
+.cal-acts { margin-block-start: var(--s-2); }
+.cal-weekdays { display: flex; flex-wrap: wrap; gap: var(--s-1); }
+.cal-repeat legend, .cal-form legend { font-weight: var(--fw-medium); }
+
+/* An event's icon, star and lists (Sheet.tsx, links.tsx). */
+.cal-icons { display: flex; flex-wrap: wrap; gap: var(--s-1); align-items: center; }
+.cal-icon-pick { min-inline-size: 44px; min-block-size: 44px; font-size: 1.4rem; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); cursor: pointer; }
+.cal-icon-pick.is-on { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 1px var(--accent); }
+.cal-icon-own { inline-size: 9em; }
+.cal-sheet-icon { position: relative; display: inline-grid; place-items: center; inline-size: 48px; block-size: 48px; flex: none; border: 0; border-radius: var(--r-md); background: var(--accent-soft); color: var(--text); font-size: 1.7rem; cursor: pointer; }
+.cal-head { display: inline-flex; align-items: center; gap: var(--s-2); }
+.cal-sheet-icon-pen { position: absolute; inset-block-end: 2px; inset-inline-end: 2px; padding: 2px; border-radius: 50%; background: var(--surface); }
+.cal-marks .cluster > .switch-row, .cal-marks .cluster > label { flex: 1; }
+.cal-marks { border-block-start: 1px solid var(--border); padding-block-start: var(--s-2); }
+.cal-link-list, .cal-link-items { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-1); }
+.cal-link { border: 1px solid var(--border); border-radius: var(--r-md); }
+.cal-link-head { display: flex; align-items: center; }
+.cal-link-name { flex: 1; display: flex; align-items: center; gap: var(--s-2); min-block-size: 44px; padding: 0 var(--s-2); border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.cal-link-body { padding: 0 var(--s-2) var(--s-2); }
+.cal-link-add { display: flex; gap: var(--s-1); align-items: center; }
+.cal-link-add .input { flex: 1; min-inline-size: 0; }
+.cal-link-item { display: flex; align-items: center; gap: var(--s-2); min-block-size: 40px; }
+.cal-link-item.is-done span { text-decoration: line-through; color: var(--text-2); }
+.cal-link-name { flex-wrap: wrap; }
+.cal-link-who { display: inline-flex; align-items: center; gap: 3px; padding: 1px 8px; border-radius: var(--r-full); background: var(--surface-3); color: var(--text-2); font-size: var(--fs-xs); white-space: nowrap; }

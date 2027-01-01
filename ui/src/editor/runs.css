@@ -1,0 +1,45 @@
+/* A run's story, loaded with the run stories (Runs.tsx). */
+.run summary {
+  cursor: pointer;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: center;
+  font-weight: var(--fw-semibold);
+}
+.story {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  margin-block-start: var(--s-3);
+}
+.story > li {
+  display: flex;
+  gap: var(--s-3);
+  align-items: flex-start;
+}
+.story-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+.story-time {
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+.story-facts {
+  display: block;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+.story-values {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  list-style: disc;
+  padding-inline-start: var(--s-4);
+}

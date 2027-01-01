@@ -1,0 +1,140 @@
+# The public holidays of Netherlands, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# the Queen's birthday as it was kept until 2013, on 30 April, or on 29 April
+# when 30 April was a Sunday. The days are the generally recognised holidays
+# of the Algemene termijnenwet, article 3, which do not name Good Friday.
+
+format = 1
+country = "NL"
+updated = 2026-12-30
+languages = ["nl"]
+source = "https://nl.wikipedia.org/wiki/Feestdagen_in_Nederland"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "NL"
+name = { en = "Netherlands", nl = "Nederland" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { nl = "Nieuwjaarsdag", en = "New Year’s Day" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { nl = "Eerste Paasdag", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { nl = "Tweede Paasdag", en = "Easter Monday" }
+
+[[day]]
+id = "queens_day"
+rule = "04-30; if sun then -1"
+kind = "public"
+name = { nl = "Koninginnedag", en = "Queen’s Day" }
+since = 1980-01-01
+until = 2013-12-31
+source = "https://www.officielebekendmakingen.nl/stb-1964-314.pdf"
+
+[[day]]
+id = "kings_day"
+rule = "04-27; if sun then -1"
+kind = "public"
+name = { nl = "Koningsdag", en = "King’s Day" }
+since = 2014-01-01
+
+[[day]]
+id = "liberation_day"
+rule = "05-05; every 5 years since 1945"
+kind = "public"
+name = { nl = "Bevrijdingsdag", en = "Liberation Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { nl = "Hemelvaartsdag", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { nl = "Eerste Pinksterdag", en = "Whit Sunday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { nl = "Tweede Pinksterdag", en = "Whit Monday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { nl = "Eerste Kerstdag", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { nl = "Tweede Kerstdag", en = "Second Day of Christmas" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "observance"
+name = { nl = "Goede Vrijdag", en = "Good Friday" }
+note = { en = "No holiday by law; many offices, banks and schools close." }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_Netherlands"
+
+[[day]]
+id = "remembrance_of_the_dead"
+rule = "05-04"
+kind = "observance"
+name = { nl = "Dodenherdenking", en = "Remembrance of the Dead" }
+source = "https://web.archive.org/web/20251015082530/https://business.gov.nl/regulation/holiday-entitlement/"
+
+[[day]]
+id = "liberation_day_2"
+rule = "05-05"
+dates = { 2005 = false, 2010 = false, 2015 = false, 2016 = false, 2020 = false, 2025 = false, 2030 = false, 2035 = false, 2040 = false, 2045 = false, 2050 = false }
+kind = "optional"
+name = { nl = "Bevrijdingsdag", en = "Liberation Day" }
+since = 2001-01-01
+until = 2099-12-31
+source = "https://web.archive.org/web/20251015082530/https://business.gov.nl/regulation/holiday-entitlement/"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+dates = { 2008 = false, 2035 = false, 2046 = false }
+kind = "observance"
+name = { nl = "Moederdag", en = "Mother's Day" }
+source = "https://web.archive.org/web/20251015082530/https://business.gov.nl/regulation/holiday-entitlement/"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { nl = "Vaderdag", en = "Father's Day" }
+source = "https://web.archive.org/web/20251015082530/https://business.gov.nl/regulation/holiday-entitlement/"
+
+[[day]]
+id = "saint_nicholas_eve"
+rule = "12-05"
+kind = "observance"
+name = { nl = "Sinterklaasavond", en = "Saint Nicholas' Eve" }
+source = "https://web.archive.org/web/20251015082530/https://business.gov.nl/regulation/holiday-entitlement/"
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "observance"
+name = { nl = "Oudejaarsdag", en = "New Year's Eve" }
+source = "https://web.archive.org/web/20251015082530/https://business.gov.nl/regulation/holiday-entitlement/"

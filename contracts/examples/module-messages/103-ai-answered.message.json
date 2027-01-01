@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_k2v7d9wq3m",
+    "state": "confirmed",
+    "evidence": "Claude Haiku 5.5 answered in 1.4 s (131 tokens asked, 58 answered); 4 of 50 questions today.",
+    "result": { "answer": "Yes, until early afternoon: it is mild and breezy, and the light rain comes in about four hours." },
+    "at": 1794470402312
+  }
+}

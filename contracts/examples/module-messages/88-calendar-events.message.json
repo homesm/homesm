@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "5e20a1", "seq": 42 },
+    "events": [
+      { "device": "calendar_7hd2ma", "part": "main", "capability": "calendar", "event": "started", "data": { "text": "Dentist" }, "at": 1794301200002 },
+      { "device": "calendar_7hd2ma", "part": "main", "capability": "calendar", "event": "soon", "data": { "text": "Choir" }, "at": 1794334200001 }
+    ]
+  }
+}

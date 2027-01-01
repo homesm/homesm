@@ -1,0 +1,273 @@
+/* The demo's tour: a small card or a sheet over the page, and from 1200 px a column of its own beside it. */
+:root {
+  /* The small card's height, as Tour.tsx measures it. */
+  --tour-h: 110px;
+}
+.tour {
+  position: fixed;
+  z-index: 25;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-3);
+  animation: fade-in var(--t-med) var(--ease);
+}
+.tour-small {
+  inset-inline: var(--s-3);
+  /* --tour-up: above what stays in its place on the page (clear.ts). */
+  inset-block-end: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + var(--s-2) + var(--tour-up, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-lg);
+}
+.tour-small .tour-name {
+  padding-inline-end: 36px;
+}
+.tour-x {
+  position: absolute;
+  inset-block-start: var(--s-2);
+  inset-inline-end: var(--s-2);
+}
+/* The stop shown now: its name, Next and the list in one line, beside the cross. */
+.tour-line {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-block-size: 36px;
+  padding-inline-end: 36px;
+}
+.tour-tell {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+/* The page can be moved clear of the card, and a message stands above it. */
+:root:has(.tour-small) .main {
+  padding-block-end: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + var(--tour-h) + var(--s-5));
+}
+:root:has(.tour-small) .toasts {
+  inset-block-end: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + var(--tour-h) + var(--s-4));
+}
+
+.tour-name {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+}
+.tour-text {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+.tour-small [role='status'] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.tour-count {
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+.tour-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+/* Every stop: on a phone a sheet that leaves the top of the page in view. */
+.tour-panel {
+  inset-inline: 0;
+  inset-block-end: 0;
+  display: flex;
+  flex-direction: column;
+  max-block-size: min(68dvh, 620px);
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+  border-block-end: 0;
+}
+.tour-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: var(--s-4) var(--s-3) var(--s-2) var(--s-4);
+}
+.tour-head .tour-count {
+  margin-block-start: var(--s-1);
+}
+.tour-body {
+  flex: 1;
+  min-block-size: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 var(--s-2) var(--s-3);
+}
+.tour-panel > .tour-foot {
+  padding: var(--s-3) var(--s-4) calc(var(--s-3) + env(safe-area-inset-bottom));
+  border-block-start: 1px solid var(--border);
+}
+.tour-panel > .tour-foot .btn {
+  white-space: normal;
+}
+/* Who the people are and where the pictures come from, for every visitor who opens the panel. */
+.tour-made {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+}
+.tour-stops,
+.tour-people {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tour-stop,
+.tour-person {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  inline-size: 100%;
+  min-block-size: var(--tap);
+  padding: var(--s-2);
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  transition: background-color var(--t-fast) var(--ease);
+}
+.tour-stop:hover,
+.tour-person:hover {
+  background: var(--surface-2);
+}
+.tour-stop.is-on,
+.tour-person.is-on {
+  background: var(--accent-soft);
+}
+.tour-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: var(--r-md);
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+.tour-icon.is-seen {
+  background: var(--accent);
+  color: var(--text-on-accent);
+}
+.tour-words {
+  flex: 1;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.tour-stop-name {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-md);
+  line-height: 1.3;
+}
+.tour-stop-text {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  line-height: 1.4;
+}
+.tour-as {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-2);
+  margin-block-end: var(--s-2);
+  padding: 0 var(--s-2) var(--s-3);
+  border-block-end: 1px solid var(--border);
+}
+/* Two beside each other. */
+.tour-people {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-1);
+  inline-size: calc(100% + 2 * var(--s-2));
+  margin-inline: calc(-1 * var(--s-2));
+}
+.tour-person {
+  gap: var(--s-2);
+}
+.tour-person .tour-stop-text {
+  font-size: var(--fs-xs);
+}
+.tour-sub {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+}
+
+/* While something is written on a phone, the keyboard and the field have the room. */
+@media (max-width: 599px) {
+  :root:has(.main :is(input:not([type='checkbox'], [type='radio'], [type='range']), textarea, [contenteditable]):focus) .tour-small {
+    display: none;
+  }
+}
+@media (min-width: 600px) {
+  .tour-small {
+    inset-inline: auto var(--s-4);
+    inline-size: 360px;
+  }
+  .tour-panel {
+    inset-inline: auto 0;
+    inset-block: 0;
+    inline-size: 360px;
+    max-block-size: none;
+    border-radius: var(--r-xl) 0 0 var(--r-xl);
+    border-block: 0;
+    border-inline-end: 0;
+  }
+}
+@media (min-width: 900px) {
+  .tour-small {
+    inset-block-end: calc(var(--s-4) + var(--tour-up, 0px));
+  }
+  :root:has(.tour-small) .main {
+    padding-block-end: calc(var(--tour-h) + var(--s-7));
+  }
+  /* The card is at the side: a message keeps its place. */
+  :root:has(.tour-small) .toasts {
+    inset-block-end: var(--s-5);
+    inset-inline-end: 380px;
+  }
+}
+@media (min-width: 1200px) {
+  .shell:has(> .tour-panel) {
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr) 320px;
+  }
+  .shell.is-folded:has(> .tour-panel) {
+    grid-template-columns: 72px minmax(0, 1fr) 320px;
+  }
+  .tour-panel {
+    position: sticky;
+    inset: 0 auto auto;
+    inline-size: auto;
+    block-size: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+    border-block: 0;
+    border-inline-end: 0;
+  }
+  :root:has(.tour-panel) .toasts {
+    inset-inline-end: 320px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tour {
+    animation: none;
+  }
+}
