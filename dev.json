@@ -1,18 +1,18 @@
 {
   "kind": "channel",
   "channel": "dev",
-  "version": "0.9.9-dev.1",
-  "build": "cbdc646957aa",
-  "made": 1798837220,
-  "released": 1798837280,
-  "issued": 1798837280,
+  "version": "0.9.9-dev.2",
+  "build": "a96c1bec5be7",
+  "made": 1798839458,
+  "released": 1798839463,
+  "issued": 1798839463,
   "notes": "https://github.com/homesm/homesm/releases/tag/early-demo",
   "files": [
     {
       "platform": "x86_64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/early-demo/homesm-1.0.0-dev.1-linux-x86_64.tar.gz",
-      "sha512": "70e01c24fc33ccb24afc68a694da8620aae1a15c8a0cf67616f0a5002939b1c79b673e719fe128fa7241856c91561fedff19b544298397b1dafff7d1355df854",
-      "size": 63416052
+      "url": "https://github.com/homesm/homesm/releases/download/early-demo/homesm-early-2-linux-x86_64.tar.gz",
+      "sha512": "8a486e97b637ede0625a761e5303036378f6388e7b8568c8137bf104ac6a7c7c04a05870585383269c488ae9977a899fbc0a61c1aa3b76062eaf4b941c5e9e9c",
+      "size": 63416165
     }
   ]
 }
