@@ -1,72 +1,18 @@
 {
   "kind": "channel",
   "channel": "dev",
-  "version": "1.0.0-dev.1",
-  "build": "4b650cb2e927",
-  "made": 1798842208,
-  "released": 1798842223,
-  "issued": 1798842223,
-  "notes": "https://github.com/homesm/homesm/releases/tag/v1.0.0-dev.1",
+  "version": "0.9.9-dev.2",
+  "build": "a96c1bec5be7",
+  "made": 1798839458,
+  "released": 1798839463,
+  "issued": 1798839463,
+  "notes": "https://github.com/homesm/homesm/releases/tag/early-demo",
   "files": [
     {
-      "platform": "aarch64-android",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-android-aarch64.tar.gz",
-      "sha512": "7833b0402ffdbb9d9adb90d831ec4b2eedd486861cef0f3f452c3d782675960a4bdc07c317d42a8fb2ce5478ada9c7f9585e3026c9b9388bdd42e8acf7aef402",
-      "size": 55087623
-    },
-    {
-      "platform": "armv7-android",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-android-armv7.tar.gz",
-      "sha512": "7beecada3729d02d80abf359e5a72fb9de3a3745b7f2bb374b58e03c093d242e748aa084fd75a639a30d498598a639b5524fb98e8d95ee6e4008dc724549c9ba",
-      "size": 53044769
-    },
-    {
-      "platform": "aarch64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-linux-aarch64.tar.gz",
-      "sha512": "9c876a947d3eb6d699c1d624132c83f20defcda73599847d706f9bc515dd45bbab5fafde7f670ee3bf6c705ec63ec25eb7ffe78ff6bc0f263d7cb1b8871411e9",
-      "size": 65481768
-    },
-    {
-      "platform": "armv7-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-linux-armv7.tar.gz",
-      "sha512": "27e4db51f152caa51320d8bd5144a6f300a7a54a71ca087362591d2977fc38c1060ebfd990d8269b1dd565e6243ce249b5ee17a04a1c7c423bf730dd37387bdd",
-      "size": 58707826
-    },
-    {
-      "platform": "riscv64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-linux-riscv64.tar.gz",
-      "sha512": "c09fb05e8e57a9f95301cfed7c329e15ca2090091d688a8eeef67d1baeafa8a64e06fcddc27e548a040b42b83a7d8eec1b9a6c84783d5cbf6fe13e9a7c2dccdf",
-      "size": 58940692
-    },
-    {
       "platform": "x86_64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-linux-x86_64.tar.gz",
-      "sha512": "b20bcdedabe6c1148c84f1e516b5a4095093451d7b69ad3cfb138187c47678975bd3d89636ec096a46691fdfd0c085bf66451772a33e1bbfdc52640fdf6700d2",
-      "size": 68860262
-    },
-    {
-      "platform": "aarch64-macos",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-macos-aarch64.tar.gz",
-      "sha512": "2b7b4794b7d1bbb8920f01964d6d475707b1f2da17e56c55c4a610402a49804a92468348c05696c1dd6dd617eb9d43a4d6b4c66d36776311c46a552a1455425b",
-      "size": 37700102
-    },
-    {
-      "platform": "x86_64-macos",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-macos-x86_64.tar.gz",
-      "sha512": "2c5666cac10a21e5f873ef3b0c6a3b5cff353b2758044231d6f8b7d5c3fe6826017d8bd8edba6f3ceb0073952637125161a76c1df558f9ab0b5ace452f4f15ca",
-      "size": 39433846
-    },
-    {
-      "platform": "x86_64-windows",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-1.0.0-dev.1-windows-x86_64.zip",
-      "sha512": "e3e94d44032241c81f5d29f87e9b8d211285224f8c116bb6c11f3a6d47d0d7f9d80fec6ffb84c71ecb9f94de2b838c5955a18c4cc0965d26eba398b23250e139",
-      "size": 65504120
-    },
-    {
-      "platform": "android-app",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0-dev.1/homesm-server-1.0.0-dev.1-android.apk",
-      "sha512": "d4208000e5d4167f14f329ae445c53bfa77609c8eb7f166c89ba6ac5f5c05635ca03c14901f129b12e42383e4bec8d9db90a726d018d8a210b34aa2537d69153",
-      "size": 96434120
+      "url": "https://github.com/homesm/homesm/releases/download/early-demo/homesm-early-2-linux-x86_64.tar.gz",
+      "sha512": "8a486e97b637ede0625a761e5303036378f6388e7b8568c8137bf104ac6a7c7c04a05870585383269c488ae9977a899fbc0a61c1aa3b76062eaf4b941c5e9e9c",
+      "size": 63416165
     }
   ]
 }
