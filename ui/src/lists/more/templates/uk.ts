@@ -1,0 +1,61 @@
+// The UI's own templates in Ukrainian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: 'packing',
+    name: 'Збори в дорогу',
+    kind: 'todo',
+    items: [
+      { text: 'Паспорт або посвідчення', important: true, tags: ['документи'] },
+      { text: 'Квитки й бронювання', important: true, tags: ['документи'] },
+      { text: 'Зарядка для телефона', tags: ['техніка'] },
+      { text: 'Перехідник для розетки', tags: ['техніка'] },
+      { text: 'Навушники', tags: ['техніка'] },
+      { text: 'Ліки', tags: ['здоровʼя'] },
+      { text: 'Зубна щітка й паста', tags: ['гігієна'] },
+      { text: 'Шампунь і мило', tags: ['гігієна'] },
+      { text: 'Сонцезахисний крем', tags: ['гігієна'] },
+      { text: 'Білизна й шкарпетки', tags: ['одяг'] },
+      { text: 'Піжама', tags: ['одяг'] },
+      { text: 'Куртка', tags: ['одяг'] },
+      { text: 'Зручне взуття', tags: ['одяг'] },
+      { text: 'Сонцезахисні окуляри' },
+      { text: 'Книжка або електронна книжка' },
+      { text: 'Пляшка для води' },
+      { text: 'Ключі', important: true },
+    ],
+  },
+  {
+    id: 'cleaning',
+    name: 'Щотижневе прибирання',
+    kind: 'chores',
+    items: [
+      { text: 'Пропилососити підлогу', icon: '🧹', part: 'morning', stars: 2 },
+      { text: 'Прибрати у ванній', icon: '🧽', stars: 3 },
+      { text: 'Поміняти постіль', icon: '🛏️', stars: 2 },
+      { text: 'Полити квіти', icon: '🪴', stars: 1 },
+      { text: 'Винести сміття', icon: '🗑️', part: 'evening', stars: 1 },
+      { text: 'Розвантажити посудомийку', icon: '🍽️', stars: 1 },
+      { text: 'Попрати білизну', icon: '🧺', stars: 2 },
+      { text: 'Прибрати в кімнаті', icon: '🧸', stars: 1 },
+    ],
+  },
+  {
+    id: 'party',
+    name: 'Свято',
+    kind: 'shopping',
+    items: [
+      { text: 'Чипси', section: 'sweets' },
+      { text: 'Горіхи', section: 'pantry' },
+      { text: 'Хліб', section: 'bakery' },
+      { text: 'Сир', section: 'dairy' },
+      { text: 'Фрукти', section: 'produce' },
+      { text: 'Сік', section: 'drinks' },
+      { text: 'Мінеральна вода', section: 'drinks' },
+      { text: 'Лід', section: 'frozen' },
+      { text: 'Серветки', section: 'household' },
+      { text: 'Свічки', section: 'household' },
+    ],
+  },
+] satisfies Builtin[];

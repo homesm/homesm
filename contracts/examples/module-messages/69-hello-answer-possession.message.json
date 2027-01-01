@@ -1,0 +1,31 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocol": 1,
+    "module": {
+      "id": "phones",
+      "name": "Phones on the Wi-Fi",
+      "version": "0.1.0",
+      "offers": [
+        "setup",
+        "remove"
+      ],
+      "setup": [
+        {
+          "id": "add",
+          "title": "Add a phone",
+          "purpose": "add",
+          "possession": "on_request"
+        }
+      ],
+      "connects": [
+        "lan"
+      ],
+      "brands": [
+        "iPhone",
+        "Android"
+      ]
+    }
+  }
+}

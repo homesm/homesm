@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "first_run": {
+    "home_name": "Demo home",
+    "person": { "name": "Amy", "user": "amy", "colour": "teal" },
+    "time_zone": "Europe/London",
+    "location": { "latitude": 51.51, "longitude": -0.13 },
+    "language": "en"
+  },
+  "rooms": ["Hall", "Living room", "Kitchen", "Bedroom", "Bathroom"],
+  "devices": ["hall_lamp", "hall_motion", "living_ceiling", "living_strip", "kitchen_kettle", "phone", "school_bag_tag", "nas_media"],
+  "requests": [
+    { "method": "PATCH", "path": "/devices/sim:nas_media", "body": { "place": "p_living_room" } },
+    { "method": "PATCH", "path": "/devices/machine:this", "body": { "name": "This machine", "place": "p_home" } },
+    { "method": "POST", "path": "/people", "body": { "name": "Mark", "colour": "amber" } },
+    {
+      "method": "PUT",
+      "path": "/people/u_amy/presence",
+      "body": { "role": "resident", "tracking": true, "share": "household", "sources": [{ "device": "sim:phone", "part": "main" }], "leave_delay": "PT2M" }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/u_mark/presence",
+      "body": { "role": "resident", "tracking": true, "share": "household", "sources": [{ "device": "sim:school_bag_tag", "part": "main" }], "leave_delay": "PT2M" }
+    },
+    {
+      "method": "POST",
+      "path": "/automation/rules",
+      "body": {
+        "format": 1,
+        "type": "rule",
+        "id": "demo_hall_light_on",
+        "name": "Hall light on with motion",
+        "enabled": true,
+        "mode": { "kind": "restart" },
+        "when": [
+          { "id": "motion", "kind": "value_changes", "value": { "device": "sim:hall_motion", "part": "main", "capability": "occupancy", "value": "occupied" }, "to": { "bool": true } }
+        ],
+        "then": [
+          { "id": "on", "do": "command", "target": { "device": "sim:hall_lamp", "part": "main" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 70, "unit": "percent" } } }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/automation/rules",
+      "body": {
+        "format": 1,
+        "type": "rule",
+        "id": "demo_hall_light_off",
+        "name": "Hall light off when the hall is empty",
+        "enabled": true,
+        "mode": { "kind": "restart" },
+        "when": [
+          { "id": "empty", "kind": "value_changes", "value": { "device": "sim:hall_motion", "part": "main", "capability": "occupancy", "value": "occupied" }, "to": { "bool": false } }
+        ],
+        "then": [
+          { "id": "off", "do": "command", "target": { "device": "sim:hall_lamp", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/automation/rules",
+      "body": {
+        "format": 1,
+        "type": "rule",
+        "id": "demo_kettle_off",
+        "name": "Kettle off at night",
+        "enabled": true,
+        "when": [{ "id": "late", "kind": "time", "at": "23:30" }],
+        "then": [
+          { "id": "off", "do": "command", "target": { "device": "sim:kitchen_kettle", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/automation/scenes",
+      "body": {
+        "format": 1,
+        "type": "scene",
+        "id": "demo_film_night",
+        "name": "Film night",
+        "settings": [
+          { "target": { "device": "sim:living_ceiling", "part": "main" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 20, "unit": "percent" } } },
+          { "target": { "device": "sim:living_strip", "part": "main" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 30, "unit": "percent" } } }
+        ]
+      }
+    }
+  ],
+  "history": {
+    "hours": 48,
+    "series": [
+      { "capability": "temperature_measurement", "value": "temperature", "swing": 0.9, "peak_hour": 15, "noise": 0.06, "step": 0.1 },
+      { "capability": "humidity_measurement", "value": "humidity", "swing": -5, "peak_hour": 15, "noise": 0.6, "step": 0.5, "min": 20, "max": 95 },
+      { "capability": "co2_measurement", "value": "co2", "swing": 220, "peak_hour": 21, "noise": 18, "step": 1, "min": 400 },
+      { "capability": "pm25_measurement", "value": "pm25", "swing": 4, "peak_hour": 19, "noise": 0.8, "step": 0.1, "min": 1 },
+      { "capability": "pressure_measurement", "value": "pressure", "swing": 3, "peak_hour": 10, "noise": 0.2, "step": 0.1 },
+      { "capability": "illuminance_measurement", "value": "illuminance", "swing": 110, "peak_hour": 13, "noise": 6, "step": 1, "min": 0 }
+    ],
+    "switched": [
+      { "device": "sim:hall_lamp", "capability": "onoff", "value": "on", "on": [["06:40", "07:25"], ["17:50", "22:40"]], "on_by_rule": "demo_hall_light_on", "off_by_rule": "demo_hall_light_off" },
+      { "device": "sim:living_ceiling", "capability": "onoff", "value": "on", "on": [["18:30", "23:05"]] },
+      { "device": "sim:kitchen_kettle", "capability": "onoff", "value": "on", "on": [["06:50", "06:54"], ["16:10", "16:14"]] }
+    ]
+  }
+}

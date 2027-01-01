@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 42,
+  "error": {
+    "code": 1003,
+    "message": "kelvin 6500 is above this lamp's limit of 4000",
+    "data": { "argument": "kelvin", "max": 4000 }
+  }
+}

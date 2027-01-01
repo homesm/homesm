@@ -1,0 +1,17 @@
+{
+  "format": 2,
+  "note": "The story the tests tell: small, with one of each entry.",
+  "first_run": {
+    "home_name": "Test house",
+    "person": { "name": "Amy", "user": "amy", "colour": "pink" },
+    "time_zone": "Europe/London",
+    "location": { "latitude": 51.51, "longitude": -0.13 },
+    "language": "en"
+  },
+  "visitors": [{ "person": "amy" }, { "person": "child" }, { "person": "cleaner" }],
+  "simulation": "home.yaml",
+  "no_school": [{ "name": "Holidays", "from": "01-01", "to": "12-31" }],
+  "include": ["house.json", "days.json", "chat.json"],
+  "catalogue": "catalogue.json",
+  "rest": { "home": "resting", "after_s": 10 }
+}

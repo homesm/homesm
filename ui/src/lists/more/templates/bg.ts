@@ -1,0 +1,61 @@
+// The UI's own templates in Bulgarian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Багаж за пътуване",
+    kind: "todo",
+    items: [
+      { text: "Паспорт или лична карта", important: true, tags: ["документи"] },
+      { text: "Билети и резервации", important: true, tags: ["документи"] },
+      { text: "Зарядно за телефон", tags: ["техника"] },
+      { text: "Адаптер за контакт", tags: ["техника"] },
+      { text: "Слушалки", tags: ["техника"] },
+      { text: "Лекарства", tags: ["здраве"] },
+      { text: "Четка и паста за зъби", tags: ["баня"] },
+      { text: "Шампоан и сапун", tags: ["баня"] },
+      { text: "Слънцезащитен крем", tags: ["баня"] },
+      { text: "Бельо и чорапи", tags: ["дрехи"] },
+      { text: "Пижама", tags: ["дрехи"] },
+      { text: "Яке", tags: ["дрехи"] },
+      { text: "Удобни обувки", tags: ["дрехи"] },
+      { text: "Слънчеви очила" },
+      { text: "Книга или електронен четец" },
+      { text: "Бутилка за вода" },
+      { text: "Ключове", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Седмично почистване",
+    kind: "chores",
+    items: [
+      { text: "Минете с прахосмукачка", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Почистете банята", icon: "🧽", stars: 3 },
+      { text: "Сменете спалното бельо", icon: "🛏️", stars: 2 },
+      { text: "Полейте цветята", icon: "🪴", stars: 1 },
+      { text: "Изнесете кофите", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Изпразнете съдомиялната", icon: "🍽️", stars: 1 },
+      { text: "Пуснете пералнята", icon: "🧺", stars: 2 },
+      { text: "Подредете стаята си", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Парти",
+    kind: "shopping",
+    items: [
+      { text: "Чипс", section: "sweets" },
+      { text: "Ядки", section: "pantry" },
+      { text: "Хляб", section: "bakery" },
+      { text: "Сирене", section: "dairy" },
+      { text: "Плодове", section: "produce" },
+      { text: "Сок", section: "drinks" },
+      { text: "Газирана вода", section: "drinks" },
+      { text: "Лед", section: "frozen" },
+      { text: "Салфетки", section: "household" },
+      { text: "Свещи", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 105,
+  "method": "operation.start",
+  "params": {
+    "op": "op_fw_9",
+    "kind": "firmware_update",
+    "device": "0c4314fffe9b2a61",
+    "options": { "version": "0x23094631" }
+  }
+}

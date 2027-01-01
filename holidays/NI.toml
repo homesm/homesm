@@ -1,0 +1,202 @@
+# The holidays of Nicaragua, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Nicaragua
+# - https://web.archive.org/web/20241102092432/http://legislacion.asamblea.gob.ni/Normaweb.nsf/($All)
+# - https://web.archive.org/web/20250427125556/http://legislacion.asamblea.gob.ni/normaweb.nsf/($All)
+# - https://archive.org/details/ley-n.-1272-ley-que-declara-el-18-de-ene-02-de-feb-21-de-feb-y-08-de-nov-feriados-nacionales
+
+format = 1
+country = "NI"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20241102092432/http://legislacion.asamblea.gob.ni/Normaweb.nsf/($All)"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "NI"
+name = { es = "Nicaragua", en = "Nicaragua" }
+
+[[area]]
+id = "NI-AN"
+name = { es = "Región Autónoma del Atlántico Norte", en = "Atlántico Norte" }
+
+[[area]]
+id = "NI-AS"
+name = { es = "Región Autónoma del Atlántico Sur", en = "Atlántico Sur" }
+
+[[area]]
+id = "NI-BO"
+name = { es = "Departamento de Boaco", en = "Boaco" }
+
+[[area]]
+id = "NI-CA"
+name = { es = "Departamento de Carazo", en = "Carazo" }
+
+[[area]]
+id = "NI-CI"
+name = { es = "Departamento de Chinandega", en = "Chinandega" }
+
+[[area]]
+id = "NI-CO"
+name = { es = "Departamento de Chontales", en = "Chontales" }
+
+[[area]]
+id = "NI-ES"
+name = { es = "Departamento de Estelí", en = "Estelí" }
+
+[[area]]
+id = "NI-GR"
+name = { es = "Departamento de Granada", en = "Granada" }
+
+[[area]]
+id = "NI-JI"
+name = { es = "Departamento de Jinotega", en = "Jinotega" }
+
+[[area]]
+id = "NI-LE"
+name = { es = "Departamento de León", en = "León" }
+
+[[area]]
+id = "NI-MD"
+name = { es = "Departamento de Madriz", en = "Madriz" }
+
+[[area]]
+id = "NI-MN"
+name = { es = "Departamento de Managua", en = "Managua" }
+
+[[area]]
+id = "NI-MS"
+name = { es = "Departamento de Masaya", en = "Masaya" }
+
+[[area]]
+id = "NI-MT"
+name = { es = "Departamento de Matagalpa", en = "Matagalpa" }
+
+[[area]]
+id = "NI-NS"
+name = { es = "Nueva Segovia", en = "Nueva Segovia" }
+
+[[area]]
+id = "NI-RI"
+name = { es = "Departamento de Rivas", en = "Rivas" }
+
+[[area]]
+id = "NI-SJ"
+name = { es = "Departamento de Río San Juan", en = "Río San Juan" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "ruben_darios_birthday"
+rule = "01-18"
+kind = "public"
+name = { es = "Natalicio de Rubén Darío", en = "Rubén Darío's Birthday" }
+since = 2027-01-01
+
+[[day]]
+id = "national_day_of_reconciliation_and_peace"
+rule = "02-02"
+kind = "public"
+name = { es = "Día Nacional de la Reconciliación y la Paz", en = "National Day of Reconciliation and Peace" }
+since = 2026-01-01
+
+[[day]]
+id = "anniversary_of_the_death_of_general_augusto"
+rule = "02-21"
+kind = "public"
+name = { es = "Tránsito a la Inmortalidad del General Augusto C. Sandino", en = "Anniversary of the Death of General Augusto C. Sandino" }
+since = 2026-01-01
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { es = "Jueves Santo", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "05-30"
+kind = "public"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+since = 2022-01-01
+
+[[day]]
+id = "revolution_day"
+rule = "07-19"
+kind = "public"
+name = { es = "Día de la Revolución", en = "Revolution Day" }
+since = 1979-01-01
+
+[[day]]
+id = "mn_descent_of_saint_dominic"
+rule = "08-01"
+kind = "public"
+areas = ["NI-MN"]
+name = { es = "Bajada de Santo Domingo", en = "Descent of Saint Dominic" }
+
+[[day]]
+id = "mn_ascent_of_saint_dominic"
+rule = "08-10"
+kind = "public"
+areas = ["NI-MN"]
+name = { es = "Subida de Santo Domingo", en = "Ascent of Saint Dominic" }
+
+[[day]]
+id = "battle_of_san_jacinto_day"
+rule = "09-14"
+kind = "public"
+name = { es = "Batalla de San Jacinto", en = "Battle of San Jacinto Day" }
+
+[[day]]
+id = "independence_day"
+rule = "09-15"
+kind = "public"
+name = { es = "Día de la Independencia", en = "Independence Day" }
+
+[[day]]
+id = "anniversary_of_the_death_of_commander_carlos"
+rule = "11-08"
+kind = "public"
+name = { es = "Tránsito a la Inmortalidad del Comandante Carlos Fonseca Amador", en = "Anniversary of the Death of Commander Carlos Fonseca Amador" }
+since = 2026-01-01
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { es = "Concepción de María", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "06-23"
+kind = "observance"
+name = { es = "Día del Padre", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

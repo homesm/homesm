@@ -1,0 +1,26 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "5e20a1", "seq": 50 },
+    "devices": [
+      {
+        "device": "voice_m2r8tq",
+        "identifiers": [{ "scheme": "vendor", "value": "online:voice_m2r8tq" }],
+        "maker": "ElevenLabs",
+        "model": "Text to speech",
+        "kind": "voice",
+        "description": "Speaks with ElevenLabs' model Eleven Multilingual v2 in 3 voices of the account; Rachel unless a step names another.",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "speech", "limits": { "voice": { "options": ["Rachel", "Adam", "Grandma Mila"] } } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

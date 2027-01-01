@@ -1,0 +1,11 @@
+{
+  "id": "c_512",
+  "at": "2026-11-08T09:41:27.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "device.replaced",
+  "subject": { "kind": "device", "id": "d_hall_relay", "name": "Hall relay" },
+  "undo": "possible",
+  "before": { "format": 1, "module": "zigbee", "module_device": "a4c1388e2f1d0b77" },
+  "after": { "format": 1, "module": "shelly", "module_device": "shellyplus1-a8032ab12c44", "parts": { "main": "switch_0" } }
+}

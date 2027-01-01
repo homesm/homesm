@@ -1,0 +1,35 @@
+#!/sbin/openrc-run
+# The Thread module (thsm) as its own process, so only it holds the network
+# rights its border routing needs: CAP_NET_ADMIN for its Thread interfaces and
+# routes, CAP_NET_RAW for router advertisements on the home network. The core
+# connects to its socket (its --service-module thread) and never starts it; the
+# endpoint and data folder match the core's runtime (/opt/homesm/data/run) and
+# data (/opt/homesm/data/modules/thread). --service keeps it running with
+# /dev/null as its input.
+
+description="HomeSM Thread border router (its own process for its network rights)"
+
+supervisor="supervise-daemon"
+command="/opt/homesm/bin/thsm"
+command_args="module --service --endpoint /opt/homesm/data/run/modules/thread.sock --data /opt/homesm/data/modules/thread --memory-mib 32"
+command_user="homesm:homesm"
+# supervise-daemon sets these as ambient, inheritable and bounding capabilities
+# (the leading ^), for this process alone.
+capabilities="^cap_net_admin,^cap_net_raw"
+output_log="/var/log/homesm.log"
+error_log="/var/log/homesm.log"
+pidfile="/var/run/homesm-thread.pid"
+respawn_delay=5
+respawn_max=0
+
+depend() {
+	need localmount net
+	before homesm
+}
+
+start_pre() {
+	checkpath --directory --mode 0750 --owner homesm:homesm /opt/homesm/data/run/modules
+	checkpath --directory --mode 0750 --owner homesm:homesm /opt/homesm/data/modules/thread
+	rm -f "/run/openrc/supervise-${RC_SVCNAME}.sock"
+	return 0
+}

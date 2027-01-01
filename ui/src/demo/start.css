@@ -1,0 +1,57 @@
+/* The demo's banner: it stays in view on every page, and nothing that scrolls under it shines through. */
+.banner.banner-demo {
+  --tint: var(--info-soft);
+  position: sticky;
+  inset-block-start: var(--s-2);
+  z-index: 5;
+  background: linear-gradient(var(--tint), var(--tint)), var(--bg);
+  box-shadow: 0 calc(-1 * var(--s-2)) 0 var(--bg);
+}
+.banner.banner-demo.tone-warn {
+  --tint: var(--warn-soft);
+}
+.banner-demo a {
+  color: inherit;
+  font-weight: var(--fw-semibold);
+}
+.banner-demo > .segmented {
+  flex: none;
+  flex-wrap: nowrap;
+}
+@media (max-width: 599px) {
+  .banner-demo {
+    gap: var(--s-2);
+    padding-inline: var(--s-3);
+  }
+  .banner-version {
+    display: none;
+  }
+  /* The sentence has its own line; under it the two views, and the tour's button at the line's end. */
+  .banner.banner-demo:has(.segmented) > span:first-of-type {
+    flex-basis: calc(100% - 40px);
+  }
+  .banner-demo > .segmented {
+    margin-inline-end: auto;
+  }
+}
+
+/* What a control says of a refused tap; in a tile's corner on two lines, alone there and clear of the tile's icon. */
+.mark.mark-demo {
+  color: var(--info-text);
+  background: var(--info-soft);
+}
+.tile-corner .mark-demo {
+  max-inline-size: 86px;
+  padding: 3px 6px;
+  border-radius: var(--r-sm);
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+.tile-corner .mark-demo > svg {
+  display: none;
+}
+.tile-corner:has(.mark-demo) .tile-open,
+.tile-corner:has(.mark-demo) .tile-more {
+  display: none;
+}

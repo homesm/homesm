@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "calendar.state",
+  "params": {
+    "calendar": "google_amy_7k2m",
+    "state": "ok",
+    "synced_at": 1795514400000,
+    "objects": 312,
+    "account": { "id": "acc_amy_google", "provider": "google", "write": "not_granted", "app": "built_in", "own": true }
+  }
+}

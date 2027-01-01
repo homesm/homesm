@@ -1,0 +1,42 @@
+[package]
+name = "homesm-link-android"
+description = "HomeSM: the Android app's end of the app's link, a library the app loads: pairing from a code, what a paired phone keeps (sealed in a file), a proxy on the phone's loopback address that carries each connection through a link of its own, the choice of address and the secret moving forward"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+# A shared library for the app (libhomesm_link_android.so, with its JNI
+# functions), and a Rust library for the tests.
+crate-type = ["cdylib", "rlib"]
+
+[features]
+# The loopback address passes for the home network when pairing: only the Linux build the
+# app's JVM test loads (packaging/android-link.sh), never a build for the phones.
+loopback-for-tests = []
+
+[dependencies]
+homesm-link.workspace = true
+tokio.workspace = true
+# The type of a link's connection (homesm-link's outside layer).
+tokio-rustls.workspace = true
+# AES-256-GCM of the file, constant-time comparison of the start's secret.
+aws-lc-rs.workspace = true
+zeroize.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+getrandom.workspace = true
+# The JNI functions the app calls.
+jni-sys.workspace = true
+
+[dev-dependencies]
+# The tests run a real core and pair with it.
+homesm-core.workspace = true
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+
+[lints]
+workspace = true

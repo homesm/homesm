@@ -1,0 +1,17 @@
+{
+  "id": "c_449",
+  "at": "2026-11-28T17:12:30.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "device.changed",
+  "subject": { "kind": "device", "id": "d_hall_lamp", "name": "Hall lamp" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "name": "Hall lamp", "kind": "lamp", "hidden": false,
+    "parts": {}
+  },
+  "after": {
+    "format": 1, "name": "Hall lamp", "kind": "lamp", "hidden": false,
+    "parts": { "main": { "estimate": { "watts": 8, "off_watts": 0.4 } } }
+  }
+}

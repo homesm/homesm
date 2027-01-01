@@ -1,0 +1,30 @@
+# The Thread module (thsm) as its own systemd unit, so only it holds the network
+# rights its border routing needs: CAP_NET_ADMIN for its Thread interfaces and
+# routes, CAP_NET_RAW for router advertisements on the home network. The core
+# connects to its socket and never starts it: add --service-module thread to
+# homesm.service's ExecStart. The endpoint and data folder match the core's
+# runtime (/var/lib/homesm/run) and data (/var/lib/homesm/modules/thread).
+# Enable it beside HomeSM:
+#   systemctl enable --now homesm-thread homesm
+[Unit]
+Description=HomeSM Thread border router (its own process for its network rights)
+After=network-online.target
+Wants=network-online.target
+Before=homesm.service
+
+[Service]
+User=homesm
+Group=homesm
+SupplementaryGroups=dialout
+StateDirectory=homesm
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+ExecStart=/opt/homesm/thsm module --service --endpoint /var/lib/homesm/run/modules/thread.sock --data /var/lib/homesm/modules/thread --memory-mib 32
+Restart=on-failure
+RestartSec=5
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,42 @@
+/* A floor as it is drawn (plan/Floor.tsx, plan/shapes.tsx), on the Plan page
+   and on a card of the home screen (home/cards/plan.tsx). */
+.plan-page, .floor-card {
+  --plan-room: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  --plan-room-line: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  --plan-wall: var(--text);
+  --plan-furn: color-mix(in srgb, var(--text) 55%, var(--surface));
+}
+.plan-room { fill: var(--plan-room); stroke: var(--plan-room-line); }
+.plan-wall { fill: none; stroke: var(--plan-wall); stroke-linejoin: miter; stroke-linecap: square; }
+.plan-gap { fill: var(--plan-room); }
+.plan-leaf { stroke: var(--plan-wall); fill: none; stroke-linecap: round; }
+.plan-swing { stroke: var(--text-3); fill: none; stroke-dasharray: 6 5; }
+.plan-pane { stroke: var(--info); fill: none; }
+.plan-piece { fill: var(--surface); stroke: var(--plan-furn); stroke-linejoin: round; }
+.plan-piece .is-thin { fill: none; stroke-opacity: 0.6; }
+.plan-piece .is-dashed { fill: none; stroke-dasharray: 4 3; }
+.plan-piece-hit { fill: transparent; stroke: none; }
+.plan-panel { fill: var(--surface); stroke: var(--plan-wall); }
+.plan-panel.is-moving { fill: var(--accent-soft); }
+.plan-roller { fill: var(--text-2); }
+.plan-track { stroke: var(--text-3); fill: none; }
+.plan-shutter-box { fill: none; stroke: var(--text-3); }
+.plan-shutter { fill: var(--text-2); }
+.plan-pane.is-open { stroke: var(--warn); }
+.plan-opening.is-open .plan-leaf { stroke: var(--warn); }
+.plan-opening.is-open .plan-swing { stroke: var(--warn); }
+.plan-opening.is-closed .plan-leaf { stroke: var(--ok); }
+.plan-opening.is-open .plan-panel.is-moving { fill: color-mix(in srgb, var(--warn) 30%, var(--surface)); }
+.plan-led { fill: var(--ok); stroke: none; }
+.plan-curtain { fill: none; stroke: color-mix(in srgb, var(--accent) 60%, var(--text-2)); stroke-linejoin: round; }
+.plan-move { transition: transform 0.7s var(--ease), opacity 0.7s var(--ease); transform-box: view-box; }
+.plan-lock rect, .plan-lock-shackle { fill: none; stroke-width: 2; }
+.plan-lock-ring { fill: var(--surface); stroke: var(--border-strong); stroke-width: 1.5; }
+.plan-lock.is-locked rect, .plan-lock.is-locked .plan-lock-shackle { stroke: var(--ok); }
+.plan-lock.is-unlocked rect, .plan-lock.is-unlocked .plan-lock-shackle { stroke: var(--warn); }
+.plan-lock.is-jammed rect, .plan-lock.is-jammed .plan-lock-shackle { stroke: var(--danger); }
+.plan-void { stroke: var(--text-3); }
+.plan-hatch-line { stroke: var(--text-3); opacity: 0.6; }
+.plan-sun stop { stop-color: #ffc93c; }
+.plan-night { fill: #0b1530; }
+.plan-piece.is-open .plan-glass { stroke: var(--warn); }

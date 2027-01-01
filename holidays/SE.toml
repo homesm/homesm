@@ -1,0 +1,229 @@
+# The public holidays of Sweden, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# law's change of 1 April 2005 (SFS 2004:1320): the National Day became a
+# public holiday and Whit Monday stopped being one.
+
+format = 1
+country = "SE"
+updated = 2026-12-30
+languages = ["sv"]
+source = "https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "SE"
+name = { en = "Sweden", sv = "Sverige" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { sv = "Nyårsdagen", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { sv = "Trettondedag jul", en = "Epiphany" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { sv = "Långfredagen", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { sv = "Påskdagen", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { sv = "Annandag påsk", en = "Easter Monday" }
+
+[[day]]
+id = "may_day"
+rule = "05-01"
+kind = "public"
+name = { sv = "Första maj", en = "May Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { sv = "Kristi himmelsfärdsdag", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { sv = "Pingstdagen", en = "Whit Sunday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { sv = "Annandag pingst", en = "Whit Monday" }
+until = 2005-03-31
+source = "https://rkrattsdb.gov.se/SFSdoc/04/041320.PDF"
+
+[[day]]
+id = "national_day"
+rule = "06-06"
+kind = "public"
+name = { sv = "Sveriges nationaldag", en = "National Day of Sweden" }
+since = 2005-04-01
+source = "https://rkrattsdb.gov.se/SFSdoc/04/041320.PDF"
+
+[[day]]
+id = "midsummer_eve"
+rule = "fri >= 06-19"
+kind = "public"
+name = { sv = "Midsommarafton", en = "Midsummer Eve" }
+
+[[day]]
+id = "midsummer"
+rule = "sat >= 06-20"
+kind = "public"
+name = { sv = "Midsommardagen", en = "Midsummer Day" }
+
+[[day]]
+id = "all_saints"
+rule = "sat >= 10-31"
+kind = "public"
+name = { sv = "Alla helgons dag", en = "All Saints’ Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { sv = "Julafton", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { sv = "Juldagen", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { sv = "Annandag jul", en = "Second Day of Christmas" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "public"
+name = { sv = "Nyårsafton", en = "New Year’s Eve" }
+
+[[day]]
+id = "twelfth_night"
+rule = "01-05"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Trettondagsafton", en = "Twelfth Night" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Skärtorsdagen", en = "Maundy Thursday" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "holy_saturday"
+rule = "easter -1"
+kind = "optional"
+name = { sv = "Påskafton", en = "Holy Saturday" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "walpurgis_night"
+rule = "04-30"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Valborgsmässoafton", en = "Walpurgis Night" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "day_before_ascension_day"
+rule = "easter +38"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Dag före Kristi himmelsfärdsdag", en = "Day before Ascension Day" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "squeeze_day"
+rule = "easter +40"
+kind = "optional"
+name = { sv = "Klämdag", en = "Squeeze day" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "day_before_pentecost_eve"
+rule = "easter +47"
+dates = { 2014 = false, 2025 = false }
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Dag före Pingstafton", en = "Day before Pentecost Eve" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "pentecost_eve"
+rule = "easter +48"
+kind = "optional"
+name = { sv = "Pingstafton", en = "Pentecost Eve" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may"
+kind = "observance"
+name = { sv = "Mors dag", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "day_before_midsummer_eve"
+rule = "thu >= 06-18"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Dag före Midsommarafton", en = "Day before Midsummer Eve" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "all_saints_eve"
+rule = "fri <= 11-05"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Allahelgonsafton", en = "All Saints' Eve" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in nov"
+kind = "observance"
+name = { sv = "Fars dag", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "day_before_christmas_eve"
+rule = "12-23"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Dag före Julafton", en = "Day before Christmas Eve" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"
+
+[[day]]
+id = "day_before_new_years_eve"
+rule = "12-30"
+kind = "bank"
+part = { from = "14:00" }
+name = { sv = "Dag före Nyårsafton", en = "Day before New Year's Eve" }
+source = "https://web.archive.org/web/20250518071409/https://blogs.loc.gov/law/2023/06/midsommar-becomes-weekend-holiday-in-sweden-in-1953-pic-of-the-week/"

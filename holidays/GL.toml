@@ -1,0 +1,120 @@
+# The holidays of Greenland, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Greenland
+# - https://web.archive.org/web/20241214072442/https://nalunaarutit.gl/groenlandsk-lovgivning/2008/bkg-26-2008?sc_lang=kl-GL
+# - https://web.archive.org/web/20250422014548/https://www.norden.org/en/info-norden/public-holidays-greenland
+
+format = 1
+country = "GL"
+updated = 2026-12-30
+languages = ["kl"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Greenland"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GL"
+name = { kl = "Kalaallit Nunaat", en = "Greenland" }
+since = 1979-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { kl = "Ukiortaaq", en = "New Year's Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { kl = "Sisamanngortoq illernartoq", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { kl = "Tallimanngorneq tannaartoq", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { kl = "Poorskip ullua", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { kl = "Poorskip-aappaa", en = "Easter Monday" }
+
+[[day]]
+id = "great_prayer_day"
+rule = "easter +26"
+kind = "public"
+name = { kl = "Ulloq qinuffiusoq", en = "Great Prayer Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { kl = "Qilaliarfik", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { kl = "Piinsip ullua", en = "Pentecost" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { kl = "Piinsip-aappaa", en = "Pentecost Monday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { kl = "Juullip ullua", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { kl = "Juullip-aappaa", en = "Second Day of Christmas" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "optional"
+name = { kl = "Kunngit pingasut ulluat", en = "Epiphany" }
+
+[[day]]
+id = "international_workers_day"
+rule = "05-01"
+kind = "optional"
+name = { kl = "Sulisartut ulluat", en = "International Workers' Day" }
+
+[[day]]
+id = "national_day"
+rule = "06-21"
+kind = "optional"
+name = { kl = "Ullortuneq", en = "National Day" }
+since = 1983-01-01
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "optional"
+name = { kl = "Juulliaraq", en = "Christmas Eve" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "optional"
+name = { kl = "Ukiortaami", en = "New Year's Eve" }

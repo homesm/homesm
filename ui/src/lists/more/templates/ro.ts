@@ -1,0 +1,61 @@
+// The UI's own templates in Romanian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Bagaj de călătorie",
+    kind: "todo",
+    items: [
+      { text: "Pașaport sau carte de identitate", important: true, tags: ["acte"] },
+      { text: "Bilete și rezervări", important: true, tags: ["acte"] },
+      { text: "Încărcător de telefon", tags: ["tehnică"] },
+      { text: "Adaptor de priză", tags: ["tehnică"] },
+      { text: "Căști", tags: ["tehnică"] },
+      { text: "Medicamente", tags: ["sănătate"] },
+      { text: "Periuță și pastă de dinți", tags: ["igienă"] },
+      { text: "Șampon și săpun", tags: ["igienă"] },
+      { text: "Cremă de soare", tags: ["igienă"] },
+      { text: "Lenjerie intimă și șosete", tags: ["haine"] },
+      { text: "Pijama", tags: ["haine"] },
+      { text: "Jachetă", tags: ["haine"] },
+      { text: "Pantofi comozi", tags: ["haine"] },
+      { text: "Ochelari de soare" },
+      { text: "Carte sau e-reader" },
+      { text: "Sticlă de apă" },
+      { text: "Chei", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Curățenia săptămânală",
+    kind: "chores",
+    items: [
+      { text: "Dă cu aspiratorul", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Curăță baia", icon: "🧽", stars: 3 },
+      { text: "Schimbă așternuturile", icon: "🛏️", stars: 2 },
+      { text: "Udă plantele", icon: "🪴", stars: 1 },
+      { text: "Du gunoiul", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Golește mașina de spălat vase", icon: "🍽️", stars: 1 },
+      { text: "Spală rufele", icon: "🧺", stars: 2 },
+      { text: "Fă ordine în cameră", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "O petrecere",
+    kind: "shopping",
+    items: [
+      { text: "Chipsuri", section: "sweets" },
+      { text: "Nuci și alune", section: "pantry" },
+      { text: "Pâine", section: "bakery" },
+      { text: "Brânză", section: "dairy" },
+      { text: "Fructe", section: "produce" },
+      { text: "Suc", section: "drinks" },
+      { text: "Apă minerală", section: "drinks" },
+      { text: "Gheață", section: "frozen" },
+      { text: "Șervețele", section: "household" },
+      { text: "Lumânări", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

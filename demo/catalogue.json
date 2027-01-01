@@ -1,0 +1,384 @@
+{
+  "kind": "catalogue",
+  "issued": 1798448400,
+  "withdrawn": [],
+  "items": [
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.motion_light",
+        "name": "Light on with motion",
+        "summary": "Turns lights on when a motion sensor sees someone, and off when it has seen no one for a while.",
+        "version": "1.0.1",
+        "item": "recipe",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en", "de", "fr"],
+        "files": [{ "path": "motion-light.recipe.json", "sha256": "1fb354e2cc551871f28cd77c3020f23894cfc4f7e2b7e21c620988ffd057314e" }]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.motion_light/1.0.1/homesm.motion_light-1.0.1.tar",
+          "sha256": "4dae9c92aeb5b6b326590f065f1d68b21ca52373e940528c56e33af2fd5684dc",
+          "size": 5120
+        },
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.motion_light/1.0.0/homesm.motion_light-1.0.0.tar",
+          "sha256": "4f37764d2cebad931fb50bb68956a25626e067a228c00f880e79db9362885433",
+          "size": 5632
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.left_open",
+        "name": "Tell when something is left open",
+        "summary": "Tells everyone at home when a door, a window or the fridge has been open for longer than you say.",
+        "version": "1.1.0",
+        "item": "recipe",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en", "de", "fr"],
+        "files": [{ "path": "left-open.recipe.json", "sha256": "4dac516e9daf96fe37f13730acdb384cfd1c64f276973101cb2b8c25fa84b19a" }]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.left_open/1.1.0/homesm.left_open-1.1.0.tar",
+          "sha256": "5025c90e25f1ea0109e36dcb43d5577462adcfabf13b780c24d9da33efba1a63",
+          "size": 8192
+        },
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.left_open/1.0.0/homesm.left_open-1.0.0.tar",
+          "sha256": "b75b99f45e33899a896c2812e8b4960435d13aa2a5be95d787f7adc6e11bd05e",
+          "size": 8704
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.cheapest_hours",
+        "name": "Run in the cheapest hours",
+        "summary": "Starts a machine in the hours of the night when electricity costs the least, from the prices your home already has.",
+        "version": "1.0.0",
+        "item": "recipe",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "cheapest-hours.recipe.json", "sha256": "7deeb01d822e2667bb43890faac1a5f953d3c4562d6c1b1b093d35f3758fb7ac" }]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.cheapest_hours/1.0.0/homesm.cheapest_hours-1.0.0.tar",
+          "sha256": "edbfc2dae1afd414eec31faafac0f48f7446466f592f8e1ca2c53be6b10896e0",
+          "size": 6144
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.good_night_check",
+        "name": "Good night check",
+        "summary": "At bedtime tells you which doors, windows and lights you forgot, with a button that turns the lights off.",
+        "version": "1.2.0",
+        "item": "recipe",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en", "de", "fr"],
+        "files": [{ "path": "good-night-check.recipe.json", "sha256": "6bc694547512cbafe4eb465f4ec957b9f8ddb043c8f884687762fc523b064dd6" }]
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.good_night_check/1.2.0/homesm.good_night_check-1.2.0.tar",
+          "sha256": "ff8af6e0b4df08ed7e3d86aa29b9b3455e49b96f4ef22a6ca5600c92d221f6f5",
+          "size": 7168
+        },
+        {
+          "version": "1.1.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.good_night_check/1.1.0/homesm.good_night_check-1.1.0.tar",
+          "sha256": "bf78d6bdbc3e9bf0ea7d1e4358db30befe03bd25a8ad63c7532255fd47f6844d",
+          "size": 7680
+        },
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.good_night_check/1.0.0/homesm.good_night_check-1.0.0.tar",
+          "sha256": "18fa08c5aa652ada8c71910fb81a15345410d9db783643fed3e1dbb0024dded1",
+          "size": 8192
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "tested_with": ["Heat meter with an M-Bus to Modbus converter, firmware 2.4"],
+      "manifest": {
+        "format": 1,
+        "id": "homesm.modbus_heat_meter",
+        "name": "Heat meter over Modbus",
+        "summary": "A heat meter read through a Modbus TCP gateway: energy, power, flow, and both water temperatures.",
+        "version": "1.0.0",
+        "item": "device_descriptions",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "modbus-heat-meter.device.yaml", "sha256": "3a490189054a984d32f98e84ff956d4a89308c2de0dd56c8602ca8ad41e720cf" }]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.modbus_heat_meter/1.0.0/homesm.modbus_heat_meter-1.0.0.tar",
+          "sha256": "e9b5bedfed087a1695d88caf87f84d39d530985fc38a2a8bc0fd43a52616a40d",
+          "size": 7680
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.school_holidays_gb",
+        "name": "School holidays in England by council",
+        "summary": "The holidays and half-terms of each council’s schools, for calendars and for rules that ask whether it is a school day.",
+        "version": "2026.2.0",
+        "item": "holidays",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "school-holidays-gb.holidays.json", "sha256": "c2468cb4cc1178e1c77f64cd7fd53a69963ca838f1af2a0bff76ca700506be24" }]
+      },
+      "versions": [
+        {
+          "version": "2026.2.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.school_holidays_gb/2026.2.0/homesm.school_holidays_gb-2026.2.0.tar",
+          "sha256": "ee4ae1fcaad0f05c08967f7e267a3b8dfb6dd9348369349c8868516dc2411f92",
+          "size": 8192
+        },
+        {
+          "version": "2026.1.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.school_holidays_gb/2026.1.0/homesm.school_holidays_gb-2026.1.0.tar",
+          "sha256": "bf9c9456c7a3e9755ce85b8e82fd1644bb4cca3dd508668b23242dbb15a49464",
+          "size": 8704
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": { "name": "HomeSM" },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.linen",
+        "name": "Linen",
+        "summary": "A calm, light look in warm greys, with larger text for a panel on the wall.",
+        "version": "1.0.0",
+        "item": "look",
+        "publisher": { "id": "homesm", "name": "HomeSM", "url": "https://home-sm.com" },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "linen.look.json", "sha256": "6d875a76366fa32e9d3c9e54502f0d9b66367cb29bb166af78811e82e6b1e837" }]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.linen/1.0.0/homesm.linen-1.0.0.tar",
+          "sha256": "410a5aae79424c747327c64b647109cd9e2e63880235480dc911af16799c8478",
+          "size": 6144
+        }
+      ]
+    },
+    {
+      "level": "community",
+      "author": { "name": "demo-attic-workshop", "login": "demo-attic-workshop", "id": 990000000001 },
+      "manifest": {
+        "format": 1,
+        "id": "demo-attic-workshop.aquarium_day",
+        "name": "A day for the aquarium",
+        "summary": "Sunrise, noon and moonlight for the fish: the lamp follows the hours you give it, and stays off while the filter is off.",
+        "version": "0.4.0",
+        "item": "recipe",
+        "publisher": { "id": "demo-attic-workshop", "name": "demo-attic-workshop" },
+        "licence": "MIT",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "aquarium-day.recipe.json", "sha256": "c5e8263563582a868fd6c3bdbebbb0ec2a1830e6ad948a4ad619cc7ab43e2afb" }]
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-attic-workshop.aquarium_day/0.4.0/demo-attic-workshop.aquarium_day-0.4.0.tar",
+          "sha256": "fdb15983a383009d7860814ba4a46b5a0c1d8180f9c068c0a33fd7f181757df2",
+          "size": 7168
+        },
+        {
+          "version": "0.3.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-attic-workshop.aquarium_day/0.3.1/demo-attic-workshop.aquarium_day-0.3.1.tar",
+          "sha256": "a0bdcc4638ebdbcf8d7cee2769e168373a57c69e475ea5d27744e933f330d9cc",
+          "size": 7680
+        }
+      ]
+    },
+    {
+      "level": "community",
+      "author": { "name": "demo-greenhouse-club", "login": "demo-greenhouse-club", "id": 990000000002 },
+      "manifest": {
+        "format": 1,
+        "id": "demo-greenhouse-club.greenhouse_vents",
+        "name": "Greenhouse vents",
+        "summary": "Opens the vents when it gets warm under glass, and closes them for wind, rain and the night.",
+        "version": "1.0.2",
+        "item": "recipe",
+        "publisher": { "id": "demo-greenhouse-club", "name": "demo-greenhouse-club" },
+        "licence": "MIT",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "greenhouse-vents.recipe.json", "sha256": "912f5115518b6c9d3f1545cc25f66f5b79a643e656a79d31b140565520ea8caa" }]
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-greenhouse-club.greenhouse_vents/1.0.2/demo-greenhouse-club.greenhouse_vents-1.0.2.tar",
+          "sha256": "62031e96b1b36cb25d17b52d588d7c5687784cc492402f693f17a365ff64d626",
+          "size": 5120
+        },
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-greenhouse-club.greenhouse_vents/1.0.1/demo-greenhouse-club.greenhouse_vents-1.0.1.tar",
+          "sha256": "915ec5e902611857c970ae97ad401004a0b34ddb7f36b8bf976baaaceaf07176",
+          "size": 5632
+        }
+      ]
+    },
+    {
+      "level": "community",
+      "author": { "name": "demo-lake-cabin", "login": "demo-lake-cabin", "id": 990000000003 },
+      "manifest": {
+        "format": 1,
+        "id": "demo-lake-cabin.pellet_stove",
+        "name": "Pellet stove over Modbus",
+        "summary": "State, room temperature, setpoint and the pellets left, for a stove with a serial port.",
+        "version": "0.2.0",
+        "item": "device_descriptions",
+        "publisher": { "id": "demo-lake-cabin", "name": "demo-lake-cabin" },
+        "licence": "MIT",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "pellet-stove.device.yaml", "sha256": "c9d7d1a1fa887bdb15bf8d7d58421c2656f51182e570afce36b9832c416d234a" }]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-lake-cabin.pellet_stove/0.2.0/demo-lake-cabin.pellet_stove-0.2.0.tar",
+          "sha256": "781db888aa2698d87768affe8732419dd164180262195c233bb9ad6ca2c49486",
+          "size": 5120
+        }
+      ]
+    },
+    {
+      "level": "community",
+      "author": { "name": "demo-night-owl", "login": "demo-night-owl", "id": 990000000004 },
+      "manifest": {
+        "format": 1,
+        "id": "demo-night-owl.night_owl",
+        "name": "Night owl",
+        "summary": "A very dark look with amber accents, for a bedside panel that does not wake anyone.",
+        "version": "1.1.0",
+        "item": "look",
+        "publisher": { "id": "demo-night-owl", "name": "demo-night-owl" },
+        "licence": "MIT",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "night-owl.look.json", "sha256": "6c692dee6dc3ae8fa345c406530be5a3f47dae9f14a3c278bbf9816d0bd4a618" }]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-night-owl.night_owl/1.1.0/demo-night-owl.night_owl-1.1.0.tar",
+          "sha256": "f2b327c2b654d55c36df5737560e32004020aac34df54aa8fdd55256b677ab17",
+          "size": 7680
+        },
+        {
+          "version": "1.0.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-night-owl.night_owl/1.0.0/demo-night-owl.night_owl-1.0.0.tar",
+          "sha256": "56ae4580d3c09215b908d1182b59dab13b84047579cf5d1e3ec117894d3c9826",
+          "size": 8192
+        }
+      ]
+    },
+    {
+      "level": "community",
+      "author": { "name": "demo-blackbird", "login": "demo-blackbird", "id": 990000000005 },
+      "manifest": {
+        "format": 1,
+        "id": "demo-blackbird.sun_and_moon",
+        "name": "Sun and moon",
+        "summary": "A card with sunrise, sunset, the length of the day and the phase of the moon.",
+        "version": "0.3.0",
+        "item": "card",
+        "publisher": { "id": "demo-blackbird", "name": "demo-blackbird" },
+        "licence": "MIT",
+        "homesm": ">=0.1.0",
+        "languages": ["en"],
+        "files": [{ "path": "sun-and-moon.card.js", "sha256": "196479402053e9d87b1731ce097df67bedaa5d1b0dafd5a1cc78817e73a6e40b" }],
+        "card": { "entry": "sun-and-moon.card.js", "card_interface": 1, "reads": ["weather"] }
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-blackbird.sun_and_moon/0.3.0/demo-blackbird.sun_and_moon-0.3.0.tar",
+          "sha256": "972568ec82c342df42bdbf65b403a255984b071b592f2c3c1dbf583779f82f9c",
+          "size": 4608
+        },
+        {
+          "version": "0.2.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/demo-blackbird.sun_and_moon/0.2.0/demo-blackbird.sun_and_moon-0.2.0.tar",
+          "sha256": "934a9bb1d068059c4df51450bf9309c5669c9a22f3490e7b798aef2c75dd30e5",
+          "size": 5120
+        }
+      ]
+    }
+  ]
+}

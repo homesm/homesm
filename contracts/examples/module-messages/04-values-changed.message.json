@@ -1,0 +1,22 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "b81f2c", "seq": 17 },
+    "readings": [
+      {
+        "device": "0x000b57fffe8a1c22", "part": "main", "capability": "onoff", "value": "on",
+        "data": true, "at": 1783342805120, "quality": "fresh",
+        "cause": { "by": "rule", "id": "hall_light_at_night", "parent": "a_01JC8Z3V2K" }
+      },
+      {
+        "device": "0x000b57fffe8a1c22", "part": "main", "capability": "level", "value": "level",
+        "data": 60, "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "0x00158d0002b4f6a1", "part": "main", "capability": "water_leak", "value": "leak",
+        "data": false, "at": 1783342790004, "quality": "fresh"
+      }
+    ]
+  }
+}

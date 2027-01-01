@@ -1,0 +1,11 @@
+#!/bin/sh
+if [ -x /etc/init.d/homesm ]; then
+    rc-service homesm stop || true
+fi
+if [ -x /etc/init.d/homesm-phones ]; then
+    rc-service homesm-phones stop || true
+fi
+if [ -x /etc/init.d/homesm-thread ]; then
+    rc-service homesm-thread stop || true
+fi
+exit 0

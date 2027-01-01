@@ -1,0 +1,859 @@
+# The school holidays of FR, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "FR"
+updated = 2026-12-30
+languages = ["fr", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2027-08-15
+
+[[area]]
+id = "FR-20R"
+name = { fr = "Corse", de = "Korsika", en = "Corsica" }
+
+[[area]]
+id = "FR-971"
+name = { fr = "Guadeloupe", de = "Guadeloupe", en = "Guadeloupe" }
+
+[[area]]
+id = "FR-972"
+name = { fr = "Martinique", de = "Martinique", en = "Martinique" }
+
+[[area]]
+id = "FR-973"
+name = { fr = "Guyane", de = "Guyana", en = "Guyana" }
+
+[[area]]
+id = "FR-974"
+name = { fr = "La Réunion", de = "Reunion", en = "Reunion" }
+
+[[area]]
+id = "FR-976"
+name = { fr = "Mayotte", de = "Mayotte", en = "Mayotte" }
+
+[[area]]
+id = "FR-ARA"
+name = { fr = "Auvergne-Rhône-Alpes", en = "Auvergne-Rhône-Alpes" }
+
+[[area]]
+id = "FR-BFC"
+name = { fr = "Bourgogne-Franche-Comté", en = "Bourgogne-Franche-Comté" }
+
+[[area]]
+id = "FR-BL"
+name = { fr = "Saint-Barthélemy", de = "St. Barts", en = "St. Barts" }
+
+[[area]]
+id = "FR-BRE"
+name = { fr = "Bretagne", en = "Bretagne" }
+
+[[area]]
+id = "FR-CVL"
+name = { fr = "Centre-Val de Loire", en = "Centre-Val de Loire" }
+
+[[area]]
+id = "FR-GES"
+name = { fr = "Grand Est", en = "Grand Est" }
+
+[[area]]
+id = "FR-HDF"
+name = { fr = "Hauts-de-France", en = "Hauts-de-France" }
+
+[[area]]
+id = "FR-IDF"
+name = { fr = "Île-de-France", en = "Île-de-France" }
+
+[[area]]
+id = "FR-MF"
+name = { fr = "Saint-Martin", de = "Saint Martin", en = "Saint Martin" }
+
+[[area]]
+id = "FR-NAQ"
+name = { fr = "Nouvelle-Aquitaine", en = "Nouvelle-Aquitaine" }
+
+[[area]]
+id = "FR-NOR"
+name = { fr = "Normandie", en = "Normandie" }
+
+[[area]]
+id = "FR-OCC"
+name = { fr = "Occitanie", en = "Occitanie" }
+
+[[area]]
+id = "FR-PAC"
+name = { fr = "Provence-Alpes-Côte d'Azur", en = "Provence-Alpes-Côte d'Azur" }
+
+[[area]]
+id = "FR-PDL"
+name = { fr = "Pays de la Loire", en = "Pays de la Loire" }
+
+[[area]]
+id = "FR-PM"
+name = { fr = "Saint-Pierre-et-Miquelon", de = "Saint-Pierre und Miquelon", en = "Saint Pierre and Miquelon" }
+
+[[area]]
+id = "FR-ZA"
+name = { fr = "Zone A", de = "Zone A", en = "Zone A" }
+
+[[area]]
+id = "FR-ZB"
+name = { fr = "Zone B", de = "Zone B", en = "Zone B" }
+
+[[area]]
+id = "FR-ZC"
+name = { fr = "Zone C", de = "Zone C", en = "Zone C" }
+
+[[period]]
+from = 2024-03-29
+until = 2025-05-04
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2024-12-15
+until = 2025-01-12
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2024-12-20
+until = 2025-01-20
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances d'été austral", de = "Südsommerferien", en = "Southern summer holidays" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-02-09
+until = 2025-02-23
+areas = ["FR-NOR", "FR-PAC", "FR-GES", "FR-BRE", "FR-CVL", "FR-PDL", "FR-HDF", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-16
+until = 2025-03-02
+areas = ["FR-IDF", "FR-OCC", "FR-ZC"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-16
+until = 2025-03-02
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-23
+until = 2025-03-09
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Carnaval", de = "Karnevalsferien", en = "Carnival holidays" }
+
+[[period]]
+from = 2025-02-23
+until = 2025-03-09
+areas = ["FR-BFC", "FR-NAQ", "FR-ARA", "FR-ZA"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-23
+until = 2025-03-09
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-02-23
+until = 2025-03-09
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de Carnaval", de = "Karnevalsferien", en = "Carnival holidays" }
+
+[[period]]
+from = 2025-02-23
+until = 2025-03-09
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Carnaval", de = "Karnevalsferien", en = "Carnival holidays" }
+
+[[period]]
+from = 2025-03-02
+until = 2025-03-16
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Ferien im Februar", en = "February holidays" }
+
+[[period]]
+from = 2025-03-02
+until = 2025-03-16
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après troisième période", de = "Urlaub nach der dritten Periode", en = "Holidays after third period" }
+
+[[period]]
+from = 2025-04-06
+until = 2025-04-21
+areas = ["FR-NOR", "FR-PAC", "FR-GES", "FR-BRE", "FR-CVL", "FR-PDL", "FR-HDF", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-04-13
+until = 2025-04-27
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-04-13
+until = 2025-04-27
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2025-04-13
+until = 2025-04-27
+areas = ["FR-IDF", "FR-OCC", "FR-ZC"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2025-04-19
+until = 2025-05-04
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-04-20
+until = 2025-05-04
+areas = ["FR-BFC", "FR-NAQ", "FR-ARA", "FR-ZA"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-04-27
+until = 2025-05-11
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2025-05-04
+until = 2025-05-18
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après quatrième période", de = "Urlaub nach der vierten Periode", en = "Holidays after fourth period" }
+
+[[period]]
+from = 2025-05-26
+until = 2025-05-26
+areas = ["FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2025-05-26
+until = 2025-05-26
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2025-05-27
+until = 2025-05-27
+areas = ["FR-MF"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2025-05-28
+until = 2025-06-01
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Brückentage zu Christi Himmelfahrt", en = "Ascension Bridge" }
+
+[[period]]
+from = 2025-05-28
+until = 2025-05-28
+areas = ["FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2025-05-29
+until = 2025-05-29
+areas = ["FR-MF"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2025-05-30
+until = 2025-05-31
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Pas de cours", de = "Unterrichtsfrei", en = "No lessons" }
+
+[[period]]
+from = 2025-05-30
+until = 2025-05-31
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Brückentage zu Christi Himmelfahrt", en = "Ascension Bridge" }
+
+[[period]]
+from = 2025-05-30
+until = 2025-05-31
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-22
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-31
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-18
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances d'hiver austral", de = "Südwinterferien", en = "Southern winter holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-31
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-31
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-31
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-31
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-31
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-10-12
+until = 2025-10-26
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après première période", de = "Urlaub nach der ersten Periode", en = "Holidays after first period" }
+
+[[period]]
+from = 2025-10-12
+until = 2025-10-26
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-10-19
+until = 2025-11-02
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-10-19
+until = 2025-11-02
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-10-19
+until = 2025-11-02
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-10-19
+until = 2025-11-02
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-10-19
+until = 2025-11-02
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-10-19
+until = 2025-11-02
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2025-12-14
+until = 2026-01-11
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-20
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances d'été austral", de = "Südsommerferien", en = "Southern summer holidays" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2026-02-08
+until = 2026-02-22
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de Carnaval", de = "Karnevalsferien", en = "Carnival holidays" }
+
+[[period]]
+from = 2026-02-08
+until = 2026-02-22
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Carnaval", de = "Karnevalsferien", en = "Carnival holidays" }
+
+[[period]]
+from = 2026-02-08
+until = 2026-02-22
+areas = ["FR-BFC", "FR-NAQ", "FR-ARA", "FR-ZA"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-02-08
+until = 2026-02-22
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Carnaval", de = "Karnevalsferien", en = "Carnival holidays" }
+
+[[period]]
+from = 2026-02-15
+until = 2026-03-01
+areas = ["FR-NOR", "FR-PAC", "FR-GES", "FR-BRE", "FR-CVL", "FR-PDL", "FR-HDF", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-02-15
+until = 2026-03-01
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-02-22
+until = 2026-03-08
+areas = ["FR-IDF", "FR-OCC", "FR-ZC"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2026-03-01
+until = 2026-03-15
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après troisième période", de = "Urlaub nach der dritten Periode", en = "Holidays after third period" }
+
+[[period]]
+from = 2026-03-02
+until = 2026-03-08
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Ferien im Februar", en = "February holidays" }
+
+[[period]]
+from = 2026-03-28
+until = 2026-04-12
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2026-04-02
+until = 2026-04-15
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2026-04-05
+until = 2026-04-19
+areas = ["FR-BFC", "FR-NAQ", "FR-ARA", "FR-ZA"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2026-04-12
+until = 2026-04-26
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2026-04-12
+until = 2026-04-26
+areas = ["FR-NOR", "FR-PAC", "FR-GES", "FR-BRE", "FR-CVL", "FR-PDL", "FR-HDF", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2026-04-18
+until = 2026-05-04
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2026-04-19
+until = 2026-05-03
+areas = ["FR-IDF", "FR-OCC", "FR-ZC"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2026-04-26
+until = 2026-05-11
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2026-05-03
+until = 2026-05-17
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après quatrième période", de = "Urlaub nach der vierten Periode", en = "Holidays after fourth period" }
+
+[[period]]
+from = 2026-05-15
+until = 2026-05-16
+areas = ["FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2026-05-15
+until = 2026-05-16
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Pas de cours", de = "Unterrichtsfrei", en = "No lessons" }
+
+[[period]]
+from = 2026-05-15
+until = 2026-05-16
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Semaine en Mai", de = "Woche im Mai", en = "Week in May" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-21
+areas = ["FR-976"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-07-04
+areas = ["FR-20R"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-07-04
+areas = ["FR-972"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-07-04
+areas = ["FR-MF", "FR-BL", "FR-971"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-07-04
+areas = ["FR-973"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-07-04
+areas = ["FR-PM"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2026-07-05
+until = 2026-08-31
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-07-05
+until = 2026-08-17
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances d'hiver austral", de = "Südwinterferien", en = "Southern winter holidays" }
+
+[[period]]
+from = 2026-10-11
+until = 2026-10-24
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après première période", de = "Urlaub nach der ersten Periode", en = "Holidays after first period" }
+
+[[period]]
+from = 2026-10-18
+until = 2026-11-01
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de la Toussaint", de = "Allerheiligenferien", en = "All Saints Holidays" }
+
+[[period]]
+from = 2026-12-20
+until = 2027-01-03
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2026-12-20
+until = 2027-01-31
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances d'été austral", de = "Südsommerferien", en = "Southern summer holidays" }
+
+[[period]]
+from = 2027-02-07
+until = 2027-02-21
+areas = ["FR-IDF", "FR-ZC"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2027-02-14
+until = 2027-02-28
+areas = ["FR-BFC", "FR-NAQ", "FR-ARA", "FR-ZA"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2027-02-21
+until = 2027-03-07
+areas = ["FR-NOR", "FR-PAC", "FR-GES", "FR-BRE", "FR-CVL", "FR-PDL", "FR-HDF", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2027-03-17
+until = 2027-03-29
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après troisième période", de = "Urlaub nach der dritten Periode", en = "Holidays after third period" }
+
+[[period]]
+from = 2027-04-04
+until = 2027-04-18
+areas = ["FR-IDF", "FR-OCC", "FR-ZC"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2027-04-11
+until = 2027-04-25
+areas = ["FR-BFC", "FR-NAQ", "FR-ARA", "FR-ZA"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2027-04-18
+until = 2027-05-02
+areas = ["FR-NOR", "FR-PAC", "FR-GES", "FR-BRE", "FR-CVL", "FR-PDL", "FR-HDF", "FR-ZB"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2027-05-06
+until = 2027-05-09
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Brückentage zu Christi Himmelfahrt", en = "Ascension Bridge" }
+
+[[period]]
+from = 2027-05-06
+until = 2027-05-18
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances après quatrième période", de = "Urlaub nach der vierten Periode", en = "Holidays after fourth period" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-07-03
+areas = ["FR-IDF", "FR-BFC", "FR-NOR", "FR-OCC", "FR-PAC", "FR-GES", "FR-ZC", "FR-BRE", "FR-NAQ", "FR-CVL", "FR-PDL", "FR-ARA", "FR-HDF", "FR-ZA", "FR-ZB"]
+kind = "school"
+name = { fr = "Fin des cours", de = "Unterrichtsende", en = "End of lessons" }
+
+[[period]]
+from = 2027-07-11
+until = 2027-08-15
+areas = ["FR-974"]
+kind = "school"
+name = { fr = "Vacances d'hiver austral", de = "Südwinterferien", en = "Southern winter holidays" }

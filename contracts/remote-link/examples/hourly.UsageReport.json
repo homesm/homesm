@@ -1,0 +1,17 @@
+{
+  "id": "7QXSxI9Iq8VdKYYlTFB5IA",
+  "from": 1794009600,
+  "to": 1794013200,
+  "usage": [
+    {
+      "installation": "h_7xq2m9k4c8v1z6p3t5w0r2",
+      "bytes": 73400320,
+      "connections": 41
+    },
+    {
+      "installation": "h_4wd9r1n6b3y8f5j2g7s0h4",
+      "bytes": 1048576,
+      "connections": 3
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+# The holidays of Serbia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+
+format = 1
+country = "RS"
+updated = 2026-12-30
+languages = ["sr"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Serbia"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "RS"
+name = { sr = "Србија", en = "Serbia" }
+since = 2007-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { sr = "Нова година", en = "New Year's Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "01-02"
+kind = "public"
+name = { sr = "Нова година", en = "New Year's Day" }
+
+[[day]]
+id = "orthodox_christmas_day"
+rule = "01-07"
+kind = "public"
+name = { sr = "Божић", en = "Orthodox Christmas Day" }
+
+[[day]]
+id = "statehood_day"
+rule = "02-15"
+kind = "public"
+name = { sr = "Дан државности Србије", en = "Statehood Day" }
+
+[[day]]
+id = "statehood_day_2"
+rule = "02-16"
+kind = "public"
+name = { sr = "Дан државности Србије", en = "Statehood Day" }
+
+[[day]]
+id = "good_friday"
+rule = "orthodox -2"
+kind = "public"
+name = { sr = "Велики петак", en = "Good Friday" }
+
+[[day]]
+id = "holy_saturday"
+rule = "orthodox -1"
+kind = "public"
+name = { sr = "Велика субота", en = "Holy Saturday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { sr = "Празник рада", en = "Labour Day" }
+
+[[day]]
+id = "easter_sunday"
+rule = "orthodox"
+kind = "public"
+name = { sr = "Васкрс", en = "Easter Sunday" }
+
+[[day]]
+id = "labour_day_2"
+rule = "05-02"
+kind = "public"
+name = { sr = "Празник рада", en = "Labour Day" }
+
+[[day]]
+id = "easter_monday"
+rule = "orthodox +1"
+kind = "public"
+name = { sr = "Други дан Васкрса", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { sr = "Празник рада (слободан дан)", en = "Labour Day (observed)" }
+since = 2033-01-01
+until = 2095-12-31
+
+[[day]]
+id = "labour_day_observed_2"
+rule = "table"
+dates = { 2010 = "05-03", 2011 = "05-03", 2016 = "05-03", 2021 = "05-04", 2022 = "05-03", 2027 = "05-04", 2032 = "05-04" }
+kind = "public"
+name = { sr = "Празник рада (слободан дан)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "armistice_day"
+rule = "11-11"
+kind = "public"
+name = { sr = "Дан примирја у Првом светском рату", en = "Armistice Day" }
+
+[[day]]
+id = "armistice_day_observed"
+rule = "11-12; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { sr = "Дан примирја у Првом светском рату (слободан дан)", en = "Armistice Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { sr = "Нова година (слободан дан)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "statehood_day_observed"
+rule = "02-17; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { sr = "Дан државности Србије (слободан дан)", en = "Statehood Day (observed)" }

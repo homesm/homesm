@@ -1,0 +1,264 @@
+# The holidays of Albania, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Albania
+# - https://web.archive.org/web/20250119183539/http://kqk.gov.al/sites/default/files/publikime/ligj_7651_-_per_festat_zyrtare_e_ditet_perkujtimore.pdf
+# - https://web.archive.org/web/20250119183537/https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_2024/
+# - https://web.archive.org/web/20251114070504/https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_2026/
+
+format = 1
+country = "AL"
+updated = 2026-12-30
+languages = ["sq"]
+source = "https://web.archive.org/web/20250119183539/http://kqk.gov.al/sites/default/files/publikime/ligj_7651_-_per_festat_zyrtare_e_ditet_perkujtimore.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "AL"
+name = { sq = "Shqipëri", en = "Albania" }
+since = 1993-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { sq = "Festat e Vitit të Ri", en = "New Year's Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "01-02"
+kind = "public"
+name = { sq = "Festat e Vitit të Ri", en = "New Year's Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-04; if sun,thu,fri,sat then none; if wed then -1"
+kind = "public"
+name = { sq = "Festat e Vitit të Ri (ditë pushimi e shtyrë)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "eid_al_fitr"
+rule = "table"
+dates = { 2000 = "01-08", 2001 = "12-16", 2002 = "12-05", 2003 = "11-25", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "10-13", 2008 = "10-01", 2009 = "09-20", 2010 = "09-10", 2011 = "08-30", 2012 = "08-19", 2013 = "08-08", 2014 = "07-28", 2015 = "07-17", 2016 = "07-06", 2017 = "06-25", 2018 = "06-15", 2019 = "06-04", 2020 = "05-24", 2021 = "05-13", 2022 = "05-02", 2023 = "04-21", 2024 = "04-10", 2025 = "03-30", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { sq = "Dita e Bajramit të Madh", en = "Eid al-Fitr" }
+
+[[day]]
+id = "summer_day"
+rule = "03-14"
+kind = "public"
+name = { sq = "Dita e Verës", en = "Summer Day" }
+since = 2004-01-01
+
+[[day]]
+id = "summer_day_observed"
+rule = "03-14; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { sq = "Dita e Verës (ditë pushimi e shtyrë)", en = "Summer Day (observed)" }
+since = 2004-01-01
+
+[[day]]
+id = "nowruz_day"
+rule = "03-22"
+kind = "public"
+name = { sq = "Dita e Nevruzit", en = "Nowruz Day" }
+since = 1996-01-01
+
+[[day]]
+id = "catholic_easter_sunday"
+rule = "easter"
+kind = "public"
+name = { sq = "E diela e Pashkëve Katolike", en = "Catholic Easter Sunday" }
+
+[[day]]
+id = "catholic_easter_sunday_observed"
+rule = "easter +1"
+dates = { 2008 = "03-25" }
+kind = "public"
+name = { sq = "E diela e Pashkëve Katolike (ditë pushimi e shtyrë)", en = "Catholic Easter Sunday (observed)" }
+
+[[day]]
+id = "international_workers_day"
+rule = "05-01"
+kind = "public"
+name = { sq = "Dita Ndërkombëtare e Punëtorëve", en = "International Workers' Day" }
+
+[[day]]
+id = "orthodox_easter_sunday"
+rule = "orthodox"
+kind = "public"
+name = { sq = "E diela e Pashkëve Ortodokse", en = "Orthodox Easter Sunday" }
+
+[[day]]
+id = "international_workers_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+dates = { 2022 = "05-03" }
+kind = "public"
+name = { sq = "Dita Ndërkombëtare e Punëtorëve (ditë pushimi e shtyrë)", en = "International Workers' Day (observed)" }
+
+[[day]]
+id = "orthodox_easter_sunday_observed"
+rule = "orthodox +1"
+dates = { 2000 = "05-02", 2021 = "05-04", 2027 = "05-04", 2032 = "05-04" }
+kind = "public"
+name = { sq = "E diela e Pashkëve Ortodokse (ditë pushimi e shtyrë)", en = "Orthodox Easter Sunday (observed)" }
+until = 2099-12-31
+
+[[day]]
+id = "eid_al_adha"
+rule = "table"
+dates = { 2000 = "03-16", 2001 = "03-05", 2002 = "02-22", 2003 = "02-11", 2004 = "02-01", 2005 = "01-21", 2006 = "01-10", 2007 = "12-20", 2008 = "12-08", 2009 = "11-27", 2010 = "11-16", 2011 = "11-06", 2012 = "10-26", 2013 = "10-15", 2014 = "10-04", 2015 = "09-23", 2016 = "09-11", 2017 = "09-01", 2018 = "08-21", 2019 = "08-11", 2020 = "07-31", 2021 = "07-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { sq = "Dita e Kurban Bajramit", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_adha_observed"
+rule = "table"
+dates = { 2004 = "02-02", 2007 = "01-03", 2011 = "11-07", 2014 = "10-06", 2016 = "09-12", 2019 = "08-12", 2022 = "07-11", 2024 = "06-17", 2027 = "05-17", 2030 = "04-15", 2035 = "02-19", 2038 = "01-18", 2042 = "11-25", 2045 = "10-23", 2048 = "09-21", 2050 = "08-29" }
+estimated = [2004, 2011, 2014, 2016, 2027, 2030, 2035, 2038, 2042, 2045, 2048, 2050]
+kind = "public"
+name = { sq = "Dita e Kurban Bajramit (ditë pushimi e shtyrë)", en = "Eid al-Adha (observed)" }
+
+[[day]]
+id = "mother_teresa_canonization_day"
+rule = "09-05"
+kind = "public"
+name = { sq = "Dita e Shenjtërimit të Shenjt Terezës", en = "Mother Teresa Canonization Day" }
+since = 2018-01-01
+
+[[day]]
+id = "mother_teresa_canonization_day_observed"
+rule = "09-10; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "public"
+name = { sq = "Dita e Shenjtërimit të Shenjt Terezës (ditë pushimi e shtyrë)", en = "Mother Teresa Canonization Day (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "mother_teresa_beatification_day"
+rule = "10-19"
+kind = "public"
+name = { sq = "Dita e Lumturimit të Shenjt Terezës", en = "Mother Teresa Beatification Day" }
+since = 2004-01-01
+until = 2017-12-31
+
+[[day]]
+id = "alphabet_day"
+rule = "11-22"
+kind = "public"
+name = { sq = "Dita e Alfabetit", en = "Alphabet Day" }
+since = 2024-01-01
+
+[[day]]
+id = "flag_and_independence_day"
+rule = "11-28"
+kind = "public"
+name = { sq = "Dita Flamurit dhe e Pavarësisë", en = "Flag and Independence Day" }
+
+[[day]]
+id = "liberation_day"
+rule = "11-29"
+kind = "public"
+name = { sq = "Dita e Çlirimit", en = "Liberation Day" }
+
+[[day]]
+id = "flag_and_independence_day_observed"
+rule = "11-30; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { sq = "Dita Flamurit dhe e Pavarësisë (ditë pushimi e shtyrë)", en = "Flag and Independence Day (observed)" }
+
+[[day]]
+id = "national_youth_day"
+rule = "12-08"
+kind = "public"
+name = { sq = "Dita Kombëtare e Rinisë", en = "National Youth Day" }
+since = 2009-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { sq = "Krishtlindjet", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none; if tue then -1"
+dates = { 2039 = "12-27" }
+kind = "public"
+name = { sq = "Krishtlindjet (ditë pushimi e shtyrë)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "alphabet_day_observed"
+rule = "11-23; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { sq = "Dita e Alfabetit (ditë pushimi e shtyrë)", en = "Alphabet Day (observed)" }
+since = 2025-01-01
+
+[[day]]
+id = "eid_al_adha_2"
+rule = "table"
+dates = { 2006 = "12-31", 2039 = "12-26" }
+estimated = [2006, 2039]
+kind = "public"
+name = { sq = "Dita e Kurban Bajramit", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_fitr_2"
+rule = "table"
+dates = { 2000 = "12-27", 2033 = "12-23" }
+estimated = [2000, 2033]
+kind = "public"
+name = { sq = "Dita e Bajramit të Madh", en = "Eid al-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_observed"
+rule = "table"
+dates = { 2000 = "01-10", 2001 = "12-17", 2004 = "11-15", 2007 = "10-15", 2009 = "09-21", 2012 = "08-20", 2017 = "06-26", 2020 = "05-25", 2025 = "03-31", 2028 = "02-28", 2033 = "01-04", 2035 = "12-03", 2037 = "11-09", 2040 = "10-08", 2048 = "07-13" }
+estimated = [2000, 2001, 2004, 2007, 2009, 2012, 2017, 2028, 2033, 2035, 2037, 2040, 2048]
+kind = "public"
+name = { sq = "Dita e Bajramit të Madh (ditë pushimi e shtyrë)", en = "Eid al-Fitr (observed)" }
+
+[[day]]
+id = "liberation_day_observed"
+rule = "12-01; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { sq = "Dita e Çlirimit (ditë pushimi e shtyrë)", en = "Liberation Day (observed)" }
+
+[[day]]
+id = "mother_teresa_beatification_day_observed"
+rule = "table"
+dates = { 2008 = "10-20", 2013 = "10-21", 2014 = "10-20" }
+kind = "public"
+name = { sq = "Dita e Lumturimit të Shenjt Terezës (ditë pushimi e shtyrë)", en = "Mother Teresa Beatification Day (observed)" }
+
+[[day]]
+id = "national_youth_day_observed"
+rule = "12-04; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { sq = "Dita Kombëtare e Rinisë (ditë pushimi e shtyrë)", en = "National Youth Day (observed)" }
+since = 2012-01-01
+
+[[day]]
+id = "new_years_day_observed_2"
+rule = "01-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { sq = "Festat e Vitit të Ri (ditë pushimi e shtyrë)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "nowruz_day_observed"
+rule = "03-24; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { sq = "Dita e Nevruzit (ditë pushimi e shtyrë)", en = "Nowruz Day (observed)" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2020 = "01-03", 2022 = "03-21", 2024 = "03-15" }
+kind = "public"
+name = { sq = "Ditë pushimi", en = "Public Holiday" }

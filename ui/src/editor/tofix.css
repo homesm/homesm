@@ -1,0 +1,12 @@
+/* "2 to fix" and its list (tofix.tsx). */
+/* The list of things to fix. */
+.tofix { position: relative; display: inline-flex; }
+.tofix-btn { border: 0; cursor: pointer; gap: 4px; font: inherit; font-size: 12px; font-weight: 600; }
+.tofix-list {
+  position: absolute; z-index: 30; inset-block-start: calc(100% + 6px); inset-inline-start: 0; min-inline-size: 300px; max-inline-size: min(420px, 90vw);
+  margin: 0; padding: 6px; list-style: none; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--border); box-shadow: 0 10px 30px rgb(0 0 0 / 0.16);
+}
+.tofix-item { display: flex; flex-direction: column; gap: 2px; inline-size: 100%; padding: 8px 10px; border: 0; border-radius: var(--r-md); background: none; font: inherit; text-align: start; cursor: pointer; }
+.tofix-item:hover { background: var(--surface-3); }
+.tofix-what { font-size: 13px; font-weight: 600; color: #7a4a00; }
+.tofix-where { font-size: 12px; color: var(--text-2); }

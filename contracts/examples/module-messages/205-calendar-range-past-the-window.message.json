@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 217,
+  "method": "calendar.range",
+  "params": {
+    "calendar": "link_school_4r1t",
+    "from": 1798761600000,
+    "to": 1830297600000,
+    "mode": "days",
+    "zone": "Europe/London"
+  }
+}

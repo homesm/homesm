@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 32,
+  "method": "calendar.handover",
+  "params": { "drop": ["calendar_7hd2ma", "gcal_k3m9q2"] }
+}

@@ -1,0 +1,408 @@
+/* The shell: sidebar on a desktop, bottom bar on a phone, banners, first run and sign-in. */
+
+.shell {
+  min-block-size: 100dvh;
+}
+.main {
+  outline: none;
+  padding: var(--s-4) var(--s-4) calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + var(--s-6));
+  max-inline-size: var(--content-max);
+  margin-inline: auto;
+}
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  animation: fade-in var(--t-med) var(--ease);
+}
+.center-page {
+  min-block-size: 70dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-4);
+  padding: var(--s-4);
+}
+.center {
+  text-align: center;
+}
+
+.sidebar {
+  display: none;
+}
+.bottom-nav {
+  position: fixed;
+  z-index: 20;
+  inset-inline: 0;
+  inset-block-end: 0;
+  /* Places of one width, and one whose word needs more takes it from the others. */
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(max-content, 1fr);
+  block-size: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom));
+  padding-block-end: env(safe-area-inset-bottom);
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-block-start: 1px solid var(--border);
+}
+.bottom-link {
+  flex: 1;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--text-3);
+  text-decoration: none;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+}
+.bottom-link.is-on {
+  color: var(--accent-text);
+}
+button.bottom-link {
+  border: 0;
+  padding: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+/* More's list on a phone: the rest of the person's menu, as rows. */
+.more-nav {
+  display: flex;
+  flex-direction: column;
+}
+.more-nav .nav-badge {
+  position: static;
+}
+.bottom-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: 56px;
+  block-size: 30px;
+  border-radius: var(--r-full);
+  transition: background-color var(--t-fast) var(--ease);
+}
+.bottom-link.is-on .bottom-icon {
+  background: var(--accent-soft);
+}
+/* At 360 px a place is 72 px, and "Automatisation" needs 84. */
+.bottom-label {
+  max-inline-size: 24vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nav-badge {
+  min-inline-size: 18px;
+  block-size: 18px;
+  padding: 0 5px;
+  border-radius: var(--r-full);
+  background: var(--danger);
+  color: #fff;
+  font-size: 11px;
+  font-weight: var(--fw-bold);
+  line-height: 18px;
+  text-align: center;
+}
+.bottom-icon .nav-badge {
+  position: absolute;
+  inset-block-start: -4px;
+  inset-inline-end: 6px;
+}
+
+@media (min-width: 900px) {
+  .shell {
+    display: grid;
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  }
+  .bottom-nav {
+    display: none;
+  }
+  .main {
+    padding: var(--s-5) var(--s-6) var(--s-7);
+    inline-size: 100%;
+  }
+  .sidebar {
+    position: sticky;
+    inset-block-start: 0;
+    block-size: 100dvh;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-4);
+    padding: var(--s-4) var(--s-3);
+    border-inline-end: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .toasts {
+    inset-block-end: var(--s-5);
+  }
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2);
+  color: inherit;
+  text-decoration: none;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.brand-name {
+  font-weight: var(--fw-semibold);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.brand-sub {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-block-size: var(--tap);
+  padding: 0 var(--s-3);
+  border-radius: var(--r-md);
+  color: var(--text-2);
+  text-decoration: none;
+  font-weight: var(--fw-medium);
+}
+.nav-link:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+.nav-link.is-on {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.nav-link .nav-badge {
+  margin-inline-start: auto;
+}
+.sidebar-foot {
+  margin-block-start: auto;
+  padding-block-start: var(--s-2);
+}
+.sidebar-me {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-block-size: var(--tap);
+  padding: 0 var(--s-3);
+  border-radius: var(--r-md);
+  color: var(--text-2);
+  text-decoration: none;
+}
+.sidebar-me:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+.sidebar-me.is-on {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.sidebar-me-name {
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Folding the menu (A46): a button at its foot; folded, icons only, each named when pointed at */
+.sidebar-fold {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  inline-size: 100%;
+  min-block-size: var(--tap);
+  margin-block-start: 2px;
+  padding: 0 var(--s-3);
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--text-3);
+  font: inherit;
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+.sidebar-fold:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+@media (min-width: 900px) {
+  .shell.is-folded {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+  .shell.is-folded .sidebar {
+    padding-inline: var(--s-2);
+    align-items: center;
+  }
+  .shell.is-folded .brand {
+    padding-inline: 0;
+  }
+  .shell.is-folded .brand-text,
+  .shell.is-folded .nav-label,
+  .shell.is-folded .sidebar-me-name {
+    display: none;
+  }
+  .shell.is-folded .nav-link,
+  .shell.is-folded .sidebar-me,
+  .shell.is-folded .sidebar-fold {
+    position: relative;
+    justify-content: center;
+    inline-size: var(--tap);
+    padding: 0;
+  }
+  .shell.is-folded .nav-link .nav-badge {
+    position: absolute;
+    inset-block-start: 2px;
+    inset-inline-end: 0;
+    margin: 0;
+  }
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  padding: var(--s-2) var(--s-4);
+  border-radius: var(--r-md);
+  margin-block-end: var(--s-4);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  animation: fade-in var(--t-med) var(--ease);
+}
+.banner > span:not(.spinner) {
+  flex: 1;
+}
+
+/* First run and sign-in */
+.setup-card,
+.signin {
+  inline-size: min(520px, 100%);
+  padding: var(--s-5);
+  gap: var(--s-4);
+}
+@media (max-width: 599px) {
+  .setup-card,
+  .signin {
+    padding: var(--s-4);
+  }
+}
+.setup-head {
+  display: flex;
+  gap: var(--s-3);
+  align-items: flex-start;
+}
+.setup-head .logo {
+  flex: none;
+  margin-block-start: 2px;
+}
+.setup-title {
+  font-size: var(--fs-2xl);
+}
+.steps {
+  display: flex;
+  gap: var(--s-2);
+  counter-reset: step;
+}
+.steps li {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding-block-end: var(--s-2);
+  border-block-end: 3px solid var(--border);
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+  min-inline-size: 0;
+}
+.steps li.is-on {
+  border-color: var(--accent);
+  color: var(--text);
+  font-weight: var(--fw-semibold);
+}
+.steps li.is-done {
+  border-color: var(--accent-soft-2);
+}
+.step-dot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 22px;
+  block-size: 22px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  font-size: var(--fs-xs);
+}
+.steps li.is-on .step-dot,
+.steps li.is-done .step-dot {
+  background: var(--accent);
+  color: var(--text-on-accent);
+}
+.step-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.setup-summary {
+  padding: var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.link-btn {
+  border: 0;
+  background: none;
+  padding: 4px 6px;
+  color: var(--accent-text);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* The home switcher of Multihome, above every page. */
+.home-bar {
+  display: flex;
+  margin-block-end: var(--s-3);
+}
+.home-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: 36px;
+  max-inline-size: 100%;
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  background: var(--surface);
+  color: var(--text-2);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+}
+.home-switch:hover {
+  background: var(--surface-3);
+}
+.home-bar.is-away .home-switch {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.home-switch-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

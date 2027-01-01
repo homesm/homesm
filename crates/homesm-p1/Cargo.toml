@@ -1,0 +1,40 @@
+[package]
+name = "homesm-p1"
+description = "HomeSM: the P1 smart meter reader (DSMR and e-MUCS telegrams over a USB cable or a network bridge, and HomeWizard's P1 meter over its local API)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+# The module kit, with HTTP to machines on the home network (`local`): HomeWizard's local API.
+homesm-modkit = { workspace = true, features = ["https"] }
+# The cable to the meter: 115,200 baud 8N1, or 9,600 baud 7E1.
+homesm-serial.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# The end-to-end tests act as the core: a WebSocket client on the module's endpoint.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+# HomeWizard's API v2 of the tests' own, over HTTPS: its certificate and its server side.
+rcgen.workspace = true
+homesm-tls.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+
+# The end-to-end test's meter on a cable is a pseudo-terminal.
+[target.'cfg(unix)'.dev-dependencies]
+nix = { workspace = true, features = ["term", "fs"] }
+
+[lints]
+workspace = true

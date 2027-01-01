@@ -1,0 +1,283 @@
+# The holidays of Gambia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Gambia
+# - https://web.archive.org/web/20230610113952/https://www.visitthegambia.gm/public-holidays/
+# - https://web.archive.org/web/20250803084358/https://www.op.gov.gm/media-advisory-public-holidays
+
+format = 1
+country = "GM"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250803084358/https://www.op.gov.gm/media-advisory-public-holidays"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GM"
+name = { en = "Gambia" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "independence_day"
+rule = "02-18"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "lialat_ul_qadr"
+rule = "table"
+dates = { 2000 = "01-04", 2001 = "12-12", 2002 = "12-02", 2003 = "11-21", 2004 = "11-10", 2005 = "10-30", 2006 = "10-20", 2007 = "10-09", 2008 = "09-27", 2009 = "09-17", 2010 = "09-06", 2011 = "08-27", 2012 = "08-15", 2013 = "08-04", 2014 = "07-24", 2015 = "07-14", 2016 = "07-03", 2017 = "06-22", 2018 = "06-11", 2019 = "06-01", 2020 = "05-20", 2021 = "05-09", 2022 = "04-29", 2023 = "04-18", 2024 = "04-06", 2025 = "03-27", 2026 = "03-16", 2027 = "03-06", 2028 = "02-23", 2029 = "02-11", 2030 = "01-31", 2031 = "01-21", 2032 = "01-10", 2033 = "12-19", 2034 = "12-08", 2035 = "11-27", 2036 = "11-15", 2037 = "11-05", 2038 = "10-26", 2039 = "10-15", 2040 = "10-03", 2041 = "09-23", 2042 = "09-12", 2043 = "09-01", 2044 = "08-21", 2045 = "08-10", 2046 = "07-31", 2047 = "07-20", 2048 = "07-08", 2049 = "06-28", 2050 = "06-17" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Lialat-Ul-Qadr" }
+
+[[day]]
+id = "lialat_ul_qadr_observed"
+rule = "table"
+dates = { 2021 = "05-10", 2024 = "04-08", 2027 = "03-08", 2029 = "02-12", 2032 = "01-12", 2036 = "11-17", 2039 = "10-17", 2044 = "08-22", 2047 = "07-22" }
+estimated = [2027, 2029, 2032, 2036, 2039, 2044, 2047]
+kind = "public"
+name = { en = "Lialat-Ul-Qadr (observed)" }
+
+[[day]]
+id = "koriteh"
+rule = "table"
+dates = { 2000 = "01-08", 2001 = "12-16", 2002 = "12-05", 2003 = "11-25", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "10-13", 2008 = "10-01", 2009 = "09-20", 2010 = "09-10", 2011 = "08-30", 2012 = "08-19", 2013 = "08-08", 2014 = "07-28", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-04", 2020 = "05-23", 2021 = "05-13", 2022 = "05-02", 2023 = "04-21", 2024 = "04-10", 2025 = "03-30", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Koriteh" }
+
+[[day]]
+id = "koriteh_2"
+rule = "table"
+dates = { 2000 = "12-27", 2021 = "05-14", 2022 = "05-03", 2023 = "04-22", 2024 = "04-11", 2025 = "03-31", 2026 = "03-21", 2027 = "03-10", 2028 = "02-27", 2029 = "02-15", 2030 = "02-05", 2031 = "01-25", 2032 = "01-15", 2033 = "01-03", 2034 = "12-13", 2035 = "12-02", 2036 = "11-20", 2037 = "11-09", 2038 = "10-30", 2039 = "10-20", 2040 = "10-08", 2041 = "09-27", 2042 = "09-16", 2043 = "09-05", 2044 = "08-25", 2045 = "08-15", 2046 = "08-04", 2047 = "07-25", 2048 = "07-13", 2049 = "07-02", 2050 = "06-21" }
+estimated = [2000, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Koriteh" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { en = "Labour Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "tobaski"
+rule = "table"
+dates = { 2000 = "03-16", 2001 = "03-05", 2002 = "02-22", 2003 = "02-11", 2004 = "02-01", 2005 = "01-21", 2006 = "01-10", 2007 = "12-20", 2008 = "12-08", 2009 = "11-27", 2010 = "11-16", 2011 = "11-06", 2012 = "10-26", 2013 = "10-15", 2014 = "10-04", 2015 = "09-24", 2016 = "09-13", 2017 = "09-02", 2018 = "08-22", 2019 = "08-11", 2020 = "07-31", 2021 = "07-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Tobaski" }
+
+[[day]]
+id = "tobaski_2"
+rule = "table"
+dates = { 2006 = "12-31", 2021 = "07-21", 2022 = "07-10", 2023 = "06-29", 2024 = "06-17", 2025 = "06-07", 2026 = "05-28", 2027 = "05-17", 2028 = "05-06", 2029 = "04-25", 2030 = "04-14", 2031 = "04-03", 2032 = "03-23", 2033 = "03-12", 2034 = "03-02", 2035 = "02-19", 2036 = "02-08", 2037 = "01-27", 2038 = "01-17", 2039 = "01-06", 2040 = "12-15", 2041 = "12-05", 2042 = "11-24", 2043 = "11-13", 2044 = "11-01", 2045 = "10-22", 2046 = "10-11", 2047 = "10-01", 2048 = "09-20", 2049 = "09-09", 2050 = "08-29" }
+estimated = [2006, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Tobaski" }
+
+[[day]]
+id = "africa_liberation_day"
+rule = "05-25"
+kind = "public"
+name = { en = "Africa Liberation Day" }
+
+[[day]]
+id = "yawmul_ashura"
+rule = "table"
+dates = { 2000 = "04-15", 2001 = "04-04", 2002 = "03-24", 2003 = "03-13", 2004 = "03-01", 2005 = "02-19", 2006 = "02-09", 2007 = "01-29", 2008 = "01-19", 2009 = "01-07", 2010 = "12-16", 2011 = "12-05", 2012 = "11-24", 2013 = "11-13", 2014 = "11-03", 2015 = "10-24", 2016 = "10-12", 2017 = "10-01", 2018 = "09-20", 2019 = "09-10", 2020 = "08-29", 2021 = "08-19", 2022 = "08-08", 2023 = "07-28", 2024 = "07-16", 2025 = "07-05", 2026 = "06-25", 2027 = "06-15", 2028 = "06-03", 2029 = "05-23", 2030 = "05-12", 2031 = "05-02", 2032 = "04-20", 2033 = "04-10", 2034 = "03-30", 2035 = "03-20", 2036 = "03-08", 2037 = "02-25", 2038 = "02-14", 2039 = "02-04", 2040 = "01-24", 2041 = "01-13", 2042 = "01-02", 2043 = "12-12", 2044 = "11-30", 2045 = "11-19", 2046 = "11-09", 2047 = "10-29", 2048 = "10-18", 2049 = "10-07", 2050 = "09-26" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Yawmul Ashura" }
+
+[[day]]
+id = "july_22_revolution_day"
+rule = "07-22"
+kind = "public"
+name = { en = "July 22 Revolution Day" }
+
+[[day]]
+id = "mawlid_nabi"
+rule = "table"
+dates = { 2000 = "06-14", 2001 = "06-04", 2002 = "05-24", 2003 = "05-13", 2004 = "05-01", 2005 = "04-21", 2006 = "04-10", 2007 = "03-31", 2008 = "03-20", 2009 = "03-09", 2010 = "02-26", 2011 = "02-15", 2012 = "02-04", 2013 = "01-24", 2014 = "01-13", 2015 = "01-03", 2016 = "12-12", 2017 = "12-01", 2018 = "11-21", 2019 = "11-09", 2020 = "10-29", 2021 = "10-19", 2022 = "10-08", 2023 = "09-28", 2024 = "09-16", 2025 = "09-04", 2026 = "08-25", 2027 = "08-14", 2028 = "08-03", 2029 = "07-24", 2030 = "07-13", 2031 = "07-02", 2032 = "06-20", 2033 = "06-09", 2034 = "05-30", 2035 = "05-20", 2036 = "05-08", 2037 = "04-28", 2038 = "04-17", 2039 = "04-06", 2040 = "03-25", 2041 = "03-15", 2042 = "03-04", 2043 = "02-22", 2044 = "02-11", 2045 = "01-30", 2046 = "01-19", 2047 = "01-08", 2048 = "12-18", 2049 = "12-07", 2050 = "11-26" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Mawlid Nabi" }
+
+[[day]]
+id = "feast_of_the_assumption"
+rule = "08-15"
+kind = "public"
+name = { en = "Feast of the Assumption" }
+
+[[day]]
+id = "feast_of_the_assumption_observed"
+rule = "08-14; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { en = "Feast of the Assumption (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "mawlid_nabi_observed"
+rule = "table"
+dates = { 2022 = "10-10", 2027 = "08-16", 2030 = "07-15", 2032 = "06-21", 2035 = "05-21", 2038 = "04-19", 2040 = "03-26", 2043 = "02-23", 2047 = "12-30", 2050 = "11-28" }
+estimated = [2027, 2030, 2032, 2035, 2038, 2040, 2043, 2047, 2050]
+kind = "public"
+name = { en = "Mawlid Nabi (observed)" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "africa_liberation_day_observed"
+rule = "05-31; if sun,mon,tue,wed,thu then none; if fri,sat then previous mon"
+kind = "public"
+name = { en = "Africa Liberation Day (observed)" }
+since = 2024-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "02-14; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "july_22_revolution_day_observed"
+rule = "07-27; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "public"
+name = { en = "July 22 Revolution Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "koriteh_3"
+rule = "table"
+dates = { 2033 = "12-23" }
+estimated = [2033]
+kind = "public"
+name = { en = "Koriteh" }
+
+[[day]]
+id = "koriteh_4"
+rule = "table"
+dates = { 2033 = "12-24" }
+estimated = [2033]
+kind = "public"
+name = { en = "Koriteh" }
+
+[[day]]
+id = "koriteh_observed"
+rule = "table"
+dates = { 2023 = "04-24", 2026 = "03-23", 2028 = "02-28", 2031 = "01-27", 2033 = "12-26", 2035 = "12-03", 2038 = "11-01", 2043 = "09-07", 2046 = "08-06" }
+estimated = [2026, 2028, 2031, 2033, 2035, 2038, 2043, 2046]
+kind = "public"
+name = { en = "Koriteh (observed)" }
+
+[[day]]
+id = "lialat_ul_qadr_2"
+rule = "table"
+dates = { 2000 = "12-23", 2032 = "12-30" }
+estimated = [2000, 2032]
+kind = "public"
+name = { en = "Lialat-Ul-Qadr" }
+
+[[day]]
+id = "mawlid_nabi_2"
+rule = "table"
+dates = { 2015 = "12-23", 2047 = "12-29" }
+estimated = [2015, 2047]
+kind = "public"
+name = { en = "Mawlid Nabi" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+since = 2022-01-01
+
+[[day]]
+id = "tobaski_3"
+rule = "table"
+dates = { 2039 = "12-26" }
+estimated = [2039]
+kind = "public"
+name = { en = "Tobaski" }
+
+[[day]]
+id = "tobaski_4"
+rule = "table"
+dates = { 2039 = "12-27" }
+estimated = [2039]
+kind = "public"
+name = { en = "Tobaski" }
+
+[[day]]
+id = "tobaski_observed"
+rule = "table"
+dates = { 2022 = "07-11", 2025 = "06-09", 2028 = "05-08", 2030 = "04-15", 2033 = "03-14", 2038 = "01-18", 2040 = "12-17", 2045 = "10-23", 2048 = "09-21" }
+estimated = [2028, 2030, 2033, 2038, 2040, 2045, 2048]
+kind = "public"
+name = { en = "Tobaski (observed)" }
+
+[[day]]
+id = "yawmul_ashura_2"
+rule = "table"
+dates = { 2009 = "12-27", 2042 = "12-23" }
+estimated = [2009, 2042]
+kind = "public"
+name = { en = "Yawmul Ashura" }
+
+[[day]]
+id = "yawmul_ashura_observed"
+rule = "table"
+dates = { 2025 = "07-07", 2028 = "06-05", 2030 = "05-13", 2033 = "04-11", 2036 = "03-10", 2038 = "02-15", 2041 = "01-14", 2043 = "12-14", 2045 = "11-20", 2048 = "10-19" }
+estimated = [2028, 2030, 2033, 2036, 2038, 2041, 2043, 2045, 2048]
+kind = "public"
+name = { en = "Yawmul Ashura (observed)" }

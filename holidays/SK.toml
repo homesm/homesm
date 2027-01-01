@@ -1,0 +1,211 @@
+# The public holidays of Slovakia, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# law's versions as Slov-Lex keeps them (act 241/1993): 17 November a state
+# holiday and a day off from 15 November 2001 (act 442/2001), and no day off
+# from 1 November 2025 (act 261/2025); 30 October 2018 a state holiday of that
+# year (section 4a); in 2026 neither 8 May nor 15 September a day off
+# (section 4b).
+
+format = 1
+country = "SK"
+updated = 2026-12-30
+languages = ["sk"]
+source = "https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1993/241/"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "SK"
+name = { en = "Slovakia", sk = "Slovensko" }
+
+[[area]]
+id = "SK-BC"
+name = { sk = "Banskobystrický kraj", en = "Banská Bystrica" }
+
+[[area]]
+id = "SK-BL"
+name = { sk = "Bratislavský kraj", en = "Bratislava" }
+
+[[area]]
+id = "SK-KI"
+name = { sk = "Košický kraj", en = "Košice" }
+
+[[area]]
+id = "SK-NI"
+name = { sk = "Nitriansky kraj", en = "Nitra" }
+
+[[area]]
+id = "SK-PV"
+name = { sk = "Prešovský kraj", en = "Prešov" }
+
+[[area]]
+id = "SK-TA"
+name = { sk = "Trnavský kraj", en = "Trnava" }
+
+[[area]]
+id = "SK-TC"
+name = { sk = "Trenčiansky kraj", en = "Trenčín" }
+
+[[area]]
+id = "SK-ZI"
+name = { sk = "Žilinský kraj", en = "Žilina" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { sk = "Deň vzniku Slovenskej republiky", en = "Day of the Establishment of the Slovak Republic" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { sk = "Zjavenie Pána", en = "Epiphany" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { sk = "Veľký piatok", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { sk = "Veľkonočný pondelok", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { sk = "Sviatok práce", en = "Labour Day" }
+
+[[day]]
+id = "victory_day"
+rule = "05-08"
+kind = "public"
+name = { sk = "Deň víťazstva nad fašizmom", en = "Day of Victory over Fascism" }
+dates = { 2026 = false }
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html"
+
+[[day]]
+id = "victory_day_worked"
+rule = "table"
+dates = { 2026 = "05-08" }
+kind = "observance"
+name = { sk = "Deň víťazstva nad fašizmom", en = "Day of Victory over Fascism" }
+note = { en = "No day off in 2026", sk = "V roku 2026 nie je dňom pracovného pokoja" }
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html"
+
+[[day]]
+id = "cyril_methodius"
+rule = "07-05"
+kind = "public"
+name = { sk = "Sviatok svätého Cyrila a Metoda", en = "Saints Cyril and Methodius Day" }
+
+[[day]]
+id = "uprising_day"
+rule = "08-29"
+kind = "public"
+name = { sk = "Výročie Slovenského národného povstania", en = "Slovak National Uprising Anniversary" }
+
+[[day]]
+id = "constitution_day"
+rule = "09-01"
+kind = "public"
+name = { sk = "Deň Ústavy Slovenskej republiky", en = "Constitution Day" }
+until = 2023-12-31
+
+[[day]]
+id = "constitution_day_2"
+rule = "09-01"
+kind = "observance"
+name = { sk = "Deň Ústavy Slovenskej republiky", en = "Constitution Day" }
+since = 2024-01-01
+
+[[day]]
+id = "our_lady_of_sorrows"
+rule = "09-15"
+kind = "public"
+name = { sk = "Sedembolestná Panna Mária", en = "Day of Our Lady of the Seven Sorrows" }
+dates = { 2026 = false }
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html"
+
+[[day]]
+id = "our_lady_of_sorrows_worked"
+rule = "table"
+dates = { 2026 = "09-15" }
+kind = "observance"
+name = { sk = "Sedembolestná Panna Mária", en = "Day of Our Lady of the Seven Sorrows" }
+note = { en = "No day off in 2026", sk = "V roku 2026 nie je dňom pracovného pokoja" }
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html"
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { sk = "Sviatok všetkých svätých", en = "All Saints’ Day" }
+
+[[day]]
+id = "freedom_day"
+rule = "11-17"
+kind = "public"
+name = { sk = "Deň boja za slobodu a demokraciu", en = "Struggle for Freedom and Democracy Day" }
+since = 2001-11-15
+until = 2025-10-31
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20011115.html"
+
+[[day]]
+id = "freedom_day_2"
+rule = "11-17"
+kind = "observance"
+name = { sk = "Deň boja za slobodu a demokraciu", en = "Struggle for Freedom and Democracy Day" }
+since = 2025-11-01
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html"
+
+[[day]]
+id = "declaration_2018"
+rule = "table"
+dates = { 2018 = "10-30" }
+kind = "public"
+name = { sk = "Výročie Deklarácie slovenského národa", en = "Anniversary of the Declaration of the Slovak Nation" }
+source = "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20240101.html"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { sk = "Štedrý deň", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { sk = "Prvý sviatok vianočný", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { sk = "Druhý sviatok vianočný", en = "Second Day of Christmas" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { sk = "Deň matiek", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { sk = "Deň otcov", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "day_of_the_establishment_of_the_independent"
+rule = "10-28"
+kind = "observance"
+name = { sk = "Deň vzniku samostatného česko-slovenského štátu", en = "Day of the Establishment of the Independent Czech-Slovak State" }
+since = 2021-01-01
+source = "https://web.archive.org/web/20250413192257/https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1993/241/"

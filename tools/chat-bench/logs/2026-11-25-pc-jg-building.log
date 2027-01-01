@@ -1,0 +1,17 @@
+chat-bench building on 9814621e81d1, 2026-11-25T23:36:05.357Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 56 % busy in the 5 s before
+  this script from commit 19d793a with changes; the chat build /target/chat-bench/bin/homesm-chat-jg, the build before /target/chat-bench/bin/homesm-base-p1
+== at the limits: a building of 25 flats, 64 connections open (8 people in each of 8 flats); chat never on, then on in those flats
+  building: 25 flats, people of the installation: 500
+  building, chat never on, 64 connections: RssAnon 13344, 13332, 13356 KiB
+  building, chat on: 64 connections, chat files open 4 [p_flat_5 p_flat_6 p_flat_7 p_flat_8], frames on a connection 57, any closed: false
+  building, chat on: 64 connections, chat files open 4 [p_flat_5 p_flat_6 p_flat_7 p_flat_8], frames on a connection 56, any closed: false
+  building, chat on: 64 connections, chat files open 4 [p_flat_5 p_flat_6 p_flat_7 p_flat_8], frames on a connection 56, any closed: false
+  building, chat on in 8 flats, 64 connections: RssAnon after subscribing 15144, 15696, 16016 KiB; after writing 15248, 15820, 16104 KiB
+  FIGURE at the limits, subscribed: a building of 500 people with a sign-in, 64 connections holding their overview, badge and Family, chat on in 8 flats: RssAnon less chat never on (medians of 3 starts): 2352.0 KiB | target at most 1 MiB (1,024 KiB) more | MISSES
+  FIGURE at the limits, in use: the same after each of the 64 wrote 2 messages of 200 characters in their flat's Family: 2476.0 KiB | target at most 1 MiB (1,024 KiB) more | MISSES
+  FIGURE at the limits: chat files open at once, 8 flats writing in turn: 4 | target at most 4 | meets
+== figures
+  MISSES   at the limits, subscribed: a building of 500 people with a sign-in, 64 connections holding their overview, badge and Family, chat on in 8 flats: RssAnon less chat never on (medians of 3 starts): 2352.0 KiB (target at most 1 MiB (1,024 KiB) more)
+  MISSES   at the limits, in use: the same after each of the 64 wrote 2 messages of 200 characters in their flat's Family: 2476.0 KiB (target at most 1 MiB (1,024 KiB) more)
+  meets    at the limits: chat files open at once, 8 flats writing in turn: 4 (target at most 4)

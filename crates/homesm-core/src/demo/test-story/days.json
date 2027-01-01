@@ -1,0 +1,45 @@
+[
+  { "at": "-40d 18:00", "as": "ben", "do": [
+    { "method": "POST", "path": "/lists", "body": { "name": "Shopping" }, "keep": "shop" },
+    { "method": "POST", "path": "/lists/{shop}/items", "body": { "text": "Milk and {{braces}}", "due": "@day:next sat+1w" }, "keep": "milk" }
+  ] },
+  { "at": "last thu-1w 09:05", "as": "amy", "do": [
+    { "method": "PATCH", "path": "/lists/{shop}/items/{milk}", "body": { "text": "Milk" } }
+  ] },
+  { "at": "last sat 11:00", "on": "school", "do": [
+    { "method": "POST", "path": "/lists/{shop}/items", "body": { "text": "Never: there is no school all year" } }
+  ] },
+  { "at": "last sat 11:30", "on": ["no_school", "sat,sun"], "do": [
+    { "method": "POST", "path": "/lists/{shop}/items", "body": { "text": "On a Saturday" } }
+  ] },
+  { "at": "-2d 20:00", "as": "ben", "do": [
+    { "run": "scenes/resting" },
+    { "home": "cabin", "method": "POST", "path": "/lists", "body": { "name": "Cabin jobs" } },
+    { "optional": true, "method": "POST", "path": "/lists/nothing/items", "body": { "text": "Refused, and passed over" }, "keep": "never_made" }
+  ] },
+  { "at": "-2d 21:00", "as": "ben", "do": [
+    { "method": "PATCH", "path": "/places/{living}", "body": { "name": "Lounge" } },
+    { "method": "GET", "path": "/changes?limit=1", "keep": "renamed" },
+    { "method": "POST", "path": "/changes/{renamed.entries.0.id}/undo" }
+  ] },
+  { "at": "-2d 22:00", "do": [
+    { "run": "rules/light_for_a_while", "trigger": "leak", "facts": { "value": { "bool": true } } },
+    { "run": "rules/never", "trigger": "leak", "ends": "condition" },
+    { "optional": true, "method": "POST", "path": "/lists/{never_made}/items", "body": { "text": "Passed over with the entry that kept it" } }
+  ] },
+  { "at": "-1d 07:30", "as": "ben", "do": [
+    { "method": "POST", "path": "/devices/sim:lamp/command", "body": { "part": "main", "capability": "onoff", "command": "turn_on" } }
+  ] },
+  { "at": "-1d 08:00", "do": [
+    { "read": "notifications" },
+    { "run": "routines/tell" },
+    { "home": "cabin", "run": "routines/cold" },
+    { "read": "notifications", "but": [{ "title": "Holiday" }, { "title": "Parcel", "message": "Another one" }, { "home": "{home}", "importance": "high" }] }
+  ] },
+  { "at": "-0d 00:00", "or": "-1d", "do": [
+    { "method": "POST", "path": "/lists/{shop}/items", "body": { "text": "Early today" } }
+  ] },
+  { "at": "-0d 23:59", "do": [
+    { "method": "POST", "path": "/lists/{shop}/items", "body": { "text": "Late today" } }
+  ] }
+]

@@ -1,0 +1,651 @@
+# The holidays of Canada, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Canada
+# - https://web.archive.org/web/20130703014214/http://www.hrsdc.gc.ca/eng/labour/overviews/employment_standards/holidays.shtml
+# - https://web.archive.org/web/20250330082640/https://www.alberta.ca/alberta-general-holidays
+# - https://web.archive.org/web/20250403044407/https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays
+# - https://web.archive.org/web/20250427131243/https://web2.gov.mb.ca/laws/statutes/ccsm/r120e.php
+# - https://web.archive.org/web/20240714223654/https://web2.gov.mb.ca/bills/43-1/b004e.php
+# - https://web.archive.org/web/20260214144101/https://www2.gnb.ca/content/gnb/en/departments/elg/local_government/content/governance/content/days_of_rest_act.html
+# - https://web.archive.org/web/20260814113906/https://www.ontario.ca/laws/statute/00e41
+# - https://web.archive.org/web/20250906045854/https://www.ontario.ca/document/ontario-gazette-volume-140-issue-43-october-27-2007
+# - https://web.archive.org/web/20250405170509/https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays
+# - https://web.archive.org/web/20260312101221/https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1?langcont=en#se:60
+# - https://archive.org/details/nunavut-day-designated-as-a-general-holiday-start-date
+# - https://web.archive.org/web/20250122122256/https://www.warmuseum.ca/firstworldwar/history/after-the-war/remembrance/remembrance-day/
+# - https://web.archive.org/web/20250428153936/https://www.thecanadianencyclopedia.ca/en/article/thanksgiving-day
+# - https://web.archive.org/web/20250428154427/https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?idnumber=9326&app=diawlmking&ecopy=80003QJW
+# - https://web.archive.org/web/20240915001506/https://www.britannica.com/topic/Victoria-Day
+# - https://web.archive.org/web/20160623071755/http://www.daair.gov.nt.ca/_live/pages/wpPages/National_Aboriginal_Day.aspx
+
+format = 1
+country = "CA"
+updated = 2026-12-30
+languages = ["en", "fr"]
+source = "https://web.archive.org/web/20250403044407/https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "CA"
+name = { en = "Canada", fr = "Canada" }
+
+[[area]]
+id = "CA-AB"
+name = { en = "Alberta", fr = "Alberta" }
+
+[[area]]
+id = "CA-BC"
+name = { en = "British Columbia", fr = "Colombie-Britannique" }
+
+[[area]]
+id = "CA-MB"
+name = { en = "Manitoba", fr = "Manitoba" }
+
+[[area]]
+id = "CA-NB"
+name = { en = "New Brunswick", fr = "Nouveau-Brunswick" }
+
+[[area]]
+id = "CA-NL"
+name = { en = "Newfoundland and Labrador", fr = "Terre-Neuve-et-Labrador" }
+
+[[area]]
+id = "CA-NS"
+name = { en = "Nova Scotia", fr = "Nouvelle-Écosse" }
+
+[[area]]
+id = "CA-NT"
+name = { en = "Northwest Territories", fr = "Territoires du Nord-Ouest" }
+
+[[area]]
+id = "CA-NU"
+name = { en = "Nunavut", fr = "Nunavut" }
+
+[[area]]
+id = "CA-ON"
+name = { en = "Ontario", fr = "Ontario" }
+
+[[area]]
+id = "CA-PE"
+name = { en = "Prince Edward Island", fr = "Île-du-Prince-Édouard" }
+
+[[area]]
+id = "CA-QC"
+name = { en = "Quebec", fr = "Québec" }
+
+[[area]]
+id = "CA-SK"
+name = { en = "Saskatchewan", fr = "Saskatchewan" }
+
+[[area]]
+id = "CA-YT"
+name = { en = "Yukon", fr = "Yukon" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day", fr = "Jour de l'an" }
+
+[[day]]
+id = "bc_family_day"
+rule = "mon <= 02-14"
+kind = "public"
+areas = ["CA-BC"]
+name = { en = "Family Day", fr = "Fête de la famille" }
+since = 2013-01-01
+until = 2018-12-31
+
+[[day]]
+id = "ab_family_day"
+rule = "3rd mon in feb"
+kind = "public"
+areas = ["CA-AB"]
+name = { en = "Family Day", fr = "Fête de la famille" }
+since = 1990-01-01
+until = 2006-12-31
+
+[[day]]
+id = "family_day_2"
+rule = "02-15; if sun,tue,wed,fri,sat then next mon"
+kind = "public"
+areas = ["CA-AB", "CA-ON", "CA-SK"]
+name = { en = "Family Day", fr = "Fête de la famille" }
+since = 2008-01-01
+until = 2017-12-31
+
+[[day]]
+id = "family_day_4"
+rule = "3rd mon in feb"
+kind = "public"
+areas = ["CA-AB", "CA-BC", "CA-NB", "CA-ON", "CA-SK"]
+name = { en = "Family Day", fr = "Fête de la famille" }
+since = 2019-01-01
+
+[[day]]
+id = "mb_louis_riel_day"
+rule = "3rd mon in feb"
+kind = "public"
+areas = ["CA-MB"]
+name = { en = "Louis Riel Day", fr = "Journée Louis Riel" }
+since = 2008-01-01
+
+[[day]]
+id = "ns_heritage_day"
+rule = "3rd mon in feb"
+kind = "public"
+areas = ["CA-NS"]
+name = { en = "Heritage Day", fr = "Fête du Patrimoine" }
+since = 2015-01-01
+
+[[day]]
+id = "pe_islander_day"
+rule = "3rd mon in feb"
+kind = "public"
+areas = ["CA-PE"]
+name = { en = "Islander Day", fr = "Fête des Insulaires" }
+since = 2010-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday", fr = "Vendredi saint" }
+
+[[day]]
+id = "qc_national_patriots_day"
+rule = "mon >= 05-18"
+kind = "public"
+areas = ["CA-QC"]
+name = { en = "National Patriots' Day", fr = "Journée nationale des patriotes" }
+since = 2003-01-01
+
+[[day]]
+id = "victoria_day"
+rule = "mon >= 05-18"
+kind = "public"
+areas = ["CA-AB", "CA-BC", "CA-MB", "CA-NT", "CA-NU", "CA-ON", "CA-SK", "CA-YT"]
+name = { en = "Victoria Day", fr = "Fête de la Reine" }
+
+[[day]]
+id = "national_aboriginal_day"
+rule = "06-21"
+kind = "public"
+areas = ["CA-NT", "CA-YT"]
+name = { en = "National Aboriginal Day", fr = "Journée nationale des Autochtones" }
+since = 2017-01-01
+
+[[day]]
+id = "nt_national_aboriginal_day"
+rule = "06-21"
+kind = "public"
+areas = ["CA-NT"]
+name = { en = "National Aboriginal Day", fr = "Journée nationale des Autochtones" }
+since = 2001-01-01
+until = 2016-12-31
+
+[[day]]
+id = "qc_saint_jean_baptiste_day"
+rule = "06-24"
+kind = "public"
+areas = ["CA-QC"]
+name = { en = "Saint Jean Baptiste Day", fr = "Fête nationale du Québec" }
+
+[[day]]
+id = "canada_day"
+rule = "07-01"
+kind = "public"
+name = { en = "Canada Day", fr = "Fête du Canada" }
+since = 1983-01-01
+
+[[day]]
+id = "nl_memorial_day"
+rule = "07-01"
+kind = "public"
+areas = ["CA-NL"]
+name = { en = "Memorial Day", fr = "Jour de mémorial" }
+
+[[day]]
+id = "nu_nunavut_day"
+rule = "07-09"
+kind = "public"
+areas = ["CA-NU"]
+name = { en = "Nunavut Day", fr = "Jour du Nunavut" }
+since = 2020-01-01
+
+[[day]]
+id = "bc_british_columbia_day"
+rule = "1st mon in aug"
+kind = "public"
+areas = ["CA-BC"]
+name = { en = "British Columbia Day", fr = "Jour de la Colombie Britannique" }
+since = 1974-01-01
+
+[[day]]
+id = "civic_holiday"
+rule = "1st mon in aug"
+kind = "public"
+areas = ["CA-NT", "CA-NU"]
+name = { en = "Civic Holiday", fr = "Congé civique" }
+
+[[day]]
+id = "nb_new_brunswick_day"
+rule = "1st mon in aug"
+kind = "public"
+areas = ["CA-NB"]
+name = { en = "New Brunswick Day", fr = "Jour du Nouveau Brunswick" }
+since = 1975-01-01
+
+[[day]]
+id = "sk_saskatchewan_day"
+rule = "1st mon in aug"
+kind = "public"
+areas = ["CA-SK"]
+name = { en = "Saskatchewan Day", fr = "Jour du Saskatchewan" }
+
+[[day]]
+id = "yt_discovery_day"
+rule = "3rd mon in aug"
+kind = "public"
+areas = ["CA-YT"]
+name = { en = "Discovery Day", fr = "Jour de la Découverte" }
+
+[[day]]
+id = "labour_day"
+rule = "1st mon in sep"
+kind = "public"
+name = { en = "Labour Day", fr = "Fête du Travail" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_2"
+rule = "09-30"
+kind = "public"
+areas = ["CA-BC", "CA-MB", "CA-NT", "CA-NU", "CA-PE", "CA-YT"]
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+since = 2024-01-01
+
+[[day]]
+id = "thanksgiving_day"
+rule = "2nd mon in oct"
+kind = "public"
+areas = ["CA-AB", "CA-BC", "CA-MB", "CA-NT", "CA-NU", "CA-ON", "CA-QC", "CA-SK", "CA-YT"]
+name = { en = "Thanksgiving Day", fr = "Action de grâce" }
+
+[[day]]
+id = "remembrance_day"
+rule = "11-11"
+kind = "public"
+areas = ["CA-AB", "CA-BC", "CA-NB", "CA-NL", "CA-NS", "CA-NT", "CA-NU", "CA-PE", "CA-SK", "CA-YT"]
+name = { en = "Remembrance Day", fr = "Jour du Souvenir" }
+since = 1981-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day", fr = "Jour de Noël" }
+
+[[day]]
+id = "on_boxing_day"
+rule = "12-26"
+kind = "public"
+areas = ["CA-ON"]
+name = { en = "Boxing Day", fr = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { en = "Christmas Day (observed)", fr = "Jour de Noël (observé)" }
+
+[[day]]
+id = "on_boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["CA-ON"]
+name = { en = "Boxing Day (observed)", fr = "Boxing Day (observé)" }
+
+[[day]]
+id = "bc_national_day_for_truth_and_reconciliation"
+rule = "table"
+dates = { 2023 = "10-02" }
+kind = "public"
+areas = ["CA-BC"]
+name = { en = "National Day for Truth and Reconciliation (observed)", fr = "Journée nationale de la vérité et de la réconciliation (observé)" }
+
+[[day]]
+id = "canada_day_observed"
+rule = "07-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["CA-AB", "CA-BC", "CA-NL", "CA-PE", "CA-QC", "CA-SK", "CA-YT"]
+name = { en = "Canada Day (observed)", fr = "Fête du Canada (observé)" }
+since = 1984-01-01
+
+[[day]]
+id = "canada_day_observed_2"
+rule = "07-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["CA-NL", "CA-PE", "CA-SK", "CA-YT"]
+name = { en = "Canada Day (observed)", fr = "Fête du Canada (observé)" }
+since = 1989-01-01
+
+[[day]]
+id = "family_day"
+rule = "table"
+dates = { 2007 = "02-19" }
+kind = "public"
+areas = ["CA-AB", "CA-SK"]
+name = { en = "Family Day", fr = "Fête de la famille" }
+
+[[day]]
+id = "family_day_3"
+rule = "table"
+dates = { 2018 = "02-19" }
+kind = "public"
+areas = ["CA-AB", "CA-NB", "CA-ON", "CA-SK"]
+name = { en = "Family Day", fr = "Fête de la famille" }
+
+[[day]]
+id = "funeral_of_her_majesty_the_queen_elizabeth_i"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+areas = ["CA-BC", "CA-NB", "CA-NL", "CA-NS", "CA-PE", "CA-YT"]
+name = { en = "Funeral of Her Majesty the Queen Elizabeth II", fr = "Funéraire de sa majesté la reine Elizabeth II" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation"
+rule = "table"
+dates = { 2023 = "09-30" }
+kind = "public"
+areas = ["CA-BC", "CA-NT", "CA-NU", "CA-PE", "CA-YT"]
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_3"
+rule = "table"
+dates = { 2022 = "09-30" }
+kind = "public"
+areas = ["CA-NT", "CA-NU", "CA-PE"]
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_ob"
+rule = "10-05; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "public"
+areas = ["CA-BC", "CA-MB"]
+name = { en = "National Day for Truth and Reconciliation (observed)", fr = "Journée nationale de la vérité et de la réconciliation (observé)" }
+since = 2028-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)", fr = "Jour de l'an (observé)" }
+
+[[day]]
+id = "nl_memorial_day_observed"
+rule = "07-04; if sun,mon,thu,fri,sat then none; if tue,wed then previous mon"
+kind = "public"
+areas = ["CA-NL"]
+name = { en = "Memorial Day (observed)", fr = "Jour de mémorial (observé)" }
+
+[[day]]
+id = "pe_islander_day_2"
+rule = "table"
+dates = { 2009 = "02-09" }
+kind = "public"
+areas = ["CA-PE"]
+name = { en = "Islander Day", fr = "Fête des Insulaires" }
+
+[[day]]
+id = "qc_saint_jean_baptiste_day_observed"
+rule = "06-25; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+areas = ["CA-QC"]
+name = { en = "Saint Jean Baptiste Day (observed)", fr = "Fête nationale du Québec (observé)" }
+
+[[day]]
+id = "remembrance_day_observed"
+rule = "11-07; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+areas = ["CA-AB", "CA-NL", "CA-NS", "CA-PE", "CA-SK", "CA-YT"]
+name = { en = "Remembrance Day (observed)", fr = "Jour du Souvenir (observé)" }
+since = 1984-01-01
+
+[[day]]
+id = "yt_heritage_day"
+rule = "fri >= 02-20"
+dates = { 2004 = "02-27", 2032 = "02-27" }
+kind = "optional"
+areas = ["CA-YT"]
+name = { en = "Heritage Day", fr = "Fête du Patrimoine" }
+since = 1977-01-01
+
+[[day]]
+id = "nl_saint_patricks_day"
+rule = "mon >= 03-14"
+kind = "optional"
+areas = ["CA-NL"]
+name = { en = "Saint Patrick's Day", fr = "Fête de la Saint-Patrick" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "optional"
+areas = ["CA-AB", "CA-ON", "CA-QC"]
+name = { en = "Easter Monday", fr = "Lundi de Pâques" }
+
+[[day]]
+id = "nl_saint_georges_day"
+rule = "mon >= 04-20"
+dates = { 2010 = "04-19" }
+kind = "optional"
+areas = ["CA-NL"]
+name = { en = "Saint George's Day", fr = "Fête de la Saint-Georges" }
+since = 1990-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day", fr = "Fête des mères" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "victoria_day_2"
+rule = "mon >= 05-18"
+kind = "government"
+except = ["CA-AB", "CA-BC", "CA-MB", "CA-NT", "CA-NU", "CA-ON", "CA-SK", "CA-YT"]
+name = { en = "Victoria Day", fr = "Fête de la Reine" }
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day", fr = "Fête des pères" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "nl_discovery_day"
+rule = "mon >= 06-21"
+kind = "optional"
+areas = ["CA-NL"]
+name = { en = "Discovery Day", fr = "Jour de la Découverte" }
+since = 1997-01-01
+
+[[day]]
+id = "nu_nunavut_day_2"
+rule = "07-09"
+kind = "optional"
+areas = ["CA-NU"]
+name = { en = "Nunavut Day", fr = "Jour du Nunavut" }
+since = 2001-01-01
+until = 2019-12-31
+
+[[day]]
+id = "nl_orangemens_day"
+rule = "mon >= 07-09"
+kind = "optional"
+areas = ["CA-NL"]
+name = { en = "Orangemen's Day", fr = "Journée des Orangistes" }
+
+[[day]]
+id = "ab_heritage_day"
+rule = "1st mon in aug"
+kind = "optional"
+areas = ["CA-AB"]
+name = { en = "Heritage Day", fr = "Fête du Patrimoine" }
+since = 1974-01-01
+
+[[day]]
+id = "civic_holiday_2"
+rule = "1st mon in aug"
+kind = "optional"
+areas = ["CA-MB", "CA-ON"]
+name = { en = "Civic Holiday", fr = "Congé civique" }
+until = 2014-12-31
+
+[[day]]
+id = "mb_terry_fox_day"
+rule = "1st mon in aug"
+kind = "optional"
+areas = ["CA-MB"]
+name = { en = "Terry Fox Day", fr = "Journée Terry Fox" }
+since = 2015-01-01
+
+[[day]]
+id = "ns_natal_day"
+rule = "1st mon in aug"
+kind = "optional"
+areas = ["CA-NS"]
+name = { en = "Natal Day", fr = "Jour de la Fondation" }
+since = 1996-01-01
+
+[[day]]
+id = "on_civic_holiday"
+rule = "1st mon in aug"
+kind = "optional"
+areas = ["CA-ON"]
+name = { en = "Civic Holiday", fr = "Congé civique" }
+since = 2015-01-01
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_7"
+rule = "09-30"
+kind = "government"
+except = ["CA-BC", "CA-MB", "CA-NT", "CA-NU", "CA-PE", "CA-YT"]
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+since = 2024-01-01
+
+[[day]]
+id = "thanksgiving_day_2"
+rule = "2nd mon in oct"
+kind = "government"
+except = ["CA-AB", "CA-BC", "CA-MB", "CA-NT", "CA-NU", "CA-ON", "CA-QC", "CA-SK", "CA-YT"]
+name = { en = "Thanksgiving Day", fr = "Action de grâce" }
+
+[[day]]
+id = "remembrance_day_2"
+rule = "11-11"
+kind = "government"
+except = ["CA-AB", "CA-BC", "CA-NB", "CA-NL", "CA-NS", "CA-NT", "CA-NU", "CA-PE", "CA-SK", "CA-YT"]
+name = { en = "Remembrance Day", fr = "Jour du Souvenir" }
+since = 1981-01-01
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "government"
+except = ["CA-ON"]
+name = { en = "Boxing Day", fr = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "government"
+except = ["CA-ON"]
+name = { en = "Boxing Day (observed)", fr = "Boxing Day (observé)" }
+
+[[day]]
+id = "canada_day_observed_3"
+rule = "07-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "government"
+except = ["CA-AB", "CA-BC", "CA-NL", "CA-PE", "CA-QC", "CA-SK", "CA-YT"]
+name = { en = "Canada Day (observed)", fr = "Fête du Canada (observé)" }
+since = 1984-01-01
+
+[[day]]
+id = "canada_day_observed_4"
+rule = "07-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "government"
+except = ["CA-NL", "CA-PE", "CA-SK", "CA-YT"]
+name = { en = "Canada Day (observed)", fr = "Fête du Canada (observé)" }
+since = 1989-01-01
+
+[[day]]
+id = "christmas_day_observed_2"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "government"
+name = { en = "Christmas Day (observed)", fr = "Jour de Noël (observé)" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_4"
+rule = "table"
+dates = { 2021 = "09-30" }
+kind = "government"
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_5"
+rule = "table"
+dates = { 2022 = "09-30" }
+kind = "government"
+except = ["CA-NT", "CA-NU", "CA-PE"]
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_6"
+rule = "table"
+dates = { 2023 = "09-30" }
+kind = "government"
+except = ["CA-BC", "CA-NT", "CA-NU", "CA-PE", "CA-YT"]
+name = { en = "National Day for Truth and Reconciliation", fr = "Journée nationale de la vérité et de la réconciliation" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_ob_2"
+rule = "table"
+dates = { 2023 = "10-02" }
+kind = "government"
+except = ["CA-BC"]
+name = { en = "National Day for Truth and Reconciliation (observed)", fr = "Journée nationale de la vérité et de la réconciliation (observé)" }
+
+[[day]]
+id = "national_day_for_truth_and_reconciliation_ob_3"
+rule = "10-05; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "government"
+except = ["CA-BC", "CA-MB"]
+name = { en = "National Day for Truth and Reconciliation (observed)", fr = "Journée nationale de la vérité et de la réconciliation (observé)" }
+since = 2028-01-01
+
+[[day]]
+id = "nu_nunavut_day_3"
+rule = "table"
+dates = { 2000 = "04-01" }
+kind = "optional"
+areas = ["CA-NU"]
+name = { en = "Nunavut Day", fr = "Jour du Nunavut" }
+
+[[day]]
+id = "remembrance_day_observed_2"
+rule = "11-07; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "government"
+except = ["CA-AB", "CA-NL", "CA-NS", "CA-PE", "CA-SK", "CA-YT"]
+name = { en = "Remembrance Day (observed)", fr = "Jour du Souvenir (observé)" }
+since = 1984-01-01

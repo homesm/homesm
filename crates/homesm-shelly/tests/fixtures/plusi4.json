@@ -1,0 +1,30 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellyplusi4-c4d8d554a1b2",
+    "mac": "C4D8D554A1B2",
+    "slot": 0,
+    "model": "SNSN-0024X",
+    "gen": 2,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "PlusI4",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "input:0": {"id": 0, "name": null, "type": "button", "enable": true, "invert": false, "factory_reset": true},
+    "input:1": {"id": 1, "name": "Hall left", "type": "button", "enable": true, "invert": false, "factory_reset": true},
+    "input:2": {"id": 2, "name": null, "type": "button", "enable": true, "invert": false, "factory_reset": true},
+    "input:3": {"id": 3, "name": null, "type": "switch", "enable": true, "invert": false, "factory_reset": true},
+    "sys": {"device": {"name": null, "mac": "C4D8D554A1B2", "discoverable": true}, "cfg_rev": 4}
+  },
+  "status": {
+    "input:0": {"id": 0, "state": null},
+    "input:1": {"id": 1, "state": null},
+    "input:2": {"id": 2, "state": null},
+    "input:3": {"id": 3, "state": false},
+    "sys": {"mac": "C4D8D554A1B2", "restart_required": false, "uptime": 1200, "cfg_rev": 4},
+    "wifi": {"sta_ip": "192.168.1.72", "status": "got ip", "ssid": "Home", "rssi": -66}
+  }
+}

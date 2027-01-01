@@ -1,0 +1,61 @@
+// The UI's own templates in Finnish (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Matkan pakkauslista",
+    kind: "todo",
+    items: [
+      { text: "Passi tai henkilökortti", important: true, tags: ["paperit"] },
+      { text: "Liput ja varaukset", important: true, tags: ["paperit"] },
+      { text: "Puhelimen laturi", tags: ["tekniikka"] },
+      { text: "Matka-adapteri", tags: ["tekniikka"] },
+      { text: "Kuulokkeet", tags: ["tekniikka"] },
+      { text: "Lääkkeet", tags: ["terveys"] },
+      { text: "Hammasharja ja hammastahna", tags: ["hygienia"] },
+      { text: "Shampoo ja saippua", tags: ["hygienia"] },
+      { text: "Aurinkovoide", tags: ["hygienia"] },
+      { text: "Alusvaatteet ja sukat", tags: ["vaatteet"] },
+      { text: "Pyjama", tags: ["vaatteet"] },
+      { text: "Takki", tags: ["vaatteet"] },
+      { text: "Mukavat kengät", tags: ["vaatteet"] },
+      { text: "Aurinkolasit" },
+      { text: "Kirja tai lukulaite" },
+      { text: "Vesipullo" },
+      { text: "Avaimet", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Viikkosiivous",
+    kind: "chores",
+    items: [
+      { text: "Imuroi lattiat", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Siivoa kylpyhuone", icon: "🧽", stars: 3 },
+      { text: "Vaihda lakanat", icon: "🛏️", stars: 2 },
+      { text: "Kastele kasvit", icon: "🪴", stars: 1 },
+      { text: "Vie roskat", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Tyhjennä astianpesukone", icon: "🍽️", stars: 1 },
+      { text: "Pese pyykit", icon: "🧺", stars: 2 },
+      { text: "Siivoa huoneesi", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Juhlat",
+    kind: "shopping",
+    items: [
+      { text: "Sipsit", section: "sweets" },
+      { text: "Pähkinät", section: "pantry" },
+      { text: "Leipä", section: "bakery" },
+      { text: "Juusto", section: "dairy" },
+      { text: "Hedelmät", section: "produce" },
+      { text: "Mehu", section: "drinks" },
+      { text: "Kivennäisvesi", section: "drinks" },
+      { text: "Jääpalat", section: "frozen" },
+      { text: "Servetit", section: "household" },
+      { text: "Kynttilät", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "say_at_the_door",
+  "name": "Say who is at the door",
+  "description": "When someone rings at the front door, the kitchen speaker and the living room's speakers say so at 40 %, in the voice from ElevenLabs, and go back to their volume; when they cannot, everyone at home gets a notification instead.",
+  "enabled": true,
+  "mode": { "kind": "ignore" },
+  "when": [
+    {
+      "id": "rang",
+      "kind": "event",
+      "target": { "device": "d_doorbell", "part": "button" },
+      "capability": "button",
+      "event": "pressed"
+    }
+  ],
+  "then": [
+    {
+      "id": "say",
+      "do": "say",
+      "text": [ { "text": "Someone is at the front door. It is " }, { "expr": { "fn": "now" } }, { "text": "." } ],
+      "voice": { "device": "d_voice", "part": "main" },
+      "on": [
+        { "device": "d_kitchen_speaker", "part": "main" },
+        { "place": "p_living", "kind": "speaker" }
+      ],
+      "volume": 40,
+      "retry": { "times": 1, "gap": "PT5S" },
+      "failed": [
+        {
+          "id": "tell",
+          "do": "notify",
+          "to": "everyone_home",
+          "message": [ { "text": "Someone is at the front door." } ]
+        }
+      ]
+    }
+  ]
+}

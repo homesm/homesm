@@ -1,0 +1,1 @@
+{"containerId": "c-0f3a9b", "name": "homesm", "purpose": "HomeSM reads the car's state", "state": "ACTIVE", "created": "2026-11-11T09:00:00Z", "technicalDescriptors": ["vehicle.drivetrain.batteryManagement.header"]}

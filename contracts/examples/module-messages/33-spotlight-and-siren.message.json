@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 77,
+  "method": "command",
+  "params": {
+    "op": "op_9a20f3",
+    "device": "reolink_ec71db123456",
+    "part": "siren",
+    "capability": "siren",
+    "command": "start",
+    "args": { "duration": "PT30S" },
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "person_at_night", "parent": "a_01JC9B7Q4M" }
+  }
+}

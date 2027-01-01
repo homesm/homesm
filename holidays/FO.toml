@@ -1,0 +1,129 @@
+# The holidays of Faroe Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Faroe_Islands
+# - https://web.archive.org/web/20241204233745/https://logir.fo/Kunngerd/52-fra-23-04-2003-um-flagging-fra-landsins-bygningum
+# - https://web.archive.org/web/20250125193236/https://www.framtak.com/info/holidays.html
+# - https://web.archive.org/web/20250615193008/https://visitfaroeislands.com/en/plan-your-stay/get-ready-for-your-trip/general-facts/public-holidays
+# - https://web.archive.org/web/20250615193215/https://guidetofaroeislands.fo/travel-information/faroe-islands-holiday/
+
+format = 1
+country = "FO"
+updated = 2026-12-30
+languages = ["fo"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_Faroe_Islands"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "FO"
+name = { fo = "Føroyar", en = "Faroe Islands" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fo = "Nýggjársdagur", en = "New Year's Day" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { fo = "Skírhósdagur", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { fo = "Langifríggjadagur", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { fo = "Páskadagur", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fo = "Annar páskadagur", en = "Easter Monday" }
+
+[[day]]
+id = "great_prayer_day"
+rule = "easter +26"
+kind = "public"
+name = { fo = "Dýri biðidagur", en = "Great Prayer Day" }
+
+[[day]]
+id = "national_flag_day"
+rule = "04-25"
+kind = "public"
+part = { from = "12:00" }
+name = { fo = "Flaggdagur", en = "National Flag Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fo = "Kristi himmalsferðardagur", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { fo = "Hvítusunnudagur", en = "Pentecost" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { fo = "Annar hvítusunnudagur", en = "Pentecost Monday" }
+
+[[day]]
+id = "constitution_day"
+rule = "06-05"
+kind = "public"
+part = { from = "12:00" }
+name = { fo = "Grundlógardagur", en = "Constitution Day" }
+
+[[day]]
+id = "saint_olafs_eve"
+rule = "07-28"
+kind = "public"
+part = { from = "12:00" }
+name = { fo = "Ólavsøkuaftan", en = "Saint Olaf's Eve" }
+
+[[day]]
+id = "saint_olafs_day"
+rule = "07-29"
+kind = "public"
+name = { fo = "Ólavsøkudagur", en = "Saint Olaf's Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { fo = "Jólaaftan", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fo = "Jóladagur", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { fo = "Annar jóladagur", en = "Second Day of Christmas" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "public"
+name = { fo = "Nýggjársaftan", en = "New Year's Eve" }

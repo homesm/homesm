@@ -1,0 +1,128 @@
+/* The map of people and things (map/PeopleMap.tsx): zones as circles in the
+ * theme's colours, their names, avatars and things as markers, and the ring
+ * of a place's accuracy. Leaflet draws circles as SVG paths, coloured here. */
+
+.people-map {
+  height: 52vh;
+  min-height: 280px;
+}
+
+.map-zone {
+  stroke: var(--text-2);
+  stroke-width: 2;
+  stroke-dasharray: 6 5;
+  fill: var(--text-2);
+  fill-opacity: 0.08;
+}
+
+.map-zone.is-home {
+  stroke: var(--accent);
+  stroke-dasharray: none;
+  fill: var(--accent);
+  fill-opacity: 0.12;
+}
+
+.map-zone.is-editing {
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-dasharray: none;
+  fill: var(--accent);
+  fill-opacity: 0.18;
+}
+
+.map-accuracy {
+  stroke: var(--accent);
+  stroke-width: 1;
+  stroke-opacity: 0.4;
+  fill: var(--accent);
+  fill-opacity: 0.08;
+}
+
+.map-zone-mark,
+.map-mark {
+  background: none;
+  border: none;
+}
+
+.map-zone-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--r-full);
+  background: var(--surface);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  /* Above the circle, clear of a marker at its middle when the circle is small. */
+  transform: translate(-50%, calc(-100% - 20px));
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.15);
+}
+
+.map-zone-label.is-home {
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.map-person,
+.map-thing {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  block-size: 100%;
+  cursor: pointer;
+}
+
+/* Leaflet's own rule lets a marker's pictures take their natural size: a person's fills its circle. */
+.leaflet-container .leaflet-marker-pane .map-person img {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.map-person .avatar {
+  inline-size: 36px;
+  block-size: 36px;
+  font-size: 0.8rem;
+  box-shadow:
+    0 0 0 3px var(--surface),
+    0 2px 6px rgb(0 0 0 / 0.35);
+}
+
+.map-thing {
+  border-radius: var(--r-full);
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.3);
+}
+
+.map-person.is-old,
+.map-thing.is-old {
+  opacity: 0.55;
+}
+
+/* On a card the map fills it and does not move. */
+.people-map.is-still {
+  block-size: 100%;
+  min-block-size: 0;
+  border: none;
+  border-radius: 0;
+}
+
+.people-map.is-low .map-zone-mark {
+  display: none;
+}
+
+.people-map.is-still .leaflet-control-attribution {
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+@media (min-width: 960px) {
+  .people-map {
+    height: calc(100vh - 220px);
+    min-height: 420px;
+  }
+}

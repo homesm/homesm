@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_g5d2k8w1qa",
+    "state": "confirmed",
+    "evidence": "the device reported text = close",
+    "at": 1783342812004
+  }
+}

@@ -1,0 +1,125 @@
+# The public holidays of Ireland, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs). A public
+# holiday on a Saturday or a Sunday does not move: the Organisation of Working
+# Time Act 1997 (section 21) lets the employer choose a paid day off within a
+# month, an extra day of annual leave or a day's pay. 14 September 2001, the
+# national day of mourning (S.I. No. 419 of 2001), and 18 March 2022 (S.I.
+# No. 50 of 2022) were public holidays of their year.
+
+format = 1
+country = "IE"
+updated = 2026-12-30
+languages = ["en", "ga"]
+source = "https://www.citizensinformation.ie/en/employment/employment_rights_and_conditions/leave_and_holidays/public_holidays_in_ireland.html"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+observed = "none"
+
+[[area]]
+id = "IE"
+name = { en = "Ireland" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year’s Day" }
+note = { en = "On a Saturday or a Sunday no other day is off by law: the employer gives a paid day off within a month, an extra day of leave or a day’s pay" }
+source = "https://www.workplacerelations.ie/en/what_you_should_know/public-holidays"
+
+[[day]]
+id = "st_brigid"
+rule = "1st mon in feb; if 02-04 then -3"
+kind = "public"
+name = { en = "St Brigid’s Day" }
+since = 2023-01-01
+
+[[day]]
+id = "st_patrick"
+rule = "03-17"
+kind = "public"
+name = { en = "St Patrick’s Day" }
+note = { en = "On a Saturday or a Sunday no other day is off by law: the employer gives a paid day off within a month, an extra day of leave or a day’s pay" }
+source = "https://www.workplacerelations.ie/en/what_you_should_know/public-holidays"
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "may_day"
+rule = "1st mon in may"
+kind = "public"
+name = { en = "May Day" }
+
+[[day]]
+id = "june"
+rule = "1st mon in jun"
+kind = "public"
+name = { en = "June Holiday" }
+
+[[day]]
+id = "august"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "August Holiday" }
+
+[[day]]
+id = "october"
+rule = "last mon in oct"
+kind = "public"
+name = { en = "October Holiday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+note = { en = "On a Saturday or a Sunday no other day is off by law: the employer gives a paid day off within a month, an extra day of leave or a day’s pay" }
+source = "https://www.workplacerelations.ie/en/what_you_should_know/public-holidays"
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { en = "St Stephen’s Day" }
+note = { en = "On a Saturday or a Sunday no other day is off by law: the employer gives a paid day off within a month, an extra day of leave or a day’s pay" }
+source = "https://www.workplacerelations.ie/en/what_you_should_know/public-holidays"
+
+[[day]]
+id = "mourning_2001"
+rule = "table"
+dates = { 2001 = "09-14" }
+kind = "public"
+name = { en = "National Day of Mourning" }
+source = "https://www.irishstatutebook.ie/2001/en/si/0419.html"
+
+[[day]]
+id = "remembrance_2022"
+rule = "table"
+dates = { 2022 = "03-18" }
+kind = "public"
+name = { en = "Day of Remembrance and Recognition" }
+source = "https://www.irishstatutebook.ie/eli/2022/si/50/made/en/html"
+
+[[day]]
+id = "mothers_day"
+rule = "easter -21"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "optional"
+name = { en = "Good Friday", ga = "Aoine an Chéasta" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_Republic_of_Ireland"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

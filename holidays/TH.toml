@@ -1,0 +1,761 @@
+# The holidays of Thailand, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Thailand
+# - https://web.archive.org/web/20231021231154/https://ratchakitcha.soc.go.th/documents/1044125.pdf
+# - https://web.archive.org/web/20250428123805/https://ratchakitcha.soc.go.th/documents/1046008.pdf
+# - https://web.archive.org/web/20231021231328/https://ratchakitcha.soc.go.th/documents/1073133.pdf
+# - https://web.archive.org/web/20250215164432/https://th.wikisource.org/wiki/ประกาศนายกรัฐมนตรี_ลงวันที่_7_มีนาคม_2477_(รก)
+# - https://web.archive.org/web/20240812112232/https://ratchakitcha.soc.go.th/documents/1105432.pdf
+# - https://web.archive.org/web/20250428132201/https://ratchakitcha.soc.go.th/documents/1105491.pdf
+# - https://web.archive.org/web/20241109062813/https://th.wikisource.org/wiki/ประกาศสำนักนายกรัฐมนตรี_ลงวันที่_18_กรกฎาคม_2481
+# - https://web.archive.org/web/20240813142812/https://ratchakitcha.soc.go.th/documents/1110471.pdf
+# - https://web.archive.org/web/20231021230955/https://ratchakitcha.soc.go.th/documents/1111954.pdf
+# - https://web.archive.org/web/20241213001307/https://th.wikisource.org/wiki/ประกาศสำนักนายกรัฐมนตรี_ลงวันที่_19_กันยายน_2484
+# - https://web.archive.org/web/20250428123610/https://ratchakitcha.soc.go.th/documents/1114825.pdf
+# - https://web.archive.org/web/20250428123653/https://ratchakitcha.soc.go.th/documents/1121365.pdf
+# - https://web.archive.org/web/20241210051421/https://th.wikisource.org/wiki/ประกาศสำนักนายกรัฐมนตรี_ลงวันที่_12_มกราคม_2488
+# - https://web.archive.org/web/20231022121809/https://ratchakitcha.soc.go.th/documents/1123218.pdf
+# - https://web.archive.org/web/20250428132451/https://ratchakitcha.soc.go.th/documents/1124494.pdf
+# - https://web.archive.org/web/20250428133015/https://ratchakitcha.soc.go.th/documents/1129175.pdf
+# - https://web.archive.org/web/20240812124132/https://ratchakitcha.soc.go.th/documents/1130817.pdf
+# - https://web.archive.org/web/20240812132452/https://ratchakitcha.soc.go.th/documents/1141392.pdf
+# - https://web.archive.org/web/20250428133136/https://ratchakitcha.soc.go.th/documents/1143601.pdf
+# - https://web.archive.org/web/20250428133250/https://ratchakitcha.soc.go.th/documents/1145614.pdf
+# - https://web.archive.org/web/20250428133326/https://ratchakitcha.soc.go.th/documents/1148403.pdf
+# - https://web.archive.org/web/20240812201729/https://ratchakitcha.soc.go.th/documents/1159427.pdf
+# - https://web.archive.org/web/20250428133416/https://ratchakitcha.soc.go.th/documents/1160256.pdf
+# - https://web.archive.org/web/20250428133618/https://ratchakitcha.soc.go.th/documents/1169783.pdf
+
+format = 1
+country = "TH"
+updated = 2026-12-30
+languages = ["th"]
+source = "https://web.archive.org/web/20231021231154/https://ratchakitcha.soc.go.th/documents/1044125.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "TH"
+name = { th = "ไทย", en = "Thailand" }
+
+[[area]]
+id = "TH:armed-forces"
+name = { th = "ไทย: กองทัพ", en = "Thailand: Armed forces" }
+group = true
+days_off = ["public", "government"]
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { th = "วันขึ้นปีใหม่", en = "New Year's Day" }
+
+[[day]]
+id = "national_childrens_day"
+rule = "2nd sat in jan"
+kind = "public"
+name = { th = "วันเด็กแห่งชาติ", en = "National Children's Day" }
+
+[[day]]
+id = "makha_bucha"
+rule = "table"
+dates = { 2000 = "02-19", 2001 = "02-08", 2002 = "02-26", 2003 = "02-16", 2004 = "03-05", 2005 = "02-23", 2006 = "02-13", 2007 = "03-03", 2008 = "02-21", 2009 = "02-09", 2010 = "02-28", 2011 = "02-18", 2012 = "03-07", 2013 = "02-25", 2014 = "02-14", 2015 = "03-04", 2016 = "02-22", 2017 = "02-11", 2018 = "03-01", 2019 = "02-19", 2020 = "02-08", 2021 = "02-26", 2022 = "02-16", 2023 = "03-06", 2024 = "02-24", 2025 = "02-12", 2026 = "03-03", 2027 = "02-21", 2028 = "02-10", 2029 = "02-27", 2030 = "02-17", 2031 = "03-07", 2032 = "02-25", 2033 = "02-14", 2034 = "03-04", 2035 = "02-22", 2036 = "02-12", 2037 = "03-01", 2038 = "02-19", 2039 = "02-08", 2040 = "02-26", 2041 = "02-15", 2042 = "02-05", 2043 = "02-23", 2044 = "02-13", 2045 = "03-02", 2046 = "02-20", 2047 = "02-10", 2048 = "02-28", 2049 = "02-17", 2050 = "03-07" }
+kind = "public"
+name = { th = "วันมาฆบูชา", en = "Makha Bucha" }
+
+[[day]]
+id = "makha_bucha_in_lieu"
+rule = "table"
+dates = { 2003 = "02-17", 2007 = "03-05", 2010 = "03-01", 2017 = "02-13", 2020 = "02-10", 2024 = "02-26", 2027 = "02-22", 2030 = "02-18", 2034 = "03-06", 2037 = "03-02", 2040 = "02-27", 2044 = "02-15", 2047 = "02-11" }
+kind = "public"
+name = { th = "ชดเชยวันมาฆบูชา", en = "Makha Bucha (in lieu)" }
+
+[[day]]
+id = "chakri_memorial_day"
+rule = "04-06"
+kind = "public"
+name = { th = "วันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์", en = "Chakri Memorial Day" }
+since = 1983-01-01
+
+[[day]]
+id = "songkran_festival"
+rule = "04-13"
+dates = { 2020 = false }
+kind = "public"
+name = { th = "วันสงกรานต์", en = "Songkran Festival" }
+
+[[day]]
+id = "songkran_festival_2"
+rule = "04-14"
+dates = { 2020 = false }
+kind = "public"
+name = { th = "วันสงกรานต์", en = "Songkran Festival" }
+since = 1989-01-01
+
+[[day]]
+id = "songkran_festival_3"
+rule = "04-15"
+dates = { 2020 = false }
+kind = "public"
+name = { th = "วันสงกรานต์", en = "Songkran Festival" }
+since = 1998-01-01
+
+[[day]]
+id = "national_labour_day"
+rule = "05-01"
+kind = "public"
+name = { th = "วันแรงงานแห่งชาติ", en = "National Labour Day" }
+since = 1974-01-01
+
+[[day]]
+id = "national_labour_day_in_lieu"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { th = "ชดเชยวันแรงงานแห่งชาติ", en = "National Labour Day (in lieu)" }
+since = 2004-01-01
+
+[[day]]
+id = "coronation_day"
+rule = "05-04"
+kind = "public"
+name = { th = "วันฉัตรมงคล", en = "Coronation Day" }
+since = 2020-01-01
+
+[[day]]
+id = "coronation_day_2"
+rule = "05-05"
+kind = "public"
+name = { th = "วันฉัตรมงคล", en = "Coronation Day" }
+until = 2016-12-31
+
+[[day]]
+id = "visakha_bucha"
+rule = "table"
+dates = { 2000 = "05-17", 2001 = "05-07", 2002 = "05-26", 2003 = "05-15", 2004 = "06-02", 2005 = "05-22", 2006 = "05-12", 2007 = "05-31", 2008 = "05-19", 2009 = "05-08", 2010 = "05-28", 2011 = "05-17", 2012 = "06-04", 2013 = "05-24", 2014 = "05-13", 2015 = "06-01", 2016 = "05-20", 2017 = "05-10", 2018 = "05-29", 2019 = "05-18", 2020 = "05-06", 2021 = "05-26", 2022 = "05-15", 2023 = "06-03", 2024 = "05-22", 2025 = "05-11", 2026 = "05-31", 2027 = "05-20", 2028 = "05-08", 2029 = "05-27", 2030 = "05-16", 2031 = "06-04", 2032 = "05-23", 2033 = "05-13", 2034 = "06-01", 2035 = "05-21", 2036 = "05-10", 2037 = "05-29", 2038 = "05-18", 2039 = "05-07", 2040 = "05-25", 2041 = "05-14", 2042 = "05-04", 2043 = "05-23", 2044 = "05-11", 2045 = "05-30", 2046 = "05-19", 2047 = "05-09", 2048 = "05-27", 2049 = "05-16", 2050 = "06-04" }
+kind = "public"
+name = { th = "วันวิสาขบูชา", en = "Visakha Bucha" }
+
+[[day]]
+id = "hm_queen_suthidas_birthday"
+rule = "06-03"
+kind = "public"
+name = { th = "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสุทิดา พัชรสุธาพิมลลักษณ พระบรมราชินี", en = "HM Queen Suthida's Birthday" }
+since = 2019-01-01
+
+[[day]]
+id = "asarnha_bucha"
+rule = "table"
+dates = { 2000 = "07-16", 2001 = "07-05", 2002 = "07-24", 2003 = "07-13", 2004 = "07-31", 2005 = "07-21", 2006 = "07-10", 2007 = "07-29", 2008 = "07-17", 2009 = "07-07", 2010 = "07-26", 2011 = "07-15", 2012 = "08-02", 2013 = "07-22", 2014 = "07-11", 2015 = "07-30", 2016 = "07-19", 2017 = "07-08", 2018 = "07-27", 2019 = "07-16", 2020 = "07-05", 2021 = "07-24", 2022 = "07-13", 2023 = "08-01", 2024 = "07-20", 2025 = "07-10", 2026 = "07-29", 2027 = "07-18", 2028 = "07-06", 2029 = "07-25", 2030 = "07-14", 2031 = "08-02", 2032 = "07-22", 2033 = "07-11", 2034 = "07-30", 2035 = "07-20", 2036 = "07-08", 2037 = "07-27", 2038 = "07-16", 2039 = "07-05", 2040 = "07-23", 2041 = "07-13", 2042 = "07-02", 2043 = "07-21", 2044 = "07-09", 2045 = "07-28", 2046 = "07-18", 2047 = "07-07", 2048 = "07-25", 2049 = "07-14", 2050 = "08-02" }
+kind = "public"
+name = { th = "วันอาสาฬหบูชา", en = "Asarnha Bucha" }
+
+[[day]]
+id = "buddhist_lent_day"
+rule = "table"
+dates = { 2000 = "07-17", 2001 = "07-06", 2002 = "07-25", 2003 = "07-14", 2004 = "08-01", 2005 = "07-22", 2006 = "07-11", 2007 = "07-30", 2008 = "07-18", 2009 = "07-08", 2010 = "07-27", 2011 = "07-16", 2012 = "08-03", 2013 = "07-23", 2014 = "07-12", 2015 = "07-31", 2016 = "07-20", 2017 = "07-09", 2018 = "07-28", 2019 = "07-17", 2020 = "07-06", 2021 = "07-25", 2022 = "07-14", 2023 = "08-02", 2024 = "07-21", 2025 = "07-11", 2026 = "07-30", 2027 = "07-19", 2028 = "07-07", 2029 = "07-26", 2030 = "07-15", 2031 = "08-03", 2032 = "07-23", 2033 = "07-12", 2034 = "07-31", 2035 = "07-21", 2036 = "07-09", 2037 = "07-28", 2038 = "07-17", 2039 = "07-06", 2040 = "07-24", 2041 = "07-14", 2042 = "07-03", 2043 = "07-22", 2044 = "07-10", 2045 = "07-29", 2046 = "07-19", 2047 = "07-08", 2048 = "07-26", 2049 = "07-15", 2050 = "08-03" }
+kind = "public"
+name = { th = "วันเข้าพรรษา", en = "Buddhist Lent Day" }
+
+[[day]]
+id = "asarnha_bucha_in_lieu"
+rule = "table"
+dates = { 2003 = "07-15", 2004 = "08-02", 2007 = "07-31", 2017 = "07-10", 2020 = "07-07", 2021 = "07-26", 2024 = "07-22", 2027 = "07-20", 2030 = "07-16", 2031 = "08-04", 2034 = "08-01", 2041 = "07-15", 2044 = "07-11", 2047 = "07-09", 2048 = "07-27" }
+kind = "public"
+name = { th = "ชดเชยวันอาสาฬหบูชา", en = "Asarnha Bucha (in lieu)" }
+
+[[day]]
+id = "hm_king_maha_vajiralongkorns_birthday"
+rule = "07-28"
+kind = "public"
+name = { th = "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระปรเมนทรรามาธิบดีศรีสินทรมหาวชิราลงกรณ พระวชิรเกล้าเจ้าอยู่หัว", en = "HM King Maha Vajiralongkorn's Birthday" }
+since = 2017-01-01
+
+[[day]]
+id = "anniversary_of_the_birthday_of_queen_mother"
+rule = "08-12"
+kind = "public"
+name = { th = "วันคล้ายวันพระราชสมภพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง", en = "Anniversary of the Birthday of Queen Mother Sirikit" }
+since = 2027-01-01
+
+[[day]]
+id = "national_mothers_day"
+rule = "08-12"
+kind = "public"
+name = { th = "วันแม่แห่งชาติ", en = "National Mother's Day" }
+since = 1976-01-01
+
+[[day]]
+id = "queen_mother_sirikits_birthday"
+rule = "08-12"
+kind = "public"
+name = { th = "วันเฉลิมพระชนมพรรษาสมเด็จพระบรมราชชนนีพันปีหลวง", en = "Queen Mother Sirikit's Birthday" }
+since = 2017-01-01
+until = 2026-12-31
+
+[[day]]
+id = "queen_sirikits_birthday"
+rule = "08-12"
+kind = "public"
+name = { th = "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ", en = "Queen Sirikit's Birthday" }
+since = 1976-01-01
+until = 2016-12-31
+
+[[day]]
+id = "hm_king_bhumibol_adulyadej_memorial_day_2"
+rule = "10-13"
+kind = "public"
+name = { th = "วันนวมินทรมหาราช", en = "HM King Bhumibol Adulyadej Memorial Day" }
+since = 2023-01-01
+
+[[day]]
+id = "hm_king_bhumibol_adulyadej_the_great_memoria"
+rule = "10-13"
+kind = "public"
+name = { th = "วันคล้ายวันสวรรคตพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร", en = "HM King Bhumibol Adulyadej the Great Memorial Day" }
+since = 2019-01-01
+until = 2022-12-31
+
+[[day]]
+id = "hm_king_chulalongkorn_memorial_day"
+rule = "10-23"
+kind = "public"
+name = { th = "วันปิยมหาราช", en = "HM King Chulalongkorn Memorial Day" }
+
+[[day]]
+id = "hm_king_chulalongkorn_memorial_day_in_lieu"
+rule = "10-21; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { th = "ชดเชยวันปิยมหาราช", en = "HM King Chulalongkorn Memorial Day (in lieu)" }
+since = 2004-01-01
+
+[[day]]
+id = "anniversary_of_the_birthday_of_king_bhumibol_2"
+rule = "12-05"
+kind = "public"
+name = { th = "วันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร", en = "Anniversary of the Birthday of King Bhumibol Adulyadej the Great" }
+since = 2019-01-01
+
+[[day]]
+id = "king_bhumibol_adulyadejs_birthday"
+rule = "12-05"
+kind = "public"
+name = { th = "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช บรมนาถบพิตร", en = "King Bhumibol Adulyadej's Birthday" }
+until = 2015-12-31
+
+[[day]]
+id = "national_day"
+rule = "12-05"
+kind = "public"
+name = { th = "วันชาติ", en = "National Day" }
+
+[[day]]
+id = "national_fathers_day"
+rule = "12-05"
+kind = "public"
+name = { th = "วันพ่อแห่งชาติ", en = "National Father's Day" }
+since = 1980-01-01
+
+[[day]]
+id = "anniversary_of_the_birthday_of_king_bhumibol_3"
+rule = "12-04; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { th = "ชดเชยวันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร", en = "Anniversary of the Birthday of King Bhumibol Adulyadej the Great (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "national_day_in_lieu"
+rule = "12-04; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { th = "ชดเชยวันชาติ", en = "National Day (in lieu)" }
+since = 2004-01-01
+
+[[day]]
+id = "national_fathers_day_observed"
+rule = "12-04; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { th = "ชดเชยวันพ่อแห่งชาติ", en = "National Father's Day (observed)" }
+since = 2004-01-01
+
+[[day]]
+id = "constitution_day"
+rule = "12-10"
+kind = "public"
+name = { th = "วันรัฐธรรมนูญ", en = "Constitution Day" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "public"
+name = { th = "วันสิ้นปี", en = "New Year's Eve" }
+since = 1989-01-01
+
+[[day]]
+id = "anniversary_of_the_birthday_of_king_bhumibol"
+rule = "table"
+dates = { 2016 = "12-05", 2017 = "12-05", 2018 = "12-05" }
+kind = "public"
+name = { th = "วันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช บรมนาถบพิตร", en = "Anniversary of the Birthday of King Bhumibol Adulyadej" }
+
+[[day]]
+id = "anniversary_of_the_birthday_of_queen_mother_2"
+rule = "08-08; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { th = "ชดเชยวันคล้ายวันพระราชสมภพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง", en = "Anniversary of the Birthday of Queen Mother Sirikit (observed)" }
+since = 2028-01-01
+
+[[day]]
+id = "bridge_public_holiday"
+rule = "table"
+dates = { 2009 = "01-02", 2010 = "05-20", 2011 = "05-16", 2012 = "04-09", 2013 = "12-30", 2014 = "08-11", 2015 = "01-02", 2016 = "05-06", 2020 = "11-19", 2021 = "02-12", 2022 = "07-15", 2023 = "05-05", 2024 = "04-12", 2025 = "06-02", 2026 = "01-02" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (เพิ่มเติม)", en = "Bridge Public Holiday" }
+
+[[day]]
+id = "bridge_public_holiday_2"
+rule = "table"
+dates = { 2009 = "07-06", 2010 = "05-21", 2015 = "05-04", 2016 = "07-18", 2020 = "11-20", 2021 = "04-12", 2022 = "07-29", 2023 = "07-31", 2024 = "12-30", 2025 = "08-11" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (เพิ่มเติม)", en = "Bridge Public Holiday" }
+
+[[day]]
+id = "bridge_public_holiday_3"
+rule = "table"
+dates = { 2010 = "08-13", 2020 = "12-11", 2021 = "09-24", 2022 = "10-14", 2023 = "12-29" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (เพิ่มเติม)", en = "Bridge Public Holiday" }
+
+[[day]]
+id = "bridge_public_holiday_4"
+rule = "table"
+dates = { 2022 = "12-30" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (เพิ่มเติม)", en = "Bridge Public Holiday" }
+
+[[day]]
+id = "buddhist_lent_day_in_lieu"
+rule = "table"
+dates = { 2011 = "07-18", 2014 = "07-14", 2018 = "07-30", 2035 = "07-23", 2038 = "07-19", 2045 = "07-31" }
+kind = "public"
+name = { th = "ชดเชยวันเข้าพรรษา", en = "Buddhist Lent Day (in lieu)" }
+
+[[day]]
+id = "chakri_memorial_day_in_lieu"
+rule = "04-04; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { th = "ชดเชยวันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์", en = "Chakri Memorial Day (in lieu)" }
+since = 1996-01-01
+
+[[day]]
+id = "constitution_day_in_lieu"
+rule = "12-17; if mon,tue,wed,thu,fri then none; if sun,sat then previous mon"
+kind = "public"
+name = { th = "ชดเชยวันรัฐธรรมนูญ", en = "Constitution Day (in lieu)" }
+since = 2005-01-01
+
+[[day]]
+id = "coronation_day_in_lieu"
+rule = "05-05; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { th = "ชดเชยวันฉัตรมงคล", en = "Coronation Day (in lieu)" }
+since = 2024-01-01
+
+[[day]]
+id = "coronation_day_in_lieu_2"
+rule = "05-05; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { th = "ชดเชยวันฉัตรมงคล", en = "Coronation Day (in lieu)" }
+since = 1996-01-01
+until = 2013-12-31
+
+[[day]]
+id = "day_of_mourning_for_hm_king_bhumibol_adulyad"
+rule = "table"
+dates = { 2016 = "10-14" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (ร่วมถวายอาลัย ส่งดวงพระวิญญาณพระบรมศพ)", en = "Day of Mourning for HM King Bhumibol Adulyadej" }
+
+[[day]]
+id = "emergency_lockdown_2011_thailand_floods"
+rule = "table"
+dates = { 2011 = "10-27" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (มหาอุทกภัย พ.ศ. 2554)", en = "Emergency Lockdown (2011 Thailand Floods)" }
+
+[[day]]
+id = "emergency_lockdown_2011_thailand_floods_2"
+rule = "table"
+dates = { 2011 = "10-28" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (มหาอุทกภัย พ.ศ. 2554)", en = "Emergency Lockdown (2011 Thailand Floods)" }
+
+[[day]]
+id = "emergency_lockdown_2011_thailand_floods_3"
+rule = "table"
+dates = { 2011 = "10-29" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (มหาอุทกภัย พ.ศ. 2554)", en = "Emergency Lockdown (2011 Thailand Floods)" }
+
+[[day]]
+id = "emergency_lockdown_2011_thailand_floods_4"
+rule = "table"
+dates = { 2011 = "10-30" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (มหาอุทกภัย พ.ศ. 2554)", en = "Emergency Lockdown (2011 Thailand Floods)" }
+
+[[day]]
+id = "emergency_lockdown_2011_thailand_floods_5"
+rule = "table"
+dates = { 2011 = "10-31" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (มหาอุทกภัย พ.ศ. 2554)", en = "Emergency Lockdown (2011 Thailand Floods)" }
+
+[[day]]
+id = "emergency_lockdown_thai_military_coup_detat"
+rule = "table"
+dates = { 2006 = "09-20" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (คมช.)", en = "Emergency Lockdown (Thai Military Coup d'état)" }
+
+[[day]]
+id = "emergency_lockdown_thai_political_unrest"
+rule = "table"
+dates = { 2009 = "04-10" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (การเมือง)", en = "Emergency Lockdown (Thai Political Unrest)" }
+
+[[day]]
+id = "emergency_lockdown_thai_political_unrest_2"
+rule = "table"
+dates = { 2009 = "04-16" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (การเมือง)", en = "Emergency Lockdown (Thai Political Unrest)" }
+
+[[day]]
+id = "emergency_lockdown_thai_political_unrest_3"
+rule = "table"
+dates = { 2009 = "04-17" }
+kind = "public"
+name = { th = "วันหยุดพิเศษ (การเมือง)", en = "Emergency Lockdown (Thai Political Unrest)" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadej_memorial_day"
+rule = "table"
+dates = { 2017 = "10-13", 2018 = "10-13" }
+kind = "public"
+name = { th = "วันคล้ายวันสวรรคตพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช บรมนาถบพิตร", en = "HM King Bhumibol Adulyadej Memorial Day" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadej_memorial_day_in_l"
+rule = "table"
+dates = { 2018 = "10-15" }
+kind = "public"
+name = { th = "ชดเชยวันคล้ายวันสวรรคตพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช บรมนาถบพิตร", en = "HM King Bhumibol Adulyadej Memorial Day (in lieu)" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadej_memorial_day_in_l_2"
+rule = "10-15; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { th = "ชดเชยวันนวมินทรมหาราช", en = "HM King Bhumibol Adulyadej Memorial Day (in lieu)" }
+since = 2024-01-01
+
+[[day]]
+id = "hm_king_bhumibol_adulyadej_the_great_memoria_2"
+rule = "table"
+dates = { 2019 = "10-14" }
+kind = "public"
+name = { th = "ชดเชยวันคล้ายวันสวรรคตพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร", en = "HM King Bhumibol Adulyadej the Great Memorial Day (in lieu)" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadejs_60th_anniversary"
+rule = "table"
+dates = { 2006 = "06-09" }
+kind = "public"
+name = { th = "พระราชพิธีฉลองสิริราชสมบัติครบ 60 ปี พ.ศ. 2549", en = "HM King Bhumibol Adulyadej's 60th Anniversary of Accession Event" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadejs_60th_anniversary_2"
+rule = "table"
+dates = { 2006 = "06-12" }
+kind = "public"
+name = { th = "พระราชพิธีฉลองสิริราชสมบัติครบ 60 ปี พ.ศ. 2549", en = "HM King Bhumibol Adulyadej's 60th Anniversary of Accession Event" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadejs_60th_anniversary_3"
+rule = "table"
+dates = { 2006 = "06-13" }
+kind = "public"
+name = { th = "พระราชพิธีฉลองสิริราชสมบัติครบ 60 ปี พ.ศ. 2549", en = "HM King Bhumibol Adulyadej's 60th Anniversary of Accession Event" }
+
+[[day]]
+id = "hm_king_bhumibol_adulyadejs_royal_cremation"
+rule = "table"
+dates = { 2017 = "10-26" }
+kind = "public"
+name = { th = "วันพระราชพิธีถวายพระเพลิงพระบรมศพพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช", en = "HM King Bhumibol Adulyadej's Royal Cremation Ceremony" }
+
+[[day]]
+id = "hm_king_maha_vajiralongkorns_birthday_in_lie"
+rule = "07-27; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { th = "ชดเชยวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระปรเมนทรรามาธิบดีศรีสินทรมหาวชิราลงกรณ พระวชิรเกล้าเจ้าอยู่หัว", en = "HM King Maha Vajiralongkorn's Birthday (in lieu)" }
+since = 2018-01-01
+
+[[day]]
+id = "hm_king_maha_vajiralongkorns_coronation_cele"
+rule = "table"
+dates = { 2019 = "05-06" }
+kind = "public"
+name = { th = "พระราชพิธีบรมราชาภิเษก พระบาทสมเด็จพระวชิรเกล้าเจ้าอยู่หัว", en = "HM King Maha Vajiralongkorn's Coronation Celebrations" }
+
+[[day]]
+id = "hm_queen_sirikit_the_queen_mothers_royal_cre"
+rule = "table"
+dates = { 2026 = "12-16" }
+kind = "public"
+name = { th = "วันพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง", en = "HM Queen Sirikit The Queen Mother's Royal Cremation Ceremony" }
+
+[[day]]
+id = "hm_queen_suthidas_birthday_in_lieu"
+rule = "05-31; if sun,mon,tue,fri,sat then none; if wed,thu then next mon"
+kind = "public"
+name = { th = "ชดเชยวันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสุทิดา พัชรสุธาพิมลลักษณ พระบรมราชินี", en = "HM Queen Suthida's Birthday (in lieu)" }
+since = 2023-01-01
+
+[[day]]
+id = "king_bhumibol_adulyadejs_birthday_observed"
+rule = "table"
+dates = { 2004 = "12-06", 2009 = "12-07", 2010 = "12-06", 2015 = "12-07" }
+kind = "public"
+name = { th = "ชดเชยวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช บรมนาถบพิตร", en = "King Bhumibol Adulyadej's Birthday (observed)" }
+
+[[day]]
+id = "national_mothers_day_in_lieu"
+rule = "08-08; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { th = "ชดเชยวันแม่แห่งชาติ", en = "National Mother's Day (in lieu)" }
+since = 2001-01-01
+
+[[day]]
+id = "new_years_day_in_lieu"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { th = "ชดเชยวันขึ้นปีใหม่", en = "New Year's Day (in lieu)" }
+since = 2005-01-01
+
+[[day]]
+id = "new_years_eve_in_lieu"
+rule = "01-02; if sun,wed,thu,fri,sat then none; if mon then +1"
+dates = { 2024 = false }
+kind = "public"
+name = { th = "ชดเชยวันสิ้นปี", en = "New Year's Eve (in lieu)" }
+since = 1995-01-01
+
+[[day]]
+id = "queen_mother_sirikits_birthday_observed"
+rule = "table"
+dates = { 2017 = "08-14", 2018 = "08-13", 2023 = "08-14" }
+kind = "public"
+name = { th = "ชดเชยวันเฉลิมพระชนมพรรษาสมเด็จพระบรมราชชนนีพันปีหลวง", en = "Queen Mother Sirikit's Birthday (observed)" }
+
+[[day]]
+id = "queen_sirikits_birthday_observed"
+rule = "table"
+dates = { 2001 = "08-13", 2006 = "08-14", 2007 = "08-13", 2012 = "08-13" }
+kind = "public"
+name = { th = "ชดเชยวันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ", en = "Queen Sirikit's Birthday (observed)" }
+
+[[day]]
+id = "songkran_festival_in_lieu"
+rule = "04-17; if sun,fri,sat then none; if tue,wed,thu then -1"
+kind = "public"
+name = { th = "ชดเชยวันสงกรานต์", en = "Songkran Festival (in lieu)" }
+since = 2001-01-01
+
+[[day]]
+id = "songkran_festival_in_lieu_2"
+rule = "table"
+dates = { 2020 = "07-27" }
+kind = "public"
+name = { th = "ชดเชยวันสงกรานต์", en = "Songkran Festival (in lieu)" }
+
+[[day]]
+id = "songkran_festival_in_lieu_3"
+rule = "table"
+dates = { 2020 = "09-04" }
+kind = "public"
+name = { th = "ชดเชยวันสงกรานต์", en = "Songkran Festival (in lieu)" }
+
+[[day]]
+id = "songkran_festival_in_lieu_4"
+rule = "table"
+dates = { 2020 = "09-07" }
+kind = "public"
+name = { th = "ชดเชยวันสงกรานต์", en = "Songkran Festival (in lieu)" }
+
+[[day]]
+id = "special_in_lieu_holiday"
+rule = "table"
+dates = { 2000 = "01-03" }
+kind = "public"
+name = { th = "วันหยุดชดเชย", en = "Special In-Lieu Holiday" }
+
+[[day]]
+id = "special_in_lieu_holiday_2"
+rule = "table"
+dates = { 2000 = "02-21" }
+kind = "public"
+name = { th = "วันหยุดชดเชย", en = "Special In-Lieu Holiday" }
+
+[[day]]
+id = "special_in_lieu_holiday_3"
+rule = "table"
+dates = { 2000 = "08-14" }
+kind = "public"
+name = { th = "วันหยุดชดเชย", en = "Special In-Lieu Holiday" }
+
+[[day]]
+id = "special_in_lieu_holiday_4"
+rule = "table"
+dates = { 2000 = "12-11" }
+kind = "public"
+name = { th = "วันหยุดชดเชย", en = "Special In-Lieu Holiday" }
+
+[[day]]
+id = "thai_election_day"
+rule = "table"
+dates = { 2000 = "12-29", 2006 = "04-19" }
+kind = "public"
+name = { th = "วันเลือกตั้ง", en = "Thai Election Day" }
+
+[[day]]
+id = "thai_election_day_in_lieu"
+rule = "table"
+dates = { 2007 = "12-24" }
+kind = "public"
+name = { th = "ชดเชยวันเลือกตั้ง", en = "Thai Election Day (in lieu)" }
+
+[[day]]
+id = "visakha_bucha_in_lieu"
+rule = "table"
+dates = { 2002 = "05-27", 2005 = "05-23", 2019 = "05-20", 2022 = "05-16", 2023 = "06-05", 2025 = "05-12", 2026 = "06-01", 2029 = "05-28", 2032 = "05-24", 2036 = "05-12", 2039 = "05-09", 2042 = "05-05", 2043 = "05-25", 2046 = "05-21", 2049 = "05-17", 2050 = "06-06" }
+kind = "public"
+name = { th = "ชดเชยวันวิสาขบูชา", en = "Visakha Bucha (in lieu)" }
+
+[[day]]
+id = "national_aviation_day"
+rule = "01-13"
+kind = "observance"
+name = { th = "วันการบินแห่งชาติ", en = "National Aviation Day" }
+since = 1995-01-01
+
+[[day]]
+id = "national_forest_conservation_day"
+rule = "01-14"
+kind = "observance"
+name = { th = "วันอนุรักษ์ทรัพยากรป่าไม้ของชาติ", en = "National Forest Conservation Day" }
+since = 1990-01-01
+
+[[day]]
+id = "teachers_day"
+rule = "01-16"
+kind = "school"
+name = { th = "วันครู", en = "Teacher's Day" }
+
+[[day]]
+id = "hm_king_ramkhamhaeng_memorial_day"
+rule = "01-17"
+kind = "observance"
+name = { th = "วันพ่อขุนรามคำแหงมหาราช", en = "HM King Ramkhamhaeng Memorial Day" }
+since = 1990-01-01
+
+[[day]]
+id = "royal_thai_armed_forces_day"
+rule = "01-18"
+kind = "government"
+areas = ["TH:armed-forces"]
+name = { th = "วันกองทัพไทย", en = "Royal Thai Armed Forces Day" }
+since = 2007-01-01
+
+[[day]]
+id = "royal_thai_armed_forces_day_2"
+rule = "01-25"
+kind = "government"
+areas = ["TH:armed-forces"]
+name = { th = "วันกองทัพไทย", en = "Royal Thai Armed Forces Day" }
+since = 1980-01-01
+until = 2006-12-31
+
+[[day]]
+id = "thai_veterans_day"
+rule = "02-03"
+kind = "observance"
+name = { th = "วันทหารผ่านศึก", en = "Thai Veterans Day" }
+
+[[day]]
+id = "national_artist_day"
+rule = "02-26"
+kind = "observance"
+name = { th = "วันศิลปินแห่งชาติ", en = "National Artist Day" }
+since = 1985-01-01
+
+[[day]]
+id = "international_womens_day"
+rule = "03-08"
+kind = "observance"
+name = { th = "วันสตรีสากล", en = "International Women's Day" }
+since = 1989-01-01
+
+[[day]]
+id = "additional_closing_day_for_bank_for_agricult"
+rule = "04-01"
+kind = "bank"
+name = { th = "วันหยุดเพิ่มเติมสำหรับการปิดบัญชีประจำปีของธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร", en = "Additional Closing Day for Bank for Agriculture and Agricultural Cooperatives" }
+until = 2021-12-31
+
+[[day]]
+id = "royal_ploughing_ceremony"
+rule = "05-13; if mon,tue then previous fri; if thu then -3; if sat then +4"
+kind = "government"
+name = { th = "วันพืชมงคล", en = "Royal Ploughing Ceremony" }
+since = 2021-01-01
+until = 2027-12-31
+
+[[day]]
+id = "mid_year_closing_day"
+rule = "07-01"
+kind = "bank"
+name = { th = "วันหยุดภาคครึ่งปีของสถาบันการเงินและสถาบันการเงินเฉพาะกิจ", en = "Mid-Year Closing Day" }
+until = 2018-12-31
+
+[[day]]
+id = "national_science_day"
+rule = "08-18"
+kind = "observance"
+name = { th = "วันวิทยาศาสตร์แห่งชาติ", en = "National Science Day" }
+since = 1982-01-01
+
+[[day]]
+id = "thai_national_flag_day"
+rule = "09-28"
+kind = "observance"
+name = { th = "วันพระราชทานธงชาติไทย", en = "Thai National Flag Day" }
+since = 2017-01-01
+
+[[day]]
+id = "loy_krathong"
+rule = "table"
+dates = { 2000 = "11-11", 2001 = "10-31", 2002 = "11-19", 2003 = "11-08", 2004 = "11-26", 2005 = "11-16", 2006 = "11-05", 2007 = "11-24", 2008 = "11-12", 2009 = "11-02", 2010 = "11-21", 2011 = "11-10", 2012 = "11-28", 2013 = "11-17", 2014 = "11-06", 2015 = "11-25", 2016 = "11-14", 2017 = "11-03", 2018 = "11-22", 2019 = "11-11", 2020 = "10-31", 2021 = "11-19", 2022 = "11-08", 2023 = "11-27", 2024 = "11-15", 2025 = "11-05", 2026 = "11-24", 2027 = "11-13", 2028 = "11-01", 2029 = "11-20", 2030 = "11-09", 2031 = "11-28", 2032 = "11-17", 2033 = "11-06", 2034 = "11-25", 2035 = "11-15", 2036 = "11-03", 2037 = "11-22", 2038 = "11-11", 2039 = "10-31", 2040 = "11-18", 2041 = "11-08", 2042 = "10-28", 2043 = "11-16", 2044 = "11-04", 2045 = "11-23", 2046 = "11-13", 2047 = "11-02", 2048 = "11-20", 2049 = "11-09", 2050 = "11-28" }
+kind = "observance"
+name = { th = "วันลอยกระทง", en = "Loy Krathong" }
+
+[[day]]
+id = "royal_ploughing_ceremony_2"
+rule = "table"
+dates = { 2000 = "05-15", 2001 = "05-16", 2002 = "05-09", 2003 = "05-08", 2004 = "05-07", 2005 = "05-11", 2006 = "05-11", 2007 = "05-10", 2008 = "05-09", 2009 = "05-11", 2010 = "05-13", 2011 = "05-13", 2012 = "05-09", 2013 = "05-13", 2014 = "05-09", 2015 = "05-13", 2016 = "05-09", 2017 = "05-12", 2018 = "05-14", 2019 = "05-09", 2020 = "05-11" }
+kind = "government"
+name = { th = "วันพืชมงคล", en = "Royal Ploughing Ceremony" }

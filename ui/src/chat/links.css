@@ -1,0 +1,51 @@
+/* The cards of the home's own things a message links, and what is chosen to be linked (Links.tsx). */
+.chat-thing {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  padding-inline: var(--s-2);
+}
+.chat-thing:has(.chat-thing-gone) {
+  border-style: dashed;
+  background: none;
+}
+/* A device's card, with its switch beside the link to its page. */
+.chat-device {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+.chat-device > .row {
+  flex: 1;
+  min-inline-size: 0;
+}
+.chat-thing-gone {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  min-block-size: 56px;
+}
+/* What is chosen to be linked, above the writing field. */
+.chat-chosen-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.chat-chosen {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  max-inline-size: 100%;
+  padding-inline-start: var(--s-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  font-size: var(--fs-sm);
+}
+.chat-chosen-name {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,209 @@
+# The holidays of St. Helena, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Helena,_Ascension_and_Tristan_da_Cunha
+# - https://web.archive.org/web/20250810194916/https://sainthelenaisland.info/holidays.htm
+# - https://web.archive.org/web/20231129081100/https://www.sainthelena.gov.sh/wp-content/uploads/2013/01/Public-Holidays-Ordinance.pdf
+# - https://web.archive.org/web/20241219152350/https://www.sainthelena.gov.sh/wp-content/uploads/2012/08/Public-Holidays-2015.pdf
+# - https://web.archive.org/web/20250831203105/https://www.sainthelena.gov.sh/wp-content/uploads/2019/11/Public-Holidays-2020.pdf
+# - https://web.archive.org/web/20240626101426/https://www.sainthelena.gov.sh/wp-content/uploads/2020/08/200824_Public-Holidays-2021.pdf
+# - https://web.archive.org/web/20230922215102/https://www.sainthelena.gov.sh/wp-content/uploads/2021/11/PUBLIC-HOLIDAYS-2022.pdf
+# - https://web.archive.org/web/20250519085755/https://www.sainthelena.gov.sh/wp-content/uploads/2022/09/EX-GAZ-100-Proclamation-St-Helena-Day-2023.pdf
+# - https://web.archive.org/web/20250614201000/https://www.sainthelena.gov.sh/2023/news/public-and-government-holidays-2024/
+# - https://web.archive.org/web/20241005191212/https://www.sainthelena.gov.sh/wp-content/uploads/2024/08/Public-Notice-Public-Holidays-2025.pdf
+# - https://web.archive.org/web/20250831200128/https://www.sainthelena.gov.sh/wp-content/uploads/2025/08/Public-Notice-Public-Holidays-2026.pdf
+# - https://web.archive.org/web/20240610184146/https://www.sainthelena.gov.sh/wp-content/uploads/2017/12/Public-Holidays-Asc-Ordinance.pdf
+# - https://web.archive.org/web/20250826151056/https://www.tristandc.com/newsratting.php
+
+format = 1
+country = "SH"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20231129081100/https://www.sainthelena.gov.sh/wp-content/uploads/2013/01/Public-Holidays-Ordinance.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "SH"
+name = { en = "St Helena" }
+since = 2015-01-01
+
+[[area]]
+id = "SH-AC"
+name = { en = "Ascension Island" }
+since = 2015-01-01
+
+[[area]]
+id = "SH-HL"
+name = { en = "Saint Helena" }
+since = 2015-01-01
+
+[[area]]
+id = "SH-TA"
+name = { en = "Tristan da Cunha" }
+since = 2015-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+areas = ["SH-AC", "SH-TA"]
+name = { en = "Ascension Day" }
+
+[[day]]
+id = "hl_saint_helena_day"
+rule = "05-21"
+kind = "public"
+areas = ["SH-HL"]
+name = { en = "Saint Helena Day" }
+
+[[day]]
+id = "queens_birthday"
+rule = "06-20; if sat then none; if sun,tue,wed,thu then previous mon"
+kind = "public"
+name = { en = "Queen's Birthday" }
+since = 2016-01-01
+until = 2021-12-31
+
+[[day]]
+id = "ta_anniversary_day"
+rule = "08-14"
+kind = "public"
+areas = ["SH-TA"]
+name = { en = "Anniversary Day" }
+
+[[day]]
+id = "kings_birthday"
+rule = "fri >= 11-11"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2024-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "coronation_of_his_majesty_king_charles_iii"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "public"
+name = { en = "Coronation of His Majesty King Charles III" }
+
+[[day]]
+id = "final_departure_of_r_m_s_st_helena"
+rule = "table"
+dates = { 2018 = "02-09" }
+kind = "public"
+name = { en = "Final Departure of R.M.S. St Helena" }
+
+[[day]]
+id = "hl_saint_helena_day_observed"
+rule = "05-20; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+areas = ["SH-HL"]
+name = { en = "Saint Helena Day (observed)" }
+
+[[day]]
+id = "kings_birthday_2"
+rule = "table"
+dates = { 2023 = "06-19" }
+kind = "public"
+name = { en = "King's Birthday" }
+
+[[day]]
+id = "queen_elizabeth_iis_platinum_jubilee"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Queen Elizabeth II's Platinum Jubilee" }
+
+[[day]]
+id = "queen_elizabeth_iis_state_funeral"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+name = { en = "Queen Elizabeth II's State Funeral" }
+
+[[day]]
+id = "queens_birthday_2"
+rule = "table"
+dates = { 2015 = "06-15", 2020 = "06-08", 2022 = "06-13" }
+kind = "public"
+name = { en = "Queen's Birthday" }
+
+[[day]]
+id = "ta_ratting_day"
+rule = "table"
+dates = { 2015 = "05-16", 2016 = "04-30", 2017 = "05-26", 2018 = "06-02", 2019 = "05-24", 2020 = "04-25", 2021 = "04-09", 2023 = "06-02", 2025 = "05-30" }
+kind = "public"
+areas = ["SH-TA"]
+name = { en = "Ratting Day" }
+
+[[day]]
+id = "the_duke_of_edinburghs_visit"
+rule = "table"
+dates = { 2023 = "01-24" }
+kind = "public"
+name = { en = "The Duke of Edinburgh's Visit" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "government"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "government"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "august_bank_holiday"
+rule = "last mon in aug"
+kind = "government"
+areas = ["SH-AC", "SH-HL"]
+name = { en = "August Bank Holiday" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "government"
+name = { en = "New Year's Day (observed)" }

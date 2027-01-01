@@ -1,0 +1,38 @@
+[package]
+name = "homesm-thinq"
+description = "HomeSM: the LG ThinQ module (LG's appliances through the ThinQ Connect API with the person's own access token; changes pushed by LG's MQTT service)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit = { workspace = true, features = ["https"] }
+homesm-oauth.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+tracing.workspace = true
+base64.workspace = true
+# LG's push service: MQTT 3.1.1 packets, HomeSM's own, on the module's own TLS
+# connection with its client certificate.
+homesm-mqtt.workspace = true
+homesm-tls.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+rustls-native-certs.workspace = true
+# The client certificate's RSA key; ring (through rustls) signs with it.
+getrandom = { workspace = true, features = ["sys_rng"] }
+rsa.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+homesm-oauth = { workspace = true, features = ["testing"] }
+
+[lints]
+workspace = true

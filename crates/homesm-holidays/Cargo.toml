@@ -1,0 +1,24 @@
+[package]
+name = "homesm-holidays"
+description = "HomeSM: holidays as data: the countries' compiled holiday files, the engine that computes an area's days from them, and the Holidays the core and the rules ask"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+miniz_oxide.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[build-dependencies]
+miniz_oxide.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+sha2.workspace = true

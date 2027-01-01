@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "5e20a1", "seq": 43 },
+    "readings": [
+      { "device": "web_q81zce", "part": "main", "capability": "web_value", "value": "text", "data": "1.089", "at": 1794302111201, "quality": "fresh", "cause": { "by": "person", "id": "u_amy" } },
+      { "device": "web_q81zce", "part": "main", "capability": "web_value", "value": "number", "data": 1.089, "at": 1794302111201, "quality": "fresh", "cause": { "by": "person", "id": "u_amy" } }
+    ]
+  }
+}

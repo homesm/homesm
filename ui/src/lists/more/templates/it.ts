@@ -1,0 +1,61 @@
+// The UI's own templates in Italian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Valigia per un viaggio",
+    kind: "todo",
+    items: [
+      { text: "Passaporto o carta d'identità", important: true, tags: ["documenti"] },
+      { text: "Biglietti e prenotazioni", important: true, tags: ["documenti"] },
+      { text: "Caricabatterie del telefono", tags: ["tecnologia"] },
+      { text: "Adattatore per le prese", tags: ["tecnologia"] },
+      { text: "Cuffie", tags: ["tecnologia"] },
+      { text: "Medicine", tags: ["salute"] },
+      { text: "Spazzolino e dentifricio", tags: ["bagno"] },
+      { text: "Shampoo e sapone", tags: ["bagno"] },
+      { text: "Crema solare", tags: ["bagno"] },
+      { text: "Biancheria intima e calzini", tags: ["vestiti"] },
+      { text: "Pigiama", tags: ["vestiti"] },
+      { text: "Giacca", tags: ["vestiti"] },
+      { text: "Scarpe comode", tags: ["vestiti"] },
+      { text: "Occhiali da sole" },
+      { text: "Libro o e-reader" },
+      { text: "Borraccia" },
+      { text: "Chiavi", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Pulizie della settimana",
+    kind: "chores",
+    items: [
+      { text: "Passa l'aspirapolvere", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Pulisci il bagno", icon: "🧽", stars: 3 },
+      { text: "Cambia le lenzuola", icon: "🛏️", stars: 2 },
+      { text: "Annaffia le piante", icon: "🪴", stars: 1 },
+      { text: "Porta fuori i bidoni", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Svuota la lavastoviglie", icon: "🍽️", stars: 1 },
+      { text: "Fai il bucato", icon: "🧺", stars: 2 },
+      { text: "Metti in ordine la tua stanza", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Una festa",
+    kind: "shopping",
+    items: [
+      { text: "Patatine", section: "sweets" },
+      { text: "Noccioline", section: "pantry" },
+      { text: "Pane", section: "bakery" },
+      { text: "Formaggio", section: "dairy" },
+      { text: "Frutta", section: "produce" },
+      { text: "Succo di frutta", section: "drinks" },
+      { text: "Acqua frizzante", section: "drinks" },
+      { text: "Ghiaccio", section: "frozen" },
+      { text: "Tovaglioli", section: "household" },
+      { text: "Candele", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

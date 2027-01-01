@@ -1,0 +1,739 @@
+# The holidays of Armenia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Armenia
+# - https://web.archive.org/web/20260122214757/https://www.arlis.am/hy/acts/259
+# - https://web.archive.org/web/20250717094812/https://www.arlis.am/hy/acts/801
+# - https://web.archive.org/web/20250717090032/https://www.arlis.am/hy/acts/802
+# - https://web.archive.org/web/20250427132425/http://www.parliament.am/legislation.php?sel=show&ID=1274&lang=arm
+# - https://web.archive.org/web/20250427175053/http://www.parliament.am/legislation.php?ID=1622&lang=arm&sel=show
+# - https://web.archive.org/web/20251210090018/http://www.parliament.am/legislation.php?sel=show&ID=1623&lang=arm
+# - https://web.archive.org/web/20251209213043/http://www.parliament.am/legislation.php?sel=show&ID=1624&lang=arm
+# - https://web.archive.org/web/20241211151029/http://www.parliament.am/legislation.php?sel=show&ID=2284&lang=arm
+# - https://web.archive.org/web/20250508000307/http://www.parliament.am/legislation.php?lang=arm&sel=show&ID=2326
+# - https://web.archive.org/web/20250428015807/http://www.parliament.am/legislation.php?ID=2648&lang=arm&sel=show
+# - https://web.archive.org/web/20250501031654/http://www.parliament.am/legislation.php?ID=3737&lang=arm&sel=show
+# - https://web.archive.org/web/20231201154954/http://www.parliament.am/legislation.php?sel=show&ID=3886&lang=arm
+# - https://web.archive.org/web/20231201160900/http://www.parliament.am/legislation.php?sel=show&ID=4177&lang=arm
+# - https://web.archive.org/web/20251210013331/http://www.parliament.am/legislation.php?sel=show&ID=4198&lang=arm
+# - https://web.archive.org/web/20250510074755/http://parliament.am/legislation.php?ID=5221&lang=arm&sel=show
+# - https://web.archive.org/web/20250510003259/http://parliament.am/legislation.php?sel=show&ID=5390&lang=arm
+# - https://web.archive.org/web/20250428212817/http://www.parliament.am/legislation.php?sel=show&ID=5795&lang=arm
+# - https://web.archive.org/web/20231201160233/http://www.parliament.am/legislation.php?sel=show&ID=6551&lang=arm
+# - https://web.archive.org/web/20231201160446/http://www.parliament.am/legislation.php?sel=show&ID=6640&lang=arm
+# - https://web.archive.org/web/20231201163636/http://www.parliament.am/legislation.php?sel=show&ID=6751&lang=arm
+# - https://web.archive.org/web/20231201153032/http://www.parliament.am/legislation.php?sel=show&ID=7506&lang=arm
+# - https://web.archive.org/web/20250505174605/http://www.parliament.am/legislation.php?lang=arm&sel=show&ID=7622
+# - https://web.archive.org/web/20250427183056/http://www.parliament.am/legislation.php?sel=show&ID=7828&lang=arm
+# - https://web.archive.org/web/20250427204734/http://www.parliament.am/legislation.php?ID=9191&lang=arm&sel=show
+
+format = 1
+country = "AM"
+updated = 2026-12-30
+languages = ["hy"]
+source = "https://web.archive.org/web/20250427132425/http://www.parliament.am/legislation.php?sel=show&ID=1274&lang=arm"
+transfer_name = { hy = "Հանգստյան օր", en = "Day off (working day moved)" }
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "AM"
+name = { hy = "Հայաստան", en = "Armenia" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-AG"
+name = { en = "Aragatsotn", hy = "Aragac̣otn" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-AR"
+name = { en = "Ararat", hy = "Ararat" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-AV"
+name = { en = "Armavir", hy = "Armavir" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-ER"
+name = { en = "Yerevan", hy = "Erevan" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-GR"
+name = { en = "Gegharkunik", hy = "Geġark'unik'" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-KT"
+name = { en = "Kotayk", hy = "Kotayk'" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-LO"
+name = { en = "Lori", hy = "Loṙi" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-SH"
+name = { en = "Shirak", hy = "Širak" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-SU"
+name = { en = "Syunik", hy = "Syunik'" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-TV"
+name = { en = "Tavush", hy = "Tavuš" }
+since = 1991-01-01
+
+[[area]]
+id = "AM-VD"
+name = { en = "Vayots Dzor", hy = "Vayoć Jor" }
+since = 1991-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { hy = "Նոր տարվա օր", en = "New Year's Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "01-02"
+kind = "public"
+name = { hy = "Նոր տարվա օր", en = "New Year's Day" }
+
+[[day]]
+id = "christmas_holidays"
+rule = "01-03"
+kind = "public"
+name = { hy = "նախածննդյան տոներ", en = "Christmas Holidays" }
+since = 2010-01-01
+until = 2021-12-31
+
+[[day]]
+id = "christmas_holidays_2"
+rule = "01-04"
+kind = "public"
+name = { hy = "նախածննդյան տոներ", en = "Christmas Holidays" }
+since = 2010-01-01
+until = 2021-12-31
+
+[[day]]
+id = "christmas_holidays_3"
+rule = "01-05"
+kind = "public"
+name = { hy = "նախածննդյան տոներ", en = "Christmas Holidays" }
+since = 2010-01-01
+until = 2021-12-31
+
+[[day]]
+id = "christmas_and_epiphany"
+rule = "01-06"
+kind = "public"
+name = { hy = "Սուրբ Ծնունդ եւ Հայտնություն", en = "Christmas and Epiphany" }
+
+[[day]]
+id = "day_of_remembrance_of_the_dead"
+rule = "01-07"
+kind = "public"
+name = { hy = "Մեռելոց հիշատակի օր", en = "Day of Remembrance of the Dead" }
+since = 2010-01-01
+until = 2021-12-31
+
+[[day]]
+id = "day_of_remembrance_for_the_fallen_defenders"
+rule = "01-27"
+kind = "public"
+name = { hy = "Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր", en = "Day of Remembrance for the Fallen Defenders of the Fatherland" }
+since = 2026-01-01
+
+[[day]]
+id = "army_day"
+rule = "01-28"
+kind = "public"
+name = { hy = "Բանակի օր", en = "Army Day" }
+since = 2003-01-01
+
+[[day]]
+id = "womens_day"
+rule = "03-08"
+kind = "public"
+name = { hy = "Կանանց տոն", en = "Women's Day" }
+since = 2002-01-01
+
+[[day]]
+id = "motherhood_and_beauty_day"
+rule = "04-07"
+kind = "public"
+name = { hy = "Մայրության և գեղեցկության տոն", en = "Motherhood and Beauty Day" }
+since = 1994-01-01
+until = 2001-12-31
+
+[[day]]
+id = "day_of_remembrance_of_the_victims_of_armenia"
+rule = "04-24"
+kind = "public"
+name = { hy = "Հայոց ցեղասպանության զոհերի հիշատակի օր", en = "Day of Remembrance of the Victims of Armenian Genocide" }
+since = 2015-01-01
+
+[[day]]
+id = "day_of_remembrance_of_the_victims_of_genocid"
+rule = "04-24"
+kind = "public"
+name = { hy = "Ցեղասպանության զոհերի հիշատակի օր", en = "Day of Remembrance of the Victims of Genocide" }
+until = 2014-12-31
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { hy = "Աշխատանքի օր", en = "Labour Day" }
+since = 2002-01-01
+
+[[day]]
+id = "victory_and_peace_day"
+rule = "05-09"
+kind = "public"
+name = { hy = "Հաղթանակի և Խաղաղության տոն", en = "Victory and Peace Day" }
+since = 1995-01-01
+
+[[day]]
+id = "republic_day"
+rule = "05-28"
+kind = "public"
+name = { hy = "Հանրապետության օր", en = "Republic Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "07-05"
+kind = "public"
+name = { hy = "Սահմանադրության օր", en = "Constitution Day" }
+since = 1996-01-01
+
+[[day]]
+id = "independence_day"
+rule = "09-21"
+kind = "public"
+name = { hy = "Անկախության օր", en = "Independence Day" }
+since = 1992-01-01
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "public"
+name = { hy = "Նոր տարվա գիշեր", en = "New Year's Eve" }
+
+[[day]]
+id = "international_day_of_workers_solidarity"
+rule = "table"
+dates = { 2001 = "05-01" }
+kind = "public"
+name = { hy = "Աշխատավորների համերաշխության միջազգային օր", en = "International Day of Workers' Solidarity" }
+
+[[day]]
+id = "international_womens_day"
+rule = "table"
+dates = { 2001 = "03-08" }
+kind = "public"
+name = { hy = "Կանանց միջազգային օր", en = "International Women's Day" }
+
+[[day]]
+id = "mother_language_day"
+rule = "02-21"
+kind = "observance"
+name = { hy = "Մայրենի լեզվի օր", en = "Mother Language Day" }
+since = 2006-01-01
+
+[[day]]
+id = "day_of_remembrance_of_the_victims_of_the_mas"
+rule = "02-28"
+kind = "observance"
+name = { hy = "Ադրբեջանական ԽՍՀ-ում կազմակերպված ջարդերի զոհերի հիշատակի եւ բռնագաղթված հայ բնակչության իրավունքների պաշտպանության օր", en = "Day of Remembrance of the Victims of the Massacres Organized in the Azerbaijan SSR and the Protection of the Rights of the Deported Armenian Population" }
+since = 2006-01-01
+
+[[day]]
+id = "saint_vardanants_day"
+rule = "orthodox -52"
+kind = "observance"
+name = { hy = "Սուրբ Վարդանանց տոն", en = "Saint Vardanants' Day" }
+since = 2002-01-01
+
+[[day]]
+id = "motherhood_and_beauty_day_2"
+rule = "04-07"
+kind = "observance"
+name = { hy = "Մայրության և գեղեցկության տոն", en = "Motherhood and Beauty Day" }
+since = 2003-01-01
+
+[[day]]
+id = "armenian_cinema_day"
+rule = "04-16"
+kind = "observance"
+name = { hy = "Հայ կինոյի օր", en = "Armenian Cinema Day" }
+since = 2020-01-01
+
+[[day]]
+id = "taxpayer_day"
+rule = "04-18"
+kind = "observance"
+name = { hy = "Հարկ վճարողի օր", en = "Taxpayer Day" }
+since = 2022-01-01
+
+[[day]]
+id = "citizen_of_the_republic_of_armenia_day"
+rule = "04-25; if mon,tue,wed,thu,fri then next sat"
+kind = "observance"
+name = { hy = "Հայաստանի Հանրապետության քաղաքացու օր", en = "Citizen of the Republic of Armenia Day" }
+since = 2019-01-01
+
+[[day]]
+id = "defenders_day"
+rule = "05-08"
+kind = "observance"
+name = { hy = "Երկրապահի օր", en = "Defender's Day" }
+since = 2002-01-01
+
+[[day]]
+id = "family_day"
+rule = "05-15"
+kind = "observance"
+name = { hy = "Ընտանիքի օր", en = "Family Day" }
+since = 2012-01-01
+
+[[day]]
+id = "students_and_youth_day"
+rule = "05-16"
+kind = "observance"
+name = { hy = "Ուսանողների եւ երիտասարդների օր", en = "Students and Youth Day" }
+since = 2016-01-01
+
+[[day]]
+id = "childrens_rights_protection_day"
+rule = "06-01"
+kind = "observance"
+name = { hy = "Երեխաների իրավունքների պաշտպանության օր", en = "Children's Rights Protection Day" }
+since = 2002-01-01
+
+[[day]]
+id = "day_of_remembrance_of_the_repressed"
+rule = "06-14"
+kind = "observance"
+name = { hy = "Բռնադատվածների հիշատակի օր", en = "Day of Remembrance of the Repressed" }
+since = 2007-01-01
+
+[[day]]
+id = "fathers_day"
+rule = "06-17"
+kind = "observance"
+name = { hy = "Հայրերի օր", en = "Father's Day" }
+since = 2025-01-01
+
+[[day]]
+id = "feast_of_holy_etchmiadzin"
+rule = "orthodox +63"
+kind = "observance"
+name = { hy = "Սուրբ Էջմիածնի տոն", en = "Feast of Holy Etchmiadzin" }
+since = 2002-01-01
+
+[[day]]
+id = "state_symbols_day"
+rule = "07-05"
+kind = "observance"
+name = { hy = "Պետական խորհրդանիշների օր", en = "State Symbols' Day" }
+since = 2017-01-01
+
+[[day]]
+id = "day_of_remembrance_of_the_victims_of_the_sin"
+rule = "08-03"
+kind = "observance"
+name = { hy = "2014 թվականի՝ Սինջարի եզդիների ցեղասպանության զոհերի հիշատակի օր", en = "Day of Remembrance of the Victims of the Sinjar Yazidi Genocide of 2014" }
+since = 2024-01-01
+
+[[day]]
+id = "knowledge_and_literacy_day"
+rule = "09-01"
+kind = "observance"
+name = { hy = "Գիտելիքի եւ դպրության օր", en = "Knowledge and Literacy Day" }
+since = 2005-01-01
+
+[[day]]
+id = "knowledge_writing_and_literacy_day"
+rule = "09-01"
+kind = "observance"
+name = { hy = "Գիտելիքի, գրի եւ դպրության օր", en = "Knowledge, Writing and Literacy Day" }
+since = 2001-01-01
+until = 2004-12-31
+
+[[day]]
+id = "day_of_national_minorities_of_the_republic_o"
+rule = "1st sun in oct"
+kind = "observance"
+name = { hy = "Հայաստանի Հանրապետության ազգային փոքրամասնությունների օր", en = "Day of National Minorities of the Republic of Armenia" }
+since = 2021-01-01
+
+[[day]]
+id = "teachers_day"
+rule = "10-05"
+kind = "observance"
+name = { hy = "Ուսուցչի օր", en = "Teacher's Day" }
+since = 2011-01-01
+
+[[day]]
+id = "translators_day"
+rule = "2nd sat in oct"
+kind = "observance"
+name = { hy = "Թարգմանչաց տոն", en = "Translators' Day" }
+since = 2001-01-01
+
+[[day]]
+id = "local_self_government_day"
+rule = "11-10"
+kind = "observance"
+name = { hy = "Տեղական ինքնակառավարման օր", en = "Local Self-Government Day" }
+since = 2011-01-01
+
+[[day]]
+id = "earthquake_victims_remembrance_day"
+rule = "12-07"
+kind = "observance"
+name = { hy = "Երկրաշարժի զոհերի հիշատակի օր", en = "Earthquake Victims Remembrance Day" }
+since = 2001-01-01
+until = 2019-12-31
+
+[[day]]
+id = "earthquake_victims_remembrance_day_and_disas"
+rule = "12-07"
+kind = "observance"
+name = { hy = "Երկրաշարժի զոհերի հիշատակի եւ աղետներին դիմակայունության օր", en = "Earthquake Victims Remembrance Day and Disaster Resilience Day" }
+since = 2020-01-01
+
+[[day]]
+id = "day_of_the_condemnation_and_prevention_of_ge"
+rule = "12-09"
+kind = "observance"
+name = { hy = "Ցեղասպանությունների դատապարտման եւ կանխարգելման օր", en = "Day of the Condemnation and Prevention of Genocides" }
+since = 2015-01-01
+
+[[day]]
+id = "army_day_2"
+rule = "table"
+dates = { 2002 = "01-28" }
+kind = "observance"
+name = { hy = "Բանակի օր", en = "Army Day" }
+
+[[day]]
+id = "motherhood_beauty_and_love_day"
+rule = "table"
+dates = { 2002 = "04-07" }
+kind = "observance"
+name = { hy = "Մայրության, գեղեցկության եւ սիրո տոն", en = "Motherhood, Beauty and Love Day" }
+
+[[transfer]]
+off = 2000-05-08
+work = 2000-05-06
+
+[[transfer]]
+off = 2003-01-03
+work = 2002-12-29
+
+[[transfer]]
+off = 2005-01-03
+work = 2005-01-08
+
+[[transfer]]
+off = 2005-03-07
+work = 2005-03-05
+
+[[transfer]]
+off = 2005-07-04
+work = 2005-07-02
+
+[[transfer]]
+off = 2006-01-03
+work = 2006-01-08
+
+[[transfer]]
+off = 2006-05-08
+work = 2006-05-06
+
+[[transfer]]
+off = 2007-01-03
+work = 2006-12-30
+
+[[transfer]]
+off = 2007-01-04
+work = 2007-01-07
+
+[[transfer]]
+off = 2007-04-30
+work = 2007-04-28
+
+[[transfer]]
+off = 2008-01-03
+work = 2007-12-29
+
+[[transfer]]
+off = 2008-01-04
+work = 2008-01-12
+
+[[transfer]]
+off = 2008-05-02
+work = 2008-05-04
+
+[[transfer]]
+off = 2008-06-30
+work = 2008-06-28
+
+[[transfer]]
+off = 2008-08-18
+work = 2008-08-16
+
+[[transfer]]
+off = 2008-09-15
+work = 2008-09-13
+
+[[transfer]]
+off = 2009-01-05
+work = 2009-01-10
+
+[[transfer]]
+off = 2009-01-07
+work = 2008-12-27
+
+[[transfer]]
+off = 2009-04-13
+work = 2009-04-18
+
+[[transfer]]
+off = 2009-07-20
+work = 2009-07-18
+
+[[transfer]]
+off = 2009-08-17
+work = 2009-08-15
+
+[[transfer]]
+off = 2009-09-14
+work = 2009-09-12
+
+[[transfer]]
+off = 2010-01-08
+work = 2009-12-26
+
+[[transfer]]
+off = 2010-04-05
+work = 2010-04-10
+
+[[transfer]]
+off = 2010-07-12
+work = 2010-07-17
+
+[[transfer]]
+off = 2010-08-16
+work = 2010-08-21
+
+[[transfer]]
+off = 2010-09-13
+work = 2010-09-18
+
+[[transfer]]
+off = 2010-09-20
+work = 2010-09-11
+
+[[transfer]]
+off = 2011-03-07
+work = 2011-03-12
+
+[[transfer]]
+off = 2011-04-25
+work = 2011-04-30
+
+[[transfer]]
+off = 2011-07-04
+work = 2011-07-09
+
+[[transfer]]
+off = 2011-08-01
+work = 2011-08-06
+
+[[transfer]]
+off = 2011-08-15
+work = 2011-08-20
+
+[[transfer]]
+off = 2011-09-12
+work = 2011-09-17
+
+[[transfer]]
+off = 2012-03-09
+work = 2012-03-24
+
+[[transfer]]
+off = 2012-04-09
+work = 2012-04-14
+
+[[transfer]]
+off = 2012-04-30
+work = 2012-04-28
+
+[[transfer]]
+off = 2012-07-06
+work = 2012-07-14
+
+[[transfer]]
+off = 2012-07-16
+work = 2012-07-21
+
+[[transfer]]
+off = 2012-08-13
+work = 2012-08-18
+
+[[transfer]]
+off = 2012-09-17
+work = 2012-09-29
+
+[[transfer]]
+off = 2013-04-01
+work = 2013-04-13
+
+[[transfer]]
+off = 2013-05-10
+work = 2013-05-18
+
+[[transfer]]
+off = 2013-05-27
+work = 2013-06-01
+
+[[transfer]]
+off = 2013-07-08
+work = 2013-07-13
+
+[[transfer]]
+off = 2013-08-19
+work = 2013-08-24
+
+[[transfer]]
+off = 2013-09-16
+work = 2013-09-28
+
+[[transfer]]
+off = 2013-12-30
+work = 2013-12-28
+
+[[transfer]]
+off = 2014-01-27
+work = 2014-02-01
+
+[[transfer]]
+off = 2014-04-21
+work = 2014-04-26
+
+[[transfer]]
+off = 2014-05-02
+work = 2014-05-31
+
+[[transfer]]
+off = 2014-07-28
+work = 2014-08-02
+
+[[transfer]]
+off = 2014-08-18
+work = 2014-08-23
+
+[[transfer]]
+off = 2014-09-15
+work = 2014-09-27
+
+[[transfer]]
+off = 2015-01-08
+work = 2014-12-20
+
+[[transfer]]
+off = 2015-01-09
+work = 2014-12-27
+
+[[transfer]]
+off = 2015-04-06
+work = 2015-04-11
+
+[[transfer]]
+off = 2015-04-23
+work = 2015-04-18
+
+[[transfer]]
+off = 2015-07-13
+work = 2015-07-18
+
+[[transfer]]
+off = 2015-09-14
+work = 2015-09-19
+
+[[transfer]]
+off = 2016-03-07
+work = 2016-03-12
+
+[[transfer]]
+off = 2016-03-28
+work = 2016-04-02
+
+[[transfer]]
+off = 2016-09-12
+work = 2016-09-24
+
+[[transfer]]
+off = 2017-04-17
+work = 2017-05-06
+
+[[transfer]]
+off = 2017-05-08
+work = 2017-05-20
+
+[[transfer]]
+off = 2017-09-18
+work = 2017-09-23
+
+[[transfer]]
+off = 2018-03-09
+work = 2018-03-17
+
+[[transfer]]
+off = 2018-04-02
+work = 2018-04-07
+
+[[transfer]]
+off = 2018-04-30
+work = 2018-05-05
+
+[[transfer]]
+off = 2018-10-11
+work = 2018-10-27
+
+[[transfer]]
+off = 2018-10-12
+work = 2018-11-03
+
+[[transfer]]
+off = 2018-12-07
+areas = ["AM-LO", "AM-SH"]
+
+[[transfer]]
+off = 2020-01-27
+work = 2020-02-01
+
+[[transfer]]
+off = 2020-05-29
+work = 2020-05-23
+
+[[transfer]]
+off = 2021-09-20
+work = 2021-09-25

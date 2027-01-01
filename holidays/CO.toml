@@ -1,0 +1,245 @@
+# The holidays of Colombia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250429071624/https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=86145
+# - https://web.archive.org/web/20241113003142/https://www.suin-juriscol.gov.co/viewDocument.asp?id=1874133
+# - https://web.archive.org/web/20240725032513/http://suin-juriscol.gov.co/viewDocument.asp?id=1535683
+# - https://web.archive.org/web/20250423030608/https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954
+# - https://web.archive.org/web/20260605045552/https://lector.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202578%20de%202026.pdf
+# - https://web.archive.org/web/20250427173739/https://cloud10.todocoleccion.online/calendarios-antiguos/tc/2018/07/02/19/126899607_96874586.jpg
+# - https://web.archive.org/web/20250427173704/https://cloud10.todocoleccion.online/calendarios-antiguos/tc/2016/08/19/12/58620712_34642074.jpg
+# - https://web.archive.org/web/20250427173707/https://cloud10.todocoleccion.online/calendarios-antiguos/tc/2017/07/12/15/92811790_62818054.jpg
+
+format = 1
+country = "CO"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20250429071624/https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=86145"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "CO"
+name = { es = "Colombia", en = "Colombia" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "epiphany_observed"
+rule = "01-12; if sun then none; if tue,wed,thu,fri,sat then previous mon"
+kind = "public"
+name = { es = "Día de los Reyes Magos (observado)", en = "Epiphany (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "saint_josephs_day_observed"
+rule = "03-20; if tue then none; if sun,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "Día de San José (observado)", en = "Saint Joseph's Day (observed)" }
+since = 1985-01-01
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "public"
+name = { es = "Jueves Santo", en = "Maundy Thursday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "ascension_day_observed"
+rule = "easter +43"
+kind = "public"
+name = { es = "Ascensión del señor (observado)", en = "Ascension Day (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "corpus_christi_observed"
+rule = "easter +64"
+kind = "public"
+name = { es = "Corpus Christi (observado)", en = "Corpus Christi (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "sacred_heart_observed_4"
+rule = "table"
+dates = { 2001 = "06-25", 2002 = "06-10", 2003 = "06-30", 2004 = "06-21", 2005 = "06-06", 2006 = "06-26", 2007 = "06-18", 2008 = "06-02", 2009 = "06-22", 2010 = "06-14", 2011 = "07-04", 2012 = "06-18", 2013 = "06-10", 2014 = "06-30", 2015 = "06-15", 2016 = "06-06", 2017 = "06-26", 2021 = "06-14", 2024 = "06-10", 2025 = "06-30", 2026 = "06-15", 2027 = "06-07", 2028 = "06-26", 2029 = "06-11", 2030 = "07-01", 2031 = "06-23", 2032 = "06-07", 2033 = "06-27", 2034 = "06-19", 2035 = "06-04", 2036 = "06-23", 2037 = "06-15", 2038 = "07-05", 2039 = "06-20", 2040 = "06-11", 2041 = "07-01", 2042 = "06-16", 2043 = "06-08", 2044 = "06-27", 2045 = "06-19", 2046 = "06-04", 2047 = "06-24", 2048 = "06-15", 2049 = "06-28", 2050 = "06-20" }
+kind = "public"
+name = { es = "Sagrado Corazón (observado)", en = "Sacred Heart (observed)" }
+
+[[day]]
+id = "sacred_heart_observed"
+rule = "orthodox +64"
+kind = "public"
+name = { es = "Sagrado Corazón (observado)", en = "Sacred Heart (observed)" }
+since = 1991-01-01
+until = 2000-12-31
+
+[[day]]
+id = "sacred_heart_observed_2"
+rule = "orthodox +64"
+dates = { 2021 = false }
+kind = "public"
+name = { es = "Sagrado Corazón (observado)", en = "Sacred Heart (observed)" }
+since = 2018-01-01
+until = 2023-12-31
+
+[[day]]
+id = "sacred_heart_observed_3"
+rule = "orthodox +64"
+kind = "public"
+name = { es = "Sagrado Corazón (observado)", en = "Sacred Heart (observed)" }
+since = 2063-01-01
+until = 2068-12-31
+
+[[day]]
+id = "saint_peter_and_saint_pauls_day_observed"
+rule = "06-30; if tue then none; if sun,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "San Pedro y San Pablo (observado)", en = "Saint Peter and Saint Paul's Day (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "day_of_our_lady_of_the_rosary_of_chiquinquir_2"
+rule = "07-10; if tue then none; if sun,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "Día de Nuestra Señora del Rosario de Chiquinquirá (observado)", en = "Day of Our Lady of the Rosary of Chiquinquirá (observed)" }
+since = 2026-01-01
+
+[[day]]
+id = "independence_day"
+rule = "07-20"
+kind = "public"
+name = { es = "Día de la Independencia", en = "Independence Day" }
+
+[[day]]
+id = "battle_of_boyaca"
+rule = "08-07"
+kind = "public"
+name = { es = "Batalla de Boyacá", en = "Battle of Boyacá" }
+
+[[day]]
+id = "assumption_day_observed"
+rule = "08-16; if tue then none; if sun,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "La Asunción (observado)", en = "Assumption Day (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "columbus_day_observed"
+rule = "10-13; if tue then none; if sun,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "Día de la Raza (observado)", en = "Columbus Day (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "all_saints"
+rule = "11-01; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de Todos los Santos", en = "All Saints' Day" }
+since = 1971-01-01
+
+[[day]]
+id = "independence_of_cartagena_observed"
+rule = "11-12; if tue then none; if sun,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "Independencia de Cartagena (observado)", en = "Independence of Cartagena (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { es = "La Inmaculada Concepción", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "all_saints_day_observed"
+rule = "11-01; if mon then none; if sun,tue,wed,thu,fri,sat then next mon"
+kind = "public"
+name = { es = "Día de Todos los Santos (observado)", en = "All Saints' Day (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "assumption"
+rule = "08-15; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "La Asunción", en = "Assumption Day" }
+since = 1977-01-01
+
+[[day]]
+id = "columbus_day"
+rule = "10-12; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de la Raza", en = "Columbus Day" }
+
+[[day]]
+id = "day_of_our_lady_of_the_rosary_of_chiquinquir"
+rule = "07-09; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de Nuestra Señora del Rosario de Chiquinquirá", en = "Day of Our Lady of the Rosary of Chiquinquirá" }
+since = 2029-01-01
+
+[[day]]
+id = "epiphany"
+rule = "01-06; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de los Reyes Magos", en = "Epiphany" }
+since = 1975-01-01
+
+[[day]]
+id = "independence_of_cartagena"
+rule = "11-11; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Independencia de Cartagena", en = "Independence of Cartagena" }
+since = 1974-01-01
+
+[[day]]
+id = "saint_josephs_day"
+rule = "03-19; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de San José", en = "Saint Joseph's Day" }
+since = 1973-01-01
+
+[[day]]
+id = "saint_peter_and_saint_pauls_day"
+rule = "06-29; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "San Pedro y San Pablo", en = "Saint Peter and Saint Paul's Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { es = "Día del Padre", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

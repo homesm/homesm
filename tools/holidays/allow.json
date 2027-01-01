@@ -1,0 +1,525 @@
+{
+ "format": 1,
+ "about": "Every difference between the holidays here and python-holidays (tools/holidays/oracle.sh), each with its reason and its source. A line with check: true names a difference HomeSM's data should be checked for against the official source.",
+ "pinned": "holidays==0.112.dev20261230035700",
+ "years": [
+  2000,
+  2040
+ ],
+ "allow": [
+  {
+   "areas": [
+    "CH-FR",
+    "CH-GL",
+    "CH-NW",
+    "CH-OW",
+    "CH-SG",
+    "CH-SH",
+    "CH-SO",
+    "CH-VS",
+    "CH-ZG",
+    "CH-GR"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "berchtold",
+    "easter_monday",
+    "whit_monday",
+    "st_stephen",
+    "good_friday"
+   ],
+   "reason": "Part b of the Federal Office of Justice's list: days the canton treats as legal holidays, which HomeSM counts as public; python-holidays does not count them as public there",
+   "source": "https://www.bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf"
+  },
+  {
+   "areas": [
+    "CH-FR",
+    "CH-SO"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "all_saints",
+    "assumption",
+    "corpus_christi",
+    "immaculate_conception"
+   ],
+   "reason": "Legal holidays of Fribourg and Solothurn by the federal list, but for some municipalities (the Lake district, Bucheggberg), for which HomeSM has no area yet; python-holidays leaves them out of the canton",
+   "source": "https://www.bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf"
+  },
+  {
+   "areas": [
+    "CH-AI"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "mauritius"
+   ],
+   "reason": "Appenzell Innerrhoden's Mauritiustag, in its inner part only by the federal list; python-holidays leaves it out",
+   "source": "https://www.bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf"
+  },
+  {
+   "areas": [
+    "CH-NE"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Fronleichnam"
+   ],
+   "reason": "Neuchâtel's Fête-Dieu holds in Le Landeron only by the federal list; HomeSM has no area for Le Landeron yet",
+   "source": "https://www.bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf"
+  },
+  {
+   "areas": [
+    "CH-ZH:261"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Berchtoldstag"
+   ],
+   "reason": "The city's staff have Berchtoldstag off; for the canton and the city HomeSM keeps it optional, since the canton says it is no legal day",
+   "source": "https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html"
+  },
+  {
+   "areas": [
+    "CH-ZH:261"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Knabenschiessen"
+   ],
+   "reason": "python-holidays counts Knabenschiessen's Saturday and Sunday as the city's days; the city's staff have the Monday afternoon off, which HomeSM has",
+   "source": "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/gut-zu-wissen/ferien-urlaub/feiertage-betriebsferientage-bft.html"
+  },
+  {
+   "areas": [
+    "CH-ZH:261"
+   ],
+   "side": "ours",
+   "part": "half",
+   "ids": [
+    "sechselaeuten"
+   ],
+   "reason": "Sechseläuten's Holy Week rule, which python-holidays does not apply: in 2000, 2011, 2019, 2030 and 2038 the third Monday of April is in Holy Week and Sechseläuten moves to the second; the guilds publish 8 April 2030",
+   "source": "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+  },
+  {
+   "areas": [
+    "CH-ZH:261"
+   ],
+   "side": "theirs",
+   "part": "half",
+   "names": [
+    "Sechseläuten"
+   ],
+   "reason": "python-holidays' Sechseläuten in Holy Week (15 April 2030 and the other years): the guilds publish 8 April 2030, by the Holy Week rule",
+   "source": "https://sechselaeuten.ch/assets/downloads/2023/Zuk%C3%BCnftige%20Daten/Sechsel%C3%A4uten-Daten_2024-2035.pdf"
+  },
+  {
+   "areas": [
+    "CH-ZH:261"
+   ],
+   "side": "theirs",
+   "part": "half",
+   "names": [
+    "Vortag vor"
+   ],
+   "reason": "The city's staff may finish early on the days before Good Friday, Ascension and New Year; the city's page names no half day off for them",
+   "source": "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/gut-zu-wissen/ferien-urlaub/feiertage-betriebsferientage-bft.html"
+  },
+  {
+   "areas": [
+    "US-*"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "columbus_day",
+    "washington"
+   ],
+   "reason": "A federal holiday, which counts in every state by default; python-holidays gives a state's own list, which leaves it out or keeps it on another day",
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+  },
+  {
+   "areas": [
+    "US-MA"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "christmas",
+    "independence_day",
+    "juneteenth",
+    "new_year",
+    "veterans_day"
+   ],
+   "reason": "The federal days' observed dates, which count in every state; python-holidays gives Massachusetts none",
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+  },
+  {
+   "areas": [
+    "US-FL"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Friday After Thanksgiving"
+   ],
+   "reason": "In Florida a day of the state offices only (section 110.117), in HomeSM's group US-FL:state-offices",
+   "source": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+  },
+  {
+   "areas": [
+    "US-FL"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Susan B. Anthony Day"
+   ],
+   "reason": "A legal holiday of section 683.01 that is neither a federal day nor a day of the state offices: an observance in HomeSM",
+   "source": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+  },
+  {
+   "areas": [
+    "US-KS"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Christmas Eve"
+   ],
+   "reason": "Kansas has Christmas Eve off only in the years the Governor names it (K.A.R. 1-9-2): 2018, 2020 and 2026 in the Department of Administration's lists of 2017 to 2027; python-holidays has it in every year from 2013",
+   "source": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees"
+  },
+  {
+   "areas": [
+    "US-MI"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Christmas Eve",
+    "New Year's Eve"
+   ],
+   "reason": "Michigan keeps Christmas Eve and New Year's Eve of a Saturday or a Sunday on the Friday before (Civil Service Commission Regulation 5.08); python-holidays counts the weekend day itself, and moves New Year's Eve of a Sunday nowhere",
+   "source": "https://www.michigan.gov/-/media/Project/Websites/mdcs/REGS/Reg508.pdf"
+  },
+  {
+   "areas": [
+    "US-MI"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "mi_new_year_s_eve"
+   ],
+   "reason": "Michigan keeps New Year's Eve of a Friday on the Thursday before and of a Sunday on the Friday before (Civil Service Commission Regulation 5.08); python-holidays does not move it so",
+   "source": "https://www.michigan.gov/-/media/Project/Websites/mdcs/REGS/Reg508.pdf"
+  },
+  {
+   "areas": [
+    "US-NC"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Christmas Eve",
+    "Day After Christmas"
+   ],
+   "reason": "North Carolina's three Christmas days are set each year by the State Human Resources Commission: 25 to 27 December in 2017 and 2023, where python-holidays gives 22 December; python-holidays also counts a Saturday or Sunday date itself",
+   "source": "https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays"
+  },
+  {
+   "areas": [
+    "US-NC"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "nc_christmas_eve"
+   ],
+   "dates": [
+    "2017-12-27",
+    "2023-12-27"
+   ],
+   "reason": "The third Christmas day of North Carolina's schedules of 2017 and 2023, 27 December; python-holidays gives 22 December",
+   "source": "https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays"
+  },
+  {
+   "areas": [
+    "US-TX"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Christmas Eve"
+   ],
+   "reason": "A Texas state holiday on a Saturday or a Sunday is no day off and does not move (Government Code section 662.005); python-holidays moves Christmas Eve before Christmas",
+   "source": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.662.htm#662.005"
+  },
+  {
+   "areas": [
+    "US-WI"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Christmas Eve",
+    "New Year's Eve"
+   ],
+   "reason": "In Wisconsin a holiday on a Saturday does not move, and only 1 January, 4 July and 25 December move from a Sunday to the Monday (Statutes section 230.35(4)(a)); python-holidays moves Christmas Eve and New Year's Eve",
+   "source": "https://docs.legis.wisconsin.gov/statutes/statutes/230/ii/35/4"
+  },
+  {
+   "areas": [
+    "US-HI"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "hi_kamehameha_day"
+   ],
+   "reason": "Hawaii's state holidays on a Saturday are kept on the Friday before and on a Sunday on the Monday after (HRS section 8-2, since 1923); python-holidays moves Kamehameha Day only from 2007",
+   "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0002.htm"
+  },
+  {
+   "areas": [
+    "BE"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Pasen",
+    "Pinksteren"
+   ],
+   "reason": "Easter Sunday and Whit Sunday, Sundays, which python-holidays names among Belgium's holidays and HomeSM's tables do not; no day off is lost",
+   "source": "https://www.belgium.be/nl/over_belgie/land/belgie_in_een_notendop/feestdagen"
+  },
+  {
+   "areas": [
+    "EE"
+   ],
+   "side": "theirs",
+   "part": "half",
+   "names": [
+    "pühade-eelne päev"
+   ],
+   "reason": "The working day before some holidays is 3 hours shorter (Employment Contracts Act, § 53): no half day off",
+   "source": "https://www.riigiteataja.ee/akt/13276841"
+  },
+  {
+   "areas": [
+    "ES*"
+   ],
+   "side": "ours",
+   "part": "full",
+   "check": true,
+   "reason": "python-holidays gives Spain's national and regional days only from 2008, the years of the state's yearly lists, and leaves out a day a community moved off a Sunday; HomeSM keeps the days of the law",
+   "source": "https://administracion.gob.es/pag_Home/atencionCiudadana/calendarios.html"
+  },
+  {
+   "areas": [
+    "GB-SCT"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Saint Andrew's Day"
+   ],
+   "years": [
+    2006,
+    2006
+   ],
+   "reason": "St Andrew's Day is a bank holiday in Scotland since the St Andrew's Day Bank Holiday (Scotland) Act 2007 came into force on 16 January 2007; python-holidays counts it from 2006",
+   "source": "https://www.legislation.gov.uk/asp/2007/2/enacted"
+  },
+  {
+   "areas": [
+    "GR"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "easter_sunday"
+   ],
+   "check": true,
+   "reason": "Easter Sunday, a Sunday that python-holidays does not count as public; no official list was read for it",
+   "source": "https://github.com/vacanza/holidays/tree/v0.109/holidays/countries/greece.py"
+  },
+  {
+   "areas": [
+    "GR"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Πρωτομαγιά"
+   ],
+   "reason": "The Ministry of Labour moves Labour Day by a decision of each year (2021, 2022, 2024 are here); python-holidays also keeps 1 May in the years it moved, and moves it in years not decided yet",
+   "source": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20240201406"
+  },
+  {
+   "areas": [
+    "GR"
+   ],
+   "side": "theirs",
+   "part": "half",
+   "names": [
+    "Παραμονή"
+   ],
+   "check": true,
+   "reason": "The afternoons of Christmas Eve and New Year's Eve, which python-holidays counts as half days: no day off by law",
+   "source": "https://github.com/vacanza/holidays/tree/v0.109/holidays/countries/greece.py"
+  },
+  {
+   "areas": [
+    "LT"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Motinos diena",
+    "Tėvo diena"
+   ],
+   "reason": "Mother's Day and Father's Day, Sundays in Lithuania's list; no day off is lost",
+   "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Lithuania"
+  },
+  {
+   "areas": [
+    "LV"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Mātes diena"
+   ],
+   "reason": "Mother's Day, a Sunday and a celebration day of the law, which python-holidays counts as public",
+   "source": "https://likumi.lv/doc.php?id=72608"
+  },
+  {
+   "areas": [
+    "NL"
+   ],
+   "side": "theirs",
+   "part": "full",
+   "names": [
+    "Goede vrijdag"
+   ],
+   "reason": "Good Friday is not among the generally recognised holidays of the Algemene termijnenwet (article 3); python-holidays counts it as public",
+   "source": "https://www.officielebekendmakingen.nl/stb-1964-314.pdf"
+  },
+  {
+   "areas": [
+    "SE"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "christmas_eve",
+    "midsummer_eve",
+    "new_years_eve"
+   ],
+   "reason": "Not public holidays by law (lag 1989:253) but days off in practice; python-holidays counts them as de facto",
+   "source": "https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253"
+  },
+  {
+   "areas": [
+    "UA"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "labour_day"
+   ],
+   "check": true,
+   "reason": "The second day of Labour Day moved off a weekend: HomeSM moves each of the two days, python-holidays one of them",
+   "source": "https://zakon.rada.gov.ua/laws/show/322-08#n454"
+  },
+  {
+   "areas": [
+    "US",
+    "US-*"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "federal_christmas_eve",
+    "federal_day_after_christmas"
+   ],
+   "reason": "The days the President closed the federal offices beside Christmas by executive order: government days here, which the comparison counts for the United States; python-holidays has them in its category GOVERNMENT",
+   "source": "https://www.federalregister.gov/presidential-documents/executive-orders"
+  },
+  {
+   "areas": [
+    "US",
+    "US-*"
+   ],
+   "side": "ours",
+   "part": "half",
+   "ids": [
+    "federal_christmas_eve_half"
+   ],
+   "reason": "The Christmas Eves of 2002, 2009 and 2015, half days of the federal offices by executive order; python-holidays has them in its category GOVERNMENT",
+   "source": "https://www.federalregister.gov/presidential-documents/executive-orders"
+  },
+  {
+   "areas": [
+    "US",
+    "US-*"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "mourning_reagan",
+    "mourning_ford",
+    "mourning_bush",
+    "mourning_carter"
+   ],
+   "reason": "The federal offices' closing on a former president's national day of mourning, by executive order; python-holidays has it in its category GOVERNMENT",
+   "source": "https://en.wikipedia.org/wiki/National_day_of_mourning_(United_States)"
+  },
+  {
+   "areas": [
+    "CN"
+   ],
+   "side": "theirs",
+   "part": "half",
+   "names": [
+    "国际妇女节",
+    "五四青年节",
+    "六一儿童节",
+    "建军节"
+   ],
+   "reason": "Half a day off only for the women, the young people, the children and the soldiers the day is for (article 3 of the holiday regulations): optional days in HomeSM",
+   "source": "https://web.archive.org/web/20230727050141/https://www.gov.cn/gongbao/content/2007/content_503397.htm"
+  },
+  {
+   "areas": [
+    "KN"
+   ],
+   "side": "theirs",
+   "part": "half",
+   "reason": "Afternoons the government of Saint Kitts and Nevis gave its staff off for an event or a funeral: optional days in HomeSM",
+   "source": "https://web.archive.org/web/20240725043444/https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2009/Ch-23_23-Public-Holidays-Act.pdf"
+  },
+  {
+   "areas": [
+    "TH:armed-forces"
+   ],
+   "side": "ours",
+   "part": "full",
+   "ids": [
+    "royal_ploughing_ceremony",
+    "royal_ploughing_ceremony_2"
+   ],
+   "reason": "The Royal Ploughing Ceremony, a day off of the state's staff: the armed forces' group counts the government's days too, python-holidays' category ARMED_FORCES its own alone",
+   "source": "https://web.archive.org/web/20231021231154/https://ratchakitcha.soc.go.th/documents/1044125.pdf"
+  }
+ ]
+}

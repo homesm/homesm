@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "setup.updated",
+  "params": {
+    "flow_id": "f_9d41",
+    "step": {
+      "kind": "form",
+      "title": "Scan the code with the app",
+      "text": "In the Smart Life or Tuya Smart app, tap the scanner at the top of the home page and scan this code. Confirm in the app, then choose Next here.",
+      "form": { "type": "object", "properties": {} },
+      "qr": {
+        "text": "tuyaSmart--qrLogin?token=AYk3hD2bS8CqWm",
+        "caption": "Scan it with the Smart Life or Tuya Smart app"
+      }
+    }
+  }
+}

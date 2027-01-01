@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "5e0a7c", "seq": 9 },
+    "events": [
+      {
+        "device": "dev_r7c1v9t4hn",
+        "part": "main",
+        "capability": "message_topic",
+        "event": "received",
+        "data": { "text": "19.5", "topic": "home/attic/temperature" },
+        "at": 1783342811532
+      }
+    ]
+  }
+}

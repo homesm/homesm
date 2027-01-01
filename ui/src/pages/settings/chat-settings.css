@@ -1,0 +1,95 @@
+/* Settings › Chat (settings/Chat.tsx): the first message turning chat on writes. */
+.chat-first-line {
+  margin: 0;
+  padding: var(--s-3);
+  border-inline-start: 3px solid var(--border);
+  color: var(--text-2);
+}
+
+/* How the person's conversations look: the two views side by side, each with a small drawing of itself made of styles alone. */
+.chat-view-pick {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.chat-view-pick legend {
+  padding: 0;
+  font-weight: var(--fw-semibold);
+}
+.chat-view-pick p {
+  margin: 0;
+}
+.chat-view-ones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--s-3);
+}
+.chat-view-one {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  cursor: pointer;
+}
+.chat-view-one.is-on {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.chat-view-one:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.chat-view-name {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: var(--tap);
+  font-weight: var(--fw-semibold);
+}
+.chat-view-name input {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+/* The drawing: three messages on the conversation's ground. */
+.chat-view-draw {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: var(--s-2);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+}
+.chat-view-draw > span {
+  block-size: 0.875rem;
+  border-radius: 0.25rem;
+  background-color: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+/* Standard: every message a row across, its writer's face at its start; the person's own in their tint. */
+.chat-view-draw.is-standard > span {
+  background-image: radial-gradient(circle at 0.4375rem 50%, var(--text-3) 0.25rem, transparent 0.28rem);
+}
+.chat-view-draw.is-standard > span:nth-child(2) {
+  background-color: var(--accent-soft);
+}
+/* Bubbles: each as wide as its words, the others' on the left, the person's own on the right in their tint. */
+.chat-view-draw.is-bubbles > span {
+  inline-size: 60%;
+  border-radius: 0.4375rem;
+}
+.chat-view-draw.is-bubbles > span:nth-child(2) {
+  inline-size: 42%;
+  align-self: flex-end;
+  background-color: var(--accent-soft);
+}
+.chat-view-draw.is-bubbles > span:nth-child(3) {
+  inline-size: 50%;
+}

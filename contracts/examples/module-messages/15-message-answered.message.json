@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "c03e9a", "seq": 7 },
+    "events": [
+      {
+        "device": "telegram_q8w2nd",
+        "part": "main",
+        "capability": "messaging",
+        "event": "answered",
+        "data": { "button": 2, "text": "Remind me later", "by": "Amy Brown (@amy_n)", "reference": "n_x7c1m0q2ab" },
+        "at": 1783342811532
+      }
+    ]
+  }
+}

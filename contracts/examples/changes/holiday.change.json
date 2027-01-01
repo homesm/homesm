@@ -1,0 +1,18 @@
+{
+  "id": "c_611",
+  "at": "2026-11-08T19:20:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "presence.changed",
+  "subject": { "kind": "household", "id": "home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "activity": { "parts": [{ "device": "d_hall_motion", "part": "main" }], "window": "PT10M", "at_most": "PT1H" }
+  },
+  "after": {
+    "format": 1,
+    "activity": { "parts": [{ "device": "d_hall_motion", "part": "main" }], "window": "PT10M", "at_most": "PT1H" },
+    "holiday": { "from": "2026-12-20", "until": "2027-01-03", "end_on_return": true }
+  }
+}

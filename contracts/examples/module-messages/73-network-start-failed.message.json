@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_net_4",
+    "state": "failed",
+    "error": "The radio does not answer: check that it is plugged in.",
+    "at": 1783346530000
+  }
+}

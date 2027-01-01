@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellypro3em-08f9e0e5f1a4",
+    "mac": "08F9E0E5F1A4",
+    "slot": 0,
+    "model": "SPEM-003CEBEU",
+    "gen": 2,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "Pro3EM",
+    "profile": "triphase",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "em:0": {
+      "id": 0, "name": "Mains", "blink_mode_selector": "active_energy", "phase_selector": "a",
+      "monitor_phase_sequence": true, "ct_type": "120A"
+    },
+    "emdata:0": {},
+    "sys": {"device": {"name": null, "mac": "08F9E0E5F1A4", "discoverable": true, "profile": "triphase"}, "cfg_rev": 3}
+  },
+  "status": {
+    "em:0": {
+      "id": 0,
+      "a_current": 4.029, "a_voltage": 236.1, "a_act_power": 951.2, "a_aprt_power": 951.9, "a_pf": 1, "a_freq": 50,
+      "b_current": 4.027, "b_voltage": 236.201, "b_act_power": -951.1, "b_aprt_power": 951.8, "b_pf": 1, "b_freq": 50,
+      "c_current": 3.03, "c_voltage": 236.402, "c_act_power": 715.4, "c_aprt_power": 716.2, "c_pf": 1, "c_freq": 50,
+      "n_current": 11.029,
+      "total_current": 11.083, "total_act_power": 715.501, "total_aprt_power": 2619.996,
+      "user_calibrated_phase": [],
+      "errors": ["phase_sequence"]
+    },
+    "emdata:0": {
+      "id": 0,
+      "a_total_act_energy": 4201.36, "a_total_act_ret_energy": 0.25,
+      "b_total_act_energy": 1250.5, "b_total_act_ret_energy": 3120.75,
+      "c_total_act_energy": 2011.0, "c_total_act_ret_energy": 0,
+      "total_act": 7462.86, "total_act_ret": 3121.0
+    },
+    "eth": {"ip": "192.168.1.80"},
+    "sys": {"mac": "08F9E0E5F1A4", "restart_required": false, "uptime": 3600, "cfg_rev": 3},
+    "wifi": {"sta_ip": null, "status": "disconnected", "ssid": null}
+  }
+}

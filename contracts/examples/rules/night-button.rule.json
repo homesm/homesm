@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "night_button",
+  "name": "Night from the bedside button",
+  "description": "A long press of the bedside button makes the home's mode Night, unless it already is, or the home is on holiday; the lamp goes off.",
+  "enabled": true,
+  "when": [
+    { "id": "hold", "kind": "event", "target": { "device": "d_bedside_button", "part": "main" }, "capability": "button", "event": "long_pressed" }
+  ],
+  "if": { "op": "not", "args": [ { "op": "in", "args": [ { "fn": "home_mode" }, { "list": [ { "option": "night" }, { "option": "holiday" } ] } ] } ] },
+  "then": [
+    { "id": "night", "do": "set_home_mode", "mode": "night" },
+    { "id": "lamp", "do": "command", "target": { "device": "d_bedside_lamp", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+  ]
+}

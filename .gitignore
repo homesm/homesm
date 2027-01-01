@@ -1,0 +1,16 @@
+/target/
+/out/
+node_modules/
+/ui/dist/
+/tools/ipcbench/out/
+/tools/ipcbench/target/
+.credentials
+# A developer's own notes, such as the backlog. Never in the repository.
+/local/
+# The empty object file cargo-zigbuild leaves in the folder a build runs in.
+.intentionally-empty-file.o
+# The server app for Android: what Gradle writes (packaging/android-server.sh).
+/packaging/android-server/build/
+/packaging/android-server/.gradle/
+/packaging/android-server/.kotlin/
+/packaging/android-server/local.properties

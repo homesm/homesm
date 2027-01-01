@@ -1,0 +1,101 @@
+[package]
+name = "homesm-core"
+description = "HomeSM: the core - home model, access, storage, history, automation host, API, module host"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-rules.workspace = true
+# Calendars kept in HomeSM, read in and written out as iCalendar (calendars.rs).
+homesm-ical.workspace = true
+# The CalDAV server of HomeSM's own calendars (calendars/dav.rs).
+homesm-dav.workspace = true
+homesm-holidays.workspace = true
+homesm-words.workspace = true
+homesm-house.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+axum.workspace = true
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+bytes.workspace = true
+rusqlite.workspace = true
+argon2.workspace = true
+sha2.workspace = true
+tracing.workspace = true
+tower.workspace = true
+# Reaching a linked home's core (homes/client.rs): plain HTTP/1.1, as the
+# WLED module does; already in the program through the modules.
+# `server`: a visitor's connection that Remote Link decrypted is served
+# here, on the core's own routes (remote_link.rs).
+hyper = { workspace = true, features = ["server"] }
+hyper-util.workspace = true
+http-body-util.workspace = true
+# The QR codes of set-up steps, as SVG (qr.rs).
+qrcode.workspace = true
+# Maps (docs/maps.md): the kit's HTTPS client, so the core fetches map tiles
+# and address searches from three named hosts; tiles kept gzip-compressed.
+homesm-modkit = { workspace = true, features = ["https"] }
+miniz_oxide.workspace = true
+# HomeSM's own update (update/) and the marketplace (marketplace.rs): the channel's
+# file and the catalogue are read; the certificates of --extra-roots are read from PEM, and each is parsed as
+# the connections will take it (rustls, in the program already through the kit's
+# HTTPS client); a device description's id is read from its YAML.
+homesm-lists.workspace = true
+base64.workspace = true
+rustls.workspace = true
+serde-saphyr.workspace = true
+# The second step of signing in: TOTP (RFC 6238) is HMAC-SHA1 (access.rs).
+hmac.workspace = true
+sha1.workspace = true
+# Remote Link (remote_link.rs): the home's side of remote access, started here.
+homesm-remote-link.workspace = true
+# The app's link (app_link.rs): its protocol, both ends; the home's end
+# here, the phone's in the tests. tokio-rustls ends the link's TLS at home.
+homesm-link.workspace = true
+tokio-rustls.workspace = true
+
+[features]
+# For tests only: `Market::point_at`, which gives a core another catalogue
+# and other keys than the program's. No program that is shipped is built with
+# it; the one `cargo test` builds is, and tools/api-contract.sh runs that one.
+testing = []
+
+[target.'cfg(unix)'.dependencies]
+# `fs`: statvfs, for the free space of the data folder (machine.rs); `net`:
+# getifaddrs and a generic netlink socket, for this machine's network
+# interfaces (interfaces.rs).
+nix = { workspace = true, features = ["fs", "net"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# The update's tests have a local HTTPS server with a test-only certificate.
+tokio-rustls.workspace = true
+# Remote Link's test (src/remote_link/tests.rs) makes its own account service,
+# relay and certificate authority from the protocol crate, and is a visitor
+# with TLS.
+homesm-remote-link-proto.workspace = true
+# Chat's test of a camera's still (src/chat/tests_pictures.rs) runs the
+# simulated module over the module protocol: its doorbell takes a still and
+# serves it on this machine.
+homesm-sim.workspace = true
+# Chat's budget (src/chat/tests_budget.rs) names each statement the writer
+# runs for a message: rusqlite's own `trace`, which brings no crate.
+rusqlite = { workspace = true, features = ["trace"] }
+tokio-yamux.workspace = true
+rcgen.workspace = true
+aws-lc-rs.workspace = true
+homesm-tls.workspace = true
+# The app's link's tests write a first message by hand (app_link/tests.rs).
+homesm-noise.workspace = true
+
+[lints]
+workspace = true

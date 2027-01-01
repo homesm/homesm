@@ -1,0 +1,3262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/module-protocol.schema.json",
+  "title": "HomeSM module protocol, version 1",
+  "description": "Every JSON-RPC 2.0 message between the core and a module, exactly as this version sends it: additionalProperties is false so that the examples are checked strictly. A reader is more lenient: it ignores a field it does not know, at every level, both ways (docs/contracts/module-protocol.md, \"Versions\").",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/response"
+    },
+    {
+      "$ref": "#/$defs/error_response"
+    },
+    {
+      "$ref": "#/$defs/notification"
+    }
+  ],
+  "$defs": {
+    "request": {
+      "type": "object",
+      "required": [
+        "jsonrpc",
+        "id",
+        "method"
+      ],
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "enum": [
+            "hello",
+            "health",
+            "inventory.snapshot",
+            "values.snapshot",
+            "subscribe",
+            "command",
+            "operation.start",
+            "operation.cancel",
+            "setup.start",
+            "setup.step",
+            "device.remove",
+            "device.refresh",
+            "device.replaced",
+            "firmware.check",
+            "library.browse",
+            "weather.forecast",
+            "calendar.range",
+            "calendar.watch",
+            "calendar.configure",
+            "calendar.handover",
+            "calendar.adopt",
+            "backup",
+            "shutdown"
+          ]
+        },
+        "params": {
+          "type": "object"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "hello"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/hello_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "subscribe"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/subscribe_params"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "values.snapshot"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/values_snapshot_params"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "command"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/command_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "operation.start"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/operation_start_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "operation.cancel"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/op_ref"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "setup.start"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/setup_start_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "setup.step"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/setup_step_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "device.remove"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/device_ref"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "device.refresh"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/device_ref"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "library.browse"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/library_browse"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "weather.forecast"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/weather_forecast_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.range"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_range"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.watch"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_watch"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.configure"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_configure"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.handover"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_handover"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.adopt"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_adopt"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "device.replaced"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/device_replaced_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "firmware.check"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/firmware_check_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "shutdown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/shutdown_params"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "backup"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/backup_params"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        }
+      ]
+    },
+    "response": {
+      "type": "object",
+      "required": [
+        "jsonrpc",
+        "id",
+        "result"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "result": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/library_page"
+            },
+            {
+              "$ref": "#/$defs/weather_forecast"
+            },
+            {
+              "$ref": "#/$defs/calendar_page"
+            },
+            {
+              "$ref": "#/$defs/calendar_days"
+            },
+            {
+              "$ref": "#/$defs/calendar_entries"
+            },
+            {
+              "$ref": "#/$defs/calendar_adopted"
+            },
+            {
+              "$ref": "#/$defs/hello_result"
+            },
+            {
+              "$ref": "#/$defs/health_result"
+            },
+            {
+              "$ref": "#/$defs/inventory_snapshot"
+            },
+            {
+              "$ref": "#/$defs/values_snapshot"
+            },
+            {
+              "$ref": "#/$defs/accepted"
+            },
+            {
+              "$ref": "#/$defs/setup_step"
+            },
+            {
+              "$ref": "#/$defs/backup_result"
+            },
+            {
+              "type": "object",
+              "maxProperties": 0
+            }
+          ]
+        }
+      }
+    },
+    "error_response": {
+      "type": "object",
+      "required": [
+        "jsonrpc",
+        "id",
+        "error"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "error": {
+          "type": "object",
+          "required": [
+            "code",
+            "message"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "description": "JSON-RPC codes (-32700 to -32600) or the protocol's own: 1001 unknown device, 1002 unsupported command, 1003 invalid arguments, 1004 busy, 1005 deadline passed, 1006 not ready, 1007 not permitted, 1008 limit reached.",
+              "enum": [
+                -32700,
+                -32600,
+                -32601,
+                -32602,
+                -32603,
+                1001,
+                1002,
+                1003,
+                1004,
+                1005,
+                1006,
+                1007,
+                1008
+              ]
+            },
+            "message": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "data": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "notification": {
+      "type": "object",
+      "required": [
+        "jsonrpc",
+        "method",
+        "params"
+      ],
+      "not": {
+        "required": [
+          "id"
+        ]
+      },
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "method": {
+          "enum": [
+            "values.changed",
+            "events",
+            "inventory.changed",
+            "operation.updated",
+            "setup.updated",
+            "gap",
+            "health.changed",
+            "calendar.horizon",
+            "calendar.state"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "values.changed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/values_changed"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "events"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/events"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "inventory.changed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/inventory_changed"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "operation.updated"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/operation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "setup.updated"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/setup_step"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "gap"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/gap"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "health.changed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/health_result"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.horizon"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_horizon"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "const": "calendar.state"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "params": {
+                "$ref": "#/$defs/calendar_state"
+              }
+            },
+            "required": [
+              "params"
+            ]
+          }
+        }
+      ]
+    },
+    "hello_params": {
+      "type": "object",
+      "required": [
+        "core_version",
+        "protocols",
+        "catalogue"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "core_version": {
+          "type": "string"
+        },
+        "protocols": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1
+        },
+        "catalogue": {
+          "type": "string",
+          "description": "The capability catalogue version the core knows."
+        },
+        "reads": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 16,
+          "description": "Values of a later release this core reads, so that a module may send them: stored (an operation's state). A module sends such a value only to a core that lists it; a module ignores one it does not know.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          }
+        }
+      }
+    },
+    "hello_result": {
+      "type": "object",
+      "required": [
+        "protocol",
+        "module"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "protocol": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "module": {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "version",
+            "offers"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "version": {
+              "type": "string"
+            },
+            "offers": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "setup",
+                  "pairing",
+                  "remove",
+                  "replace",
+                  "firmware",
+                  "interview",
+                  "diagnostics",
+                  "descriptions",
+                  "refresh",
+                  "library",
+                  "calendar",
+                  "calendar_handover",
+                  "forecast"
+                ]
+              }
+            },
+            "setup": {
+              "description": "The set-up conversations the module offers, for setup.start.",
+              "type": "array",
+              "maxItems": 20,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "title"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_]{0,40}$"
+                  },
+                  "title": {
+                    "type": "string",
+                    "maxLength": 60
+                  },
+                  "purpose": {
+                    "description": "What the conversation is for: network sets up a network (forms it, takes one over or restores it, adds what listens), add adds devices, reconnect brings back one of the module's devices that cannot be reached (started with setup.start's device), channel finds and sets the best channel of a running network (listed in the network's setup, started with its network), write asks an account for the permission to write into one of the module's calendars (started with setup.start's device). Left out for anything else. A reader offers a conversation whose purpose it does not know for none of the purposes it knows.",
+                    "enum": [
+                      "network",
+                      "add",
+                      "reconnect",
+                      "channel",
+                      "write"
+                    ]
+                  },
+                  "networks": {
+                    "description": "For a reconnect conversation: the module's networks whose devices it brings back, by id (health's networks). Left out, it is for every device of the module.",
+                    "type": "array",
+                    "maxItems": 32,
+                    "uniqueItems": true,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    }
+                  },
+                  "connects": {
+                    "description": "The way of connecting the conversation belongs to, for a module that has several (one of its connects).",
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_]{0,31}$"
+                  },
+                  "possession": {
+                    "description": "How the devices it adds prove that the person holds them, so that in a building a flat's people may start it: always (what joins in its window, what takes an install code), or on_request (when setup.start carries possession: true it lists and adds only what the person just showed). Left out, it proves nothing and in a building only the building's administrators start it. A reader ignores a value it does not know.",
+                    "enum": ["always", "on_request"]
+                  }
+                }
+              }
+            },
+            "connects": {
+              "description": "How a person connects the module's devices, as \"Add a device\" asks it: zigbee, bluetooth, lan (Wi-Fi or cable), infrared, service (an account or a service on the internet), home (something of the home's own); thread, matter and zwave are kept for those networks. A reader ignores a value it does not know.",
+              "type": "array",
+              "maxItems": 8,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{0,31}$"
+              }
+            },
+            "brands": {
+              "description": "Names people look for when they add one of the module's devices: makers, product lines, services.",
+              "type": "array",
+              "maxItems": 40,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              }
+            }
+          }
+        }
+      }
+    },
+    "health_result": {
+      "type": "object",
+      "required": [
+        "state"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "starting",
+            "ok",
+            "degraded",
+            "failing"
+          ]
+        },
+        "detail": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "networks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "state"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "type": {
+                "description": "What kind of network it is: zigbee, bluetooth; thread, matter, zwave and lan are kept for those. A network without a type is a connection of the module's own (a broker, a cloud service), not a network devices are on, unless the module connects to one kind of radio network only (zigbee, bluetooth, thread, matter, zwave), when it is of that kind.",
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{0,31}$"
+              },
+              "title": {
+                "description": "The network's name for people, when the module has one.",
+                "type": "string",
+                "maxLength": 60
+              },
+              "state": {
+                "enum": [
+                  "starting",
+                  "running",
+                  "stopped",
+                  "failed"
+                ]
+              },
+              "detail": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "radios": {
+                "description": "The radios the network runs on or is heard through: a Zigbee network's coordinator, the Bluetooth adapters and proxies that listen.",
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "title"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    },
+                    "title": {
+                      "type": "string",
+                      "maxLength": 100,
+                      "description": "Its name and model, such as \"SMHUB radio 1 (TI CC2652P)\"."
+                    },
+                    "state": {
+                      "enum": [
+                        "starting",
+                        "running",
+                        "stopped",
+                        "failed"
+                      ]
+                    },
+                    "detail": {
+                      "type": "string",
+                      "maxLength": 300
+                    }
+                  }
+                }
+              },
+              "channel": {
+                "description": "The radio channel the network uses (Zigbee 11 to 26).",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              },
+              "devices": {
+                "description": "How many devices are on the network, as the module counts them.",
+                "type": "integer",
+                "minimum": 0
+              },
+              "pairing": {
+                "description": "New devices join through a pairing window (operation.start, kind pairing_window, with the network's id as options.network).",
+                "type": "boolean"
+              },
+              "backup": {
+                "description": "The network's keys and devices are in the module's backup, so the home's backup keeps the network.",
+                "type": "boolean"
+              },
+              "control": {
+                "description": "The module stops, starts and restarts the network when asked (operation.start, kind network_stop, network_start or network_restart, with the network's id as options.network); a stopped network stays stopped until it is started.",
+                "type": "boolean"
+              },
+              "map": {
+                "description": "The module reads who hears whom on the network when asked (operation.start, kind network_map, with the network's id as options.network); the operation ends done with the map.",
+                "type": "boolean"
+              },
+              "setup": {
+                "description": "The module's set-up conversations that apply to this network, by id.",
+                "type": "array",
+                "maxItems": 20,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9_]{0,40}$"
+                }
+              }
+            }
+          },
+          "maxItems": 32
+        }
+      }
+    },
+    "device_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,64}$",
+      "description": "Stable within the module; the core adds the module's id to make it global."
+    },
+    "device_replaced_params": {
+      "description": "One of the module's devices takes the place of another of its devices in the home: the person replaced a broken one. Sent only to a module that offers replace, and only when both are its own; device.remove for the old one follows. The module carries over what it keeps for the old device (a Zigbee device's groups, the bindings of other devices to it, its reporting settings) to the new one, part by part, and answers once it has taken note; work that takes longer goes on after the answer.",
+      "type": "object",
+      "required": [
+        "old",
+        "new",
+        "parts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "old": {
+          "$ref": "#/$defs/device_id"
+        },
+        "new": {
+          "$ref": "#/$defs/device_id"
+        },
+        "parts": {
+          "description": "Which of the new device's parts takes the place of each of the old device's parts, by the module's part ids: old part to new part. A part of the old device that is not named has no successor.",
+          "type": "object",
+          "maxProperties": 200,
+          "propertyNames": {
+            "pattern": "^[a-z0-9_]{1,32}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]{1,32}$"
+          }
+        }
+      }
+    },
+    "firmware_check_params": {
+      "description": "Look for firmware updates: for one device, or for every device the module can update when device is left out. Sent only to a module that offers firmware. Answered with accepted; what the module finds follows as inventory.changed, and the end as operation.updated of op.",
+      "type": "object",
+      "required": [
+        "op"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]{1,64}$"
+        },
+        "device": {
+          "$ref": "#/$defs/device_id"
+        }
+      }
+    },
+    "firmware": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "installed": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The installed firmware as updates name it (a Zigbee image's file version), when that is not versions.software, which stays the version people recognise."
+        },
+        "update": {
+          "$ref": "#/$defs/firmware_update"
+        },
+        "checked_at": {
+          "$ref": "common.schema.json#/$defs/instant",
+          "description": "When the module last looked for updates for the device."
+        },
+        "updating": {
+          "description": "While an update runs: its operation and the version it installs. Cleared when it ends.",
+          "type": "object",
+          "required": [
+            "op",
+            "version"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "type": "string",
+              "pattern": "^[a-z0-9_-]{1,64}$"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          }
+        }
+      }
+    },
+    "firmware_update": {
+      "description": "The newest update the module found for the device, newer than what is installed.",
+      "type": "object",
+      "required": [
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The version it installs, in the form of installed (or versions.software)."
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Its size in bytes."
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "What it changes, in plain words."
+        },
+        "notes_url": {
+          "type": "string",
+          "maxLength": 300,
+          "pattern": "^https://",
+          "description": "The maker's page about it."
+        },
+        "duration_s": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 604800,
+          "description": "About how long it takes, in seconds."
+        },
+        "sleepy": {
+          "type": "boolean",
+          "description": "The device sleeps most of the time (most battery devices): it fetches the update when it wakes, which may take hours."
+        },
+        "keep_powered": {
+          "type": "boolean",
+          "description": "The device must stay powered until it is done: not switched off at the wall, its battery not taken out."
+        },
+        "may_unpair": {
+          "type": "boolean",
+          "description": "The update may make the device leave its network, so that it has to be added again."
+        }
+      }
+    },
+    "firmware_required": {
+      "description": "The device's firmware is older than the module works with: the version it needs, the version the device runs and where its maker says how to update it. Present only while the device is too old; the UI says it in its own words.",
+      "type": "object",
+      "required": [
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The lowest firmware the module works with, written as the device's maker writes its versions."
+        },
+        "installed": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The firmware the device runs, in the same form, when the module could read it."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "On a step: the name the device carries, where nothing else on the step names the device."
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "On a step: the product, as the device names it."
+        },
+        "help_url": {
+          "type": "string",
+          "maxLength": 300,
+          "pattern": "^https://",
+          "description": "The maker's instructions for updating the device's firmware."
+        }
+      }
+    },
+    "device_ref": {
+      "type": "object",
+      "required": [
+        "device"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "device": {
+          "$ref": "#/$defs/device_id"
+        }
+      }
+    },
+    "library_browse": {
+      "description": "library.browse: one page of a folder of a media library (a part with media_library); the top folder when container is left out.",
+      "type": "object",
+      "required": ["device", "part"],
+      "additionalProperties": false,
+      "properties": {
+        "device": { "$ref": "#/$defs/device_id" },
+        "part": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "container": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "start": { "type": "integer", "minimum": 0 },
+        "count": { "type": "integer", "minimum": 1, "maximum": 100 }
+      }
+    },
+    "library_page": {
+      "description": "The answer to library.browse: the folder, how many entries it holds, and the page of them asked for.",
+      "type": "object",
+      "required": ["container", "total", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "container": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "total": { "type": "integer", "minimum": 0 },
+        "start": { "type": "integer", "minimum": 0 },
+        "items": { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/library_item" } }
+      }
+    },
+    "library_item": {
+      "description": "A folder (folder true: browse it with its id) or something to play (its address, for play_url).",
+      "type": "object",
+      "required": ["id", "title", "folder"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "title": { "type": "string", "maxLength": 256 },
+        "folder": { "type": "boolean" },
+        "kind": { "enum": ["audio", "video", "image", "other"] },
+        "url": { "type": "string", "maxLength": 1024, "pattern": "^https?://" },
+        "mime": { "type": "string", "maxLength": 100 },
+        "artist": { "type": "string", "maxLength": 256 },
+        "album": { "type": "string", "maxLength": 256 },
+        "art": { "type": "string", "maxLength": 1024 },
+        "duration_s": { "type": "number", "minimum": 0 },
+        "count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "weather_forecast_params": {
+      "description": "weather.forecast: the weather at a point from from to to, for an event's place and time; only to a module that offers forecast. The point has at most 2 decimals (about a kilometre): one with more is refused with -32602 (invalid params), as is a span over 10 days.",
+      "type": "object",
+      "required": ["latitude", "longitude", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "latitude": { "type": "number", "minimum": -90, "maximum": 90 },
+        "longitude": { "type": "number", "minimum": -180, "maximum": 180 },
+        "from": { "type": "string", "format": "date-time" },
+        "to": { "type": "string", "format": "date-time" }
+      }
+    },
+    "weather_forecast": {
+      "description": "The answer to weather.forecast: the forecast's points that overlap the span asked for, in its own steps (hourly, then six-hourly), as far as it reaches, and when it ends.",
+      "type": "object",
+      "required": ["points", "until"],
+      "additionalProperties": false,
+      "properties": {
+        "points": { "type": "array", "maxItems": 240, "items": { "$ref": "#/$defs/forecast_point" } },
+        "until": { "type": "string", "format": "date-time" }
+      }
+    },
+    "forecast_point": {
+      "description": "One step of a forecast: its weather (the catalogue's weather.condition), the temperature at its start in degrees Celsius, its precipitation in millimetres and the wind at its start in metres a second.",
+      "type": "object",
+      "required": ["starts", "ends", "condition"],
+      "additionalProperties": false,
+      "properties": {
+        "starts": { "type": "string", "format": "date-time" },
+        "ends": { "type": "string", "format": "date-time" },
+        "condition": { "enum": ["clear", "mostly_clear", "partly_cloudy", "cloudy", "fog", "light_rain", "rain", "heavy_rain", "sleet", "light_snow", "snow", "heavy_snow", "thunderstorm"] },
+        "temperature": { "type": "number", "minimum": -90, "maximum": 70 },
+        "precipitation": { "type": "number", "minimum": 0, "maximum": 1000 },
+        "wind_speed": { "type": "number", "minimum": 0, "maximum": 150 }
+      }
+    },
+    "calendar_occurrence": {
+      "description": "One occurrence of a synced calendar's event, as the core's index and the API's time item take it. Times are instants (ms since 1970, UTC); an occurrence of whole days has all_day, its start at midnight of its first day and its end at midnight after its last, in zone. A copy of a HomeSM event names it (copy_of); a rule's event its origin.",
+      "type": "object",
+      "required": [
+        "occurrence",
+        "event",
+        "starts",
+        "ends"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "occurrence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 280
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "starts": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "ends": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "all_day": {
+          "type": "boolean"
+        },
+        "zone": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "place": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "tags": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          }
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "tentative",
+            "cancelled"
+          ]
+        },
+        "busy": {
+          "type": "boolean",
+          "description": "Left out: true."
+        },
+        "private": {
+          "type": "boolean"
+        },
+        "meeting": {
+          "type": "boolean",
+          "description": "Attendees other than the account itself, or another's organiser: never changed, since a write could send them mail."
+        },
+        "repeats": {
+          "type": "boolean"
+        },
+        "changed": {
+          "type": "boolean",
+          "description": "An occurrence of a series changed on its own."
+        },
+        "reminders": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 40320
+          }
+        },
+        "colour": {
+          "enum": [
+            "green",
+            "teal",
+            "blue",
+            "indigo",
+            "violet",
+            "pink",
+            "red",
+            "orange",
+            "amber",
+            "olive",
+            "brown",
+            "slate"
+          ]
+        },
+        "declined": {
+          "type": "boolean",
+          "description": "A meeting the account's own attendee declined (iCalendar's PARTSTAT DECLINED, Google's responseStatus declined, Graph's responseStatus declined): shown only to those who ask for declined meetings."
+        },
+        "copy_of": {
+          "type": "string",
+          "maxLength": 256,
+          "description": "The HomeSM event this is a copy of, as the module recorded it when it wrote the copy; never taken from a property read in the account (homesm_event, X-HOMESM-EVENT)."
+        },
+        "origin": {
+          "$ref": "common.schema.json#/$defs/cause",
+          "description": "The rule and run that wrote it, from the module's own store; never taken from a property read in the account (X-HOMESM-ORIGIN, Google's private extended property)."
+        },
+        "attendees": {
+          "type": "array",
+          "maxItems": 10,
+          "uniqueItems": true,
+          "description": "The module's own accounts among the event's attendees, by their calendar.state account id: the core fills the event's people with their owners until someone sets them. Never an address.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        }
+      }
+    },
+    "calendar_horizon": {
+      "description": "calendar.horizon: what the core's index holds of one calendar, from the module, for the stretch from from to to (a day back to 37 days ahead). version goes up by one with each message of that calendar; a version the core did not expect makes it ask calendar.range for the whole stretch. A full set replaces what the core held: one message or more, the first with full, each but the last with more. Otherwise upsert and remove change it.",
+      "type": "object",
+      "required": [
+        "calendar",
+        "version",
+        "from",
+        "to"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "$ref": "#/$defs/device_id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "from": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "to": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "full": {
+          "type": "boolean"
+        },
+        "more": {
+          "type": "boolean"
+        },
+        "upsert": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "$ref": "#/$defs/calendar_occurrence"
+          }
+        },
+        "remove": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 280
+          }
+        },
+        "left_out": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "With full: occurrences of the stretch past the 500 the index takes of a calendar."
+        }
+      }
+    },
+    "calendar_range": {
+      "description": "calendar.range: a page of one calendar's occurrences from from to to (mode items), or how many there are on each day (mode days, dates in zone), paged like library.browse. With event, that event alone, whole: its notes, its rule and its other version.",
+      "type": "object",
+      "required": [
+        "calendar",
+        "from",
+        "to",
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "$ref": "#/$defs/device_id"
+        },
+        "from": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "to": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "mode": {
+          "enum": [
+            "items",
+            "days"
+          ]
+        },
+        "zone": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "mode days: the time zone whose dates count; the calendar's when left out."
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500
+        }
+      }
+    },
+    "calendar_event_whole": {
+      "description": "With calendar.range's event: what the event holds beyond its occurrences.",
+      "type": "object",
+      "required": [
+        "event"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "repeat": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "except": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "string",
+            "maxLength": 32
+          }
+        },
+        "other": {
+          "type": "object",
+          "description": "HomeSM's version of the fields that clashed when the account's change won, kept 30 days.",
+          "required": [
+            "until"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "until": {
+              "$ref": "common.schema.json#/$defs/instant"
+            },
+            "title": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "starts": {
+              "$ref": "common.schema.json#/$defs/instant"
+            },
+            "ends": {
+              "$ref": "common.schema.json#/$defs/instant"
+            },
+            "all_day": {
+              "type": "boolean"
+            },
+            "place": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "notes": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "repeat": {
+              "type": "string",
+              "maxLength": 256
+            }
+          }
+        }
+      }
+    },
+    "calendar_page": {
+      "description": "The answer to calendar.range in mode items: how many occurrences the range holds (total) and the page asked for; with event, that event's whole too.",
+      "type": "object",
+      "required": [
+        "calendar",
+        "total",
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "$ref": "#/$defs/device_id"
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "$ref": "#/$defs/calendar_occurrence"
+          }
+        },
+        "whole": {
+          "$ref": "#/$defs/calendar_event_whole"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Without event: the calendar's calendar.horizon version as the module holds it; after the last page the core takes the message after it."
+        },
+        "from": {
+          "$ref": "common.schema.json#/$defs/instant",
+          "description": "With to, when the range asked reaches past the module's window: the stretch the answer covers. What lies outside it was left out, not found empty."
+        },
+        "to": {
+          "$ref": "common.schema.json#/$defs/instant"
+        }
+      }
+    },
+    "calendar_days": {
+      "description": "The answer to calendar.range in mode days: the days that have occurrences, with how many.",
+      "type": "object",
+      "required": [
+        "calendar",
+        "days"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "$ref": "#/$defs/device_id"
+        },
+        "from": {
+          "$ref": "common.schema.json#/$defs/instant",
+          "description": "With to, when the range asked reaches past the module's window: the stretch the answer covers. Days outside it were left out, not found empty."
+        },
+        "to": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "days": {
+          "type": "array",
+          "maxItems": 400,
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "count"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "calendar_watch": {
+      "description": "calendar.watch: a person is looking at these calendars; they are read every 2 minutes until until (at most 5 minutes ahead), then at their own interval again.",
+      "type": "object",
+      "required": [
+        "calendars",
+        "until"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendars": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/device_id"
+          }
+        },
+        "until": {
+          "$ref": "common.schema.json#/$defs/instant"
+        }
+      }
+    },
+    "calendar_configure": {
+      "description": "calendar.configure, from the core: what the calendar's owner chose for it, and the time zone of its home. The module keeps it in its store; the core sends it after each subscribe, when it first holds the calendar, whenever every or edit changes and when the home's time zone does.",
+      "type": "object",
+      "required": [
+        "calendar",
+        "every",
+        "edit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "$ref": "#/$defs/device_id"
+        },
+        "every": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 60,
+          "description": "Minutes between reads."
+        },
+        "edit": {
+          "type": "boolean",
+          "description": "A CalDAV or iCloud calendar: written as well as read."
+        },
+        "zone": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The time zone of the calendar's home (IANA): the module's calendar.horizon starts, as the core's index does, at the start of the day before the home's today, and moves on at the home's midnight. The calendar's own zone stands in while the module has none."
+        }
+      }
+    },
+    "calendar_state": {
+      "description": "calendar.state, from the module: how one calendar stands with its account. Sent for each calendar after each subscribe and whenever any of it changes.",
+      "type": "object",
+      "required": [
+        "calendar",
+        "state",
+        "account"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "$ref": "#/$defs/device_id"
+        },
+        "state": {
+          "enum": [
+            "ok",
+            "too_large",
+            "stale",
+            "sign_in_again",
+            "unreachable"
+          ],
+          "description": "The most urgent that holds. too_large: more objects than the module keeps (left_out says how many); stale: its last copy, not read since its read was due; sign_in_again: the account refused its sign-in; unreachable: the account cannot be reached."
+        },
+        "synced_at": {
+          "$ref": "common.schema.json#/$defs/instant",
+          "description": "When it last read the account."
+        },
+        "objects": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000,
+          "description": "The objects the module keeps of the calendar."
+        },
+        "left_out": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "With too_large: the objects past the 5,000 it keeps."
+        },
+        "account": {
+          "type": "object",
+          "required": [
+            "id",
+            "provider",
+            "write"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64,
+              "description": "The module's own id of the account, the same for each of its calendars."
+            },
+            "provider": {
+              "enum": [
+                "link",
+                "google",
+                "microsoft",
+                "icloud",
+                "caldav"
+              ]
+            },
+            "write": {
+              "enum": [
+                "granted",
+                "not_granted",
+                "password",
+                "none"
+              ],
+              "description": "granted: the account gave the permission to write; not_granted: reading only, until its owner gives it (allow_writing); password: CalDAV or iCloud, written as edit chooses; none: never written (a link, or a calendar shared to read only)."
+            },
+            "app": {
+              "enum": [
+                "built_in",
+                "own"
+              ],
+              "description": "Google and Microsoft: HomeSM's own app, or the household's own."
+            },
+            "own": {
+              "const": true,
+              "description": "A calendar of the account itself. Left out: shared with the account, so it starts as seen by its linker alone."
+            }
+          }
+        }
+      }
+    },
+    "calendar_entry": {
+      "description": "A calendar a module hands over for another to keep (calendar.handover's answer, calendar.adopt's request): its device id at the module that hands it over, what it is, and what reading it needs, secrets included. Never a name, a room or a right.",
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "time_zone",
+        "every"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/device_id"
+        },
+        "kind": {
+          "enum": [
+            "link",
+            "google"
+          ]
+        },
+        "time_zone": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "every": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 60,
+          "description": "Minutes between reads."
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 2000,
+          "description": "link: the shared address, a secret."
+        },
+        "calendar": {
+          "type": "string",
+          "maxLength": 256,
+          "description": "google: the calendar's id at Google."
+        },
+        "refresh_token": {
+          "type": "string",
+          "maxLength": 2000,
+          "description": "google: a secret."
+        },
+        "client_id": {
+          "type": "string",
+          "maxLength": 256,
+          "description": "google: the client the token was issued to."
+        },
+        "write": {
+          "type": "boolean",
+          "description": "google: whether the token may write."
+        },
+        "soon": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1440,
+          "description": "The minutes before an event that its soon comes, as the person chose them; the core writes them into the moved device's calendar."
+        }
+      }
+    },
+    "calendar_handover": {
+      "description": "calendar.handover: without drop, the module answers the calendars it hands over; with drop, it forgets those entries for good (once they are moved).",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "drop": {
+          "type": "array",
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/device_id"
+          }
+        }
+      }
+    },
+    "calendar_entries": {
+      "description": "The answer to calendar.handover without drop.",
+      "type": "object",
+      "required": [
+        "entries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "entries": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/calendar_entry"
+          }
+        }
+      }
+    },
+    "calendar_adopt": {
+      "description": "calendar.adopt: the calendars another module handed over, for calsync to keep. Taking an entry it has already taken answers the same device.",
+      "type": "object",
+      "required": [
+        "entries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/calendar_entry"
+          }
+        }
+      }
+    },
+    "calendar_adopted": {
+      "description": "The answer to calendar.adopt: each entry's device at calsync, which the core relinks the device to.",
+      "type": "object",
+      "required": [
+        "devices"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "devices": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "required": [
+              "entry",
+              "device"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "entry": {
+                "$ref": "#/$defs/device_id"
+              },
+              "device": {
+                "$ref": "#/$defs/device_id"
+              }
+            }
+          }
+        }
+      }
+    },
+    "device": {
+      "type": "object",
+      "required": [
+        "device",
+        "identifiers",
+        "parts",
+        "availability"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "device": {
+          "$ref": "#/$defs/device_id"
+        },
+        "identifiers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "scheme",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "scheme": {
+                "enum": [
+                  "zigbee_ieee",
+                  "mac",
+                  "matter_node",
+                  "zwave_node",
+                  "serial",
+                  "ip",
+                  "vendor"
+                ]
+              },
+              "value": {
+                "type": "string",
+                "maxLength": 128
+              }
+            }
+          }
+        },
+        "maker": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "model_id": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "versions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "hardware": {
+              "type": "string"
+            },
+            "software": {
+              "type": "string"
+            }
+          }
+        },
+        "firmware": {
+          "$ref": "#/$defs/firmware",
+          "description": "Present when the module can update the device's firmware: what is installed, an update it found, when it last looked, an update that runs."
+        },
+        "firmware_required": {
+          "$ref": "#/$defs/firmware_required",
+          "description": "Present while the device's firmware is older than the module works with: the module does not use it (its values are unavailable, its commands refused with 1006) until it runs a firmware the module works with."
+        },
+        "kind": {
+          "$ref": "common.schema.json#/$defs/id",
+          "description": "The declared kind, when the device says what it is."
+        },
+        "via": {
+          "$ref": "#/$defs/device_id",
+          "description": "The device this one is reached through, such as a bridge."
+        },
+        "part_of": {
+          "$ref": "#/$defs/device_id",
+          "description": "The device of the same module this one is built into, such as a radio chip in a gateway: the core keeps it in that device's home and place and shows it as a part of that device, not as a device of its own."
+        },
+        "network": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The id of the module's network the device is on (health's networks). Left out, a device is on its module's network when the module has exactly one of a type."
+        },
+        "local": {
+          "type": "boolean",
+          "description": "Reached on the home network only, though its module reaches the internet for its other devices (a value read from an address at home): a rule that uses it does not need the internet. Left out: as its module's devices are."
+        },
+        "service": {
+          "type": "boolean",
+          "description": "A service, not a thing in the home (a forecast, an AI model, a message channel): the core puts it in the whole home when it first appears. Left out: a thing in the home."
+        },
+        "suggested_room": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "suggested_name": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "A name the person gave while setting the device up; the core names a new device with it."
+        },
+        "description": {
+          "type": "string",
+          "description": "The device description that matched it, if any."
+        },
+        "joined_at": {
+          "$ref": "common.schema.json#/$defs/instant",
+          "description": "When it last joined its network, or joined it again."
+        },
+        "flow": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "The set-up conversation that added it (its flow_id), while that conversation is open: the core puts a new device in the home that conversation was started in, and gives a calendar it adds to the person who started it. Left out: added otherwise."
+        },
+        "left_at": {
+          "$ref": "common.schema.json#/$defs/instant",
+          "description": "When it left its network (it announced leaving, or was told to). Absent while it is on it; cleared when it joins again."
+        },
+        "reconnect": {
+          "enum": [
+            "needed",
+            "none"
+          ],
+          "description": "Whether the module's reconnect conversation applies to it, when it says more than that the conversation is listed: needed, the module holds the device back (nothing with its sign-in is sent to it) until a person has been through that conversation; none, the conversation does not apply to it (it has no address of its own to look for). Left out: the module's listed reconnect conversation applies, as for any device that does not answer."
+        },
+        "availability": {
+          "enum": [
+            "online",
+            "offline",
+            "unknown"
+          ]
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "part",
+              "capabilities"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "part": {
+                "type": "string",
+                "pattern": "^[a-z0-9_]{1,32}$"
+              },
+              "kind": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "maxLength": 60
+              },
+              "capabilities": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "capability"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "capability": {
+                      "$ref": "common.schema.json#/$defs/capability_id"
+                    },
+                    "features": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "values": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "description": "The optional values this part has; required values are always present."
+                    },
+                    "limits": {
+                      "type": "object",
+                      "description": "Device-specific limits, per value: min, max, step, options.",
+                      "additionalProperties": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "min": {
+                            "type": "number"
+                          },
+                          "max": {
+                            "type": "number"
+                          },
+                          "step": {
+                            "type": "number"
+                          },
+                          "options": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "still_every_s": {
+                      "type": "integer",
+                      "minimum": 10,
+                      "maximum": 3600,
+                      "description": "With `camera` and its feature `snapshot`: the least time, in seconds, between two stills that nobody asked for by hand, while someone looks at the camera's card. For a camera whose stills come through its maker's cloud, 60. Left out, 10; the core never asks more often, whatever it says."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "cursor": {
+      "type": "object",
+      "required": [
+        "session",
+        "seq"
+      ],
+      "additionalProperties": false,
+      "description": "A position in the module's stream of changes. A new session (after a restart) starts from 1.",
+      "properties": {
+        "session": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "inventory_snapshot": {
+      "type": "object",
+      "required": [
+        "cursor",
+        "devices"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cursor": {
+          "$ref": "#/$defs/cursor"
+        },
+        "devices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/device"
+          }
+        }
+      }
+    },
+    "inventory_changed": {
+      "type": "object",
+      "required": [
+        "cursor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cursor": {
+          "$ref": "#/$defs/cursor"
+        },
+        "added": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/device"
+          }
+        },
+        "updated": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/device"
+          }
+        },
+        "removed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/device_id"
+          }
+        }
+      }
+    },
+    "value_ref": {
+      "type": "object",
+      "required": [
+        "device",
+        "part",
+        "capability",
+        "value"
+      ],
+      "properties": {
+        "device": {
+          "$ref": "#/$defs/device_id"
+        },
+        "part": {
+          "type": "string"
+        },
+        "capability": {
+          "$ref": "common.schema.json#/$defs/capability_id"
+        },
+        "value": {
+          "type": "string"
+        }
+      }
+    },
+    "reading": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/value_ref"
+        }
+      ],
+      "type": "object",
+      "required": [
+        "data",
+        "at",
+        "quality"
+      ],
+      "unevaluatedProperties": false,
+      "properties": {
+        "data": {
+          "$ref": "common.schema.json#/$defs/data"
+        },
+        "at": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "quality": {
+          "$ref": "common.schema.json#/$defs/quality"
+        },
+        "cause": {
+          "$ref": "common.schema.json#/$defs/cause"
+        }
+      }
+    },
+    "values_snapshot_params": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "devices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/device_id"
+          }
+        }
+      }
+    },
+    "values_snapshot": {
+      "type": "object",
+      "required": [
+        "cursor",
+        "readings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cursor": {
+          "$ref": "#/$defs/cursor"
+        },
+        "readings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reading"
+          }
+        }
+      }
+    },
+    "values_changed": {
+      "type": "object",
+      "required": [
+        "cursor",
+        "readings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cursor": {
+          "$ref": "#/$defs/cursor"
+        },
+        "readings": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 500,
+          "items": {
+            "$ref": "#/$defs/reading"
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "object",
+      "required": [
+        "cursor",
+        "events"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cursor": {
+          "$ref": "#/$defs/cursor"
+        },
+        "events": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part",
+              "capability",
+              "event",
+              "at"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "$ref": "#/$defs/device_id"
+              },
+              "part": {
+                "type": "string"
+              },
+              "capability": {
+                "$ref": "common.schema.json#/$defs/capability_id"
+              },
+              "event": {
+                "type": "string"
+              },
+              "data": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "common.schema.json#/$defs/data"
+                }
+              },
+              "at": {
+                "$ref": "common.schema.json#/$defs/instant"
+              },
+              "cause": {
+                "$ref": "common.schema.json#/$defs/cause"
+              }
+            }
+          }
+        }
+      }
+    },
+    "subscribe_params": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/cursor"
+        }
+      }
+    },
+    "gap": {
+      "type": "object",
+      "required": [
+        "reason"
+      ],
+      "additionalProperties": false,
+      "description": "Changes were lost; the core asks for new snapshots.",
+      "properties": {
+        "reason": {
+          "enum": [
+            "restarted",
+            "overflow",
+            "unknown_cursor"
+          ]
+        }
+      }
+    },
+    "op_ref": {
+      "type": "object",
+      "required": [
+        "op"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]{1,64}$"
+        }
+      }
+    },
+    "command_params": {
+      "type": "object",
+      "required": [
+        "op",
+        "device",
+        "part",
+        "capability",
+        "command",
+        "deadline_ms",
+        "cause"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]{1,64}$"
+        },
+        "device": {
+          "$ref": "#/$defs/device_id"
+        },
+        "part": {
+          "type": "string"
+        },
+        "capability": {
+          "$ref": "common.schema.json#/$defs/capability_id"
+        },
+        "command": {
+          "type": "string"
+        },
+        "args": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "common.schema.json#/$defs/data"
+          }
+        },
+        "deadline_ms": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 600000
+        },
+        "cause": {
+          "$ref": "common.schema.json#/$defs/cause"
+        }
+      }
+    },
+    "accepted": {
+      "type": "object",
+      "required": [
+        "op",
+        "accepted"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "type": "string"
+        },
+        "accepted": {
+          "const": true
+        }
+      }
+    },
+    "operation_start_params": {
+      "type": "object",
+      "required": [
+        "op",
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]{1,64}$"
+        },
+        "kind": {
+          "enum": [
+            "pairing_window",
+            "interview",
+            "firmware_update",
+            "diagnostics",
+            "network_stop",
+            "network_start",
+            "network_restart",
+            "network_map"
+          ]
+        },
+        "device": {
+          "$ref": "#/$defs/device_id"
+        },
+        "duration_s": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "options": {
+          "type": "object",
+          "description": "Per kind: for diagnostics what to do; for a pairing window, network, the id of the network to open it on when the module has several; for stopping, starting and restarting a network, network, its id; for a firmware update, version, the update's version the person chose (firmware.update.version).",
+          "properties": {
+            "network": {
+              "type": "string",
+              "maxLength": 64
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          }
+        }
+      }
+    },
+    "operation": {
+      "type": "object",
+      "required": [
+        "op",
+        "state",
+        "at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "queued",
+            "running",
+            "sent",
+            "confirmed",
+            "failed",
+            "unknown",
+            "cancelled",
+            "done",
+            "stored"
+          ],
+          "description": "queued and running go on; the others end it. stored: a calendar write the module holds durably and delivers later, sent only to a core whose hello reads it."
+        },
+        "progress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "evidence": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "What the outcome rests on, in plain words: the device reported the new value; the radio acknowledged; no answer before the deadline."
+        },
+        "error": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "result": {
+          "type": "object",
+          "maxProperties": 8,
+          "additionalProperties": {
+            "$ref": "common.schema.json#/$defs/data"
+          },
+          "description": "With a confirmed command whose capability declares a result: its values by name, such as a camera snapshot's picture address or an AI model's answer. Read by the core, never in the API."
+        },
+        "map": {
+          "$ref": "#/$defs/network_map"
+        },
+        "at": {
+          "$ref": "common.schema.json#/$defs/instant"
+        }
+      }
+    },
+    "network_map": {
+      "description": "Who hears whom on a network, as its devices said when the module asked them (a Zigbee network's neighbour tables), with a network_map operation that is done. Each link is what from says it hears of to; the network's routes may take other ways.",
+      "type": "object",
+      "required": [
+        "read_at",
+        "links"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "read_at": {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        "truncated": {
+          "description": "Not every device answered, or there were more links than 2000.",
+          "type": "boolean"
+        },
+        "links": {
+          "type": "array",
+          "maxItems": 2000,
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "from": {
+                "$ref": "#/$defs/map_end"
+              },
+              "to": {
+                "$ref": "#/$defs/map_end"
+              },
+              "lqi": {
+                "description": "How well from hears to, 0 to 255 (Zigbee's link quality).",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 255
+              },
+              "relation": {
+                "description": "What to is to from.",
+                "enum": [
+                  "parent",
+                  "child",
+                  "sibling",
+                  "none",
+                  "previous_child"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "map_end": {
+      "description": "One end of a link: a device of the module by its id within the module, or one of the network's radios by its id.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "device"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "device": {
+              "$ref": "#/$defs/device_id"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "radio"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "radio": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          }
+        }
+      ]
+    },
+    "setup_start_params": {
+      "type": "object",
+      "required": [
+        "flow"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "flow": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,40}$"
+        },
+        "language": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "network": {
+          "description": "The network the conversation is for: the id of one of the module's networks (health), for a conversation listed in that network's setup. A module with several networks uses it; with one it may ignore it.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "device": {
+          "$ref": "#/$defs/device_id",
+          "description": "The device the conversation is for, by its id within the module: the one a reconnect conversation brings back, or the calendar a write conversation asks the permission to write into."
+        },
+        "client_address": {
+          "description": "The IP address the person's device reached the core from, when it came straight from the home network (not through Tailscale, the relay or this machine itself): a module that finds devices on the home network can point at the one in the person's hand. Left out otherwise.",
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 45
+        },
+        "possession": {
+          "description": "For a conversation offered with possession on_request: true when it is started by a flat's person in a building, and must list and add only what the person just showed, refusing a choice it did not list. Left out otherwise.",
+          "const": true
+        },
+        "room": {
+          "description": "For calsync's link_calendar: how many more calendars the home it is started in may link (20 a home, less those it has). The conversation adds at most that many. Left out otherwise.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20
+        }
+      }
+    },
+    "setup_step_params": {
+      "type": "object",
+      "required": [
+        "flow_id",
+        "input"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "flow_id": {
+          "type": "string"
+        },
+        "input": {
+          "type": "object"
+        }
+      }
+    },
+    "setup_step": {
+      "type": "object",
+      "required": [
+        "flow_id",
+        "step"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "flow_id": {
+          "type": "string"
+        },
+        "step": {
+          "type": "object",
+          "required": [
+            "kind",
+            "title"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "form",
+                "choice",
+                "progress",
+                "done",
+                "error"
+              ]
+            },
+            "title": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "form": {
+              "$ref": "#/$defs/setup_form"
+            },
+            "choices": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "title"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "group": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60,
+                    "description": "An entry of a search's choice (one that offers `address`): the heading it stands under where what every search found is listed together (\"Found on your home network\"), such as the maker of the description that matched it. Left out, the heading is the module's first brand."
+                  },
+                  "description": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9_]{0,31}\\.[a-z0-9][a-z0-9_]{0,95}$",
+                    "description": "An entry of a search's choice of the module for described devices: the id of the device description the entry would be added with. The UI shows that description's label on the entry as on a brand: \"Yours\" for one of the module's `own_brands`, the item's label for one of its `market_brands`, none for a built-in one. The entry's own text says nothing of whose it is."
+                  },
+                  "firmware_required": {
+                    "$ref": "#/$defs/firmware_required",
+                    "description": "A device found whose firmware is too old: shown with the UI's words for it, and not chosen. The module refuses the choice all the same."
+                  }
+                }
+              }
+            },
+            "progress": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "qr": {
+              "$ref": "#/$defs/step_qr"
+            },
+            "link": {
+              "$ref": "#/$defs/step_link"
+            },
+            "table": {
+              "$ref": "#/$defs/step_table"
+            },
+            "copy": {
+              "$ref": "#/$defs/step_copy"
+            },
+            "firmware_required": {
+              "$ref": "#/$defs/firmware_required",
+              "description": "On an error step: the device chosen or typed in is too old for the module. A UI that knows the field shows its own words in place of the step's title and text, which are for a core of an earlier release."
+            },
+            "device": {
+              "$ref": "#/$defs/device_id",
+              "description": "On a reconnect conversation's done step: the device that answered, by its id within the module. The one the conversation was started for when it is back; another one when a different device answered instead (it joined as a new device). Left out when none did."
+            }
+          }
+        }
+      }
+    },
+    "setup_form": {
+      "type": "object",
+      "description": "A form step's fields: a JSON Schema of the subset listed in docs/contracts/module-protocol.md, \"Steps\". The answer is the fields' values by name.",
+      "properties": {
+        "type": {
+          "const": "object"
+        },
+        "required": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "order": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "The order the fields are shown in, by property name; the fields it leaves out follow in the order of properties."
+        },
+        "properties": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/setup_field"
+          }
+        }
+      }
+    },
+    "setup_field": {
+      "type": "object",
+      "description": "One field of a form step.",
+      "properties": {
+        "type": {
+          "enum": [
+            "string",
+            "integer",
+            "number",
+            "boolean"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "default": {},
+        "enum": {
+          "type": "array"
+        },
+        "minLength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maxLength": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "A string's most characters, counted as Unicode characters (code points), as JSON Schema counts them: never bytes, and never UTF-16 units, in the UI and in the module alike. The core passes a value as it is given, whatever its length, within the API's 1 MiB for a request's body and the protocol's 1 MiB frame; the module checks it."
+        },
+        "pattern": {
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "password",
+            "multiline"
+          ],
+          "description": "A string's kind: password, a secret, drawn hidden as it is typed; multiline, text of several lines that the person pastes or types (a configuration file), drawn as a text area of about 10 lines in a fixed-width font with spell checking and correction off. Its line ends arrive as LF or as CRLF (a browser's text area sends LF), and the module takes both. Neither is shown again after it is sent. A UI that does not know a format draws a plain field of one line, which drops the line ends of a pasted text: a module that asks for a multiline field answers a value without them with an error that says so."
+        },
+        "minimum": {
+          "type": "number"
+        },
+        "maximum": {
+          "type": "number"
+        }
+      }
+    },
+    "step_link": {
+      "type": "object",
+      "description": "An address the person opens in a new tab of their browser, such as a maker's sign-in page, and what the link says. The UI offers it as a link; nothing opens by itself.",
+      "required": [
+        "url",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^([Hh][Tt][Tt][Pp][Ss]://\\S+|http://(127\\.0\\.0\\.1|localhost)[:/]\\S*)$",
+          "maxLength": 2000,
+          "description": "An https address, or a plain http one on this machine (the tests' fakes)."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "What the link says: \"Open Spotify's sign-in page\"."
+        }
+      }
+    },
+    "step_qr": {
+      "type": "object",
+      "description": "A QR code for the person to scan with a phone. The core draws it and the UI shows it as a picture; when the text is an address (scheme://...) the UI offers it as a link too.",
+      "required": [
+        "text",
+        "caption"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "description": "What the QR code holds."
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "A short line beside the code: what scans it."
+        }
+      }
+    },
+    "step_copy": {
+      "type": "object",
+      "description": "A text the person carries by hand to another place, such as this machine's public key for a server's configuration. Never a secret: the UI keeps it on the screen and puts it on the clipboard. The UI draws the caption, the text in a fixed-width box that cannot be edited, and a button that copies it; where the browser refuses the clipboard, the text is selected for the person to copy.",
+      "required": [
+        "text",
+        "caption"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "^[^\\r\\n]*\\S[^\\r\\n]*$",
+          "description": "The text to copy, as it is to arrive: one line, not only spaces; the UI changes nothing in it."
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "A short line above the text: what it is and where it goes."
+        }
+      }
+    },
+    "step_table": {
+      "type": "object",
+      "description": "Results in columns. Each row holds its cells by column id; a column a row leaves out is empty there. Column ids are unique.",
+      "required": [
+        "columns",
+        "rows"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{0,31}$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60
+              },
+              "key": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{0,31}$",
+                "description": "A title the UI has in every language (docs/contracts/module-protocol.md, \"Set-up conversations\"); for a key it does not know it shows title."
+              }
+            }
+          }
+        },
+        "rows": {
+          "type": "array",
+          "maxItems": 200,
+          "items": {
+            "type": "object",
+            "maxProperties": 8,
+            "propertyNames": {
+              "pattern": "^[a-z][a-z0-9_]{0,31}$"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/table_cell"
+            }
+          }
+        }
+      }
+    },
+    "table_cell": {
+      "description": "A typed cell, formatted by the UI for the person's language, region and units.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "text"
+            },
+            "text": {
+              "type": "string",
+              "maxLength": 300
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "number"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "number"
+            },
+            "number": {
+              "type": "number"
+            },
+            "unit": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,40}$",
+              "description": "A unit of the catalogue (contracts/units.yaml)."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "ms"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "duration"
+            },
+            "ms": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Milliseconds."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "status"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "status"
+            },
+            "status": {
+              "enum": [
+                "ok",
+                "warning",
+                "failed"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "maxLength": 300
+            }
+          }
+        }
+      ]
+    },
+    "shutdown_params": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reason": {
+          "enum": [
+            "stop",
+            "restart",
+            "update",
+            "safe_mode"
+          ]
+        }
+      }
+    },
+    "backup_params": {
+      "type": "object",
+      "required": [
+        "folder"
+      ],
+      "additionalProperties": false,
+      "description": "An empty folder the host created, writable by the module only.",
+      "properties": {
+        "folder": {
+          "type": "string",
+          "pattern": "^/[^\u0000]{1,255}$"
+        }
+      }
+    },
+    "backup_result": {
+      "type": "object",
+      "required": [
+        "files"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "files": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "bytes",
+              "sha256"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "type": "string",
+                "description": "Relative to the folder."
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

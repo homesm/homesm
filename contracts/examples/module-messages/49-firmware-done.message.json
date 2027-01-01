@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_fw_9",
+    "state": "done",
+    "progress": 100,
+    "evidence": "The lamp restarted and reports firmware 0x23094631.",
+    "at": 1794381310000
+  }
+}

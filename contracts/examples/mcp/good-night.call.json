@@ -1,0 +1,4 @@
+{
+  "name": "run_automation",
+  "arguments": { "type": "routine", "id": "good_night", "dry": true }
+}

@@ -1,0 +1,72 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": {
+      "session": "a25n01",
+      "seq": 0
+    },
+    "devices": [
+      {
+        "device": "machine_001132abcdef",
+        "identifiers": [
+          {
+            "scheme": "mac",
+            "value": "00:11:32:ab:cd:ef"
+          },
+          {
+            "scheme": "ip",
+            "value": "192.168.1.20"
+          }
+        ],
+        "kind": "computer",
+        "availability": "online",
+        "local": true,
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "reachability",
+                "values": [
+                  "round_trip",
+                  "loss"
+                ]
+              },
+              {
+                "capability": "wake_on_lan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "speed_test",
+        "identifiers": [
+          {
+            "scheme": "vendor",
+            "value": "speedtest:speed.cloudflare.com"
+          }
+        ],
+        "maker": "Cloudflare",
+        "model": "Speed test",
+        "kind": "speed_test",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "speed_test",
+                "values": [
+                  "jitter",
+                  "running"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

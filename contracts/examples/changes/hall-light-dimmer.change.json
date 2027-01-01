@@ -1,0 +1,21 @@
+{
+  "id": "c_420",
+  "at": "2026-11-07T18:10:02.000Z",
+  "by": "u_bo",
+  "by_name": "Bo",
+  "what": "rule.saved",
+  "subject": { "kind": "rule", "id": "hall_light_at_night", "name": "Hall light at night" },
+  "undo": "changed_since",
+  "before": {
+    "format": 1, "type": "rule", "id": "hall_light_at_night", "name": "Hall light at night", "enabled": true,
+    "mode": { "kind": "restart" },
+    "when": [ { "id": "motion", "kind": "value_changes", "value": { "device": "d_hall_motion", "part": "main", "capability": "occupancy", "value": "occupied" }, "to": { "bool": true } } ],
+    "then": [ { "id": "on", "do": "command", "target": { "place": "p_hall", "kind": "light" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 60, "unit": "percent" } } } ]
+  },
+  "after": {
+    "format": 1, "type": "rule", "id": "hall_light_at_night", "name": "Hall light at night", "enabled": true,
+    "mode": { "kind": "restart" },
+    "when": [ { "id": "motion", "kind": "value_changes", "value": { "device": "d_hall_motion", "part": "main", "capability": "occupancy", "value": "occupied" }, "to": { "bool": true } } ],
+    "then": [ { "id": "on", "do": "command", "target": { "place": "p_hall", "kind": "light" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 30, "unit": "percent" } } } ]
+  }
+}

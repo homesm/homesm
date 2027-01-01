@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 217,
+  "method": "calendar.watch",
+  "params": {
+    "calendars": ["google_amy_7k2m", "caldav_ben_2p9x"],
+    "until": 1795514700000
+  }
+}

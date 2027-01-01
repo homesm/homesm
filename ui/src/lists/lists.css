@@ -1,0 +1,60 @@
+/* The lists' own parts (lists/): the kinds on the Lists page, an item's
+   grip, who added it, the line a dragged item would land on, who ticked an
+   item off, and the item's history in its sheet. The rows themselves are
+   pages.css's `.list-*`. */
+.lists-kinds { display: grid; gap: var(--s-5); margin-block-start: var(--s-3); }
+.lists-kind { display: grid; gap: var(--s-3); }
+.lists-kind-title { display: flex; align-items: center; gap: var(--s-2); margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--text-2); }
+.lists-kind-title .count { font-weight: 400; color: var(--text-3); }
+.list-card-marks { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-inline-start: auto; }
+
+.list-grip {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 28px;
+  block-size: var(--tap);
+  margin-inline: -6px -8px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--text-3);
+  cursor: grab;
+  touch-action: none;
+}
+.list-grip:hover, .list-grip:focus-visible { color: var(--text); background: var(--surface-2); }
+/* Done rows keep their checkboxes under those of the rows to do. */
+.list-grip-space { flex: none; inline-size: 28px; margin-inline: -6px -8px; }
+.list-item.is-dragged { opacity: 0.4; }
+.list-drop-line { block-size: 3px; margin-block: -1.5px; border-radius: var(--r-full); background: var(--accent); position: relative; z-index: 1; list-style: none; }
+.list-ghost {
+  position: fixed;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  max-inline-size: min(70vw, 360px);
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-3);
+  font-weight: var(--fw-semibold);
+  pointer-events: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+body.is-dragging-items, body.is-dragging-items * { cursor: grabbing !important; user-select: none; }
+
+.list-who { flex: none; display: inline-flex; align-items: center; color: var(--text-3); margin-inline-end: var(--s-1); }
+/* Only the text of an item done is struck through, not who ticked it off. */
+.list-panel .list-item.is-done .list-text { text-decoration: none; }
+.list-panel .list-item.is-done .list-text > span:first-child { text-decoration: line-through; }
+.list-history { margin: 0; }
+.list-is-main { display: flex; align-items: center; gap: var(--s-2); margin: 0; font-weight: var(--fw-semibold); }
+.list-is-main svg { color: var(--accent-text); }
+
+/* The events that link a list (events.tsx). */
+.list-for { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-1); margin: 0 0 var(--s-2); padding: var(--s-2) var(--s-3); border-radius: var(--r-md); background: var(--surface-2); }

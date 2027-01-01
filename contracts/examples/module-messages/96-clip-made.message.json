@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_v7k2m9q4ce",
+    "state": "confirmed",
+    "evidence": "ElevenLabs spoke 29 characters in Grandma Mila's voice: a clip of 2.3 s, kept for 10 minutes.",
+    "result": { "clip": "http://127.0.0.1:41877/s/h6t2w9c4m8x1q7v3z5b0n2f8j4r6d9kp.mp3", "duration": 2.3 },
+    "at": 1783346403920
+  }
+}

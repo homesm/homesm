@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "ann-example.garden",
+  "name": "Garden",
+  "summary": "The garden's lights and watering, how warm it is outside, and the rain on its way.",
+  "version": "1.0.0",
+  "item": "page",
+  "publisher": {
+    "id": "ann-example",
+    "name": "ann-example"
+  },
+  "licence": "Apache-2.0",
+  "homesm": ">=1.0.0",
+  "languages": [
+    "en"
+  ],
+  "files": [
+    {
+      "path": "garden.page.json",
+      "sha256": "55dd5f897ba1a351725a9744b90a72acad6c424f19789264cb09cee33efbad05"
+    }
+  ]
+}

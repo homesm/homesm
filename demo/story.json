@@ -1,0 +1,35 @@
+{
+  "format": 2,
+  "first_run": {
+    "home_name": "Our house",
+    "person": { "name": "Eva", "user": "eva", "colour": "pink" },
+    "time_zone": "Europe/London",
+    "location": { "latitude": 51.51, "longitude": -0.13 },
+    "language": "en"
+  },
+  "visitors": [{ "person": "eva" }, { "person": "mia" }, { "person": "vera" }, { "person": "tom" }],
+  "simulation": "home.yaml",
+  "no_school": [
+    { "name": "Autumn half-term", "from": "10-25", "to": "10-31" },
+    { "name": "Christmas holidays", "from": "12-20", "to": "01-04" },
+    { "name": "February half-term", "from": "02-14", "to": "02-21" },
+    { "name": "Easter holidays", "from": "03-28", "to": "04-11" },
+    { "name": "May half-term", "from": "05-25", "to": "05-31" },
+    { "name": "Summer holidays", "from": "07-22", "to": "09-01" }
+  ],
+  "include": [
+    "places.json",
+    "plans.json",
+    "people.json",
+    "settings.json",
+    "rules.json",
+    "screens.json",
+    "energy.json",
+    "family.json",
+    "chat.json",
+    "reading.json"
+  ],
+  "past": "past.json",
+  "catalogue": "catalogue.json",
+  "rest": { "home": "resting", "cabin": "resting", "grandma": "resting", "studio": "resting", "after_s": 180 }
+}

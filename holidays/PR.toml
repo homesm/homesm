@@ -1,0 +1,400 @@
+# The holidays of Puerto Rico, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+
+format = 1
+country = "PR"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://en.wikipedia.org/wiki/ISO_3166-2:US#Subdivisions_included_in_ISO_3166-1"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "PR"
+name = { en = "Puerto Rico" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { en = "Epiphany" }
+
+[[day]]
+id = "birthday_of_eugenio_maria_de_hostos"
+rule = "2nd mon in jan"
+kind = "public"
+name = { en = "Birthday of Eugenio María de Hostos" }
+since = 1971-01-01
+until = 2014-12-31
+
+[[day]]
+id = "martin_luther_king_jr_day"
+rule = "3rd mon in jan"
+kind = "public"
+name = { en = "Martin Luther King Jr. Day" }
+since = 1986-01-01
+
+[[day]]
+id = "george_washington_day"
+rule = "3rd mon in feb"
+kind = "public"
+name = { en = "George Washington Day" }
+since = 1971-01-01
+until = 2014-12-31
+
+[[day]]
+id = "george_washington_day_presidents_day_and_the_3"
+rule = "3rd mon in feb"
+kind = "public"
+name = { en = "George Washington Day, Presidents' Day, and the Day of the Women and Men Heroes of Puerto Rico" }
+since = 2019-01-01
+
+[[day]]
+id = "emancipation_day"
+rule = "03-22"
+kind = "public"
+name = { en = "Emancipation Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "jose_de_diego_day"
+rule = "3rd mon in apr"
+kind = "public"
+name = { en = "José de Diego Day" }
+since = 1971-01-01
+until = 2014-12-31
+
+[[day]]
+id = "memorial_day"
+rule = "last mon in may"
+kind = "public"
+name = { en = "Memorial Day" }
+since = 1971-01-01
+
+[[day]]
+id = "juneteenth_national_independence_day_observe"
+rule = "06-18; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Juneteenth National Independence Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "juneteenth_national_independence_day"
+rule = "06-19"
+kind = "public"
+name = { en = "Juneteenth National Independence Day" }
+since = 2021-01-01
+
+[[day]]
+id = "independence_day"
+rule = "07-04"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-03; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "luis_munoz_rivera_day"
+rule = "3rd mon in jul"
+kind = "public"
+name = { en = "Luis Muñoz Rivera Day" }
+since = 1971-01-01
+until = 2014-12-31
+
+[[day]]
+id = "puerto_rico_constitution_day"
+rule = "07-25"
+kind = "public"
+name = { en = "Puerto Rico Constitution Day" }
+
+[[day]]
+id = "puerto_rico_constitution_day_observed"
+rule = "07-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Puerto Rico Constitution Day (observed)" }
+
+[[day]]
+id = "jose_celso_barbosa_day"
+rule = "07-27"
+kind = "public"
+name = { en = "José Celso Barbosa Day" }
+since = 1994-01-01
+until = 2014-12-31
+
+[[day]]
+id = "labor_day"
+rule = "1st mon in sep"
+kind = "public"
+name = { en = "Labor Day" }
+
+[[day]]
+id = "columbus_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "Columbus Day" }
+since = 2014-01-01
+
+[[day]]
+id = "columbus_day_2"
+rule = "10-12"
+kind = "public"
+name = { en = "Columbus Day" }
+since = 1974-01-01
+until = 2013-12-31
+
+[[day]]
+id = "veterans_day"
+rule = "11-11"
+kind = "public"
+name = { en = "Veterans Day" }
+since = 1980-01-01
+
+[[day]]
+id = "discovery_of_puerto_rico_day"
+rule = "11-19"
+kind = "public"
+name = { en = "Discovery of Puerto Rico Day" }
+until = 2013-12-31
+
+[[day]]
+id = "puerto_rican_culture_and_discovery_of_puerto"
+rule = "11-19"
+kind = "public"
+name = { en = "Puerto Rican Culture and Discovery of Puerto Rico Day" }
+since = 2014-01-01
+until = 2022-12-31
+
+[[day]]
+id = "puerto_rican_identity_day"
+rule = "11-19"
+kind = "public"
+name = { en = "Puerto Rican Identity Day" }
+since = 2023-01-01
+
+[[day]]
+id = "thanksgiving_day"
+rule = "4th thu in nov"
+kind = "public"
+name = { en = "Thanksgiving Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+part = { from = "12:00" }
+name = { en = "Christmas Eve" }
+since = 2003-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "columbus_day_observed"
+rule = "10-13; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Columbus Day (observed)" }
+until = 2008-12-31
+
+[[day]]
+id = "discovery_of_puerto_rico_day_observed"
+rule = "11-20; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Discovery of Puerto Rico Day (observed)" }
+until = 2006-12-31
+
+[[day]]
+id = "emancipation_day_observed"
+rule = "03-23; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Emancipation Day (observed)" }
+
+[[day]]
+id = "george_washington_day_presidents_day_and_the"
+rule = "table"
+dates = { 2015 = "02-16" }
+kind = "public"
+name = { en = "George Washington Day, Presidents' Day, and the Puerto Rican Heroes Day" }
+
+[[day]]
+id = "george_washington_day_presidents_day_and_the_2"
+rule = "table"
+dates = { 2016 = "02-15", 2017 = "02-20", 2018 = "02-19" }
+kind = "public"
+name = { en = "George Washington Day, Presidents' Day, and the Day of the Hero and the Illustrious Woman of Puerto Rico" }
+
+[[day]]
+id = "jose_celso_barbosa_day_observed"
+rule = "07-28; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "José Celso Barbosa Day (observed)" }
+since = 1997-01-01
+until = 2014-12-31
+
+[[day]]
+id = "puerto_rican_culture_and_discovery_of_puerto_2"
+rule = "table"
+dates = { 2017 = "11-20" }
+kind = "public"
+name = { en = "Puerto Rican Culture and Discovery of Puerto Rico Day (observed)" }
+
+[[day]]
+id = "puerto_rican_identity_day_observed"
+rule = "11-20; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Puerto Rican Identity Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "veterans_day_observed"
+rule = "11-12; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Veterans Day (observed)" }
+since = 1984-01-01
+
+[[day]]
+id = "valentines_day"
+rule = "02-14"
+kind = "observance"
+name = { en = "Valentine's Day" }
+
+[[day]]
+id = "american_citizenship_day"
+rule = "03-02"
+kind = "government"
+name = { en = "American Citizenship Day" }
+since = 2001-01-01
+
+[[day]]
+id = "saint_patricks_day"
+rule = "03-17"
+kind = "observance"
+name = { en = "Saint Patrick's Day" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "observance"
+name = { en = "Easter Sunday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+since = 1972-01-01
+
+[[day]]
+id = "halloween"
+rule = "10-31"
+kind = "observance"
+name = { en = "Halloween" }
+
+[[day]]
+id = "christmas_eve_4"
+rule = "12-24"
+dates = { 2001 = false, 2007 = false, 2012 = false, 2018 = false, 2019 = false, 2020 = false, 2024 = false, 2025 = false, 2026 = false }
+kind = "observance"
+name = { en = "Christmas Eve" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "observance"
+name = { en = "New Year's Eve" }
+
+[[day]]
+id = "christmas_eve_2"
+rule = "12-24; if sun,fri,sat then none"
+kind = "government"
+name = { en = "Christmas Eve" }
+since = 2018-01-01
+until = 2026-12-31
+
+[[day]]
+id = "christmas_eve_3"
+rule = "table"
+dates = { 2001 = "12-24", 2007 = "12-24", 2012 = "12-24" }
+kind = "government"
+name = { en = "Christmas Eve" }
+
+[[day]]
+id = "christmas_eve_half_day_closing"
+rule = "table"
+dates = { 2002 = "12-24", 2009 = "12-24", 2015 = "12-24" }
+kind = "government"
+name = { en = "Christmas Eve (half-day closing)" }
+
+[[day]]
+id = "day_after_christmas"
+rule = "12-26; if sun,mon,tue,wed,thu,sat then none"
+kind = "government"
+name = { en = "Day After Christmas" }
+since = 2003-01-01
+until = 2025-12-31
+
+[[day]]
+id = "national_day_of_mourning_for_former_presiden"
+rule = "table"
+dates = { 2004 = "06-11" }
+kind = "government"
+name = { en = "National Day of Mourning for former President Ronald Reagan" }
+
+[[day]]
+id = "national_day_of_mourning_for_former_presiden_2"
+rule = "table"
+dates = { 2007 = "01-02" }
+kind = "government"
+name = { en = "National Day of Mourning for former President Gerald R. Ford" }
+
+[[day]]
+id = "national_day_of_mourning_for_former_presiden_3"
+rule = "table"
+dates = { 2018 = "12-05" }
+kind = "government"
+name = { en = "National Day of Mourning for former President George H. W. Bush" }
+
+[[day]]
+id = "national_day_of_mourning_for_former_presiden_4"
+rule = "table"
+dates = { 2025 = "01-09" }
+kind = "government"
+name = { en = "National Day of Mourning for former President Jimmy Carter" }

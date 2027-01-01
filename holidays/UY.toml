@@ -1,0 +1,161 @@
+# The holidays of Uruguay, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Uruguay
+# - https://web.archive.org/web/20250419214344/http://www.impo.com.uy/diariooficial/1919/10/25/2
+# - https://web.archive.org/web/20231029150729/https://www.impo.com.uy/bases/decretos-ley/9000-1933
+# - https://web.archive.org/web/20231013033006/https://www.impo.com.uy/bases/decretos-ley/14977-1979
+# - https://web.archive.org/web/20210519002815/https://www.impo.com.uy/bases/decretos-ley/15535-1984/
+# - https://web.archive.org/web/20241121064154/https://parlamento.gub.uy/documentosyleyes/leyes/ley/16805
+# - https://web.archive.org/web/20241121064131/https://parlamento.gub.uy/documentosyleyes/leyes/ley/17414
+
+format = 1
+country = "UY"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20241121064154/https://parlamento.gub.uy/documentosyleyes/leyes/ley/16805"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "UY"
+name = { es = "Uruguay", en = "Uruguay" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día de los Trabajadores", en = "Workers' Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "07-18"
+kind = "public"
+name = { es = "Jura de la Constitución", en = "Constitution Day" }
+
+[[day]]
+id = "independence_declaration_day"
+rule = "08-25"
+kind = "public"
+name = { es = "Declaratoria de la Independencia", en = "Independence Declaration Day" }
+
+[[day]]
+id = "family_day"
+rule = "12-25"
+kind = "public"
+name = { es = "Día de la Familia", en = "Family Day" }
+
+[[day]]
+id = "presidential_inauguration_day"
+rule = "03-01; every 5 years since 1985"
+kind = "public"
+name = { es = "Inauguración del Presidente de la República", en = "Presidential Inauguration Day" }
+until = 2020-12-31
+
+[[day]]
+id = "childrens_day"
+rule = "01-06"
+kind = "bank"
+name = { es = "Día de los Niños", en = "Children's Day" }
+
+[[day]]
+id = "carnival"
+rule = "easter -48"
+kind = "bank"
+name = { es = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "carnival_2"
+rule = "easter -47"
+kind = "bank"
+name = { es = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "tourism_week"
+rule = "easter -6"
+kind = "bank"
+name = { es = "Semana de Turismo", en = "Tourism Week" }
+
+[[day]]
+id = "tourism_week_2"
+rule = "easter -5"
+kind = "bank"
+name = { es = "Semana de Turismo", en = "Tourism Week" }
+
+[[day]]
+id = "tourism_week_3"
+rule = "easter -4"
+kind = "bank"
+name = { es = "Semana de Turismo", en = "Tourism Week" }
+
+[[day]]
+id = "tourism_week_4"
+rule = "easter -3"
+kind = "bank"
+name = { es = "Semana de Turismo", en = "Tourism Week" }
+
+[[day]]
+id = "tourism_week_5"
+rule = "easter -2"
+kind = "bank"
+name = { es = "Semana de Turismo", en = "Tourism Week" }
+
+[[day]]
+id = "landing_of_the_33_patriots"
+rule = "04-17; if sun,tue,wed,sat then next mon; if thu,fri then +2"
+kind = "bank"
+name = { es = "Desembarco de los 33 Orientales", en = "Landing of the 33 Patriots" }
+since = 1997-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "battle_of_las_piedras"
+rule = "05-16; if sun,tue,wed,sat then next mon; if thu,fri then +2"
+kind = "bank"
+name = { es = "Batalla de Las Piedras", en = "Battle of Las Piedras" }
+since = 1996-01-01
+
+[[day]]
+id = "birthday_of_artigas"
+rule = "06-19"
+dates = { 2001 = "06-18" }
+kind = "bank"
+name = { es = "Natalicio de Artigas", en = "Birthday of Artigas" }
+
+[[day]]
+id = "columbus_day"
+rule = "10-12; if tue,wed then previous mon; if thu,fri then next mon"
+kind = "bank"
+name = { es = "Día de la Raza", en = "Columbus Day" }
+since = 1999-01-01
+until = 2013-12-31
+
+[[day]]
+id = "cultural_diversity_day"
+rule = "10-12; if tue,wed then previous mon; if thu,fri then next mon"
+kind = "bank"
+name = { es = "Día de la Diversidad Cultural", en = "Cultural Diversity Day" }
+since = 2014-01-01
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+dates = { 2000 = "11-06", 2001 = "11-05" }
+kind = "bank"
+name = { es = "Día de los Difuntos", en = "All Souls' Day" }

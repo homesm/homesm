@@ -1,0 +1,224 @@
+# The holidays of Rwanda, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Rwanda
+# - https://web.archive.org/web/20250601161219/https://archive.gazettes.africa/archive/rw/2011/rw-government-gazette-dated-2011-03-07-no-10.pdf
+# - https://web.archive.org/web/20180417062635/http://www.igihe.com/IMG/pdf/iteka_rya_perezida_rigena_iminsi_y_ikiruhuko_rusange.pdf
+# - https://web.archive.org/web/20220626143357/https://www.ngoma.gov.rw/index.php?eID=dumpFile&t=f&f=44336&token=fc82c76109af7950f8895d40ddd3e15bd8c57e8c
+# - https://web.archive.org/web/20250815032533/https://mifotra.prod.risa.rw/index.php?eID=dumpFile&t=f&f=85230&token=bcf0bf166638c11f4bf3d2f8c629052db26d38b6
+
+format = 1
+country = "RW"
+updated = 2026-12-30
+languages = ["rw", "en", "fr"]
+source = "https://web.archive.org/web/20250601161219/https://archive.gazettes.africa/archive/rw/2011/rw-government-gazette-dated-2011-03-07-no-10.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "RW"
+name = { rw = "U Rwanda", en = "Rwanda", fr = "Rwanda" }
+since = 2012-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { rw = "Ubunani", en = "New Year's Day", fr = "Nouvel An" }
+
+[[day]]
+id = "day_after_new_years_day"
+rule = "01-02"
+kind = "public"
+name = { rw = "Umunsi ukurikira Ubunani", en = "Day after New Year's Day", fr = "Le lendemain du Nouvel An" }
+since = 2016-01-01
+
+[[day]]
+id = "day_after_new_years_day_observed"
+rule = "01-04; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { rw = "Umunsi ukurikira Ubunani (yizihijwe)", en = "Day after New Year's Day (observed)", fr = "Le lendemain du Nouvel An (observé)" }
+since = 2021-01-01
+
+[[day]]
+id = "national_heroes_day"
+rule = "02-01"
+kind = "public"
+name = { rw = "Umunsi w'Intwari", en = "National Heroes' Day", fr = "Journée Nationale des Héros" }
+
+[[day]]
+id = "eid_al_fitr"
+rule = "table"
+dates = { 2012 = "08-19", 2013 = "08-08", 2014 = "07-29", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-04", 2020 = "05-24", 2021 = "05-13", 2022 = "05-02", 2023 = "04-21", 2024 = "04-10", 2025 = "03-31", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { rw = "Eid El Fitr", en = "Eid al-Fitr", fr = "Aïd el-Fitr" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { rw = "Umunsi wa Gatanu Mutagatifu", en = "Good Friday", fr = "Vendredi Saint" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { rw = "Ku wa mbere wa Pasika", en = "Easter Monday", fr = "Lundi de Pâques" }
+since = 2017-01-01
+
+[[day]]
+id = "memorial_day_of_genocide_perpetrated_against"
+rule = "04-07"
+kind = "public"
+name = { rw = "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994", en = "Memorial Day of Genocide perpetrated against the Tutsi in 1994", fr = "Journée commémorative du Génocide perpétré contre les Tutsi en 1994" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { rw = "Umunsi Mukuru w'Umurimo", en = "Labour Day", fr = "Journée du Travail" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { rw = "Umunsi Mukuru w'Umurimo (yizihijwe)", en = "Labour Day (observed)", fr = "Journée du Travail (observé)" }
+since = 2027-01-01
+
+[[day]]
+id = "eid_al_adha"
+rule = "table"
+dates = { 2015 = "09-23", 2016 = "09-11", 2017 = "09-01", 2018 = "08-22", 2019 = "08-12", 2020 = "07-31", 2021 = "07-20", 2022 = "07-11", 2023 = "06-28", 2024 = "06-16", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2015, 2016, 2017, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { rw = "Eid al-Adha", en = "Eid al-Adha", fr = "Aïd al-Adha" }
+
+[[day]]
+id = "eid_al_adha_observed"
+rule = "table"
+dates = { 2024 = "06-17", 2027 = "05-17", 2030 = "04-15", 2035 = "02-19", 2038 = "01-18", 2042 = "11-24", 2045 = "10-23", 2048 = "09-21", 2050 = "08-29" }
+estimated = [2027, 2030, 2035, 2038, 2042, 2045, 2048, 2050]
+kind = "public"
+name = { rw = "Eid al-Adha (yizihijwe)", en = "Eid al-Adha (observed)", fr = "Aïd al-Adha (observé)" }
+
+[[day]]
+id = "independence_day"
+rule = "07-01"
+kind = "public"
+name = { rw = "Umunsi w'Ubwigenge", en = "Independence Day", fr = "Journée de l'Indépendance" }
+
+[[day]]
+id = "liberation_day"
+rule = "07-04"
+kind = "public"
+name = { rw = "Umunsi wo Kwibohora", en = "Liberation Day", fr = "Journée de la Libération" }
+
+[[day]]
+id = "liberation_day_observed"
+rule = "07-04; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { rw = "Umunsi wo Kwibohora (yizihijwe)", en = "Liberation Day (observed)", fr = "Journée de la Libération (observé)" }
+since = 2020-01-01
+
+[[day]]
+id = "umuganura_day"
+rule = "1st fri in aug"
+kind = "public"
+name = { rw = "Umunsi w'Umuganura", en = "Umuganura Day", fr = "Journée d'Umuganura" }
+since = 2015-01-01
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { rw = "Ijyanwa mu Ijuru rya Bikiramariya", en = "Assumption Day", fr = "Assomption" }
+
+[[day]]
+id = "assumption_day_observed"
+rule = "08-14; if sun,mon,tue,wed,thu then none; if fri,sat then next mon"
+kind = "public"
+name = { rw = "Ijyanwa mu Ijuru rya Bikiramariya (yizihijwe)", en = "Assumption Day (observed)", fr = "Assomption (observé)" }
+since = 2020-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { rw = "Noheli", en = "Christmas Day", fr = "Noël" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { rw = "Umunsi ukurikira Noheli", en = "Boxing Day", fr = "Le lendemain de Noël" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { rw = "Noheli (yizihijwe)", en = "Christmas Day (observed)", fr = "Noël (observé)" }
+since = 2021-01-01
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { rw = "Umunsi ukurikira Noheli (yizihijwe)", en = "Boxing Day (observed)", fr = "Le lendemain de Noël (observé)" }
+since = 2020-01-01
+
+[[day]]
+id = "eid_al_adha_2"
+rule = "table"
+dates = { 2039 = "12-26" }
+estimated = [2039]
+kind = "public"
+name = { rw = "Eid al-Adha", en = "Eid al-Adha", fr = "Aïd al-Adha" }
+
+[[day]]
+id = "eid_al_fitr_2"
+rule = "table"
+dates = { 2033 = "12-23" }
+estimated = [2033]
+kind = "public"
+name = { rw = "Eid El Fitr", en = "Eid al-Fitr", fr = "Aïd el-Fitr" }
+
+[[day]]
+id = "eid_al_fitr_observed"
+rule = "table"
+dates = { 2020 = "05-25", 2028 = "02-28", 2033 = "01-04", 2035 = "12-03", 2037 = "11-09", 2040 = "10-08", 2048 = "07-13" }
+estimated = [2028, 2033, 2035, 2037, 2040, 2048]
+kind = "public"
+name = { rw = "Eid El Fitr (yizihijwe)", en = "Eid al-Fitr (observed)", fr = "Aïd el-Fitr (observé)" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-04; if sun,mon,thu,fri,sat then none; if tue,wed then previous mon"
+kind = "public"
+name = { rw = "Umunsi w'Ubwigenge (yizihijwe)", en = "Independence Day (observed)", fr = "Journée de l'Indépendance (observé)" }
+since = 2017-01-01
+
+[[day]]
+id = "labour_day_observed_2"
+rule = "table"
+dates = { 2021 = "05-03", 2022 = "05-03" }
+kind = "public"
+name = { rw = "Umunsi Mukuru w'Umurimo (yizihijwe)", en = "Labour Day (observed)", fr = "Journée du Travail (observé)" }
+
+[[day]]
+id = "national_heroes_day_observed"
+rule = "01-28; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { rw = "Umunsi w'Intwari (yizihijwe)", en = "National Heroes' Day (observed)", fr = "Journée Nationale des Héros (observé)" }
+since = 2020-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { rw = "Ubunani (yizihijwe)", en = "New Year's Day (observed)", fr = "Nouvel An (observé)" }
+since = 2022-01-01

@@ -1,0 +1,11 @@
+{
+  "id": "c_512",
+  "at": "2026-11-09T10:04:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "home.changed",
+  "subject": { "kind": "home", "id": "p_cottage", "name": "Cottage" },
+  "undo": "possible",
+  "before": { "format": 1 },
+  "after": { "format": 1, "time_zone": "Europe/London", "location": { "latitude": 50.12, "longitude": -5.53 } }
+}

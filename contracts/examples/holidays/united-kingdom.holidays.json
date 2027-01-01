@@ -1,0 +1,160 @@
+{
+  "format": 1,
+  "kind": "holidays",
+  "country": "GB",
+  "updated": "2026-12-30",
+  "source": {
+    "path": "holidays/GB.toml",
+    "sha256": "31a14d76db2663eb8302fbf6cd0756e00fb3e9bea02a57f040fba2e2acdd1879"
+  },
+  "licence": "Apache-2.0",
+  "languages": [
+    "en"
+  ],
+  "days_off": [
+    "public",
+    "bank"
+  ],
+  "observed": [
+    {
+      "policy": "next_workday",
+      "name": {
+        "en": "{name} (substitute day)"
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "GB",
+      "name": {
+        "en": "United Kingdom"
+      }
+    },
+    {
+      "id": "GB-ENG",
+      "aliases": [
+        "ENG"
+      ],
+      "name": {
+        "en": "England"
+      }
+    },
+    {
+      "id": "GB-SCT",
+      "aliases": [
+        "SCT"
+      ],
+      "name": {
+        "en": "Scotland"
+      }
+    }
+  ],
+  "days": [
+    {
+      "id": "january_2",
+      "rule": {
+        "date": [
+          1,
+          2
+        ]
+      },
+      "areas": [
+        "GB-SCT"
+      ],
+      "kind": "bank",
+      "name": {
+        "en": "2nd January"
+      },
+      "source": 0
+    },
+    {
+      "id": "good_friday",
+      "rule": {
+        "easter": -2
+      },
+      "areas": [
+        "GB"
+      ],
+      "kind": "bank",
+      "name": {
+        "en": "Good Friday"
+      },
+      "source": 0
+    },
+    {
+      "id": "easter_monday",
+      "rule": {
+        "easter": 1
+      },
+      "areas": [
+        "GB-ENG"
+      ],
+      "kind": "bank",
+      "name": {
+        "en": "Easter Monday"
+      },
+      "source": 0
+    },
+    {
+      "id": "spring",
+      "rule": {
+        "nth": [
+          5,
+          1,
+          -1
+        ]
+      },
+      "dates": {
+        "2002": "2002-06-04",
+        "2012": "2012-06-04",
+        "2022": "2022-06-02"
+      },
+      "areas": [
+        "GB"
+      ],
+      "kind": "bank",
+      "name": {
+        "en": "Spring bank holiday"
+      },
+      "source": 0
+    },
+    {
+      "id": "st_andrew",
+      "rule": {
+        "date": [
+          11,
+          30
+        ]
+      },
+      "areas": [
+        "GB-SCT"
+      ],
+      "kind": "bank",
+      "since": "2007-01-16",
+      "name": {
+        "en": "St Andrew’s Day"
+      },
+      "source": 1
+    },
+    {
+      "id": "mothers_day",
+      "rule": {
+        "easter": -21
+      },
+      "areas": [
+        "GB"
+      ],
+      "kind": "observance",
+      "observed": "none",
+      "name": {
+        "en": "Mothering Sunday"
+      },
+      "source": 2
+    }
+  ],
+  "sources": [
+    "https://www.gov.uk/bank-holidays",
+    "https://www.legislation.gov.uk/asp/2007/2/enacted",
+    "https://en.wikipedia.org/wiki/Mother%27s_Day"
+  ]
+}

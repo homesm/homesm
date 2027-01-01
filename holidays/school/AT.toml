@@ -1,0 +1,463 @@
+# The school holidays of AT, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "AT"
+updated = 2026-12-30
+languages = ["de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2029-01-06
+
+[[area]]
+id = "AT-1"
+name = { de = "Burgenland", en = "Burgenland" }
+
+[[area]]
+id = "AT-2"
+name = { de = "Kärnten", en = "Carinthia" }
+
+[[area]]
+id = "AT-3"
+name = { de = "Niederösterreich", en = "Lower Austria" }
+
+[[area]]
+id = "AT-4"
+name = { de = "Oberösterreich", en = "Upper Austria" }
+
+[[area]]
+id = "AT-5"
+name = { de = "Salzburg", en = "Salzburg" }
+
+[[area]]
+id = "AT-6"
+name = { de = "Steiermark", en = "Styria" }
+
+[[area]]
+id = "AT-7"
+name = { de = "Tirol", en = "Tyrol" }
+
+[[area]]
+id = "AT-8"
+name = { de = "Vorarlberg", en = "Vorarlberg" }
+
+[[area]]
+id = "AT-9"
+name = { de = "Wien", en = "Vienna" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-06
+areas = ["AT"]
+kind = "school"
+name = { de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-02-03
+until = 2025-02-08
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2025-02-10
+until = 2025-02-15
+areas = ["AT-2", "AT-7", "AT-1", "AT-8", "AT-5"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2025-02-17
+until = 2025-02-22
+areas = ["AT-4", "AT-6"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2025-03-19
+until = 2025-03-19
+areas = ["AT-2", "AT-7", "AT-8", "AT-6"]
+kind = "school"
+name = { de = "St. Josef", en = "Saint Joseph's Day" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-21
+areas = ["AT"]
+kind = "school"
+name = { de = "Osterferien", en = "Easter Holidays" }
+
+[[period]]
+from = 2025-05-04
+until = 2025-05-04
+areas = ["AT-4"]
+kind = "school"
+name = { de = "St. Florian", en = "Saint Florian's Day" }
+
+[[period]]
+from = 2025-05-30
+until = 2025-05-30
+areas = ["AT-7"]
+kind = "school"
+name = { de = "schulfrei", en = "no school" }
+
+[[period]]
+from = 2025-06-07
+until = 2025-06-09
+areas = ["AT"]
+kind = "school"
+name = { de = "Pfingstferien", en = "Pentecost Holidays" }
+
+[[period]]
+from = 2025-06-20
+until = 2025-06-20
+areas = ["AT-7"]
+kind = "school"
+name = { de = "schulfrei", en = "no school" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-31
+areas = ["AT-1", "AT-3", "AT-9"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-09-07
+areas = ["AT-2", "AT-4", "AT-7", "AT-8", "AT-5", "AT-6"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-09-24
+until = 2025-09-24
+areas = ["AT-5"]
+kind = "school"
+name = { de = "St. Rupert", en = "Saint Rupert's Day" }
+
+[[period]]
+from = 2025-10-27
+until = 2025-10-31
+areas = ["AT"]
+kind = "school"
+name = { de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2025-11-02
+until = 2025-11-02
+areas = ["AT"]
+kind = "school"
+name = { de = "Allerseelen", en = "All Souls' Day" }
+
+[[period]]
+from = 2025-11-11
+until = 2025-11-11
+areas = ["AT-1"]
+kind = "school"
+name = { de = "St. Martin", en = "Saint Martin's Day" }
+
+[[period]]
+from = 2025-11-15
+until = 2025-11-15
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "St. Leopold", en = "Saint Leopold's Day" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-06
+areas = ["AT"]
+kind = "school"
+name = { de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2026-02-02
+until = 2026-02-07
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2026-02-09
+until = 2026-02-14
+areas = ["AT-2", "AT-7", "AT-1", "AT-8", "AT-5"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-02-21
+areas = ["AT-4", "AT-6"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2026-03-19
+until = 2026-03-19
+areas = ["AT-2", "AT-7", "AT-8", "AT-6"]
+kind = "school"
+name = { de = "St. Josef", en = "Saint Joseph's Day" }
+
+[[period]]
+from = 2026-03-28
+until = 2026-04-06
+areas = ["AT"]
+kind = "school"
+name = { de = "Osterferien", en = "Easter Holidays" }
+
+[[period]]
+from = 2026-05-04
+until = 2026-05-04
+areas = ["AT-4"]
+kind = "school"
+name = { de = "St. Florian", en = "Saint Florian's Day" }
+
+[[period]]
+from = 2026-05-23
+until = 2026-05-25
+areas = ["AT"]
+kind = "school"
+name = { de = "Pfingstferien", en = "Pentecost Holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-09-06
+areas = ["AT-1", "AT-3", "AT-9"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-07-11
+until = 2026-09-13
+areas = ["AT-2", "AT-4", "AT-7", "AT-8", "AT-5", "AT-6"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-10-27
+until = 2026-10-31
+areas = ["AT"]
+kind = "school"
+name = { de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2026-11-02
+until = 2026-11-02
+areas = ["AT"]
+kind = "school"
+name = { de = "Allerseelen", en = "All Souls' Day" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-06
+areas = ["AT"]
+kind = "school"
+name = { de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2027-01-30
+until = 2027-02-06
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2027-02-08
+until = 2027-02-13
+areas = ["AT-2", "AT-7", "AT-1", "AT-8", "AT-5"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2027-02-15
+until = 2027-02-20
+areas = ["AT-4", "AT-6"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2027-03-19
+until = 2027-03-19
+areas = ["AT-2", "AT-7", "AT-8", "AT-6"]
+kind = "school"
+name = { de = "St. Josef", en = "Saint Joseph's Day" }
+
+[[period]]
+from = 2027-03-20
+until = 2027-03-29
+areas = ["AT"]
+kind = "school"
+name = { de = "Osterferien", en = "Easter Holidays" }
+
+[[period]]
+from = 2027-05-04
+until = 2027-05-04
+areas = ["AT-4"]
+kind = "school"
+name = { de = "St. Florian", en = "Saint Florian's Day" }
+
+[[period]]
+from = 2027-05-15
+until = 2027-05-17
+areas = ["AT"]
+kind = "school"
+name = { de = "Pfingstferien", en = "Pentecost Holidays" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-09-05
+areas = ["AT-1", "AT-3", "AT-9"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2027-07-10
+until = 2027-09-12
+areas = ["AT-2", "AT-4", "AT-7", "AT-8", "AT-5", "AT-6"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2027-09-24
+until = 2027-09-24
+areas = ["AT-5"]
+kind = "school"
+name = { de = "St. Rupert", en = "Saint Rupert's Day" }
+
+[[period]]
+from = 2027-10-27
+until = 2027-10-31
+areas = ["AT"]
+kind = "school"
+name = { de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2027-11-02
+until = 2027-11-02
+areas = ["AT"]
+kind = "school"
+name = { de = "Allerseelen", en = "All Souls' Day" }
+
+[[period]]
+from = 2027-11-11
+until = 2027-11-11
+areas = ["AT-1"]
+kind = "school"
+name = { de = "St. Martin", en = "Saint Martin's Day" }
+
+[[period]]
+from = 2027-11-15
+until = 2027-11-15
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "St. Leopold", en = "Saint Leopold's Day" }
+
+[[period]]
+from = 2027-12-24
+until = 2028-01-06
+areas = ["AT"]
+kind = "school"
+name = { de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2028-02-05
+until = 2028-02-12
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2028-02-14
+until = 2028-02-19
+areas = ["AT-2", "AT-7", "AT-1", "AT-8", "AT-5"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2028-02-21
+until = 2028-02-26
+areas = ["AT-4", "AT-6"]
+kind = "school"
+name = { de = "Semesterferien", en = "Semester Holidays" }
+
+[[period]]
+from = 2028-04-08
+until = 2028-04-17
+areas = ["AT"]
+kind = "school"
+name = { de = "Osterferien", en = "Easter Holidays" }
+
+[[period]]
+from = 2028-05-04
+until = 2028-05-04
+areas = ["AT-4"]
+kind = "school"
+name = { de = "St. Florian", en = "Saint Florian's Day" }
+
+[[period]]
+from = 2028-06-03
+until = 2028-06-05
+areas = ["AT"]
+kind = "school"
+name = { de = "Pfingstferien", en = "Pentecost Holidays" }
+
+[[period]]
+from = 2028-07-01
+until = 2028-09-03
+areas = ["AT-1", "AT-3", "AT-9"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2028-07-08
+until = 2028-09-10
+areas = ["AT-2", "AT-4", "AT-7", "AT-8", "AT-5", "AT-6"]
+kind = "school"
+name = { de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2028-09-24
+until = 2028-09-24
+areas = ["AT-5"]
+kind = "school"
+name = { de = "St. Rupert", en = "Saint Rupert's Day" }
+
+[[period]]
+from = 2028-10-27
+until = 2028-10-31
+areas = ["AT"]
+kind = "school"
+name = { de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2028-11-02
+until = 2028-11-02
+areas = ["AT"]
+kind = "school"
+name = { de = "Allerseelen", en = "All Souls' Day" }
+
+[[period]]
+from = 2028-11-11
+until = 2028-11-11
+areas = ["AT-1"]
+kind = "school"
+name = { de = "St. Martin", en = "Saint Martin's Day" }
+
+[[period]]
+from = 2028-11-15
+until = 2028-11-15
+areas = ["AT-3", "AT-9"]
+kind = "school"
+name = { de = "St. Leopold", en = "Saint Leopold's Day" }
+
+[[period]]
+from = 2028-12-24
+until = 2029-01-06
+areas = ["AT"]
+kind = "school"
+name = { de = "Weihnachtsferien", en = "Christmas Holidays" }

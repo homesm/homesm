@@ -1,0 +1,171 @@
+# The holidays of Gabon, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Gabon
+# - https://web.archive.org/web/20260307151111/https://journal-officiel.ga/14135-600-pr-mtps/
+# - https://web.archive.org/web/20260307150611/https://journal-officiel.ga/8555-715-pr-mtefprh/
+# - https://web.archive.org/web/20200805200923/https://www.travail.gouv.ga/402-evenements/489-liste-des-jours-feries/
+
+format = 1
+country = "GA"
+updated = 2026-12-30
+languages = ["fr"]
+source = "https://web.archive.org/web/20200805200923/https://www.travail.gouv.ga/402-evenements/489-liste-des-jours-feries/"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GA"
+name = { fr = "Gabon", en = "Gabon" }
+since = 1977-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Jour de l'an", en = "New Year's Day" }
+
+[[day]]
+id = "eid_al_fitr"
+rule = "table"
+dates = { 2000 = "01-08", 2001 = "12-17", 2002 = "12-06", 2003 = "11-26", 2004 = "11-14", 2005 = "11-04", 2006 = "10-24", 2007 = "10-13", 2008 = "10-02", 2009 = "09-21", 2010 = "09-10", 2011 = "08-31", 2012 = "08-19", 2013 = "08-08", 2014 = "07-29", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-04", 2020 = "05-24", 2021 = "05-13", 2022 = "05-02", 2023 = "04-21", 2024 = "04-10", 2025 = "03-30", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2000, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { fr = "Fin du Ramadan", en = "Eid al-Fitr" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { fr = "Pâques", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fr = "Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "womens_rights_day"
+rule = "04-17"
+kind = "public"
+name = { fr = "Journée des droits de la femme", en = "Women's Rights Day" }
+since = 2015-01-01
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Fête du Travail", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fr = "Ascension", en = "Ascension Day" }
+since = 2018-01-01
+
+[[day]]
+id = "eid_al_adha"
+rule = "table"
+dates = { 2000 = "03-16", 2001 = "03-06", 2002 = "02-23", 2003 = "02-12", 2004 = "02-02", 2005 = "01-21", 2006 = "01-10", 2007 = "12-20", 2008 = "12-09", 2009 = "11-28", 2010 = "11-17", 2011 = "11-07", 2012 = "10-26", 2013 = "10-15", 2014 = "10-05", 2015 = "09-24", 2016 = "09-13", 2017 = "09-02", 2018 = "08-22", 2019 = "08-11", 2020 = "07-31", 2021 = "07-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2000, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { fr = "Fête du sacrifice", en = "Eid al-Adha" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { fr = "Pentecôte", en = "Pentecost" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { fr = "Lundi de Pentecôte", en = "Pentecost Monday" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { fr = "Assomption de Marie", en = "Assumption Day" }
+
+[[day]]
+id = "independence_day"
+rule = "08-16"
+kind = "public"
+name = { fr = "Jour de l'indépendance", en = "Independence Day" }
+
+[[day]]
+id = "independence_day_holiday"
+rule = "08-17"
+kind = "public"
+name = { fr = "Fête de l'indépendance", en = "Independence Day Holiday" }
+
+[[day]]
+id = "liberation_day"
+rule = "08-30"
+kind = "public"
+name = { fr = "Journée de la Libération", en = "Liberation Day" }
+since = 2024-01-01
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { fr = "Toussaint", en = "All Saints' Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Noël", en = "Christmas Day" }
+
+[[day]]
+id = "eid_al_adha_2"
+rule = "table"
+dates = { 2006 = "12-31", 2039 = "12-26" }
+estimated = [2039]
+kind = "public"
+name = { fr = "Fête du sacrifice", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_fitr_2"
+rule = "table"
+dates = { 2000 = "12-27", 2033 = "12-23" }
+estimated = [2000, 2033]
+kind = "public"
+name = { fr = "Fin du Ramadan", en = "Eid al-Fitr" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2024 = "11-14", 2025 = "04-11" }
+kind = "public"
+name = { fr = "Jour férié", en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_2"
+rule = "table"
+dates = { 2024 = "11-15", 2025 = "04-12" }
+kind = "public"
+name = { fr = "Jour férié", en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_3"
+rule = "table"
+dates = { 2024 = "11-16", 2025 = "05-02" }
+kind = "public"
+name = { fr = "Jour férié", en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_4"
+rule = "table"
+dates = { 2025 = "09-27" }
+kind = "public"
+name = { fr = "Jour férié", en = "Public Holiday" }

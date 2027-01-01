@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "washing_who_hangs_it_up",
+  "name": "Who hangs up the washing?",
+  "description": "When the washing machine has finished, the home asks in Family who hangs the washing up, and waits half an hour. Whoever answers is thanked, or reminded an hour later; with no answer, the washing goes on the to-do list.",
+  "enabled": true,
+  "when": [
+    {
+      "id": "finished",
+      "kind": "becomes_true",
+      "expr": {
+        "op": "lt",
+        "args": [
+          { "value": { "device": "d_washing_machine", "part": "main", "capability": "power_measurement", "value": "power" } },
+          { "number": 5, "unit": "watt" }
+        ]
+      },
+      "for": "PT3M"
+    }
+  ],
+  "then": [
+    {
+      "id": "ask",
+      "do": "send_message",
+      "to": "home",
+      "text": [ { "text": "The washing is done. Who hangs it up?" } ],
+      "actions": [
+        { "label": "I will", "answer": "mine" },
+        { "label": "In an hour", "answer": "later" }
+      ],
+      "wait": "PT30M",
+      "answer_into": "answer",
+      "answered_by_into": "who"
+    },
+    {
+      "id": "which",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "eq", "args": [ { "var": "answer" }, { "option": "mine" } ] },
+          "then": [
+            {
+              "id": "thanks",
+              "do": "send_message",
+              "to": "home",
+              "reply_to": { "step": "ask" },
+              "text": [ { "text": "Thank you, " }, { "expr": { "var": "who" } }, { "text": "." } ],
+              "quiet": true
+            }
+          ]
+        },
+        {
+          "when": { "op": "eq", "args": [ { "var": "answer" }, { "option": "later" } ] },
+          "then": [
+            { "id": "hour", "do": "delay", "for": { "duration": "PT1H" } },
+            {
+              "id": "remind",
+              "do": "send_message",
+              "to": "home",
+              "reply_to": { "step": "ask" },
+              "text": [ { "expr": { "var": "who" } }, { "text": ", the washing is still waiting." } ]
+            }
+          ]
+        }
+      ],
+      "else": [
+        {
+          "id": "add",
+          "do": "command",
+          "target": { "device": "d_to_do", "part": "main" },
+          "capability": "list",
+          "command": "add",
+          "args": {
+            "text": { "text": "Hang out the washing" },
+            "due_in": { "duration": "PT1H" }
+          }
+        }
+      ]
+    }
+  ]
+}

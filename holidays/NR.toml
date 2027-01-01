@@ -1,0 +1,205 @@
+# The holidays of Nauru, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Nauru
+# - https://web.archive.org/web/20250613095858/https://ronlaw.gov.nr/assets/docs/acts/2016/Public%20Service%20Act%202016_serv4.pdf
+# - https://web.archive.org/web/20250501021029/https://ronlaw.gov.nr/
+# - https://web.archive.org/web/20250408012244/https://www.timeanddate.com/holidays/nauru/
+# - https://web.archive.org/web/20250613095031/https://ronlaw.gov.nr/assets/docs/gazettes/2018/11/Gazette%20No.%20175%20(28%20November%202018)
+# - https://web.archive.org/web/20250613102242/https://ronlaw.gov.nr/assets/docs/gazettes/2020/12/Gazette%20No.%20227%20(21%20December%202020)
+# - https://web.archive.org/web/20250613102128/https://ronlaw.gov.nr/assets/docs/gazettes/2022/01/Gazette%20No.%207%20(6%20January%202022)
+# - https://web.archive.org/web/20250613101855/https://ronlaw.gov.nr/assets/docs/gazettes/2022/12/Gazette%20No.%20330%20(30%20December%202022)
+# - https://web.archive.org/web/20250613094703/https://ronlaw.gov.nr/assets/docs/gazettes/2024/01/Nauru%20Government%20Gazette,%20No.%2014%20(15%20January%202024)
+# - https://web.archive.org/web/20250613095226/https://ronlaw.gov.nr/assets/docs/gazettes/2018/06/Gazette%20No.%20102%20(29%20June%202018)
+# - https://web.archive.org/web/20250613095413/https://ronlaw.gov.nr/assets/docs/gazettes/2019/08/Gazette%20No.%20139%20(12%20August%202019)
+# - https://web.archive.org/web/20250614102647/https://ronlaw.gov.nr/assets/docs/gazettes/2020/09/Gazette%20No.%20171%20(10%20September%202020)
+
+format = 1
+country = "NR"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250613095858/https://ronlaw.gov.nr/assets/docs/acts/2016/Public%20Service%20Act%202016_serv4.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "NR"
+name = { en = "Nauru" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "independence_day"
+rule = "01-31"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "day_following_independence_day"
+rule = "02-01"
+kind = "public"
+name = { en = "Day following Independence Day" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "02-02; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "international_womens_day"
+rule = "03-08"
+kind = "public"
+name = { en = "International Women's Day" }
+since = 2019-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "easter_tuesday"
+rule = "easter +2"
+kind = "public"
+name = { en = "Easter Tuesday" }
+
+[[day]]
+id = "constitution_day"
+rule = "05-17"
+kind = "public"
+name = { en = "Constitution Day" }
+
+[[day]]
+id = "ronphos_handover"
+rule = "07-01"
+kind = "public"
+name = { en = "RONPHOS Handover" }
+since = 2018-01-01
+
+[[day]]
+id = "ibumin_earoeni_day"
+rule = "08-19"
+kind = "public"
+name = { en = "Ibumin Earoeni Day" }
+since = 2019-01-01
+
+[[day]]
+id = "national_youth_day"
+rule = "09-25"
+kind = "public"
+name = { en = "National Youth Day" }
+since = 2001-01-01
+until = 2019-12-31
+
+[[day]]
+id = "sir_hammer_deroburt_day"
+rule = "09-25"
+kind = "public"
+name = { en = "Sir Hammer DeRoburt Day" }
+since = 2020-01-01
+
+[[day]]
+id = "national_youth_day_observed"
+rule = "09-23; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { en = "National Youth Day (observed)" }
+since = 2004-01-01
+until = 2016-12-31
+
+[[day]]
+id = "sir_hammer_deroburt_day_observed"
+rule = "09-23; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { en = "Sir Hammer DeRoburt Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "angam_day"
+rule = "10-26"
+kind = "public"
+name = { en = "Angam Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "day_following_christmas"
+rule = "12-26"
+kind = "public"
+name = { en = "Day following Christmas" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "day_following_christmas_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Day following Christmas (observed)" }
+
+[[day]]
+id = "angam_day_observed"
+rule = "11-01; if sun,mon,tue,wed,thu then none; if fri,sat then previous mon"
+kind = "public"
+name = { en = "Angam Day (observed)" }
+
+[[day]]
+id = "constitution_day_observed"
+rule = "05-15; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { en = "Constitution Day (observed)" }
+
+[[day]]
+id = "day_following_independence_day_observed"
+rule = "02-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Day following Independence Day (observed)" }
+
+[[day]]
+id = "ibumin_earoeni_day_observed"
+rule = "08-24; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "public"
+name = { en = "Ibumin Earoeni Day (observed)" }
+since = 2023-01-01
+
+[[day]]
+id = "international_womens_day_observed"
+rule = "03-08; if mon,tue,wed,thu,fri then none; if sun,sat then next mon"
+kind = "public"
+name = { en = "International Women's Day (observed)" }
+since = 2020-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "ronphos_handover_observed"
+rule = "07-04; if sun,mon,thu,fri,sat then none; if tue,wed then previous mon"
+kind = "public"
+name = { en = "RONPHOS Handover (observed)" }
+since = 2018-01-01

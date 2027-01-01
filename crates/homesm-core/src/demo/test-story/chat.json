@@ -1,0 +1,32 @@
+[
+  { "at": "setup", "as": "ben", "do": [
+    { "method": "POST", "path": "/calendars", "body": { "name": "Clubs", "place": "{living}" }, "keep": "cal_clubs" },
+    { "method": "POST", "path": "/calendars/{cal_clubs}/events", "body": { "title": "Swimming", "starts": "@at:-14 10:00", "ends": "@at:-14 11:00", "repeat": "FREQ=WEEKLY" } }
+  ] },
+  { "at": "-12d 14:10", "do": [
+    { "chat": "{family.id}", "say": [
+      ["amy", "Who picks up @{child}?"],
+      ["ben", "I will, see https://example.com/school.", 2],
+      { "as": "child", "text": "", "picture": "pictures/cake.png", "after": 5, "keep": "cake", "react": [["amy", "👍"]], "pin": true, "read": ["amy", "ben"] },
+      { "as": "amy", "text": "Lovely", "reply": 1, "link": [
+        { "list": "{shop}" },
+        { "device": "sim:strip" },
+        { "event": "Swimming", "calendar": "{cal_clubs}", "day": "@day:+0" },
+        { "event": "Swimming", "calendar": "{cal_clubs}", "day": "@day:+1" },
+        { "place": "{living}" }
+      ] },
+      { "as": "amy", "text": "All of it", "link": [
+        { "document": "routines/good_night" }, { "document": "scenes/evening" }, { "document": "rules/hall_follows" }
+      ] }
+    ] }
+  ] },
+  { "at": "-20m", "do": [
+    { "chat": "{chats.0.id}", "say": [
+      ["ben", "@home which lights are on"],
+      { "wait": "home", "keep": "asked" },
+      { "answer": ["ben", "yes"], "after": 3 },
+      { "wait": "home" },
+      { "read": ["ben"] }
+    ] }
+  ] }
+]

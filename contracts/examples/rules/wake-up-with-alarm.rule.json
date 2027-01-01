@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "wake_up_with_alarm",
+  "name": "Wake up with the home",
+  "description": "When Amy's wake-up alarm begins to ring, the bedroom's lights rise from warm white to 80 % over 15 minutes, in two steps of 7.5 minutes (a light fades at most 10 minutes at once), the blind opens and the bedroom speaker says good morning; the heating is set 30 minutes before the ring, at the alarm's ahead. A snooze does not start it again, and Stop ends what is still running. Not held back by quiet hours.",
+  "enabled": true,
+  "mode": { "kind": "restart" },
+  "quiet_hours": "ignore",
+  "when": [
+    {
+      "id": "waking",
+      "kind": "value_changes",
+      "value": { "device": "d_amy_alarm", "part": "main", "capability": "alarm", "value": "state" },
+      "from": { "option": "off" },
+      "to": { "option": "ringing" }
+    },
+    {
+      "id": "stopped",
+      "kind": "value_changes",
+      "value": { "device": "d_amy_alarm", "part": "main", "capability": "alarm", "value": "state" },
+      "to": { "option": "off" }
+    },
+    {
+      "id": "heating",
+      "kind": "time",
+      "at": { "device": "d_amy_alarm", "part": "main", "capability": "alarm", "value": "ahead" }
+    }
+  ],
+  "then": [
+    {
+      "id": "which",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "eq", "args": [ { "trigger": "id" }, { "text": "heating" } ] },
+          "then": [
+            { "id": "heat_1", "do": "command", "target": { "device": "d_bedroom_thermostat", "part": "main" }, "capability": "thermostat", "command": "set_setpoint", "args": { "setpoint": { "number": 21, "unit": "celsius" } } }
+          ]
+        },
+        {
+          "when": { "op": "eq", "args": [ { "trigger": "id" }, { "text": "waking" } ] },
+          "then": [
+            {
+              "id": "together",
+              "do": "parallel",
+              "branches": [
+                [
+                  { "id": "low_1", "do": "command", "target": { "place": "p_bedroom", "kind": "light" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 1, "unit": "percent" } } },
+                  { "id": "on_1", "do": "command", "target": { "place": "p_bedroom", "kind": "light" }, "capability": "onoff", "command": "turn_on" },
+                  { "id": "warm_1", "do": "command", "target": { "place": "p_bedroom", "kind": "light" }, "capability": "color_temperature", "command": "set_color_temperature", "args": { "kelvin": { "number": 2700, "unit": "kelvin" } } },
+                  { "id": "rise_1_1", "do": "command", "target": { "place": "p_bedroom", "kind": "light" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 40, "unit": "percent" }, "transition": { "duration": "PT7M30S" } } },
+                  { "id": "wait_1", "do": "delay", "for": { "duration": "PT7M30S" } },
+                  { "id": "rise_2_1", "do": "command", "target": { "place": "p_bedroom", "kind": "light" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 80, "unit": "percent" }, "transition": { "duration": "PT7M30S" } } },
+                  { "id": "wait_2", "do": "delay", "for": { "duration": "PT7M30S" } }
+                ],
+                [
+                  { "id": "open_1", "do": "command", "target": { "device": "d_bedroom_blind", "part": "main" }, "capability": "window_covering", "command": "open" }
+                ],
+                [
+                  { "id": "hello", "do": "say", "text": [ { "text": "Good morning, Amy" } ], "voice": { "device": "d_voice", "part": "main" }, "on": [ { "device": "d_bedroom_speaker", "part": "main" } ] }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 216,
+  "result": {
+    "calendar": "link_school_4r1t",
+    "days": [
+      { "date": "2026-11-24", "count": 2 },
+      { "date": "2026-11-27", "count": 1 }
+    ]
+  }
+}

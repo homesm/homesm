@@ -1,0 +1,37 @@
+/* "Check against a bill" (energy/bills/BillSheet.tsx), loaded with it: the bills kept as a table, numbers to the right. */
+.ebill-head {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  margin: 0;
+}
+.ebill-why {
+  margin: 0;
+  padding-inline-start: var(--s-4);
+}
+.ebill-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ebill-table :is(th, td) {
+  padding: var(--s-1) var(--s-2);
+  text-align: start;
+  vertical-align: baseline;
+  font-weight: normal;
+}
+.ebill-table thead th {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  border-block-end: 1px solid var(--border);
+}
+.ebill-table tbody tr + tr > * {
+  border-block-start: 1px solid var(--border);
+}
+.ebill-table .num {
+  text-align: end;
+}
+@media (pointer: coarse) {
+  .ebill-table .btn {
+    min-block-size: var(--tap);
+  }
+}

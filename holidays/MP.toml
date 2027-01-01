@@ -1,0 +1,224 @@
+# The holidays of Northern Mariana Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+
+format = 1
+country = "MP"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://en.wikipedia.org/wiki/ISO_3166-2:US#Subdivisions_included_in_ISO_3166-1"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MP"
+name = { en = "Northern Mariana Islands" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "martin_luther_king_jr_day"
+rule = "3rd mon in jan"
+kind = "public"
+name = { en = "Martin Luther King Jr. Day" }
+since = 1986-01-01
+
+[[day]]
+id = "washingtons_birthday"
+rule = "3rd mon in feb"
+kind = "public"
+name = { en = "Washington's Birthday" }
+since = 1971-01-01
+
+[[day]]
+id = "commonwealth_covenant_day"
+rule = "03-24"
+kind = "public"
+name = { en = "Commonwealth Covenant Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "memorial_day"
+rule = "last mon in may"
+kind = "public"
+name = { en = "Memorial Day" }
+since = 1971-01-01
+
+[[day]]
+id = "juneteenth_national_independence_day_observe"
+rule = "06-18; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Juneteenth National Independence Day (observed)" }
+since = 2021-01-01
+
+[[day]]
+id = "juneteenth_national_independence_day"
+rule = "06-19"
+kind = "public"
+name = { en = "Juneteenth National Independence Day" }
+since = 2021-01-01
+
+[[day]]
+id = "independence_day"
+rule = "07-04"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-03; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "labor_day"
+rule = "1st mon in sep"
+kind = "public"
+name = { en = "Labor Day" }
+
+[[day]]
+id = "commonwealth_cultural_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "Commonwealth Cultural Day" }
+
+[[day]]
+id = "citizenship_day"
+rule = "11-04"
+kind = "public"
+name = { en = "Citizenship Day" }
+
+[[day]]
+id = "veterans_day"
+rule = "11-11"
+kind = "public"
+name = { en = "Veterans Day" }
+since = 1978-01-01
+
+[[day]]
+id = "thanksgiving_day"
+rule = "4th thu in nov"
+kind = "public"
+name = { en = "Thanksgiving Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "12-08"
+kind = "public"
+name = { en = "Constitution Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "citizenship_day_observed"
+rule = "11-03; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Citizenship Day (observed)" }
+
+[[day]]
+id = "commonwealth_covenant_day_observed"
+rule = "03-23; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Commonwealth Covenant Day (observed)" }
+
+[[day]]
+id = "constitution_day_observed"
+rule = "12-07; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Constitution Day (observed)" }
+
+[[day]]
+id = "election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "public"
+name = { en = "Election Day" }
+
+[[day]]
+id = "election_day_2"
+rule = "table"
+dates = { 2022 = "11-25" }
+kind = "public"
+name = { en = "Election Day" }
+
+[[day]]
+id = "veterans_day_observed"
+rule = "11-10; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Veterans Day (observed)" }
+since = 1978-01-01
+
+[[day]]
+id = "valentines_day"
+rule = "02-14"
+kind = "observance"
+name = { en = "Valentine's Day" }
+
+[[day]]
+id = "saint_patricks_day"
+rule = "03-17"
+kind = "observance"
+name = { en = "Saint Patrick's Day" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "observance"
+name = { en = "Easter Sunday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+since = 1972-01-01
+
+[[day]]
+id = "halloween"
+rule = "10-31"
+kind = "observance"
+name = { en = "Halloween" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "observance"
+name = { en = "Christmas Eve" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "observance"
+name = { en = "New Year's Eve" }

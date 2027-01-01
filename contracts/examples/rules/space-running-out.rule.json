@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "space_running_out",
+  "name": "Space running out",
+  "enabled": true,
+  "when": [
+    {
+      "id": "low",
+      "kind": "becomes_true",
+      "expr": {
+        "op": "lt",
+        "args": [
+          { "value": { "device": "d_this_machine", "part": "data", "capability": "storage", "value": "free" } },
+          { "number": 1, "unit": "gigabyte" }
+        ]
+      },
+      "for": "PT10M"
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone",
+      "importance": "high",
+      "title": [ { "text": "Space is running out" } ],
+      "message": [
+        { "text": "The data folder has " },
+        { "expr": { "value": { "device": "d_this_machine", "part": "data", "capability": "storage", "value": "free" } } },
+        { "text": " left." }
+      ]
+    }
+  ]
+}

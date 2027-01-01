@@ -1,0 +1,1124 @@
+{
+ "device": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000001",
+   "id_v1": "",
+   "type": "device",
+   "product_data": {
+    "model_id": "BSB002",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue Bridge",
+    "product_archetype": "bridge_v2",
+    "certified": true,
+    "software_version": "1.70.1970106000"
+   },
+   "metadata": {
+    "name": "Hue Bridge",
+    "archetype": "bridge_v2"
+   },
+   "identify": {},
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009001",
+     "rtype": "bridge"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009002",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000002",
+   "id_v1": "/lights/1",
+   "type": "device",
+   "product_data": {
+    "model_id": "LCA001",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue color lamp",
+    "product_archetype": "sultan_bulb",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Living room ceiling",
+    "archetype": "sultan_bulb"
+   },
+   "identify": {},
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000102",
+     "rtype": "light"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000202",
+     "rtype": "zigbee_connectivity"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009102",
+     "rtype": "entertainment"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000003",
+   "id_v1": "/lights/2",
+   "type": "device",
+   "product_data": {
+    "model_id": "LTA001",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue white ambiance lamp",
+    "product_archetype": "classic_bulb",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Desk lamp",
+    "archetype": "classic_bulb"
+   },
+   "identify": {},
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000103",
+     "rtype": "light"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000203",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000004",
+   "id_v1": "/lights/3",
+   "type": "device",
+   "product_data": {
+    "model_id": "LOM001",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue smart plug",
+    "product_archetype": "plug",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Plug",
+    "archetype": "plug"
+   },
+   "identify": {},
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000104",
+     "rtype": "light"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000204",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000005",
+   "id_v1": "/sensors/5",
+   "type": "device",
+   "product_data": {
+    "model_id": "SML001",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue motion sensor",
+    "product_archetype": "unknown_archetype",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Hallway sensor",
+    "archetype": "unknown_archetype"
+   },
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000305",
+     "rtype": "motion"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000405",
+     "rtype": "temperature"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000505",
+     "rtype": "light_level"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000605",
+     "rtype": "device_power"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000205",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000006",
+   "id_v1": "/sensors/6",
+   "type": "device",
+   "product_data": {
+    "model_id": "SOC001",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue secure contact sensor",
+    "product_archetype": "unknown_archetype",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Front door",
+    "archetype": "unknown_archetype"
+   },
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000706",
+     "rtype": "contact"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009106",
+     "rtype": "tamper"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000606",
+     "rtype": "device_power"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000206",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000007",
+   "id_v1": "/sensors/7",
+   "type": "device",
+   "product_data": {
+    "model_id": "RWL022",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue dimmer switch",
+    "product_archetype": "unknown_archetype",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Dimmer",
+    "archetype": "unknown_archetype"
+   },
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000801",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000802",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000803",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000804",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000607",
+     "rtype": "device_power"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000207",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000008",
+   "id_v1": "/sensors/8",
+   "type": "device",
+   "product_data": {
+    "model_id": "RDM002",
+    "manufacturer_name": "Signify Netherlands B.V.",
+    "product_name": "Hue tap dial switch",
+    "product_archetype": "unknown_archetype",
+    "certified": true,
+    "software_version": "1.122.2"
+   },
+   "metadata": {
+    "name": "Tap dial",
+    "archetype": "unknown_archetype"
+   },
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000805",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000806",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000807",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000808",
+     "rtype": "button"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000908",
+     "rtype": "relative_rotary"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000608",
+     "rtype": "device_power"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000208",
+     "rtype": "zigbee_connectivity"
+    }
+   ]
+  }
+ ],
+ "light": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000102",
+   "id_v1": "/lights/1",
+   "type": "light",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000002",
+    "rtype": "device"
+   },
+   "metadata": {
+    "name": "Living room ceiling",
+    "archetype": "sultan_bulb"
+   },
+   "on": {
+    "on": false
+   },
+   "dimming": {
+    "brightness": 39.37,
+    "min_dim_level": 0.2
+   },
+   "dimming_delta": {},
+   "color_temperature": {
+    "mirek": null,
+    "mirek_valid": false,
+    "mirek_schema": {
+     "mirek_minimum": 153,
+     "mirek_maximum": 500
+    }
+   },
+   "color_temperature_delta": {},
+   "color": {
+    "xy": {
+     "x": 0.4573,
+     "y": 0.41
+    },
+    "gamut": {
+     "red": {
+      "x": 0.6915,
+      "y": 0.3083
+     },
+     "green": {
+      "x": 0.17,
+      "y": 0.7
+     },
+     "blue": {
+      "x": 0.1532,
+      "y": 0.0475
+     }
+    },
+    "gamut_type": "C"
+   },
+   "dynamics": {
+    "status": "none",
+    "status_values": [
+     "none",
+     "dynamic_palette"
+    ],
+    "speed": 0.0,
+    "speed_valid": false
+   },
+   "alert": {
+    "action_values": [
+     "breathe"
+    ]
+   },
+   "signaling": {
+    "signal_values": [
+     "no_signal",
+     "on_off",
+     "on_off_color",
+     "alternating"
+    ]
+   },
+   "mode": "normal",
+   "effects": {
+    "status": "no_effect",
+    "status_values": [
+     "no_effect",
+     "candle",
+     "fire",
+     "prism",
+     "sparkle",
+     "opal",
+     "glisten"
+    ],
+    "effect_values": [
+     "no_effect",
+     "candle",
+     "fire",
+     "prism",
+     "sparkle",
+     "opal",
+     "glisten"
+    ]
+   },
+   "powerup": {
+    "preset": "safety",
+    "configured": true,
+    "on": {
+     "mode": "on",
+     "on": {
+      "on": true
+     }
+    }
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000103",
+   "id_v1": "/lights/2",
+   "type": "light",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000003",
+    "rtype": "device"
+   },
+   "metadata": {
+    "name": "Desk lamp",
+    "archetype": "classic_bulb"
+   },
+   "on": {
+    "on": true
+   },
+   "dimming": {
+    "brightness": 80.0,
+    "min_dim_level": 1.0
+   },
+   "color_temperature": {
+    "mirek": 366,
+    "mirek_valid": true,
+    "mirek_schema": {
+     "mirek_minimum": 153,
+     "mirek_maximum": 454
+    }
+   },
+   "alert": {
+    "action_values": [
+     "breathe"
+    ]
+   },
+   "mode": "normal"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000104",
+   "id_v1": "/lights/3",
+   "type": "light",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000004",
+    "rtype": "device"
+   },
+   "metadata": {
+    "name": "Plug",
+    "archetype": "plug"
+   },
+   "on": {
+    "on": true
+   },
+   "mode": "normal"
+  }
+ ],
+ "grouped_light": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001101",
+   "id_v1": "/groups/1",
+   "type": "grouped_light",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000001001",
+    "rtype": "room"
+   },
+   "on": {
+    "on": true
+   },
+   "dimming": {
+    "brightness": 39.37
+   },
+   "alert": {
+    "action_values": [
+     "breathe"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001102",
+   "id_v1": "/groups/2",
+   "type": "grouped_light",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000001002",
+    "rtype": "zone"
+   },
+   "on": {
+    "on": true
+   },
+   "dimming": {
+    "brightness": 59.7
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001103",
+   "id_v1": "/groups/0",
+   "type": "grouped_light",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000001",
+    "rtype": "bridge_home"
+   },
+   "on": {
+    "on": true
+   },
+   "dimming": {
+    "brightness": 59.7
+   }
+  }
+ ],
+ "room": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001001",
+   "id_v1": "/groups/1",
+   "type": "room",
+   "metadata": {
+    "name": "Living room",
+    "archetype": "living_room"
+   },
+   "children": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000002",
+     "rtype": "device"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000004",
+     "rtype": "device"
+    }
+   ],
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000001101",
+     "rtype": "grouped_light"
+    }
+   ]
+  }
+ ],
+ "zone": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001002",
+   "id_v1": "/groups/2",
+   "type": "zone",
+   "metadata": {
+    "name": "Downstairs",
+    "archetype": "downstairs"
+   },
+   "children": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000102",
+     "rtype": "light"
+    },
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000000103",
+     "rtype": "light"
+    }
+   ],
+   "services": [
+    {
+     "rid": "aaaaaaaa-0000-4000-8000-000000001102",
+     "rtype": "grouped_light"
+    }
+   ]
+  }
+ ],
+ "scene": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001201",
+   "id_v1": "/scenes/x1201",
+   "type": "scene",
+   "metadata": {
+    "name": "Relax",
+    "image": {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009999",
+     "rtype": "public_image"
+    }
+   },
+   "group": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000001001",
+    "rtype": "room"
+   },
+   "actions": [
+    {
+     "target": {
+      "rid": "aaaaaaaa-0000-4000-8000-000000000102",
+      "rtype": "light"
+     },
+     "action": {
+      "on": {
+       "on": true
+      },
+      "dimming": {
+       "brightness": 50.0
+      }
+     }
+    }
+   ],
+   "palette": {
+    "color": [],
+    "dimming": [],
+    "color_temperature": [],
+    "effects": []
+   },
+   "speed": 0.6,
+   "auto_dynamic": false,
+   "status": {
+    "active": "inactive"
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001202",
+   "id_v1": "/scenes/x1202",
+   "type": "scene",
+   "metadata": {
+    "name": "Read",
+    "image": {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009999",
+     "rtype": "public_image"
+    }
+   },
+   "group": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000001001",
+    "rtype": "room"
+   },
+   "actions": [
+    {
+     "target": {
+      "rid": "aaaaaaaa-0000-4000-8000-000000000102",
+      "rtype": "light"
+     },
+     "action": {
+      "on": {
+       "on": true
+      },
+      "dimming": {
+       "brightness": 50.0
+      }
+     }
+    }
+   ],
+   "palette": {
+    "color": [],
+    "dimming": [],
+    "color_temperature": [],
+    "effects": []
+   },
+   "speed": 0.6,
+   "auto_dynamic": false,
+   "status": {
+    "active": "inactive"
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000001203",
+   "id_v1": "/scenes/x1203",
+   "type": "scene",
+   "metadata": {
+    "name": "Night",
+    "image": {
+     "rid": "aaaaaaaa-0000-4000-8000-000000009999",
+     "rtype": "public_image"
+    }
+   },
+   "group": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000001002",
+    "rtype": "zone"
+   },
+   "actions": [
+    {
+     "target": {
+      "rid": "aaaaaaaa-0000-4000-8000-000000000102",
+      "rtype": "light"
+     },
+     "action": {
+      "on": {
+       "on": true
+      },
+      "dimming": {
+       "brightness": 50.0
+      }
+     }
+    }
+   ],
+   "palette": {
+    "color": [],
+    "dimming": [],
+    "color_temperature": [],
+    "effects": []
+   },
+   "speed": 0.6,
+   "auto_dynamic": false,
+   "status": {
+    "active": "static"
+   }
+  }
+ ],
+ "motion": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000305",
+   "id_v1": "/sensors/5",
+   "type": "motion",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000005",
+    "rtype": "device"
+   },
+   "enabled": true,
+   "motion": {
+    "motion": false,
+    "motion_valid": true,
+    "motion_report": {
+     "changed": "2026-11-07T18:00:00.000Z",
+     "motion": false
+    }
+   },
+   "sensitivity": {
+    "status": "set",
+    "sensitivity": 2,
+    "sensitivity_max": 4
+   }
+  }
+ ],
+ "temperature": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000405",
+   "id_v1": "/sensors/4",
+   "type": "temperature",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000005",
+    "rtype": "device"
+   },
+   "enabled": true,
+   "temperature": {
+    "temperature": 21.5,
+    "temperature_valid": true,
+    "temperature_report": {
+     "changed": "2026-11-07T18:05:00.000Z",
+     "temperature": 21.5
+    }
+   }
+  }
+ ],
+ "light_level": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000505",
+   "id_v1": "/sensors/6",
+   "type": "light_level",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000005",
+    "rtype": "device"
+   },
+   "enabled": true,
+   "light": {
+    "light_level": 18000,
+    "light_level_valid": true,
+    "light_level_report": {
+     "changed": "2026-11-07T18:05:00.000Z",
+     "light_level": 18000
+    }
+   }
+  }
+ ],
+ "contact": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000706",
+   "type": "contact",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000006",
+    "rtype": "device"
+   },
+   "enabled": true,
+   "contact_report": {
+    "changed": "2026-11-07T17:00:00.000Z",
+    "state": "contact"
+   }
+  }
+ ],
+ "button": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000801",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000007",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 1
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000802",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000007",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 2
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000803",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000007",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 3
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000804",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000007",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 4
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000805",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 1
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press",
+     "double_short_release"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000806",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 2
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000807",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 3
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000808",
+   "id_v1": "",
+   "type": "button",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "metadata": {
+    "control_id": 4
+   },
+   "button": {
+    "button_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "event": "short_release"
+    },
+    "repeat_interval": 800,
+    "event_values": [
+     "initial_press",
+     "repeat",
+     "short_release",
+     "long_release",
+     "long_press"
+    ]
+   }
+  }
+ ],
+ "relative_rotary": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000908",
+   "type": "relative_rotary",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "relative_rotary": {
+    "rotary_report": {
+     "updated": "2026-11-07T16:00:00.000Z",
+     "action": "start",
+     "rotation": {
+      "direction": "clock_wise",
+      "steps": 30,
+      "duration": 400
+     }
+    }
+   }
+  }
+ ],
+ "device_power": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000605",
+   "id_v1": "",
+   "type": "device_power",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000005",
+    "rtype": "device"
+   },
+   "power_state": {
+    "battery_state": "normal",
+    "battery_level": 88
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000606",
+   "id_v1": "",
+   "type": "device_power",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000006",
+    "rtype": "device"
+   },
+   "power_state": {
+    "battery_state": "normal",
+    "battery_level": 100
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000607",
+   "id_v1": "",
+   "type": "device_power",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000007",
+    "rtype": "device"
+   },
+   "power_state": {
+    "battery_state": "low",
+    "battery_level": 12
+   }
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000608",
+   "id_v1": "",
+   "type": "device_power",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "power_state": {
+    "battery_state": "normal",
+    "battery_level": 74
+   }
+  }
+ ],
+ "zigbee_connectivity": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000202",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000002",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:02"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000203",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000003",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:03"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000204",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000004",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:04"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000205",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000005",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:05"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000206",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000006",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:06"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000207",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000007",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:07"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000208",
+   "id_v1": "",
+   "type": "zigbee_connectivity",
+   "owner": {
+    "rid": "aaaaaaaa-0000-4000-8000-000000000008",
+    "rtype": "device"
+   },
+   "status": "connected",
+   "mac_address": "00:17:88:01:0b:00:00:08"
+  }
+ ]
+}

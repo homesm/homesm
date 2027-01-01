@@ -1,0 +1,1086 @@
+/* The home screen: summary, new devices, rooms and their grids of cards, tiles, editing. */
+
+.home-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-1) var(--s-3);
+}
+.home-head > .cluster {
+  margin-inline-start: auto;
+}
+.home-title {
+  font-size: var(--fs-2xl);
+}
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: center;
+}
+.summary:empty {
+  display: none;
+}
+.summary .pill {
+  font-size: var(--fs-sm);
+  padding: 4px 10px;
+  text-decoration: none;
+}
+.hero {
+  padding: var(--s-5) var(--s-4);
+}
+
+.floor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+.floor:empty {
+  display: none;
+}
+.floor-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+  margin-block-end: calc(-1 * var(--s-3));
+}
+.floor-head .floor-name {
+  margin-block-end: 0;
+}
+.floor-name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-3);
+  margin-block-end: calc(-1 * var(--s-3));
+}
+.room {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+/*
+ * A room off the screen is neither laid out nor painted (a big home is many
+ * hundred cards), and keeps the height it had; not while arranging, which
+ * measures the cards. What is drawn is cut off at the section's edge, so the
+ * edge is a little further out: the cards' shadows and focus rings fit.
+ */
+.room.is-lazy {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 400px;
+  margin: calc(-1 * var(--s-2));
+  padding: var(--s-2);
+}
+.room-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+}
+.room-name {
+  font-size: var(--fs-xl);
+}
+.room-name a {
+  color: inherit;
+  text-decoration: none;
+}
+.room-name a:hover {
+  color: var(--accent-text);
+}
+.room-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-inline-start: auto;
+}
+/* Without a heading beside them (a room's own page). */
+.room > .room-groups {
+  margin-inline-start: 0;
+}
+.group-chip.is-on {
+  background: var(--on-soft);
+  border-color: var(--on);
+  color: var(--on-text);
+}
+.room-empty {
+  padding: var(--s-2) 0;
+}
+
+.tiles {
+  display: grid;
+  gap: var(--s-3);
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  /* Cards flow: a small one fills a gap a larger one left. */
+  grid-auto-flow: row dense;
+}
+/* But none moves up past a heading or a note: what stands under one stays there. */
+.tiles:has(> .t-text) {
+  grid-auto-flow: row;
+}
+@media (max-width: 400px) {
+  .tiles {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-2);
+  }
+}
+@media (min-width: 900px) {
+  .tiles {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-block-size: 112px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: var(--card-border);
+  box-shadow: var(--shadow-1);
+  transition: background-color var(--t-med) var(--ease), box-shadow var(--t-med) var(--ease);
+  min-inline-size: 0;
+}
+.tile-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: var(--s-3);
+  padding-inline-end: 40px;
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  color: inherit;
+  text-align: start;
+  inline-size: 100%;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+}
+.tile-main:active:not(:disabled) {
+  transform: scale(0.985);
+}
+.tile-main:disabled {
+  cursor: default;
+}
+.tile-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  margin-block-end: var(--s-2);
+  border-radius: 50%;
+  background: var(--surface-3);
+  color: var(--text-2);
+  transition: background-color var(--t-med) var(--ease), color var(--t-med) var(--ease);
+}
+.tile-name {
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tile-state,
+.tile-quality {
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+/* The state line stands below the corner's chevron, so it may take the
+   room the chevron keeps beside the title: a short state ("Wartet auf
+   dich" at 320 px) stays on one line, a long one wraps inside the tile. */
+.tile-main > .tile-state {
+  inline-size: max-content;
+  max-inline-size: calc(100% + 40px - var(--s-3));
+}
+.tile-value {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+.tile-quality {
+  font-size: var(--fs-xs);
+}
+.tile-corner {
+  position: absolute;
+  inset-block-start: 6px;
+  inset-inline-end: 6px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.tile-open {
+  display: grid;
+  place-items: center;
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: 50%;
+  color: var(--text-3);
+}
+.tile-open:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+.tile-badge {
+  display: grid;
+  place-items: center;
+  inline-size: 24px;
+  block-size: 24px;
+  border-radius: 50%;
+}
+.tile-extra {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  padding: 0 var(--s-2) var(--s-2) var(--s-3);
+}
+.tile-slider {
+  flex: 1;
+  min-inline-size: 0;
+}
+.tile-more {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 36px;
+  block-size: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-2);
+}
+.tile-more:hover {
+  background: var(--surface-3);
+}
+
+/* A switched-on light glows warm; its icon takes the light's colour when it has one. */
+.tile-switch.is-on {
+  background: var(--on-soft);
+}
+.tile-switch.is-on .tile-icon {
+  background: var(--swatch, var(--on));
+  color: #3b2a00;
+}
+.tile-switch.is-on .tile-state {
+  color: var(--on-text);
+}
+.tile.is-pending .tile-icon {
+  animation: pulse 1s var(--ease) infinite;
+}
+.tile.is-off {
+  background: var(--surface-2);
+  box-shadow: none;
+  border: 1px dashed var(--border-strong);
+}
+/* A device that left its network, or whose firmware is too old: unavailable, with a mark in its corner. */
+.tile.is-left {
+  border-color: var(--warn);
+}
+.tile.is-left::after {
+  content: '';
+  position: absolute;
+  inset-block-start: var(--s-2);
+  inset-inline-end: var(--s-2);
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--warn);
+}
+.tile.is-off .tile-icon {
+  background: transparent;
+  color: var(--text-3);
+}
+.tile.is-off .tile-value {
+  color: var(--text-3);
+}
+.tile-sensor.is-alarm {
+  background: var(--danger-soft);
+}
+.tile-sensor.is-alarm .tile-icon {
+  background: var(--danger);
+  color: #fff;
+}
+.tile-sensor.is-alarm .tile-value {
+  color: var(--danger-text);
+}
+.tile-sensor.is-warn .tile-icon {
+  background: var(--warn-soft);
+  color: var(--warn-text);
+}
+.tile-sensor.is-active .tile-icon {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.tile-skeleton {
+  background: var(--surface-3);
+  box-shadow: none;
+  animation: pulse 1.4s var(--ease) infinite;
+}
+
+/* Outcome marks */
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+  animation: fade-in var(--t-fast) var(--ease);
+}
+.mark-sending {
+  inline-size: 8px;
+  block-size: 8px;
+  margin-inline: 6px;
+  border-radius: 50%;
+  background: var(--text-3);
+  animation: pulse 0.9s var(--ease) infinite;
+}
+.mark-ok {
+  color: var(--ok-text);
+}
+.mark-sent {
+  color: var(--text-3);
+}
+.mark-warn {
+  color: var(--warn-text);
+  padding: 2px 6px;
+  border-radius: var(--r-full);
+  background: var(--warn-soft);
+}
+
+.control-title {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-2);
+}
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.swatch {
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--border-strong);
+}
+.swatch.is-on {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* New devices */
+.new-devices {
+  border: 1px solid var(--accent-soft-2);
+  background: linear-gradient(var(--accent-soft), var(--surface) 70%);
+}
+.new-device {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+  padding: var(--s-2) 0;
+}
+.new-device .row-text {
+  min-inline-size: 140px;
+}
+.new-device .row-title {
+  color: inherit;
+}
+.new-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-inline-start: auto;
+}
+.new-room {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--s-2);
+  margin-block-start: var(--s-3);
+}
+.new-room .field {
+  flex: 1;
+}
+
+.tile-choices .chips {
+  gap: 4px;
+}
+.tile-choices .chip {
+  min-block-size: 32px;
+  padding: 0 10px;
+}
+.tile-switch:not(.is-on) .tile-slider {
+  opacity: 0.6;
+}
+
+/* Controls beyond lights */
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.control-state {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+}
+.control-state.is-warn {
+  color: var(--warn-text);
+}
+.control-state.is-alarm {
+  color: var(--danger-text);
+}
+.setpoint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  inline-size: 100%;
+}
+.setpoint-btn {
+  inline-size: 40px;
+  block-size: 40px;
+  background: var(--surface-3);
+  color: var(--text);
+}
+.setpoint-value {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  text-align: center;
+  flex: 1;
+}
+.setpoint-big {
+  justify-content: center;
+  gap: var(--s-5);
+}
+.setpoint-big .setpoint-btn {
+  inline-size: 52px;
+  block-size: 52px;
+}
+.setpoint-big .setpoint-value {
+  flex: none;
+  min-inline-size: 5ch;
+  font-size: 2.5rem;
+  font-weight: var(--fw-bold);
+}
+.media-buttons {
+  display: flex;
+  justify-content: center;
+  gap: var(--s-4);
+}
+.media-btn {
+  inline-size: 52px;
+  block-size: 52px;
+  background: var(--surface-3);
+  color: var(--text);
+}
+.volume-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+.grow {
+  flex: 1;
+  min-inline-size: 0;
+}
+.timer-big {
+  font-size: 2.25rem;
+  font-weight: var(--fw-bold);
+  text-align: center;
+}
+.inline-form {
+  display: flex;
+  gap: var(--s-2);
+}
+.inline-form .input {
+  flex: 1;
+  min-inline-size: 0;
+}
+.tile-actions {
+  display: flex;
+  gap: var(--s-1);
+  padding: 0 var(--s-2) var(--s-2);
+}
+.tile-act {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  block-size: 36px;
+  border: 0;
+  border-radius: var(--r-md);
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+.tile-act:hover {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.tile-act.is-on {
+  background: var(--accent-soft-2);
+  color: var(--accent-text);
+}
+.tile-level {
+  margin-block-start: 2px;
+  padding: 1px 8px;
+  border-radius: var(--r-full);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+}
+.tile-thermostat.is-heating .tile-icon {
+  background: #ffe1cc;
+  color: #8a3500;
+}
+.tile-thermostat.is-cooling .tile-icon {
+  background: var(--info-soft);
+  color: var(--info-text);
+}
+.tile-thermostat .tile-extra {
+  padding-inline-end: var(--s-2);
+}
+
+/* Arranging */
+.arrange-bar {
+  position: sticky;
+  inset-block-start: var(--banner-h, 0px);
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+  padding: var(--s-3);
+  border-radius: var(--r-lg);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-soft-2);
+}
+/* Cards: a cell of the grid, 1x1, 2x1, 2x2 or the whole width. */
+.cell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  min-block-size: 112px;
+}
+.cell-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.cell > .tile,
+.cell-view > .tile {
+  flex: 1;
+}
+.c-wide {
+  grid-column: span 2;
+}
+.c-large {
+  grid-column: span 2;
+  grid-row: span 2;
+  min-block-size: calc(224px + var(--s-3));
+}
+.c-full {
+  grid-column: 1 / -1;
+}
+/* A card measures the width it really has (@container card), so what it shows follows that, not a table per size. */
+.cell {
+  container: card / inline-size;
+}
+.cell.t-text {
+  min-block-size: 0;
+}
+.cell.t-text.c-small,
+.cell.t-text.c-wide,
+.cell.t-text.c-large {
+  min-block-size: 112px;
+}
+/* A wide card puts its words beside its icon, at the top as a small one's: beside a taller card, the room left is below them. */
+.c-wide .tile-main,
+.c-full .tile-main {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  column-gap: var(--s-3);
+  align-content: start;
+}
+.c-wide .tile-main > *,
+.c-full .tile-main > * {
+  grid-column: 2;
+}
+.c-wide .tile-main > .tile-icon,
+.c-full .tile-main > .tile-icon {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+  align-self: center;
+  margin: 0;
+}
+/* Its values follow its name, beside the icon. */
+:is(.c-wide, .c-full) .has-vals .tile-icon {
+  margin-block-end: -28px;
+}
+.c-large .tile-icon {
+  inline-size: 48px;
+  block-size: 48px;
+}
+.c-large .tile-name {
+  font-size: var(--fs-lg);
+}
+.c-large .tile-value {
+  font-size: var(--fs-2xl);
+}
+/* A card's values, below its main button: each with its label, each opening its graph. */
+.tile.has-vals > .tile-main {
+  flex: none;
+  padding-block-end: 0;
+}
+.tile-vals {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-inline-size: 0;
+  padding: 2px var(--s-3) var(--s-3);
+}
+.tile-v {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3em;
+  max-inline-size: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-sm);
+  text-align: start;
+}
+button.tile-v::before {
+  content: '';
+  position: absolute;
+  inset: -6px -4px;
+}
+button.tile-v:hover .num {
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.tile-v-label {
+  color: var(--text-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tile-v-main {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+.tile-v-main .tile-v-label {
+  font-size: var(--fs-xs);
+}
+.tile-v-more {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--s-3);
+  row-gap: 2px;
+}
+/* A wide card keeps its values beside its icon; a large one names them one under the other. */
+.c-wide .tile-vals,
+.c-full .tile-vals {
+  padding-inline-start: calc(var(--s-3) * 2 + 40px);
+}
+.tile-vals.is-rows,
+.tile-vals.is-rows .tile-v-more {
+  align-items: stretch;
+  inline-size: 100%;
+}
+.tile-vals.is-rows .tile-v-more {
+  flex-direction: column;
+}
+.tile-vals.is-rows .tile-v:not(.tile-v-main) {
+  justify-content: space-between;
+  inline-size: 100%;
+}
+.c-large .tile-vals {
+  padding-inline-start: var(--s-3);
+}
+
+/* Editing: every card is one button that opens its sheet. */
+.cell.is-editing .cell-view {
+  pointer-events: none;
+}
+.cell.is-editing .tile {
+  outline: 2px dashed var(--accent-soft-2);
+  outline-offset: -2px;
+}
+.cell.is-unmet .cell-view,
+.cell.is-hidden .cell-view {
+  opacity: 0.45;
+}
+.room.is-hidden .tiles,
+.room.is-unmet .tiles {
+  opacity: 0.45;
+}
+.room-tools {
+  display: inline-flex;
+}
+@media (pointer: coarse) {
+  .page-tabs .chip {
+    min-block-size: var(--tap);
+  }
+}
+.inline-icon {
+  display: inline-block;
+  vertical-align: -2px;
+  color: var(--on);
+}
+
+/* Infrared buttons */
+.ir-grid {
+  display: grid;
+  gap: var(--s-2);
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+}
+.ir-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-block-size: 64px;
+  padding: var(--s-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: var(--fw-semibold);
+  text-align: center;
+}
+.ir-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.ir-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.ir-btn.is-sending {
+  border-color: var(--accent);
+}
+.ir-label {
+  overflow-wrap: anywhere;
+}
+.tile-act-text {
+  padding: 2px 6px;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  min-inline-size: 0;
+  block-size: auto;
+  min-block-size: 36px;
+}
+
+/* A value's sheet: what it is now, above its graph. */
+.value-now {
+  margin: 0 0 var(--s-3);
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-semibold);
+}
+
+/* Status lines: a room's under its heading, the home's at the top; each item opens what it counts. */
+.status-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin: 0;
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+.status-item {
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  min-block-size: 32px;
+}
+.status-item + .status-item::before {
+  content: '·';
+  padding-inline: 0.45em;
+  color: var(--text-3);
+}
+.status-item:hover {
+  color: var(--text);
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.status-item.is-danger {
+  color: var(--danger-text);
+  font-weight: var(--fw-semibold);
+}
+.status-item.is-warn {
+  color: var(--warn-text);
+}
+.status-item.is-on {
+  color: var(--on-text);
+}
+.home-status {
+  font-size: var(--fs-md, 1rem);
+  margin-block-start: calc(-1 * var(--s-2));
+}
+
+/* The alerts strip (Status.tsx): above the home's status line, only while something is wrong; an alert red, a warning amber. */
+.alerts-strip {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.alerts-strip + .home-status {
+  margin-block-start: 0;
+}
+.alert-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: 44px;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  font: inherit;
+  font-size: var(--fs-sm);
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+.alert-item > svg {
+  flex: none;
+}
+.alert-item.is-alert {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger-text);
+  font-weight: var(--fw-semibold);
+}
+.alert-item.is-warning {
+  background: var(--warn-soft);
+  color: var(--warn-text);
+}
+.alert-text {
+  flex: 1;
+  min-inline-size: 0;
+}
+.alert-since {
+  font-weight: normal;
+  white-space: nowrap;
+}
+@media (min-width: 720px) {
+  .alerts-strip {
+    flex-flow: row wrap;
+  }
+  .alert-text {
+    flex: 0 1 auto;
+  }
+}
+
+/* "Often used now" (Often.tsx): up to 4 on a phone, 6 on a wide screen. */
+@media (max-width: 599px) {
+  .often-row > .cell:nth-child(n + 5) {
+    display: none;
+  }
+}
+/* The rooms as cards (Glance.tsx): one even grid of them, as many of at least 300 px as fit (one on a phone,
+   two on a tablet, three or four on a desktop), so no column is left over; moved and hidden below each card while editing. */
+.tiles.room-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.tiles.room-cards > .cell {
+  grid-column: auto;
+}
+.room-card-tools {
+  display: flex;
+  justify-content: flex-end;
+  padding-block-start: var(--s-1);
+}
+.room-cards .cell.is-hidden > :first-child {
+  opacity: 0.5;
+}
+/* Badges: pills that open what they say */
+button.badge {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.badge-words {
+  margin-inline-start: 0.3em;
+}
+.counted-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.counted-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  border-block-end: 1px solid var(--border);
+}
+.counted-row {
+  display: flex;
+  flex: 1;
+  min-inline-size: 0;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+/* The home's mode (Mode.tsx): a dot when a person or a rule chose it */
+.mode-hand {
+  inline-size: 6px;
+  block-size: 6px;
+  margin-inline-start: 4px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.7;
+}
+/* Who is home (People.tsx): the pill with avatars, and "Are you home?" */
+.summary .people-pill {
+  padding-block: 3px;
+  padding-inline-start: 4px;
+  gap: 6px;
+  max-inline-size: 100%;
+  white-space: normal;
+  text-align: start;
+  line-height: 1.35;
+  border-radius: var(--r-lg);
+}
+.people-pill .avatars .avatar {
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.people-pill.tone-neutral .avatars .avatar {
+  box-shadow: 0 0 0 2px var(--neutral-soft);
+}
+.people-pill .badge-words {
+  margin-inline-start: 0;
+}
+.ask-home {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  flex-basis: 100%;
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--info-soft);
+  color: var(--info-text);
+  font-size: var(--fs-sm);
+}
+
+/* A room's moods */
+.moods { display: grid; gap: 8px; margin-bottom: 12px; }
+.moods-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.moods-row > .icon { color: var(--text-2, inherit); }
+.moods-save { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+
+/* Hunches (Hunches.tsx): rules suggested from the home's habits */
+.hunches {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.hunches-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+.hunch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-3);
+}
+.hunch.is-now {
+  border-color: var(--warn-text);
+}
+.hunch-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  color: var(--text);
+}
+.hunch-head > svg {
+  flex: none;
+  margin-block-start: 2px;
+  color: var(--accent-text);
+}
+.hunch-words {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+
+/* A picture behind the home screen or a page (home/Backdrop.tsx): the page's colour over it, and a halo of it around what stands on the picture itself. */
+.backdrop {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.backdrop img,
+.backdrop span {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.backdrop img {
+  object-fit: cover;
+}
+.backdrop span {
+  background: var(--bg);
+}
+.backdrop.is-blur img {
+  /* Past its edges, where the blur fades out. */
+  scale: 1.08;
+  filter: blur(14px);
+}
+:root[data-backdrops] :is(.home-head, .page-head, .room-head, .floor-head, .home-status, .page-sub, .room-empty, .muted.center),
+.look-picture-words {
+  text-shadow:
+    0 0 2px var(--bg),
+    0 0 6px var(--bg),
+    0 0 14px var(--bg);
+}
+/* Muted words and see-through grounds lie on the picture itself: stronger words, and dark's tints, clear elsewhere, mixed with the cards' colour. */
+:root[data-backdrops] :is(.home-head, .room-head, .page-head, .home-status, .top-tools) :is(.muted, .page-sub, .room-status, .btn-quiet, .status-item:not(.is-on, .is-warn, .is-danger)) {
+  color: var(--text);
+}
+/* A button takes no shadow from what it stands in unless it is told to. */
+:root[data-backdrops] :is(.home-head, .room-head, .page-head, .home-status) :is(.btn-quiet, .status-item) {
+  text-shadow: inherit;
+}
+:root[data-backdrops] .cell.cell-add {
+  background: var(--surface);
+}
+:root[data-backdrops][data-mode='dark'] main {
+  --accent-soft: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  --accent-soft-2: color-mix(in srgb, var(--accent) 24%, var(--surface));
+  --ok-soft: color-mix(in srgb, var(--ok) 14%, var(--surface));
+  --warn-soft: color-mix(in srgb, var(--warn) 14%, var(--surface));
+  --danger-soft: color-mix(in srgb, var(--danger) 14%, var(--surface));
+  --info-soft: color-mix(in srgb, var(--info) 14%, var(--surface));
+  --neutral-soft: color-mix(in srgb, var(--text-3) 14%, var(--surface));
+  --on-soft: color-mix(in srgb, var(--on) 16%, var(--surface));
+}

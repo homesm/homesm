@@ -1,0 +1,145 @@
+{
+  "battery": {
+    "power": -1500,
+    "energy": 2100.4,
+    "returnEnergy": 2290.8,
+    "capacity": 13.5,
+    "soc": 54,
+    "devices": [
+      {
+        "name": "battery1",
+        "title": "Garage battery",
+        "power": -1500,
+        "energy": 2100.4,
+        "returnEnergy": 2290.8,
+        "capacity": 13.5,
+        "soc": 54,
+        "controllable": true,
+        "minSoc": 0,
+        "maxSoc": 100,
+        "modes": [
+          "normal",
+          "holddischarge",
+          "charge",
+          "holdcharge"
+        ]
+      }
+    ]
+  },
+  "batteryDischargeControl": false,
+  "batteryMode": "normal",
+  "bufferSoc": 0,
+  "currency": "EUR",
+  "grid": {
+    "name": "grid",
+    "power": -2498.7,
+    "energy": 8123.456,
+    "returnEnergy": 5310.2,
+    "powers": [
+      -830.1,
+      -840.3,
+      -828.3
+    ],
+    "currents": [
+      -3.6,
+      -3.7,
+      -3.6
+    ]
+  },
+  "gridConfigured": true,
+  "homePower": 640.1,
+  "interval": 30,
+  "loadpoints": [
+    {
+      "chargeCurrent": 10.7,
+      "chargeCurrents": [
+        10.7,
+        10.6,
+        10.7
+      ],
+      "chargeDuration": 2580,
+      "chargePower": 7361.2,
+      "chargeRemainingDuration": 6120,
+      "chargeRemainingEnergy": 14800,
+      "chargeTotalImport": 1523.4,
+      "chargedEnergy": 5230.4,
+      "chargerFeatureHeating": false,
+      "chargerFeatureIntegratedDevice": false,
+      "chargerIcon": null,
+      "chargerPhases1p3p": true,
+      "charging": true,
+      "connected": true,
+      "connectedDuration": 3021,
+      "effectiveLimitSoc": 80,
+      "effectivePlanSoc": 0,
+      "enabled": true,
+      "limitEnergy": 0,
+      "limitSoc": 0,
+      "maxCurrent": 16,
+      "minCurrent": 6,
+      "mode": "pv",
+      "offeredCurrent": 10.7,
+      "phasesActive": 3,
+      "phasesConfigured": 0,
+      "planActive": false,
+      "sessionEnergy": 5230.4,
+      "sessionPrice": null,
+      "smartCostLimit": null,
+      "title": "Garage",
+      "vehicleClimaterActive": null,
+      "vehicleDetectionActive": false,
+      "vehicleName": "db:1",
+      "vehicleOdometer": 48215,
+      "vehicleRange": 231,
+      "vehicleSoc": 54,
+      "vehicleTitle": "ID.4"
+    },
+    {
+      "chargeCurrent": 0,
+      "chargePower": 0,
+      "chargedEnergy": 0,
+      "charging": false,
+      "connected": false,
+      "effectiveLimitSoc": 100,
+      "enabled": false,
+      "maxCurrent": 16,
+      "minCurrent": 6,
+      "mode": "off",
+      "phasesActive": 3,
+      "sessionEnergy": 0,
+      "title": "Carport",
+      "vehicleName": "",
+      "vehicleSoc": 0
+    }
+  ],
+  "prioritySoc": 0,
+  "pv": [
+    {
+      "name": "pv1",
+      "title": "Roof",
+      "power": 12000.0,
+      "energy": 21345.7
+    }
+  ],
+  "pvEnergy": 21345.7,
+  "pvPower": 12000.0,
+  "siteTitle": "Home",
+  "smartCostType": "price",
+  "tariffGrid": 0.2867,
+  "vehicles": {
+    "db:1": {
+      "capacity": 77,
+      "icon": "car",
+      "limitSoc": 80,
+      "minSoc": 0,
+      "title": "ID.4"
+    },
+    "db:2": {
+      "capacity": 52,
+      "icon": "car",
+      "minSoc": 0,
+      "title": "Zoe"
+    }
+  },
+  "version": "0.320.0"
+}

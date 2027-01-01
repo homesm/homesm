@@ -1,0 +1,6 @@
+/* The role questions (energySetup/Questions.tsx), in Settings › Energy and on the Energy page's Overview: Yes and Not this one as 44 px targets on a touch screen. */
+@media (pointer: coarse) {
+  .energy-answers .btn {
+    min-block-size: var(--tap);
+  }
+}

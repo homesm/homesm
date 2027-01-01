@@ -1,0 +1,61 @@
+// The UI's own templates in Polish (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Pakowanie na wyjazd",
+    kind: "todo",
+    items: [
+      { text: "Paszport lub dowód osobisty", important: true, tags: ["dokumenty"] },
+      { text: "Bilety i rezerwacje", important: true, tags: ["dokumenty"] },
+      { text: "Ładowarka do telefonu", tags: ["technika"] },
+      { text: "Adapter do gniazdka", tags: ["technika"] },
+      { text: "Słuchawki", tags: ["technika"] },
+      { text: "Leki", tags: ["zdrowie"] },
+      { text: "Szczoteczka i pasta do zębów", tags: ["higiena"] },
+      { text: "Szampon i mydło", tags: ["higiena"] },
+      { text: "Krem z filtrem", tags: ["higiena"] },
+      { text: "Bielizna i skarpetki", tags: ["ubrania"] },
+      { text: "Piżama", tags: ["ubrania"] },
+      { text: "Kurtka", tags: ["ubrania"] },
+      { text: "Wygodne buty", tags: ["ubrania"] },
+      { text: "Okulary przeciwsłoneczne" },
+      { text: "Książka lub czytnik" },
+      { text: "Butelka na wodę" },
+      { text: "Klucze", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Cotygodniowe sprzątanie",
+    kind: "chores",
+    items: [
+      { text: "Odkurz podłogi", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Posprzątaj łazienkę", icon: "🧽", stars: 3 },
+      { text: "Zmień pościel", icon: "🛏️", stars: 2 },
+      { text: "Podlej kwiaty", icon: "🪴", stars: 1 },
+      { text: "Wynieś śmieci", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Opróżnij zmywarkę", icon: "🍽️", stars: 1 },
+      { text: "Zrób pranie", icon: "🧺", stars: 2 },
+      { text: "Posprzątaj swój pokój", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Impreza",
+    kind: "shopping",
+    items: [
+      { text: "Chipsy", section: "sweets" },
+      { text: "Orzechy", section: "pantry" },
+      { text: "Chleb", section: "bakery" },
+      { text: "Ser", section: "dairy" },
+      { text: "Owoce", section: "produce" },
+      { text: "Sok", section: "drinks" },
+      { text: "Woda gazowana", section: "drinks" },
+      { text: "Lód", section: "frozen" },
+      { text: "Serwetki", section: "household" },
+      { text: "Świeczki", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

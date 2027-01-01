@@ -1,0 +1,61 @@
+// The UI's own templates in Danish (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Pakkeliste til rejsen",
+    kind: "todo",
+    items: [
+      { text: "Pas eller id-kort", important: true, tags: ["papirer"] },
+      { text: "Billetter og bookinger", important: true, tags: ["papirer"] },
+      { text: "Oplader til telefonen", tags: ["teknik"] },
+      { text: "Rejseadapter", tags: ["teknik"] },
+      { text: "Hovedtelefoner", tags: ["teknik"] },
+      { text: "Medicin", tags: ["sundhed"] },
+      { text: "Tandbørste og tandpasta", tags: ["bad"] },
+      { text: "Shampoo og sæbe", tags: ["bad"] },
+      { text: "Solcreme", tags: ["bad"] },
+      { text: "Undertøj og sokker", tags: ["tøj"] },
+      { text: "Nattøj", tags: ["tøj"] },
+      { text: "Jakke", tags: ["tøj"] },
+      { text: "Behagelige sko", tags: ["tøj"] },
+      { text: "Solbriller" },
+      { text: "Bog eller e-bogslæser" },
+      { text: "Drikkedunk" },
+      { text: "Nøgler", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Ugens rengøring",
+    kind: "chores",
+    items: [
+      { text: "Støvsug gulvene", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Gør badeværelset rent", icon: "🧽", stars: 3 },
+      { text: "Skift sengetøj", icon: "🛏️", stars: 2 },
+      { text: "Vand planterne", icon: "🪴", stars: 1 },
+      { text: "Gå ud med skraldet", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Tøm opvaskemaskinen", icon: "🍽️", stars: 1 },
+      { text: "Vask tøj", icon: "🧺", stars: 2 },
+      { text: "Ryd op på dit værelse", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "En fest",
+    kind: "shopping",
+    items: [
+      { text: "Chips", section: "sweets" },
+      { text: "Nødder", section: "pantry" },
+      { text: "Brød", section: "bakery" },
+      { text: "Ost", section: "dairy" },
+      { text: "Frugt", section: "produce" },
+      { text: "Juice", section: "drinks" },
+      { text: "Danskvand", section: "drinks" },
+      { text: "Isterninger", section: "frozen" },
+      { text: "Servietter", section: "household" },
+      { text: "Stearinlys", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

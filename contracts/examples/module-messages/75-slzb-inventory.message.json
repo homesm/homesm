@@ -1,0 +1,89 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "c41d07", "seq": 0 },
+    "devices": [
+      {
+        "device": "slzb_58e6c5123456",
+        "identifiers": [{ "scheme": "mac", "value": "58:e6:c5:12:34:56" }],
+        "maker": "SMLIGHT",
+        "model": "SLZB-Ultima3",
+        "versions": { "software": "v3.4.5", "hardware": "104" },
+        "firmware": {
+          "update": {
+            "version": "v3.4.6",
+            "notes": "Fixes the Thread border router after a Wi-Fi reconnect.",
+            "duration_s": 90,
+            "keep_powered": true
+          },
+          "checked_at": 1794380400000
+        },
+        "kind": "computer",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "SLZB-Ultima3",
+            "capabilities": [
+              { "capability": "temperature_measurement" },
+              { "capability": "memory", "values": ["total", "usage"] },
+              { "capability": "storage", "values": ["used", "total", "usage"] },
+              { "capability": "uptime" },
+              { "capability": "network_link", "values": ["speed", "address"] },
+              { "capability": "internet_connection" },
+              { "capability": "restart" }
+            ]
+          },
+          { "part": "leds", "label": "LEDs", "capabilities": [{ "capability": "onoff" }] },
+          { "part": "night_mode", "label": "LED night mode", "capabilities": [{ "capability": "onoff" }] }
+        ]
+      },
+      {
+        "device": "slzb_58e6c5123456_r1",
+        "identifiers": [{ "scheme": "vendor", "value": "slzb:58e6c5123456:radio1" }],
+        "maker": "Silicon Labs",
+        "model": "EFR32MG24 radio",
+        "versions": { "software": "20260601" },
+        "firmware": { "checked_at": 1794380400000 },
+        "kind": "other",
+        "via": "slzb_58e6c5123456",
+        "suggested_name": "SLZB-Ultima3 radio 1",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "network_radio", "values": ["in_use", "address"] },
+              { "capability": "restart" }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "slzb_58e6c5123456_r2",
+        "identifiers": [{ "scheme": "vendor", "value": "slzb:58e6c5123456:radio2" }],
+        "maker": "Texas Instruments",
+        "model": "CC2674P10 radio",
+        "versions": { "software": "20260311" },
+        "firmware": {
+          "update": { "version": "20261015", "duration_s": 120, "keep_powered": true },
+          "checked_at": 1794380400000
+        },
+        "kind": "other",
+        "via": "slzb_58e6c5123456",
+        "suggested_name": "SLZB-Ultima3 radio 2",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "network_radio", "values": ["in_use", "address"] },
+              { "capability": "restart" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

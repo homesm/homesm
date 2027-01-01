@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/licence-token.schema.json",
+  "title": "A licence token",
+  "description": "What the signed token the account service gives a linked home says, in a form people read: its two protected headers and its claims. The token travels as a JWS in its JSON form ($defs/token, RFC 7515 section 7.2.1) with exactly two signatures, ES384 and ML-DSA-87 (RFC 9964), each over its own protected header, a dot, and the payload (the claims), by the account service's licence keys; written out it is at most 16 KiB, and what each key signs at most 4096 bytes. The schema says what the account service writes; a reader ignores a claim, a feature or a state it does not know. See docs/contracts/remote-access-protocol.md.",
+  "type": "object",
+  "required": [
+    "headers",
+    "claims"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "headers": {
+      "description": "The two protected headers, ES384's then ML-DSA-87's. A verifier accepts exactly these three members in each.",
+      "type": "array",
+      "prefixItems": [
+        {
+          "$ref": "#/$defs/header_ec"
+        },
+        {
+          "$ref": "#/$defs/header_ml"
+        }
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "claims": {
+      "type": "object",
+      "required": [
+        "iss",
+        "sub",
+        "aud",
+        "iat",
+        "exp",
+        "name",
+        "hub_key",
+        "licence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "iss": {
+          "type": "string",
+          "format": "uri",
+          "maxLength": 255,
+          "description": "The account service that issued the token: https://api.home-sm.com. A verifier compares it with the issuer it is set up for."
+        },
+        "sub": {
+          "type": "string",
+          "pattern": "^h_[a-z0-9]{20,40}$",
+          "description": "The installation's id in the account service."
+        },
+        "aud": {
+          "const": "homesm-remote-link",
+          "description": "Every service that acts on a licence. The relays are the ones that exist."
+        },
+        "iat": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Issued at, seconds since 1970."
+        },
+        "exp": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Expires at, seconds since 1970: after iat, at most 4 days after it, and in the state grace not after grace_until."
+        },
+        "jti": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The token's own id, for logs."
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9]{6,12}$",
+          "description": "The home's name under the homes' domain: k7f2q9 in k7f2q9.mybrand.example. A name is given once over all relay groups: the token names no group."
+        },
+        "hub_key": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{43}$",
+          "description": "The thumbprint of the home's pair (the hub key): base64url of the SHA-256 of homesm-key-pair-v1, a line feed, and each half's length as four bytes big-endian followed by its bytes. The home proves this pair when it opens a tunnel."
+        },
+        "licence": {
+          "type": "object",
+          "required": [
+            "plan",
+            "features",
+            "paid_until",
+            "state"
+          ],
+          "additionalProperties": false,
+          "if": {
+            "required": [
+              "state"
+            ],
+            "properties": {
+              "state": {
+                "const": "grace"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "grace_until"
+            ]
+          },
+          "properties": {
+            "plan": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,31}$",
+              "description": "The plan's id in the account service: remote_link_monthly, remote_link_yearly, trial. The home and the relays act on features, never on the plan's name."
+            },
+            "features": {
+              "description": "What the licence switches on. The account service issues remote_access; the others belong to services that are designed and not built.",
+              "type": "array",
+              "items": {
+                "enum": [
+                  "remote_access",
+                  "push_notifications",
+                  "offsite_backup",
+                  "voice",
+                  "ai_drafts"
+                ]
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "paid_until": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "The end of the paid period, or of the trial, seconds since 1970."
+            },
+            "state": {
+              "enum": [
+                "active",
+                "trial",
+                "grace"
+              ],
+              "description": "grace: a payment failed and is being retried; the service continues until grace_until. No token is issued in the states none and ended."
+            },
+            "grace_until": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "With grace, where it is required: when the licence ends unless a payment arrives. No token of the grace period expires after it, which is what ends the service then."
+            },
+            "fair_use_bytes": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Relay traffic per calendar month before the relays limit the tunnel's rate."
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "header_ec": {
+      "type": "object",
+      "required": [
+        "alg",
+        "typ",
+        "kid"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "alg": {
+          "const": "ES384",
+          "description": "ECDSA P-384 with SHA-384; the signature is r and s, 48 bytes each."
+        },
+        "typ": {
+          "const": "homesm-licence+jwt"
+        },
+        "kid": {
+          "type": "string",
+          "pattern": "^lic-ec-[0-9]{4}-[0-9]{2}$",
+          "description": "The licence key of the classical half, named by the month it was made: lic-ec-2026-11. Its public half is in the account service's signed list of keys, with the use licence."
+        }
+      }
+    },
+    "header_ml": {
+      "type": "object",
+      "required": [
+        "alg",
+        "typ",
+        "kid"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "alg": {
+          "const": "ML-DSA-87",
+          "description": "ML-DSA-87 (FIPS 204, ML-DSA.Sign, empty context); the signature is 4,627 bytes."
+        },
+        "typ": {
+          "const": "homesm-licence+jwt"
+        },
+        "kid": {
+          "type": "string",
+          "pattern": "^lic-ml-[0-9]{4}-[0-9]{2}$",
+          "description": "The licence key of the post-quantum half: lic-ml-2026-11."
+        }
+      }
+    },
+    "token": {
+      "description": "The token as it travels: a JWS in its JSON form with exactly two signatures, one ES384 and one ML-DSA-87, no unprotected header and no other member. At most 16 KiB written out.",
+      "type": "object",
+      "required": [
+        "payload",
+        "signatures"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "payload": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "The claims as JSON, in base64url without padding."
+        },
+        "signatures": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "protected",
+              "signature"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "protected": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "maxLength": 512,
+                "description": "The protected header as JSON, in base64url."
+              },
+              "signature": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9_-]+$",
+                "maxLength": 6170,
+                "description": "The signature in base64url: 96 bytes for ES384, 4,627 for ML-DSA-87."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

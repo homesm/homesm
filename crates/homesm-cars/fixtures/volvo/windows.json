@@ -1,0 +1,9 @@
+{
+  "data": {
+    "frontLeftWindow": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "frontRightWindow": {"value": "AJAR", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "rearLeftWindow": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "rearRightWindow": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "sunroof": {"value": "UNSPECIFIED", "timestamp": "2026-11-11T09:58:00.000Z"}
+  }
+}

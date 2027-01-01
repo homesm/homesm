@@ -1,0 +1,68 @@
+{
+  "jsonrpc": "2.0",
+  "method": "inventory.changed",
+  "params": {
+    "cursor": { "session": "c41d07", "seq": 140 },
+    "updated": [
+      {
+        "device": "smhub_123456d0c2a1",
+        "identifiers": [
+          { "scheme": "mac", "value": "12:34:56:d0:c2:a1" },
+          { "scheme": "vendor", "value": "smhub:7d4e2a90-3b1c-4f6e-9a2d-51c0b8e7f312" }
+        ],
+        "maker": "SMLIGHT",
+        "model": "SMHUB Essential",
+        "model_id": "essential",
+        "versions": { "software": "1.0.2", "hardware": "1.2" },
+        "firmware": {
+          "update": { "version": "1.1.0", "notes": "Faster start; the Wi-Fi joins hidden networks.", "duration_s": 900, "keep_powered": true },
+          "checked_at": 1794380400000
+        },
+        "kind": "computer",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "SMHUB",
+            "capabilities": [
+              { "capability": "processor", "values": ["load_1", "load_5", "load_15"] },
+              { "capability": "memory", "values": ["total", "usage"] },
+              { "capability": "uptime" },
+              { "capability": "network_link", "values": ["speed", "address"] },
+              { "capability": "internet_connection" },
+              { "capability": "restart" }
+            ]
+          },
+          { "part": "storage_user", "label": "Storage", "capabilities": [{ "capability": "storage", "values": ["used", "total", "usage"] }] },
+          {
+            "part": "app_zigbee2mqtt",
+            "label": "zigbee2mqtt",
+            "capabilities": [
+              { "capability": "program", "features": ["control"], "values": ["version"] },
+              { "capability": "restart" }
+            ]
+          },
+          { "part": "svc_mosquitto", "label": "mosquitto", "capabilities": [{ "capability": "program" }] }
+        ]
+      },
+      {
+        "device": "smhub_123456d0c2a1_r1",
+        "identifiers": [{ "scheme": "vendor", "value": "smhub:123456d0c2a1:radio1" }],
+        "maker": "Texas Instruments",
+        "model": "CC2652P radio",
+        "versions": { "software": "20250321" },
+        "firmware": { "checked_at": 1794380400000 },
+        "kind": "other",
+        "via": "smhub_123456d0c2a1",
+        "suggested_name": "SMHUB radio 1",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [{ "capability": "network_radio", "values": ["in_use", "used_by", "address"] }]
+          }
+        ]
+      }
+    ]
+  }
+}

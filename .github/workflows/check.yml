@@ -1,0 +1,35 @@
+# Checks every pull request and every push to main with the project's own
+# check, as a developer's machine runs it, in three parts side by side on a
+# machine each (.github/check.sh). The steps around the command are the
+# organisation's shared check. What runs when: docs/development/ci.md
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    uses: homesm/.github/.github/workflows/check.yml@main
+    with:
+      name: tests
+      command: sh .github/check.sh tests
+      timeout-minutes: 90
+      dependency-review: false
+  builds:
+    uses: homesm/.github/.github/workflows/check.yml@main
+    with:
+      name: builds
+      command: sh .github/check.sh builds
+      timeout-minutes: 90
+      dependency-review: false
+  rest:
+    uses: homesm/.github/.github/workflows/check.yml@main
+    with:
+      name: rest
+      command: sh .github/check.sh rest
+      timeout-minutes: 60

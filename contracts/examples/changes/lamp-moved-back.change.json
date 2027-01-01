@@ -1,0 +1,12 @@
+{
+  "id": "c_415",
+  "at": "2026-11-07T18:03:10.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "device.changed",
+  "subject": { "kind": "device", "id": "d_reading_lamp", "name": "Reading lamp" },
+  "undo": "possible",
+  "undoes": "c_414",
+  "before": { "format": 1, "name": "Reading lamp", "place": "p_bedroom", "kind": "light", "hidden": false, "parts": {} },
+  "after": { "format": 1, "name": "Reading lamp", "place": "p_living_room", "kind": "light", "hidden": false, "parts": {} }
+}

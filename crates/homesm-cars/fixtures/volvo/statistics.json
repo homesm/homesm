@@ -1,0 +1,9 @@
+{
+  "data": {
+    "averageEnergyConsumption": {"value": 19.8, "unit": "kWh/100km", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "averageSpeed": {"value": 47, "unit": "km/h", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "tripMeterManual": {"value": 312.4, "unit": "km", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "tripMeterAutomatic": {"value": 12.7, "unit": "km", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "distanceToEmptyBattery": {"value": 218, "unit": "km", "timestamp": "2026-11-11T09:58:00.000Z"}
+  }
+}

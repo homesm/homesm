@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 31,
+  "method": "calendar.adopt",
+  "params": {
+    "entries": [
+      { "id": "calendar_7hd2ma", "kind": "link", "time_zone": "Europe/London", "every": 15, "soon": 30, "url": "https://outlook.example/owa/calendar/secret/calendar.ics" }
+    ]
+  }
+}

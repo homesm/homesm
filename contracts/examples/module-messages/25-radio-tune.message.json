@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 88,
+  "method": "command",
+  "params": {
+    "op": "op_7c1e04",
+    "device": "radio",
+    "part": "s_abcdef012345467889abcdef",
+    "capability": "radio_station",
+    "command": "tune",
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "radio_in_the_morning", "parent": "op_run_51f0a2" }
+  }
+}

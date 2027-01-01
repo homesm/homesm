@@ -1,0 +1,20 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "flow_id": "f_2b7c",
+    "step": {
+      "kind": "form",
+      "title": "Choose the Zigbee radio",
+      "text": "HomeSM found one radio. Check its settings and continue.",
+      "form": {
+        "type": "object",
+        "required": ["port", "channel"],
+        "properties": {
+          "port": { "type": "string", "title": "Radio", "enum": ["/dev/ttyS1"], "default": "/dev/ttyS1" },
+          "channel": { "type": "integer", "title": "Channel", "minimum": 11, "maximum": 26, "default": 15 }
+        }
+      }
+    }
+  }
+}

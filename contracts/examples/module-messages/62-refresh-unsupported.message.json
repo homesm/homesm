@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 113,
+  "error": {
+    "code": 1002,
+    "message": "the device sleeps and is not read on request; it reports when it wakes up"
+  }
+}

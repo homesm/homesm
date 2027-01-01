@@ -1,0 +1,95 @@
+/* Choosing a look and a picture behind the screen (home/Look.tsx, home/edit/background.tsx). */
+.look-fields {
+  display: grid;
+  gap: var(--s-4);
+}
+.look-themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: var(--s-2);
+}
+.look-theme {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 6px 6px 8px;
+  border: 2px solid transparent;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--text-2);
+  font: inherit;
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+.look-theme:hover {
+  background: var(--surface-2);
+}
+.look-theme.is-on {
+  border-color: var(--accent);
+  color: var(--text);
+  font-weight: var(--fw-semibold);
+}
+.look-swatch {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: var(--r-sm);
+  box-shadow: 0 0 0 1px var(--border);
+}
+.look-accents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.look-accent {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-full);
+  color: #fff;
+  cursor: pointer;
+}
+.look-accent.is-on {
+  box-shadow:
+    0 0 0 2px var(--surface),
+    0 0 0 4px var(--accent);
+}
+.look-accent-own {
+  background: var(--surface-3);
+  color: var(--text-2);
+}
+.look-accent-own input {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.look-accent-own:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.look-picture {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r-md);
+  background: var(--surface-3);
+}
+.look-picture .backdrop {
+  position: absolute;
+  z-index: 0;
+}
+.look-picture-words {
+  position: absolute;
+  z-index: 1;
+  inset-inline-start: var(--s-4);
+  inset-block-start: var(--s-3);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+}

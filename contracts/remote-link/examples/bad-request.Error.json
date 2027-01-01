@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "bad_request",
+    "message": "version: longer than 32 characters",
+    "field": "/version"
+  }
+}

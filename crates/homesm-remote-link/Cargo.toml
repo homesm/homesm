@@ -1,0 +1,41 @@
+[package]
+name = "homesm-remote-link"
+description = "HomeSM: the home's side of Remote Link: the hub key, the account service's client, the tunnels to the relays, the end of a visitor's TLS, the home's certificate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-remote-link-proto.workspace = true
+homesm-base.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+bytes.workspace = true
+getrandom.workspace = true
+# What is read of the hub key's secret halves is wiped when dropped.
+zeroize.workspace = true
+base64.workspace = true
+futures-util.workspace = true
+# The account service's and the certificate authority's HTTPS: hyper's client
+# on rustls (aws-lc-rs), the machine's roots and the ones --extra-roots names.
+hyper.workspace = true
+hyper-util.workspace = true
+http-body-util.workspace = true
+homesm-tls.workspace = true
+# The app's link through the relay: its ALPN name and the TLS exporter value.
+homesm-link.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+rustls-native-certs.workspace = true
+# Streams inside a tunnel.
+tokio-yamux.workspace = true
+# The home's certificate: the ACME client, and the certificates the home writes.
+instant-acme.workspace = true
+rcgen.workspace = true
+
+[lints]
+workspace = true

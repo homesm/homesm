@@ -1,0 +1,33 @@
+{
+  "headers": [
+    {
+      "alg": "ES384",
+      "typ": "homesm-licence+jwt",
+      "kid": "lic-ec-2026-11"
+    },
+    {
+      "alg": "ML-DSA-87",
+      "typ": "homesm-licence+jwt",
+      "kid": "lic-ml-2026-11"
+    }
+  ],
+  "claims": {
+    "iss": "https://api.brand.example",
+    "sub": "h_2kq8v4m1c9z7x3p6t0w5r8",
+    "aud": "homesm-remote-link",
+    "iat": 1794009600,
+    "exp": 1794355200,
+    "jti": "t_01JCA9R2M7V8",
+    "name": "p3m8wz",
+    "hub_key": "KpeOUKL2DXgaeMpnEGlfd0fNFMvQYgRB7nHzhBWJCag",
+    "licence": {
+      "plan": "trial",
+      "features": [
+        "remote_access"
+      ],
+      "paid_until": 1796601600,
+      "state": "trial",
+      "fair_use_bytes": 50000000000
+    }
+  }
+}

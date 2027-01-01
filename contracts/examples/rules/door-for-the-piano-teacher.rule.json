@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "door_for_the_piano_teacher",
+  "name": "Open the door for the piano teacher",
+  "enabled": true,
+  "when": [
+    {
+      "id": "lesson",
+      "kind": "calendar",
+      "moment": "starts",
+      "offset": "-PT5M",
+      "calendars": ["d_family"],
+      "events": ["2f6c0a9d41b8e3c7@homesm"],
+      "catch_up": { "policy": "skip" }
+    }
+  ],
+  "then": [
+    {
+      "id": "open",
+      "do": "command",
+      "target": { "device": "d_front_door", "part": "main" },
+      "capability": "lock",
+      "command": "unlock"
+    }
+  ]
+}

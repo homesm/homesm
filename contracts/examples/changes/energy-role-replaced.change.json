@@ -1,0 +1,23 @@
+{
+  "id": "c_441",
+  "at": "2026-11-28T10:02:40.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "energy_role.replaced",
+  "subject": { "kind": "device", "id": "d_new_meter", "name": "New mains meter" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "parts": [
+      { "device": "d_old_meter", "part": "main", "energy": { "role": "grid", "invert": true } },
+      { "device": "d_new_meter", "part": "main" }
+    ]
+  },
+  "after": {
+    "format": 1,
+    "parts": [
+      { "device": "d_old_meter", "part": "main", "energy": { "role": "grid", "invert": true, "until": "2026-11-28T09:40:00.000Z" } },
+      { "device": "d_new_meter", "part": "main", "energy": { "role": "grid", "invert": true, "replaces": { "device": "d_old_meter", "part": "main", "at": "2026-11-28T09:40:00.000Z" } } }
+    ]
+  }
+}

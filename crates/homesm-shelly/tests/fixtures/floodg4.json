@@ -1,0 +1,28 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellyfloodg4-a085e3b4c5d6",
+    "mac": "A085E3B4C5D6",
+    "slot": 0,
+    "model": "",
+    "gen": 4,
+    "fw_id": "20250401-100000/1.6.0-gabcdef0",
+    "ver": "1.6.0",
+    "app": "FloodG4",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "devicepower:0": {"id": 0},
+    "flood:0": {"id": 0, "name": "Under the sink", "alarm_mode": "normal", "report_holdoff": 10},
+    "temperature:0": {"id": 0, "name": null, "report_thr_C": 1.0, "offset_C": 0.0},
+    "sys": {"device": {"name": null, "mac": "A085E3B4C5D6", "discoverable": true}, "cfg_rev": 1}
+  },
+  "status": {
+    "devicepower:0": {"id": 0, "battery": {"V": 2.91, "percent": 88}, "external": {"present": false}},
+    "flood:0": {"id": 0, "alarm": false, "mute": false},
+    "temperature:0": {"id": 0, "tC": 19.4, "tF": 66.9},
+    "sys": {"mac": "A085E3B4C5D6", "restart_required": false, "uptime": 2, "cfg_rev": 1},
+    "wifi": {"sta_ip": "192.168.1.80", "status": "got ip", "ssid": "Home", "rssi": -68}
+  }
+}

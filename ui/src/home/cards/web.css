@@ -1,0 +1,43 @@
+/* A web page on a card (cards/web.tsx): a page needs more room than a tile. */
+.cell.t-web.c-wide {
+  min-block-size: 236px;
+}
+.cell.t-web.c-large {
+  min-block-size: 360px;
+}
+.cell.t-web.c-full {
+  min-block-size: min(70vh, 560px);
+}
+.web-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.web-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-1) var(--s-1) var(--s-3);
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+.web-name {
+  flex: 1;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.web-frame {
+  flex: 1;
+  inline-size: 100%;
+  min-block-size: 0;
+  border: 0;
+  /* A page that names no background is meant for white. */
+  background: #fff;
+}
+.web-why {
+  margin: 0;
+  padding: var(--s-3);
+  font-size: var(--fs-sm);
+}

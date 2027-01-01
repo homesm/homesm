@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_fw_9",
+    "state": "running",
+    "progress": 40,
+    "evidence": "Sending the new firmware to the lamp.",
+    "at": 1794380770000
+  }
+}

@@ -1,0 +1,182 @@
+/*
+ * The Calendar tab: its bar, the row of sets, people and calendars, the add
+ * field, the time grid (the hour's height is --cal-hour) and the month.
+ */
+.cal-page { max-width: none; }
+.cal-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2) var(--s-3); margin-block-end: var(--s-3); }
+.cal-nav { flex-wrap: nowrap; min-inline-size: 0; }
+/* A strong head: the month's name big, its year beside it; the days shown large in the other views. */
+.cal-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.3em; min-inline-size: 0; margin: 0 var(--s-2); font-size: var(--fs-2xl); font-weight: var(--fw-bold); line-height: var(--lh-tight); letter-spacing: -0.01em; }
+.cal-title.is-month .cal-title-main { font-size: 2.125rem; font-weight: 800; letter-spacing: -0.02em; }
+.cal-title-year { color: var(--text-2); font-weight: var(--fw-semibold); }
+.cal-week { font-weight: normal; font-size: var(--fs-sm); }
+
+/* What shows, on one line that never scrolls: the set, the people, the Calendars button. In a narrow room the people have a line of their own (.cal-two). */
+.cal-switch { position: relative; display: flex; align-items: center; gap: var(--s-2); margin-block-end: var(--s-3); }
+/* The button takes the rest of the set's line, the people stand under them. */
+.cal-two { display: grid; grid-template-columns: var(--cal-set) minmax(0, 1fr); }
+.cal-sets { flex: none; inline-size: var(--cal-set); }
+.cal-sets .field { margin: 0; }
+.cal-sets .select { padding-inline-end: 32px; text-overflow: ellipsis; }
+.cal-people { display: flex; gap: var(--s-2); }
+.cal-two > :is(.cal-people, .cal-open:first-child) { grid-column: 1 / -1; }
+.cal-person, .cal-open {
+  display: inline-flex; align-items: center; gap: var(--s-2); min-block-size: var(--tap); border: 1px solid var(--border-strong); border-radius: var(--r-full); background: var(--surface); color: var(--text);
+  font: inherit; font-size: var(--fs-md); font-weight: var(--fw-medium); white-space: nowrap; cursor: pointer;
+}
+.cal-person { flex: none; padding: 0 var(--s-4) 0 5px; }
+.cal-person:is(.is-face, .cal-rest) { justify-content: center; min-inline-size: var(--tap); padding-inline: 5px; }
+.cal-rest { color: var(--text-2); }
+.cal-open { min-inline-size: 0; padding-inline: var(--s-4) var(--s-3); }
+.cal-open > svg { flex: none; margin-inline-start: auto; color: var(--text-3); }
+/* As many whole dots as there is room for: the others wrap below, out of sight (the first one too, after a mark of no width). */
+.cal-dots { display: flex; flex-wrap: wrap; align-content: start; gap: 4px; block-size: 10px; min-inline-size: 0; overflow: hidden; }
+.cal-dots::before { content: ''; margin-inline-end: -4px; }
+.cal-dots > i { inline-size: 10px; block-size: 10px; border-radius: 50%; background: var(--cal-c); }
+.cal-open[aria-expanded='true'] { border-color: var(--accent); }
+@media (hover: hover) { .cal-person:hover, .cal-open:hover { border-color: var(--accent); } }
+/* A person who does not show: a broken line around, a pale face and a crossed-out eye on it, never a colour alone. */
+.cal-person:not(.is-on, .cal-rest) { border-style: dashed; background: transparent; color: var(--text-3); }
+.cal-face { position: relative; display: grid; }
+.cal-person:not(.is-on) .avatar { opacity: 0.45; filter: grayscale(1); }
+.cal-face > svg { position: absolute; inset-block-end: -3px; inset-inline-end: -4px; inline-size: 16px; block-size: 16px; padding: 2px; border: 1px solid var(--border-strong); border-radius: 50%; background: var(--surface); color: var(--text-2); }
+/* The row's parts at their widest, measured and never seen. */
+.cal-ruler { position: absolute; inset: 0 0 auto; block-size: 0; overflow: hidden; visibility: hidden; }
+.cal-ruler > div { display: flex; inline-size: max-content; }
+.cal-ruler-set { display: inline-grid; max-inline-size: 15em; padding-inline: calc(var(--s-3) + 1px) 34px; overflow: hidden; }
+.cal-ruler-set > span { grid-area: 1 / 1; white-space: nowrap; }
+
+/* Typing an event. */
+.cal-add { margin-block-end: var(--s-3); }
+.cal-add-row { display: flex; gap: var(--s-2); align-items: center; }
+.cal-add-input { flex: 1; min-inline-size: 0; }
+.cal-add-row > .field { flex: 0 1 12em; margin: 0; }
+
+
+/* The time grid. */
+.cal-grid { --cal-side: 4.6em; display: grid; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden; }
+.cal-grid-head, .cal-allday { display: grid; grid-template-columns: var(--cal-side) repeat(var(--cal-days), minmax(0, 1fr)); border-block-end: 1px solid var(--border); }
+.cal-col-head { padding: var(--s-2) var(--s-1); text-align: center; font-size: var(--fs-sm); color: var(--text-2); }
+/* Today's column stands out: its head tinted with a line under it, its date in a round badge, its hours lightly tinted. */
+.cal-col-head.is-today { background: var(--accent-soft); color: var(--accent-text); font-weight: var(--fw-semibold); box-shadow: inset 0 -3px 0 var(--accent); }
+.cal-col-head.is-today .cal-col-date { display: inline-grid; place-items: center; min-inline-size: 1.9em; block-size: 1.9em; padding: 0 6px; border-radius: var(--r-full); background: var(--accent); color: var(--text-on-accent); }
+.cal-col-date { font-size: var(--fs-lg); font-weight: var(--fw-semibold); color: var(--text); }
+/* On a phone each weekday stands above its date, a short one too. */
+@media (max-width: 599px) { .cal-col-head ~ .cal-col-head .cal-col-day, .cal-col-head:has(~ .cal-col-head) .cal-col-day { display: block; margin-inline: calc(-1 * var(--s-1)); overflow: hidden; white-space: nowrap; } }
+.cal-col-head .cal-daytype { display: inline-block; max-inline-size: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; }
+/* Of several days, each day's kind has its own line, so that the dates stand in one row. */
+.cal-col-head ~ .cal-col-head .cal-daytype, .cal-col-head:has(~ .cal-col-head) .cal-daytype { display: block; inline-size: fit-content; margin-inline: auto; }
+/* A column too narrow for its words has them as a dot in the day's colour, which a screen reader still reads. */
+.cal-col-head { container-type: inline-size; }
+@container (max-width: 72px) {
+  .cal-col-head ~ .cal-col-head .cal-daytype, .cal-col-head:has(~ .cal-col-head) .cal-daytype { inline-size: 8px; block-size: 8px; margin-block: 2px; padding: 0; text-indent: 12px; background: var(--cal-dot, var(--cal-slate)); }
+}
+/* A holiday's day and a school holiday's tinted, its name beside the date (DayType). */
+.cal-col-head.is-public_holiday, .cal-col.is-public_holiday { --cal-dot: var(--cal-amber); --cal-day: color-mix(in srgb, var(--cal-amber) 9%, transparent); }
+.cal-col-head.is-school_holiday, .cal-col.is-school_holiday, .cal-col-head.is-vacation, .cal-col.is-vacation { --cal-dot: var(--cal-teal); --cal-day: color-mix(in srgb, var(--cal-teal) 7%, transparent); }
+.cal-col-head.is-public_holiday:not(.is-today), .cal-col-head.is-school_holiday:not(.is-today), .cal-col-head.is-vacation:not(.is-today) { background: var(--cal-day); }
+.cal-corner { padding: var(--s-1); align-self: center; text-align: center; }
+/* "All day" stays whole ("Ganztägig" never breaks inside the word): its size fits the column, words break only between them ("Увесь день"). */
+.cal-allday .cal-corner { container-type: inline-size; padding-inline: 2px; }
+.cal-allday .cal-corner > span { display: block; font-size: min(1em, 20cqi); overflow-wrap: normal; hyphens: manual; }
+/* An item of several days: one bar across them, an arrow where it goes on. */
+.cal-bars {
+  grid-column: 2 / -1; list-style: none; margin: 0; padding: 2px 0; display: grid; grid-template-columns: repeat(var(--cal-days), minmax(0, 1fr)); grid-auto-flow: row dense; gap: 2px 0; align-content: start;
+  background: linear-gradient(to right, var(--border) 1px, transparent 1px) 0 0 / calc(100% / var(--cal-days)) 100%;
+}
+.cal-bars > li { min-inline-size: 0; padding-inline: 2px; }
+.cal-chip { display: flex; gap: 4px; inline-size: 100%; min-inline-size: 0; padding: 3px 6px; border: 0; border-radius: 6px; background: color-mix(in srgb, var(--cal-c, var(--cal-slate)) var(--cal-tint), var(--surface)); border-inline-start: 4px solid; border-image: var(--cal-stripe) 1; color: var(--cal-ink); font: inherit; font-size: var(--fs-xs); font-weight: var(--fw-medium); text-align: start; white-space: nowrap; cursor: pointer; }
+.cal-chip:hover { background: color-mix(in srgb, var(--cal-c, var(--cal-slate)) calc(var(--cal-tint) + 8%), var(--surface)); }
+.cal-chip:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.cal-chip > span { flex: 1; min-inline-size: 0; display: flex; align-items: center; }
+.cal-chip > span > span { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; }
+.cal-chip .cal-sign { flex: none; }
+.cal-chip.is-before::before { content: '‹'; }
+.cal-chip.is-after::after { content: '›'; }
+.cal-chip.is-holiday { background: color-mix(in srgb, var(--cal-amber) 14%, var(--surface)); color: var(--text); }
+.cal-grid-body { position: relative; display: grid; grid-template-columns: var(--cal-side) repeat(var(--cal-days), minmax(0, 1fr)); block-size: min(70vh, calc(24 * var(--cal-hour))); overflow-y: auto; overscroll-behavior: contain; }
+.cal-hours { position: relative; block-size: calc(24 * var(--cal-hour)); }
+.cal-hour { position: absolute; inset-inline: 0; transform: translateY(-0.6em); padding-inline-end: 4px; text-align: end; font-size: var(--fs-xs); color: var(--text-3); display: grid; white-space: nowrap; }
+.cal-hour-2 { opacity: 0.7; }
+.cal-col {
+  position: relative; block-size: calc(24 * var(--cal-hour)); border-inline-start: 1px solid var(--border); cursor: cell; touch-action: pan-y;
+  background-image: linear-gradient(to bottom, var(--border) 1px, transparent 1px); background-size: 100% var(--cal-hour);
+}
+.cal-col { background-color: var(--cal-day, transparent); }
+.cal-col.is-today { background-color: color-mix(in srgb, var(--accent) 6%, transparent); }
+.cal-off { position: absolute; inset-inline: 0; block-size: calc(var(--cal-hour) / 2); background: var(--surface-3); opacity: 0.55; pointer-events: none; }
+.cal-event {
+  position: absolute; display: grid; align-content: start; gap: 1px; padding: 3px 4px 2px 8px; border: 0; border-radius: 8px; overflow: hidden;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--cal-c, var(--cal-slate)) calc(var(--cal-tint) + 4%), var(--surface)), color-mix(in srgb, var(--cal-c, var(--cal-slate)) var(--cal-tint), var(--surface)));
+  color: var(--text); font: inherit; font-size: var(--fs-xs); text-align: start;
+  box-shadow: 0 0 0 1px var(--surface); cursor: pointer; touch-action: none; user-select: none; -webkit-touch-callout: none;
+}
+.cal-event::before { content: ''; position: absolute; inset-block: 0; inset-inline-start: 0; inline-size: 4px; background: var(--cal-stripe); }
+.cal-event:hover { z-index: 2; box-shadow: 0 0 0 1px var(--surface), 0 0 0 2px color-mix(in srgb, var(--cal-c, var(--cal-slate)) 55%, transparent), var(--shadow-2); }
+.cal-event:focus-visible { z-index: 2; outline: 2px solid var(--focus); outline-offset: 1px; }
+.cal-event-title { display: flex; align-items: start; gap: 4px; font-weight: var(--fw-semibold); color: var(--cal-ink); overflow: hidden; }
+.cal-event-text { min-inline-size: 0; overflow-wrap: anywhere; hyphens: auto; }
+/* Too narrow for words: no line for each letter. */
+@container (max-width: 40px) { .cal-event-text { overflow-wrap: normal; hyphens: manual; } }
+.cal-event.is-short .cal-event-text { overflow: hidden; text-overflow: ellipsis; }
+.cal-event-time { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cal-event-title .avatar, .cal-event-title .cal-mark { inline-size: 18px; block-size: 18px; flex: none; font-size: 9px; box-shadow: 0 0 0 2px var(--surface); }
+.cal-event-time { color: var(--text-2); }
+.cal-event.is-short { grid-auto-flow: column; grid-template-columns: minmax(0, max-content) minmax(0, 1fr); gap: 6px; }
+.cal-event.is-short .cal-event-title { white-space: nowrap; }
+/* Less than half an hour (under 24 px): one line of 12 px, no padding above or below, a smaller picture without its ring. */
+.cal-event.is-tiny { align-content: center; padding-block: 0; line-height: 1; }
+.cal-event.is-tiny .cal-event-title { align-items: center; }
+.cal-event.is-tiny .cal-event-title :is(.avatar, .cal-mark) { inline-size: 12px; block-size: 12px; font-size: 6px; box-shadow: none; }
+/* The title has all its lines first: a time there is no height left for goes into a second column, which is outside and cut off. */
+.cal-event:not(.is-short) { display: flex; flex-flow: column wrap; align-content: start; gap: 1px 100%; }
+.cal-event:not(.is-short) > :is(.cal-event-title, .cal-event-time) { inline-size: 100%; max-block-size: 100%; }
+/* Whole lines only: no half of one at the foot. */
+.cal-event:not(.is-short) > .cal-event-title { max-block-size: max(18px, round(down, 100%, 1lh)); }
+/* A narrow column: the title first, then no time and no signs (of a clash always), then no picture. */
+.cal-event { container-type: inline-size; }
+@container (max-width: 140px) { .is-short .cal-event-time, .cal-event-title > svg.cal-sign { display: none; } }
+@container (max-width: 90px) { .cal-event-time { display: none; } }
+@container (max-width: 64px) { .cal-event-title :is(.avatar, .cal-mark) { display: none; } }
+
+.cal-event.is-moving { opacity: 0.35; }
+.cal-resize { position: absolute; inset-inline: 0; inset-block-end: 0; block-size: 8px; cursor: ns-resize; }
+.cal-ghost { position: absolute; inset-inline: 2px; z-index: 2; border: 2px dashed var(--accent); border-radius: 6px; background: var(--accent-soft); color: var(--accent-text); font-size: var(--fs-xs); padding: 2px 4px; pointer-events: none; }
+/* A clash: the warn sign in the event's corner, which the narrowest column keeps too, and the time a new or moved event takes while it clashes. */
+.cal-event .cal-clash { position: absolute; inset-block-start: 2px; inset-inline-end: 2px; padding: 1px; display: grid; border-radius: 50%; background: var(--surface); }
+.cal-event.is-tiny .cal-clash { inset-block-start: 0; padding: 0; }
+.cal-event.has-clash .cal-event-title { margin-inline-end: 14px; }
+.cal-ghost.is-warn { border-color: var(--warn); background: var(--warn-soft); color: var(--warn-text); }
+.cal-ghost svg { margin-inline-end: 2px; vertical-align: -2px; }
+/* Now: a line across today, under the events so that none reads as struck out, and a dot at its start over them. */
+.cal-event { z-index: 1; }
+.cal-now { position: absolute; inset-inline: 0; block-size: 2px; background: var(--danger, #c0392b); pointer-events: none; }
+.cal-now-dot { position: absolute; z-index: 3; inset-inline-start: -6px; inline-size: 12px; block-size: 12px; margin-block-start: -5px; border-radius: 50%; background: var(--danger, #c0392b); box-shadow: 0 0 0 2px var(--surface); pointer-events: none; }
+/* A day with nothing in it says so, friendly. */
+.cal-free { margin: 0; padding: var(--s-2) var(--s-3); border-block-end: 1px solid var(--border); background: color-mix(in srgb, var(--cal-green) 7%, var(--surface)); color: var(--text-2); font-size: var(--fs-sm); text-align: center; }
+.cal-free > span { font-size: 1.15em; }
+
+@media (max-width: 599px) {
+  .cal-grid { --cal-side: 3.4em; }
+  .cal-title { font-size: var(--fs-xl); margin-inline: var(--s-1); }
+  .cal-title.is-month .cal-title-main { font-size: 1.75rem; }
+  .cal-switch, .cal-add { margin-block-end: var(--s-2); }
+  /* Four people with their names beside each other at 360 px. */
+  .cal-person { gap: 5px; padding: 0 10px 0 4px; font-size: var(--fs-sm); }
+  .cal-person .avatar { inline-size: 26px; block-size: 26px; }
+  .cal-people { gap: 6px; }
+  .cal-open { gap: 6px; padding-inline: var(--s-3) 10px; }
+  .cal-hour { font-size: 10px; }
+  .cal-row-time { flex-basis: 6em; }
+  .cal-bar { margin-block-end: var(--s-2); }
+  .cal-bar > .cluster:last-child { flex-wrap: nowrap; }
+  .cal-bar .seg { padding-inline: var(--s-2); }
+  .cal-add-row > .field { display: none; }
+  .cal-corner { font-size: 10px; }
+}
+@media print {
+  .cal-bar .segmented, .cal-switch, .cal-add, .cal-fresh, .cal-more-views { display: none; }
+  .cal-grid-body { block-size: auto; overflow: visible; }
+}
+/* The half hour under a mouse, where a click adds an event: "+ 2:00 PM", under the events. */
+.cal-hover { position: absolute; inset-inline: 2px; block-size: calc(var(--cal-hour) / 2); border-radius: 6px; padding: 2px 6px; background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent-text); font-size: var(--fs-xs); line-height: 1.2; pointer-events: none; }

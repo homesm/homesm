@@ -1,0 +1,142 @@
+# The holidays of Mozambique, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+
+format = 1
+country = "MZ"
+updated = 2026-12-30
+languages = ["pt"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Mozambique"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MZ"
+name = { pt = "Moçambique", en = "Mozambique" }
+since = 1975-01-01
+
+[[day]]
+id = "international_fraternalism_day"
+rule = "01-01"
+kind = "public"
+name = { pt = "Dia da Fraternidade universal", en = "International Fraternalism Day" }
+
+[[day]]
+id = "heroes_day"
+rule = "02-03"
+kind = "public"
+name = { pt = "Dia dos Heróis Moçambicanos", en = "Heroes' Day" }
+
+[[day]]
+id = "womens_day"
+rule = "04-07"
+kind = "public"
+name = { pt = "Dia da Mulher Moçambicana", en = "Women's Day" }
+
+[[day]]
+id = "international_workers_day"
+rule = "05-01"
+kind = "public"
+name = { pt = "Dia Internacional dos Trabalhadores", en = "International Workers' Day" }
+
+[[day]]
+id = "national_independence_day"
+rule = "06-25"
+kind = "public"
+name = { pt = "Dia da Independência Nacional", en = "National Independence Day" }
+
+[[day]]
+id = "victory_day"
+rule = "09-07"
+kind = "public"
+name = { pt = "Dia da Vitória", en = "Victory Day" }
+
+[[day]]
+id = "armed_forces_day"
+rule = "09-25"
+kind = "public"
+name = { pt = "Dia das Forças Armadas de Libertação Nacional", en = "Armed Forces Day" }
+
+[[day]]
+id = "peace_and_reconciliation_day"
+rule = "10-04"
+kind = "public"
+name = { pt = "Dia da Paz e Reconciliação", en = "Peace and Reconciliation Day" }
+since = 1993-01-01
+
+[[day]]
+id = "family_day"
+rule = "12-25"
+kind = "public"
+name = { pt = "Dia da Família", en = "Family Day" }
+
+[[day]]
+id = "armed_forces_day_observed"
+rule = "09-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia das Forças Armadas de Libertação Nacional (ponte)", en = "Armed Forces Day (observed)" }
+
+[[day]]
+id = "family_day_observed"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia da Família (ponte)", en = "Family Day (observed)" }
+
+[[day]]
+id = "heroes_day_observed"
+rule = "02-04; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia dos Heróis Moçambicanos (ponte)", en = "Heroes' Day (observed)" }
+
+[[day]]
+id = "international_fraternalism_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia da Fraternidade universal (ponte)", en = "International Fraternalism Day (observed)" }
+
+[[day]]
+id = "international_workers_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia Internacional dos Trabalhadores (ponte)", en = "International Workers' Day (observed)" }
+
+[[day]]
+id = "national_independence_day_observed"
+rule = "06-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia da Independência Nacional (ponte)", en = "National Independence Day (observed)" }
+
+[[day]]
+id = "peace_and_reconciliation_day_observed"
+rule = "10-05; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia da Paz e Reconciliação (ponte)", en = "Peace and Reconciliation Day (observed)" }
+since = 1998-01-01
+
+[[day]]
+id = "victory_day_observed"
+rule = "09-08; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia da Vitória (ponte)", en = "Victory Day (observed)" }
+
+[[day]]
+id = "womens_day_observed"
+rule = "04-08; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { pt = "Dia da Mulher Moçambicana (ponte)", en = "Women's Day (observed)" }
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { pt = "Dia do Pai", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "mothers_day"
+rule = "1st sun in may"
+kind = "observance"
+name = { pt = "Dia da Mãe", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

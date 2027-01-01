@@ -1,0 +1,8 @@
+/* The agenda card (home/cards/agenda.tsx): a row per item, its time, its title, today's holiday. */
+.cal-card-items .card-item { display: flex; align-items: center; gap: var(--s-2); }
+.cal-card-time { flex: none; color: var(--text-2); }
+.cal-card-title { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cal-card-items .cal-sign { flex: none; margin-inline-start: 0; }
+.cal-card-holiday { color: var(--accent-text); }
+/* The weather at an item's place, at the row's end: its picture and highest temperature. */
+.cal-card-weather { flex: none; display: inline-flex; align-items: center; gap: 2px; margin-inline-start: auto; color: var(--text-2); }

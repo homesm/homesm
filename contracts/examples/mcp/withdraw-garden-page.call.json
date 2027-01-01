@@ -1,0 +1,4 @@
+{
+  "name": "withdraw_draft",
+  "arguments": { "type": "page", "id": "garden" }
+}

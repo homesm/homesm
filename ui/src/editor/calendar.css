@@ -1,0 +1,57 @@
+/* The calendar's pieces of the rule editor (calendar.tsx, loaded with it): a calendar trigger's filters as small cards inside its own, and the preview of when a rule fires with "Try with this event". */
+
+.cal-filters {
+  gap: var(--s-1);
+}
+.cal-filter {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  padding: 0 var(--s-1) 0 var(--s-2);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.cal-filter .ecard-text {
+  line-height: 1.9;
+}
+.cal-filter .icon-btn {
+  margin-block-start: 4px;
+  font-size: var(--fs-lg, 1.1rem);
+}
+.cal-moments {
+  padding-block-start: var(--s-1);
+}
+.cal-moment-days {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.cal-moment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.cal-moment {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--s-1) var(--s-3);
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.cal-moment-at {
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--fw-semibold);
+  min-inline-size: 3.5em;
+}
+.cal-moment-what {
+  flex: 1;
+  min-inline-size: 12em;
+  overflow-wrap: anywhere;
+}

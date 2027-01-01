@@ -1,0 +1,47 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "7c41d2", "seq": 12 },
+    "devices": [
+      {
+        "device": "carbon_r4t8wz",
+        "identifiers": [{ "scheme": "vendor", "value": "online:carbon_r4t8wz" }],
+        "maker": "Electricity Maps",
+        "model": "Grid carbon intensity",
+        "kind": "power_grid",
+        "description": "The electricity grid's zone DE: its carbon intensity and its fossil-free and renewable shares, data from Electricity Maps.",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "carbon_intensity" },
+              { "capability": "grid_mix", "values": ["fossil_free", "renewable"] }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "prices_k3x9qa",
+        "identifiers": [{ "scheme": "vendor", "value": "online:prices_k3x9qa" }],
+        "maker": "Energy-Charts",
+        "model": "Electricity prices",
+        "kind": "power_grid",
+        "description": "The day-ahead market's prices for Germany and Luxembourg (DE-LU), with a surcharge of 0.18 €/kWh and 19 % VAT, and the renewable share of Germany's load now: data from energy-charts.info, CC BY 4.0.",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "now",
+            "label": "Now",
+            "capabilities": [
+              { "capability": "electricity_price", "values": ["starts", "currency"] },
+              { "capability": "grid_mix", "values": ["renewable"] }
+            ]
+          },
+          { "part": "hour_1", "label": "In 1 hour", "capabilities": [{ "capability": "electricity_price", "values": ["starts", "currency"] }] }
+        ]
+      }
+    ]
+  }
+}

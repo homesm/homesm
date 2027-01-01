@@ -1,0 +1,89 @@
+{
+  "kind": "catalogue",
+  "issued": 1794560400,
+  "items": [
+    {
+      "level": "community",
+      "author": {
+        "name": "octo-cat",
+        "login": "octo-cat",
+        "id": 583231
+      },
+      "repository": {
+        "name": "octo-cat/desk-plug",
+        "id": 918273645,
+        "owner": 583231
+      },
+      "manifest": {
+        "format": 1,
+        "id": "octo-cat.desk_plug",
+        "name": "Desk plug",
+        "summary": "Plugs with the Desk firmware: on and off, and their power.",
+        "version": "1.2.0",
+        "item": "module",
+        "publisher": {
+          "id": "octo-cat",
+          "name": "octo-cat",
+          "url": "https://github.com/octo-cat",
+          "support": "https://github.com/octo-cat/desk-plug/issues"
+        },
+        "licence": "MIT",
+        "source": "https://github.com/octo-cat/desk-plug",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en"
+        ],
+        "files": [
+          {
+            "path": "bin/desk-plug.aarch64",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "target": "aarch64-linux-musl"
+          },
+          {
+            "path": "bin/desk-plug.riscv64",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "target": "riscv64-linux-musl"
+          },
+          {
+            "path": "bin/desk-plug.x86_64",
+            "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+            "target": "x86_64-linux-musl"
+          }
+        ],
+        "module": {
+          "protocol": [
+            1
+          ],
+          "runs": {
+            "program": "bin/desk-plug"
+          },
+          "memory_mib": 16,
+          "offers": [
+            "onoff",
+            "power_measurement"
+          ],
+          "setup": [
+            "add"
+          ]
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "homesm": ">=0.1.0",
+          "url": "https://github.com/octo-cat/desk-plug/releases/download/v1.2.0/homesm-app.tar",
+          "sha256": "d44fd551e7a136192a2b77576d2bbcff4d70b0ffd99fa116262fedbce1ef6e8b",
+          "size": 182272
+        }
+      ]
+    }
+  ],
+  "withdrawn": [],
+  "blocked": [
+    {
+      "repository": "example-bad/lamp",
+      "id": "example-bad.lamp",
+      "reason": "Sent the home's address to a host its manifest did not name."
+    }
+  ]
+}

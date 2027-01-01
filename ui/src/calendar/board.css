@@ -1,0 +1,23 @@
+/* A wall panel's family board: today and the days after it, large, with today's chores. */
+.cal-board { display: grid; gap: var(--s-3); padding: var(--s-4); min-block-size: 100vh; box-sizing: border-box; font-size: var(--fs-lg); }
+.cal-board-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
+.cal-board-title { font-size: var(--fs-2xl); margin: 0; }
+.cal-board-days { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--s-3); align-items: start; }
+/* Every day in one row only where each keeps 180px or more: below, the days wrap. */
+@media (min-width: 1600px) {
+  .cal-board-days { grid-template-columns: repeat(var(--cal-board-days), minmax(0, 1fr)); }
+}
+.cal-board.has-chores { grid-template-columns: 1fr minmax(220px, 300px); grid-template-rows: auto 1fr; }
+.cal-board.has-chores .cal-board-head { grid-column: 1 / -1; }
+.cal-board-day, .cal-board-chores { padding: var(--s-3); border-radius: var(--r-md); background: var(--surface); box-shadow: var(--card-border, 0 0 0 1px var(--border)); }
+.cal-board-day.is-today { box-shadow: 0 0 0 2px var(--accent); }
+.cal-board-date { font-size: var(--fs-lg); margin: 0 0 var(--s-2); }
+.cal-board .cal-row { display: grid; grid-template-columns: auto 1fr; column-gap: var(--s-2); min-block-size: 52px; font-size: var(--fs-lg); }
+.cal-board .cal-row > :first-child { grid-row: span 2; }
+.cal-board .cal-row-time { font-size: var(--fs-sm); }
+/* Words break between their syllables, never anywhere. */
+.cal-board .cal-row-title { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 899px) {
+  .cal-board.has-chores { grid-template-columns: 1fr; }
+}
+.cal-board-reminder { position: fixed; inset-inline: var(--s-4); inset-block-end: var(--s-4); padding: var(--s-4); border: 0; border-radius: var(--r-md); background: var(--accent); color: var(--text-on-accent); font-size: var(--fs-2xl); text-align: start; box-shadow: var(--shadow-3); }

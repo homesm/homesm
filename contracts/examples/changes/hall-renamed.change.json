@@ -1,0 +1,11 @@
+{
+  "id": "c_412",
+  "at": "2026-11-07T18:02:11.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "place.changed",
+  "subject": { "kind": "place", "id": "p_hall", "name": "Entrance" },
+  "undo": "possible",
+  "before": { "format": 1, "name": "Hall", "type": "room", "parent": "p_ground_floor", "order": 2, "icon": "door" },
+  "after": { "format": 1, "name": "Entrance", "type": "room", "parent": "p_ground_floor", "order": 2, "icon": "door" }
+}

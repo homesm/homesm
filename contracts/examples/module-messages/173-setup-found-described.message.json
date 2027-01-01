@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "setup.updated",
+  "params": {
+    "flow_id": "f_x8k2pq7d3m",
+    "step": {
+      "kind": "choice",
+      "title": "Found on your network",
+      "text": "Choose the device to add: its address is put in the form, where you can change it. Or enter an address to choose from every description.",
+      "choices": [
+        { "id": "fd_3f9a41c07e2b6d58", "title": "Example HTTPS plug", "text": "192.168.1.31 · “example-plug-1a2b3c”", "group": "Example", "description": "example.https_plug" },
+        { "id": "dev_k3m9q2w8x7", "title": "Example HTTPS plug", "text": "192.168.1.32 · “example-plug-4d5e6f”", "group": "Example", "description": "example.https_plug" },
+        { "id": "address", "title": "Enter an address", "text": "For a device that was not found: every description, by maker and model" }
+      ]
+    }
+  }
+}

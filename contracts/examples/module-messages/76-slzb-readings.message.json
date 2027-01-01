@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "c41d07", "seq": 12 },
+    "readings": [
+      { "device": "slzb_58e6c5123456", "part": "main", "capability": "temperature_measurement", "value": "temperature", "data": 42, "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456", "part": "main", "capability": "memory", "value": "used", "data": 158872, "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456", "part": "main", "capability": "uptime", "value": "since", "data": "2026-11-11T05:34:12.000Z", "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456", "part": "main", "capability": "network_link", "value": "medium", "data": "ethernet", "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456", "part": "main", "capability": "network_link", "value": "speed", "data": 100000000, "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456", "part": "main", "capability": "internet_connection", "value": "state", "data": "connected", "at": 1794380463870, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456_r1", "part": "main", "capability": "network_radio", "value": "role", "data": "zigbee_coordinator", "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456_r1", "part": "main", "capability": "network_radio", "value": "in_use", "data": true, "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456_r1", "part": "main", "capability": "network_radio", "value": "address", "data": "tcp://192.168.1.13:6638", "at": 1794380461250, "quality": "fresh" },
+      { "device": "slzb_58e6c5123456_r2", "part": "main", "capability": "network_radio", "value": "role", "data": "thread_radio", "at": 1794380461250, "quality": "fresh" }
+    ]
+  }
+}

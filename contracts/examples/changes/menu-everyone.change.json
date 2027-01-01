@@ -1,0 +1,17 @@
+{
+  "id": "c_812",
+  "at": "2026-11-26T19:20:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "menu_everyone.changed",
+  "subject": { "kind": "menu_everyone", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "hidden": ["places"]
+  },
+  "after": {
+    "format": 1,
+    "hidden": ["automation", "places"]
+  }
+}

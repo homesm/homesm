@@ -1,0 +1,21 @@
+/* The power hunt (Hunt.tsx), opened from the Kids view: the team's number big, round cards of the devices to hunt,
+   targets of at least 56 px as the Kids view's, nothing that moves but the number counting, and that not with reduced
+   motion. */
+.hunt { display: grid; gap: var(--s-4); font-family: ui-rounded, 'SF Pro Rounded', var(--font); font-size: 1.125rem; }
+.hunt .btn { min-block-size: 56px; border-radius: var(--r-full); font-weight: 800; }
+.hunt-big { display: grid; justify-items: center; gap: var(--s-1); padding: var(--s-5); border-radius: 28px; background: var(--accent-soft); text-align: center; }
+.hunt-label, .hunt-said { font-weight: 700; }
+.hunt-said { font-size: 0.95rem; color: var(--text-2); }
+.hunt-num { font-size: clamp(3rem, 12vw, 5rem); line-height: 1; font-weight: 900; letter-spacing: -0.02em; }
+.hunt-found, .hunt-result, .hunt-in { font-weight: 800; }
+.hunt-result { margin: 0; padding: var(--s-4); border-radius: 20px; background: var(--surface); box-shadow: 0 0 0 2px var(--accent) inset; }
+.hunt-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
+/* Round as a coin: the name, its power now, what it draws all the time, and its switch. */
+.hunt-card { display: grid; justify-items: center; align-content: center; gap: var(--s-1); aspect-ratio: 1; min-inline-size: 0; padding: var(--s-4); border-radius: 50%; border: 3px solid var(--border); background: var(--surface); text-align: center; }
+.hunt-card.is-found { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--surface)); }
+.hunt-card-name { overflow-wrap: anywhere; line-height: 1.15; }
+.hunt-card-now, .hunt-card-standby, .hunt-card-plug { font-size: 0.9rem; }
+.hunt-card-standby { color: var(--text-2); }
+.hunt-card .btn { min-inline-size: 56px; padding-inline: var(--s-3); }
+.hunt-team { margin: 0; font-weight: 700; }
+.hunt-kids { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }

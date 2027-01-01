@@ -1,0 +1,11 @@
+{
+  "id": "c_918",
+  "at": "2026-11-25T07:40:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "holidays.changed",
+  "subject": { "kind": "holidays", "id": "p_home", "name": "Home" },
+  "undo": "possible",
+  "before": { "format": 1, "areas": ["GB-ENG"] },
+  "after": { "format": 1, "areas": ["GB-ENG", "GB-SCT"], "kinds": ["public", "bank"], "school": true }
+}

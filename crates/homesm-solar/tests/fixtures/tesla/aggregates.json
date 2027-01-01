@@ -1,0 +1,29 @@
+{
+  "site": {
+    "last_communication_time": "2021-12-26T13:09:22.321056599-07:00",
+    "instant_power": 72,
+    "instant_reactive_power": -329,
+    "energy_exported": 348463.56,
+    "energy_imported": 752045.96,
+    "instant_total_current": 0
+  },
+  "battery": {
+    "last_communication_time": "2021-12-26T13:09:22.321056599-07:00",
+    "instant_power": -60,
+    "energy_exported": 567740,
+    "energy_imported": 642500
+  },
+  "load": {
+    "last_communication_time": "2021-12-26T13:09:22.321056599-07:00",
+    "instant_power": 1154,
+    "energy_exported": 0,
+    "energy_imported": 1595342.45,
+    "instant_total_current": 5.4
+  },
+  "solar": {
+    "last_communication_time": "2021-12-26T13:09:22.321056599-07:00",
+    "instant_power": 1144,
+    "energy_exported": 1269175.54,
+    "energy_imported": 2655.49
+  }
+}

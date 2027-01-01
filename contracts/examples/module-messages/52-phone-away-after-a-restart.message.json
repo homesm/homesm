@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "p4c9e1", "seq": 3 },
+    "readings": [
+      {
+        "device": "phone_a66212345601", "part": "main", "capability": "presence", "value": "away_after",
+        "data": "PT10M", "at": 1783342200000, "quality": "fresh"
+      },
+      {
+        "device": "phone_a66212345601", "part": "main", "capability": "presence", "value": "present",
+        "data": false, "at": 1783342800000, "quality": "fresh"
+      }
+    ]
+  }
+}

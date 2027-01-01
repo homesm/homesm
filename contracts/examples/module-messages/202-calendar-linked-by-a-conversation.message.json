@@ -1,0 +1,44 @@
+{
+  "jsonrpc": "2.0",
+  "method": "inventory.changed",
+  "params": {
+    "cursor": {
+      "session": "s_calsync_1",
+      "seq": 12
+    },
+    "added": [
+      {
+        "device": "google_k3m9q2wd",
+        "identifiers": [
+          {
+            "scheme": "vendor",
+            "value": "calsync:google_k3m9q2wd"
+          }
+        ],
+        "maker": "Google",
+        "model": "Google calendar",
+        "kind": "calendar",
+        "service": true,
+        "suggested_name": "Family",
+        "description": "A calendar of Google, read every 15 minutes.",
+        "flow": "f_link_7hd2ma",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              {
+                "capability": "calendar",
+                "features": [
+                  "write",
+                  "change",
+                  "track"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

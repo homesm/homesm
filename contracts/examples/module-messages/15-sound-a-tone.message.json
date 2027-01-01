@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 62,
+  "method": "command",
+  "params": {
+    "op": "op_51c0d4",
+    "device": "buzzer",
+    "part": "buzzer",
+    "capability": "siren",
+    "command": "start",
+    "args": { "tone": "chime" },
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "door_chime" }
+  }
+}

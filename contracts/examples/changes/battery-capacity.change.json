@@ -1,0 +1,17 @@
+{
+  "id": "c_443",
+  "at": "2026-11-28T15:10:42.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "device.changed",
+  "subject": { "kind": "device", "id": "d_hybrid", "name": "Hybrid inverter" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "name": "Hybrid inverter", "kind": "solar_inverter", "hidden": false,
+    "parts": { "battery": { "energy": { "role": "battery" } } }
+  },
+  "after": {
+    "format": 1, "name": "Hybrid inverter", "kind": "solar_inverter", "hidden": false,
+    "parts": { "battery": { "energy": { "role": "battery", "capacity_wh": 9600 } } }
+  }
+}

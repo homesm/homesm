@@ -1,0 +1,84 @@
+chat-bench idle on 03569f88a56a, 2026-11-25T11:32:09.496Z; core at http://127.0.0.1:18390; starts 1, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1a, the build before /target/chat-bench/bin/homesm-base-p1
+== on and idle: 6 people, their 6 connections, 30 conversations
+  idle ready ms: 130 (median 130.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 3012 (median 3012.0)
+  idle RssAnon KiB: 4036 (median 4036.0)
+  idle VmSwap KiB (own memory in swap): 0 (median 0.0)
+  idle open files: 35 (median 35.0)
+  idle chat files open: 1 (median 1.0)
+  idle threads: 2 (median 2.0)
+  idle wake-ups in 60 s idle: 12 (median 12.0)
+  idle processor ms in 60 s idle: 10 (median 10.0)
+  idle bytes written in 60 s idle: 36864 (median 36864.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 2.64 (median 2.6)
+  idle threads that woke: homesm-chat-p1a:10 homesm-db:2
+  idle: after the file closed: RssAnon 3888 KiB, chat files open 0; the connections closed too: 3020 KiB (never on, the core alone: - KiB)
+  idle: the file open, 180.0 s: wake-ups 34 (homesm-chat-p1a:28 homesm-db:6); the file closed, 120.0 s: wake-ups 20 (homesm-chat-p1a:17 homesm-db:3)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 357.6 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+== figures
+  meets    on and idle: the chat file closed, seconds after its last use: 357.6 (target at the first minute's tick after 300 s (300 to 360 s))
+chat-bench idle on bbcaa2ab9403, 2026-11-25T11:40:57.467Z; core at http://127.0.0.1:18390; starts 1, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 46 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1c, the build before /target/chat-bench/bin/homesm-base-p1
+== on and idle: 6 people, their 6 connections, 30 conversations
+  idle ready ms: 110 (median 110.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 2860 (median 2860.0)
+  idle RssAnon KiB: 3916 (median 3916.0)
+  idle VmSwap KiB (own memory in swap): 0 (median 0.0)
+  idle open files: 36 (median 36.0)
+  idle chat files open: 1 (median 1.0)
+  idle threads: 2 (median 2.0)
+  idle wake-ups in 60 s idle: 13 (median 13.0)
+  idle processor ms in 60 s idle: 0 (median 0.0)
+  idle bytes written in 60 s idle: 36864 (median 36864.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 6.3 (median 6.3)
+  idle threads that woke: homesm-chat-p1c:11 homesm-db:2
+  idle: after the file closed: RssAnon 3760 KiB, chat files open 0; the connections closed too: 2888 KiB (never on, the core alone: - KiB)
+  idle: the file open, 180.0 s: wake-ups 39 (homesm-chat-p1c:32 homesm-db:7); the file closed, 120.0 s: wake-ups 16 (homesm-chat-p1c:14 homesm-db:2)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 358.4 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+== figures
+  meets    on and idle: the chat file closed, seconds after its last use: 358.4 (target at the first minute's tick after 300 s (300 to 360 s))
+chat-bench idle on f4850f7f6dd7, 2026-11-25T11:40:57.487Z; core at http://127.0.0.1:18390; starts 1, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 46 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1d, the build before /target/chat-bench/bin/homesm-base-p1
+== on and idle: 6 people, their 6 connections, 30 conversations
+  idle ready ms: 110 (median 110.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 2860 (median 2860.0)
+  idle RssAnon KiB: 3912 (median 3912.0)
+  idle VmSwap KiB (own memory in swap): 0 (median 0.0)
+  idle open files: 36 (median 36.0)
+  idle chat files open: 1 (median 1.0)
+  idle threads: 2 (median 2.0)
+  idle wake-ups in 60 s idle: 11 (median 11.0)
+  idle processor ms in 60 s idle: 0 (median 0.0)
+  idle bytes written in 60 s idle: 36864 (median 36864.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 6.3 (median 6.3)
+  idle threads that woke: homesm-chat-p1d:9 homesm-db:2
+  idle: after the file closed: RssAnon 3748 KiB, chat files open 0; the connections closed too: 2900 KiB (never on, the core alone: - KiB)
+  idle: the file open, 180.0 s: wake-ups 38 (homesm-chat-p1d:32 homesm-db:6); the file closed, 120.0 s: wake-ups 17 (homesm-chat-p1d:15 homesm-db:2)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 358.4 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+== figures
+  meets    on and idle: the chat file closed, seconds after its last use: 358.4 (target at the first minute's tick after 300 s (300 to 360 s))
+chat-bench idle on 2a1535bee23b, 2026-11-25T11:49:44.261Z; core at http://127.0.0.1:18390; starts 1, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 26 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1e, the build before /target/chat-bench/bin/homesm-base-p1
+== on and idle: 6 people, their 6 connections, 30 conversations
+  idle ready ms: 110 (median 110.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 2868 (median 2868.0)
+  idle RssAnon KiB: 3924 (median 3924.0)
+  idle VmSwap KiB (own memory in swap): 0 (median 0.0)
+  idle open files: 35 (median 35.0)
+  idle chat files open: 1 (median 1.0)
+  idle threads: 2 (median 2.0)
+  idle wake-ups in 60 s idle: 11 (median 11.0)
+  idle processor ms in 60 s idle: 20 (median 20.0)
+  idle bytes written in 60 s idle: 53248 (median 53248.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 7.96 (median 8.0)
+  idle threads that woke: homesm-chat-p1e:9 homesm-db:2
+  idle: after the file closed: RssAnon 3756 KiB, chat files open 0; the connections closed too: 2900 KiB (never on, the core alone: - KiB)
+  idle: the file open, 180.0 s: wake-ups 32 (homesm-chat-p1e:26 homesm-db:6); the file closed, 120.0 s: wake-ups 19 (homesm-chat-p1e:17 homesm-db:2)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 357.6 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+== figures
+  meets    on and idle: the chat file closed, seconds after its last use: 357.6 (target at the first minute's tick after 300 s (300 to 360 s))

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "holiday_eve",
+  "name": "The evening before a public holiday",
+  "enabled": true,
+  "when": [
+    { "id": "eve", "kind": "calendar", "moment": "day", "of": "starts", "day": -1, "at": "19:00", "calendars": ["holidays:GB"] },
+    { "id": "lie_in", "kind": "time", "at": "08:30", "days": ["sat", "sun", "public_holiday"] }
+  ],
+  "if": { "op": "not", "args": [{ "fn": "calendar_has", "args": [{ "calendars": [] }, { "fn": "now" }, { "fn": "today_at", "args": [{ "time_of_day": "23:59" }] }, { "text": "work" }] }] },
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone_home",
+      "message": [
+        { "text": "Tomorrow: " },
+        { "expr": { "fn": "day_type", "args": [{ "op": "add", "args": [{ "fn": "now" }, { "duration": "P1D" }] }] } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+/* The Electricity tab's own (energy/Electricity.tsx), loaded with it: the sun and battery figures with their formulas, the (i) toggles, and the cleaner hours. */
+.energy-sub {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-2);
+}
+.energy-ratio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+}
+/* Each ratio's (i) and "Correct an hour", 44 px targets on a touch screen. */
+@media (pointer: coarse) {
+  .energy-ratio-label .icon-btn {
+    min-inline-size: var(--tap);
+    min-block-size: var(--tap);
+  }
+  .btn.energy-fix-open {
+    min-block-size: var(--tap);
+  }
+}
+.energy-formula {
+  max-inline-size: 32ch;
+}
+.energy-figures {
+  display: grid;
+  gap: var(--s-1);
+  margin: 0;
+}
+.energy-figures > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding-block: var(--s-1);
+  border-block-end: 1px solid var(--border);
+}
+.energy-figures dt {
+  color: var(--text-2);
+}
+.energy-figures dd {
+  margin: 0;
+  text-align: end;
+  white-space: nowrap;
+}
+
+/*
+ * The cleaner hours: each hour in one of three tones, darker from the cleaner to the dirtier in both themes, never red: the
+ * cleaner green, the middle and the dirtier neutrals, each at 3:1 or more against the card, so the middle stands apart from an
+ * hour with no intensity, which draws nothing; the dirtier the darkest.
+ */
+.co2-strip {
+  --co2-middle: #59625d;
+  --co2-dirtier: #2f3833;
+}
+:where(:root[data-mode='dark']) .co2-strip {
+  --co2-middle: #8a958f;
+  --co2-dirtier: #636f69;
+}
+.co2-strip svg {
+  display: block;
+}
+.co2-hour.is-cleaner,
+.co2-swatch.is-cleaner {
+  fill: var(--flow-low-carbon);
+  background: var(--flow-low-carbon);
+}
+.co2-hour.is-middle,
+.co2-swatch.is-middle {
+  fill: var(--co2-middle);
+  background: var(--co2-middle);
+}
+.co2-hour.is-dirtier,
+.co2-swatch.is-dirtier {
+  fill: var(--co2-dirtier);
+  background: var(--co2-dirtier);
+}
+.co2-swatch {
+  display: inline-block;
+  inline-size: 10px;
+  block-size: 10px;
+  border-radius: 2px;
+}
+.co2-tick {
+  fill: var(--text-3);
+  font-size: 11px;
+  font-family: var(--font);
+}

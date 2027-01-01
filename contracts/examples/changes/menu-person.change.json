@@ -1,0 +1,19 @@
+{
+  "id": "c_813",
+  "at": "2026-11-26T19:21:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "menu_person.changed",
+  "subject": { "kind": "menu_person", "id": "p_home/u_paula", "name": "Paula" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "shown": [],
+    "hidden": []
+  },
+  "after": {
+    "format": 1,
+    "shown": ["automation"],
+    "hidden": ["people"]
+  }
+}

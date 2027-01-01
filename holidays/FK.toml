@@ -1,0 +1,191 @@
+# The holidays of Falkland Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Falkland_Islands
+# - https://web.archive.org/web/20240512010238/https://laws.gov.gs/wp-content/uploads/2022/03/1983.pdf
+# - https://web.archive.org/web/20250403043909/https://legislation.gov.fk/download/pdf/c3ee4aa8-57d0-45b4-8b8d-733c7cf49d7d/3833047c-67cf-40f7-af1a-430e31673722/fiord-1977-14_2024-10-10.pdf
+# - https://web.archive.org/web/20250704040815/https://www.falklands.gov.fk/legalservices/statute-law-commissioner/gazettes-supplements/2023/supplements-2023?task=download.send&id=140
+# - https://web.archive.org/web/20241201174202/https://www.timeanddate.com/holidays/falkland-islands/2025
+# - https://web.archive.org/web/20250325025508/https://www.daysoftheyear.com/days/falklands-day/
+# - https://en.wikipedia.org/wiki/Peat_Cutting_Monday
+# - https://web.archive.org/web/20230329063159/https://en.mercopress.com/2022/11/03/falklands-appoints-14-november-as-a-public-holiday-to-celebrate-birthday-of-king-charles-iii
+# - https://web.archive.org/web/20250704040807/https://www.gov.uk/world/organisations/governors-office-stanley/office/governors-office-stanley
+# - https://web.archive.org/web/20220805134148/http://www.falklands.gov.fk/policy/jdownloads/Reports%20&%20Publications/Public%20Health,%20Social%20and%20Community%20Publications/Falkland%20Islands%20Public%20Holidays%202020-2023.pdf
+# - https://web.archive.org/web/20250402143330/https://www.falklands.gov.fk/policy/downloads?task=download.send&id=186:falkland-islands-public-holidays-2023-2026&catid=12
+# - https://web.archive.org/web/20260107141145/https://www.gov.fk/wp-content/uploads/2026/01/Falkland-Islands-Public-Holidays-2026-2029.pdf
+
+format = 1
+country = "FK"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20240512010238/https://laws.gov.gs/wp-content/uploads/2022/03/1983.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "FK"
+name = { en = "Falkland Islands" }
+since = 1983-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "hm_the_queens_birthday"
+rule = "04-21"
+kind = "public"
+name = { en = "HM The Queen's Birthday" }
+until = 2022-12-31
+
+[[day]]
+id = "liberation_day"
+rule = "06-14"
+kind = "public"
+name = { en = "Liberation Day" }
+
+[[day]]
+id = "falkland_day"
+rule = "08-14"
+kind = "public"
+name = { en = "Falkland Day" }
+until = 2001-12-31
+
+[[day]]
+id = "peat_cutting_day"
+rule = "1st mon in oct"
+kind = "public"
+name = { en = "Peat Cutting Day" }
+since = 2002-01-01
+
+[[day]]
+id = "hm_the_kings_birthday"
+rule = "11-14"
+kind = "public"
+name = { en = "HM The King's Birthday" }
+since = 2022-01-01
+
+[[day]]
+id = "hm_the_kings_birthday_observed"
+rule = "11-20; if sun,mon,tue,wed,thu then none; if fri,sat then previous mon"
+kind = "public"
+name = { en = "HM The King's Birthday (observed)" }
+since = 2026-01-01
+
+[[day]]
+id = "battle_day"
+rule = "12-08"
+kind = "public"
+name = { en = "Battle Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_holiday"
+rule = "12-27"
+kind = "public"
+name = { en = "Christmas Holiday" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-28; if sun,mon,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-29; if sun,mon,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "battle_day_observed"
+rule = "12-04; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { en = "Battle Day (observed)" }
+
+[[day]]
+id = "christmas_holiday_observed"
+rule = "12-29; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Holiday (observed)" }
+
+[[day]]
+id = "hm_the_kings_coronation"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "public"
+name = { en = "HM The King's Coronation" }
+
+[[day]]
+id = "hm_the_queens_birthday_observed"
+rule = "04-26; if sun,mon,tue,wed,sat then none; if thu,fri then previous mon"
+kind = "public"
+name = { en = "HM The Queen's Birthday (observed)" }
+until = 2019-12-31
+
+[[day]]
+id = "liberation_day_observed"
+rule = "06-12; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { en = "Liberation Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "queen_elizabeth_iis_funeral"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+name = { en = "Queen Elizabeth II's Funeral" }
+
+[[day]]
+id = "margaret_thatcher_day"
+rule = "01-10"
+kind = "observance"
+name = { en = "Margaret Thatcher Day" }
+
+[[day]]
+id = "falkland_day_2"
+rule = "08-14"
+kind = "observance"
+name = { en = "Falkland Day" }
+since = 2002-01-01
+
+[[day]]
+id = "government_holiday_2"
+rule = "12-29; if sun,mon,tue,wed then +1; if fri,sat then -1"
+kind = "government"
+name = { en = "Government Holiday" }
+
+[[day]]
+id = "government_holiday"
+rule = "12-31; if sun,sat then previous fri"
+kind = "government"
+name = { en = "Government Holiday" }

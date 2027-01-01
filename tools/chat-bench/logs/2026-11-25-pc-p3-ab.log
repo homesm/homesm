@@ -1,0 +1,52 @@
+chat-bench wide on cea551528849, 2026-11-25T20:02:14.968Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 3 % busy in the 5 s before
+  this script from commit 8ddaaef with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  wide: 116 messages in 60.0 s: seconds=60.0 wakeups=867 threads_ended=0 cpu_ms=2110 write_bytes=4702208 cancelled_write_bytes=0 syscw=9580 syscr=1978 rchar=7713321 threads=2 load1=1.40 load5=2.10 load15=2.11 cpus=24; processor ms a message, minute by minute: 18.2
+  wide: per message 7.4 wake-ups, 82.5 writes (syscw), 16.6 reads of 66398 B; frames to a connection: changed chats 116, changed chat:<cv> 116, changed chat_count 1
+  wide: 64 connections; RssAnon before 12120 KiB, after 13124 KiB; idle 0 ms in 60.0 s
+  wide: frames each connection got: min 240, max 241; any closed: false
+  wide: processor time a message 18.190 ms (load 3.22 of 24 processors)
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 18.190 ms | target at most 8 ms | MISSES | load 3.22 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 18.190 ms (target at most 8 ms) [load 3.22 of 24 processors]
+chat-bench wide on 26552316f5ca, 2026-11-25T20:04:46.789Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 1 % busy in the 5 s before
+  this script from commit 8ddaaef with changes; the chat build /target/chat-bench/bin/homesm-chat-p3, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  wide: 116 messages in 60.0 s: seconds=60.0 wakeups=865 threads_ended=0 cpu_ms=1670 write_bytes=4788224 cancelled_write_bytes=0 syscw=9578 syscr=1978 rchar=7713319 threads=2 load1=0.97 load5=1.67 load15=1.95 cpus=24; processor ms a message, minute by minute: 14.2
+  wide: per message 7.4 wake-ups, 82.5 writes (syscw), 16.6 reads of 66363 B; frames to a connection: changed chats 116, changed chat:<cv> 116, changed chat_count 1
+  wide: 64 connections; RssAnon before 12144 KiB, after 13156 KiB; idle 20 ms in 60.0 s
+  wide: frames each connection got: min 240, max 241; any closed: false
+  wide: processor time a message 14.224 ms (load 1.02 of 24 processors)
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 14.224 ms | target at most 8 ms | MISSES | load 1.02 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 14.224 ms (target at most 8 ms) [load 1.02 of 24 processors]
+chat-bench wide on a9abe2f6ada0, 2026-11-25T20:07:18.611Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit 8ddaaef with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  wide: 116 messages in 60.0 s: seconds=60.0 wakeups=881 threads_ended=0 cpu_ms=2430 write_bytes=4694016 cancelled_write_bytes=0 syscw=9509 syscr=1969 rchar=7673916 threads=2 load1=0.26 load5=1.11 load15=1.69 cpus=24; processor ms a message, minute by minute: 20.6
+  wide: per message 7.5 wake-ups, 81.9 writes (syscw), 13.7 reads of 62226 B; frames to a connection: changed chats 116, changed chat:<cv> 116, changed chat_count 1
+  wide: 64 connections; RssAnon before 12116 KiB, after 13124 KiB; idle 40 ms in 60.0 s
+  wide: frames each connection got: min 240, max 241; any closed: false
+  wide: processor time a message 20.603 ms (load 0.57 of 24 processors)
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 20.603 ms | target at most 8 ms | MISSES | load 0.57 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 20.603 ms (target at most 8 ms) [load 0.57 of 24 processors]
+chat-bench wide on 1cf8ce95999b, 2026-11-25T20:09:51.071Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit 8ddaaef with changes; the chat build /target/chat-bench/bin/homesm-chat-p3, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family; 1 round, each on a home of its own
+  wide: round 1 of 1
+  wide: 116 messages in 60.0 s: seconds=60.0 wakeups=879 threads_ended=0 cpu_ms=1340 write_bytes=4935680 cancelled_write_bytes=0 syscw=9518 syscr=2307 rchar=8157859 threads=2 load1=2.07 load5=1.28 load15=1.65 cpus=24; processor ms a message, minute by minute: 11.5
+  wide: per message 7.5 wake-ups, 82.0 writes (syscw), 19.4 reads of 70195 B; frames to a connection: changed chat:<cv> 116, changed chats 116, changed chat_count 1
+  wide: 64 connections; RssAnon before 12136 KiB, after 13168 KiB; idle 10 ms in 60.0 s
+  wide: frames each connection got: min 240, max 241; any closed: false
+  wide: processor time a message 11.466 ms (load 2.07 of 24 processors)
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 11.466 ms | target at most 8 ms | MISSES | load 2.07 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (116 messages, less idle): 11.466 ms (target at most 8 ms) [load 2.07 of 24 processors]

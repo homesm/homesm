@@ -1,0 +1,8 @@
+{
+  "type": "welcome",
+  "version": 1,
+  "relay": "a.eu1.relay.brand.example",
+  "session": "s_01JCA9QZ4T7M",
+  "keepalive_s": 30,
+  "max_streams": 256
+}

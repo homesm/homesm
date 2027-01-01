@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 104,
+  "method": "command",
+  "params": {
+    "op": "op_v7k2m9q4ce",
+    "device": "voice_m2r8tq",
+    "part": "main",
+    "capability": "speech",
+    "command": "speak",
+    "args": { "text": "Someone is at the front door.", "voice": "Grandma Mila" },
+    "deadline_ms": 30000,
+    "cause": { "by": "rule", "id": "someone_at_the_door", "parent": "a_01JCB2Q7M4" }
+  }
+}

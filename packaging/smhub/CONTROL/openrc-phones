@@ -1,0 +1,39 @@
+#!/sbin/openrc-run
+# The phones module as its own process, so only it holds CAP_NET_RAW and the
+# core does not. The core connects to its socket (its --service-module phones)
+# and never starts it; the endpoint and data folder match the core's runtime
+# (/opt/homesm/data/run) and data (/opt/homesm/data/modules/phones). --service
+# keeps it running with /dev/null as its input: started by the core, a module
+# ends when the core's pipe on its input closes.
+
+description="HomeSM phones presence (its own process for CAP_NET_RAW)"
+
+supervisor="supervise-daemon"
+command="/opt/homesm/bin/homesm"
+command_args="module phones --service --endpoint /opt/homesm/data/run/modules/phones.sock --data /opt/homesm/data/modules/phones --memory-mib 32"
+command_user="homesm:homesm"
+# The program's allocator commits the pages of its larger blocks as they fill,
+# so that the module's memory cap counts what it uses: the option the core gives
+# the modules it starts (crates/homesm-core/src/host.rs). supervise-daemon
+# passes this script's environment on to the module.
+export MIMALLOC_PAGE_COMMIT_ON_DEMAND=1
+# supervise-daemon sets cap_net_raw as an ambient, inheritable and bounding
+# capability (the leading ^), so this process may open a packet socket and the
+# core, which has no such line, may not.
+capabilities="^cap_net_raw"
+output_log="/var/log/homesm.log"
+error_log="/var/log/homesm.log"
+pidfile="/var/run/homesm-phones.pid"
+respawn_delay=5
+respawn_max=0
+
+depend() {
+	need localmount net
+}
+
+start_pre() {
+	checkpath --directory --mode 0750 --owner homesm:homesm /opt/homesm/data/run/modules
+	checkpath --directory --mode 0750 --owner homesm:homesm /opt/homesm/data/modules/phones
+	rm -f "/run/openrc/supervise-${RC_SVCNAME}.sock"
+	return 0
+}

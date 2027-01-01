@@ -1,0 +1,271 @@
+# The holidays of Bolivia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250428205639/https://bolivia.infoleyes.com/norma/1141/decreto-supremo-14260
+# - https://web.archive.org/web/20250428210031/https://bolivia.infoleyes.com/norma/1211/decreto-supremo-21060
+# - https://web.archive.org/web/20250428210103/https://bolivia.infoleyes.com/norma/1310/decreto-supremo-22352
+# - https://web.archive.org/web/20250428210129/https://bolivia.infoleyes.com/norma/829/decreto-supremo-0173
+# - https://web.archive.org/web/20250428210132/https://bolivia.infoleyes.com/norma/1252/decreto-supremo-0405
+# - https://web.archive.org/web/20250428210105/https://bolivia.infoleyes.com/norma/3756/decreto-supremo-1210
+# - https://web.archive.org/web/20250428210116/https://bolivia.infoleyes.com/norma/6023/decreto-supremo-2750
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Bolivia
+# - https://web.archive.org/web/20250120171827/https://www.officeholidays.com/countries/bolivia
+
+format = 1
+country = "BO"
+updated = 2026-12-30
+languages = ["es"]
+source = "https://web.archive.org/web/20250428205639/https://bolivia.infoleyes.com/norma/1141/decreto-supremo-14260"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "BO"
+name = { es = "Bolivia", en = "Bolivia" }
+
+[[area]]
+id = "BO-B"
+name = { es = "Departamento del Beni", en = "Beni" }
+
+[[area]]
+id = "BO-C"
+name = { es = "Departamento de Cochabamba", en = "Cochabamba" }
+
+[[area]]
+id = "BO-H"
+name = { es = "Departamento de Chuquisaca", en = "Chuquisaca" }
+
+[[area]]
+id = "BO-L"
+name = { es = "La Paz", en = "La Paz" }
+
+[[area]]
+id = "BO-N"
+name = { es = "Departamento de Pando", en = "Pando" }
+
+[[area]]
+id = "BO-O"
+name = { es = "Departamento de Oruro", en = "Oruro" }
+
+[[area]]
+id = "BO-P"
+name = { es = "Departamento de Potosí", en = "Potosí" }
+
+[[area]]
+id = "BO-S"
+name = { es = "Departamento de Santa Cruz", en = "Santa Cruz" }
+
+[[area]]
+id = "BO-T"
+name = { es = "Departamento de Tarija", en = "Tarija" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { es = "Año Nuevo", en = "New Year's Day" }
+
+[[day]]
+id = "plurinational_state_foundation_day"
+rule = "01-22"
+kind = "public"
+name = { es = "Día de la Creación del Estado Plurinacional de Bolivia", en = "Plurinational State Foundation Day" }
+since = 2010-01-01
+
+[[day]]
+id = "o_carnival_in_oruro"
+rule = "easter -51"
+kind = "public"
+areas = ["BO-O"]
+name = { es = "Carnaval de Oruro", en = "Carnival in Oruro" }
+
+[[day]]
+id = "carnival"
+rule = "easter -48"
+kind = "public"
+name = { es = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "carnival_2"
+rule = "easter -47"
+kind = "public"
+name = { es = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { es = "Viernes Santo", en = "Good Friday" }
+
+[[day]]
+id = "t_la_tablada"
+rule = "04-15"
+kind = "public"
+areas = ["BO-T"]
+name = { es = "La Tablada", en = "La Tablada" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { es = "Día del Trabajo", en = "Labour Day" }
+
+[[day]]
+id = "h_chuquisaca_day"
+rule = "05-25"
+kind = "public"
+areas = ["BO-H"]
+name = { es = "Día del departamento de Chuquisaca", en = "Chuquisaca Day" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { es = "Corpus Christi", en = "Corpus Christi" }
+
+[[day]]
+id = "aymara_new_year"
+rule = "06-21"
+kind = "public"
+name = { es = "Año Nuevo Aymara Amazónico", en = "Aymara New Year" }
+since = 2009-01-01
+
+[[day]]
+id = "l_la_paz_day"
+rule = "07-16"
+kind = "public"
+areas = ["BO-L"]
+name = { es = "Día del departamento de La Paz", en = "La Paz Day" }
+
+[[day]]
+id = "independence_day"
+rule = "08-06"
+kind = "public"
+name = { es = "Día de la Independencia de Bolivia", en = "Independence Day" }
+
+[[day]]
+id = "c_cochabamba_day"
+rule = "09-14"
+kind = "public"
+areas = ["BO-C"]
+name = { es = "Día del departamento de Cochabamba", en = "Cochabamba Day" }
+
+[[day]]
+id = "s_santa_cruz_day"
+rule = "09-24"
+kind = "public"
+areas = ["BO-S"]
+name = { es = "Día del departamento de Santa Cruz", en = "Santa Cruz Day" }
+
+[[day]]
+id = "n_pando_day"
+rule = "10-11"
+kind = "public"
+areas = ["BO-N"]
+name = { es = "Día del departamento de Pando", en = "Pando Day" }
+
+[[day]]
+id = "national_dignity_day"
+rule = "10-17"
+kind = "public"
+name = { es = "Día de la Dignidad Nacional", en = "National Dignity Day" }
+since = 2020-01-01
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "public"
+name = { es = "Día de Todos los Difuntos", en = "All Souls' Day" }
+since = 1989-01-01
+
+[[day]]
+id = "p_potosi_day"
+rule = "11-10"
+kind = "public"
+areas = ["BO-P"]
+name = { es = "Día del departamento de Potosí", en = "Potosí Day" }
+
+[[day]]
+id = "b_beni_day"
+rule = "11-18"
+kind = "public"
+areas = ["BO-B"]
+name = { es = "Día del departamento de Beni", en = "Beni Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { es = "Navidad", en = "Christmas Day" }
+
+[[day]]
+id = "all_souls_day_observed"
+rule = "11-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de Todos los Difuntos (observado)", en = "All Souls' Day (observed)" }
+since = 1997-01-01
+until = 2014-12-31
+
+[[day]]
+id = "aymara_new_year_observed"
+rule = "06-22; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Año Nuevo Aymara Amazónico (observado)", en = "Aymara New Year (observed)" }
+since = 2009-01-01
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Navidad (observado)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "08-07; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de la Independencia de Bolivia (observado)", en = "Independence Day (observed)" }
+since = 1978-01-01
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día del Trabajo (observado)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "labour_day_observed_2"
+rule = "table"
+dates = { 2012 = "04-30", 2014 = "05-02" }
+kind = "public"
+name = { es = "Día del Trabajo (observado)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Año Nuevo (observado)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "plurinational_state_foundation_day_observed"
+rule = "01-23; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { es = "Día de la Creación del Estado Plurinacional de Bolivia (observado)", en = "Plurinational State Foundation Day (observed)" }
+since = 2012-01-01
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { es = "Día del Padre", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "mothers_day"
+rule = "05-27"
+kind = "observance"
+name = { es = "Día de la Madre", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

@@ -1,0 +1,188 @@
+# The holidays of Turks & Caicos Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Turks_and_Caicos_Islands
+# - https://web.archive.org/web/20250210082429/https://gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2/viewdocument/599?Itemid=
+# - https://web.archive.org/web/20250429025117/https://www.gov.tc/agc/component/edocman/05-of-2020-public-holidays-amendment-ordinance/viewdocument/1419?Itemid=
+# - https://web.archive.org/web/20250429025602/https://www.gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2/viewdocument/2027?Itemid=
+# - https://web.archive.org/web/20250608202444/https://www.facebook.com/photo/?fbid=1137860329642985&set=a.349345645161128
+# - https://web.archive.org/web/20180126185141/https://gov.tc/pressoffice/999-listing-of-special-days-public-holidays-for-2018
+# - https://web.archive.org/web/20250608202446/https://www.facebook.com/photo/?fbid=2514587681970236&set=a.349345645161128
+# - https://web.archive.org/web/20250608202458/https://www.facebook.com/pressofficetcig/photos/a.349345645161128/2572825079479829/?type=3
+# - https://www.facebook.com/pressofficetcig/photos/a.349345645161128/3511371698958491/?type=3
+# - https://www.facebook.com/pressofficetcig/photos/a.349345645161128/4515540038541647/?type=3
+# - https://web.archive.org/web/20250608202452/https://www.facebook.com/photo/?fbid=557741379734203&set=a.363028765872133
+# - https://web.archive.org/web/20250608202433/https://www.facebook.com/photo/?fbid=1019082573584944&set=a.353200576839817
+# - https://web.archive.org/web/20250429024708/https://destinationtci.tc/turks-and-caicos-islands-public-holidays/
+# - https://web.archive.org/web/20250429024853/https://www.timeanddate.com/holidays/turks-and-caicos-islands/
+# - https://web.archive.org/web/20251230163946/https://www.visittci.com/news/turks-and-caicos-public-holiday-changes-2026
+
+format = 1
+country = "TC"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250210082429/https://gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2/viewdocument/599?Itemid="
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "TC"
+name = { en = "Turks & Caicos Islands" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "commonwealth_day"
+rule = "2nd mon in mar"
+kind = "public"
+name = { en = "Commonwealth Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "jags_mccartney_day"
+rule = "last mon in may"
+kind = "public"
+name = { en = "JAGS McCartney Day" }
+since = 2020-01-01
+
+[[day]]
+id = "national_heroes_day"
+rule = "last mon in may"
+kind = "public"
+name = { en = "National Heroes Day" }
+until = 2019-12-31
+
+[[day]]
+id = "kings_birthday"
+rule = "2nd mon in jun"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2026-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "2nd mon in jun"
+kind = "public"
+name = { en = "Queen's Birthday" }
+until = 2021-12-31
+
+[[day]]
+id = "emancipation_day"
+rule = "08-01"
+kind = "public"
+name = { en = "Emancipation Day" }
+
+[[day]]
+id = "emancipation_day_observed"
+rule = "08-08; if mon,tue,wed,thu,fri then none; if sun,sat then previous mon"
+kind = "public"
+name = { en = "Emancipation Day (observed)" }
+since = 1981-01-01
+
+[[day]]
+id = "national_day_of_thanksgiving"
+rule = "sun >= 08-24"
+kind = "public"
+name = { en = "National Day of Thanksgiving" }
+since = 2026-01-01
+
+[[day]]
+id = "constitution_day"
+rule = "last mon in aug"
+kind = "public"
+name = { en = "Constitution Day" }
+since = 2026-01-01
+
+[[day]]
+id = "national_youth_day"
+rule = "last fri in sep"
+kind = "public"
+name = { en = "National Youth Day" }
+
+[[day]]
+id = "columbus_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "Columbus Day" }
+until = 2013-12-31
+
+[[day]]
+id = "national_heritage_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "National Heritage Day" }
+since = 2014-01-01
+
+[[day]]
+id = "national_day_of_thanksgiving_2"
+rule = "4th fri in nov"
+kind = "public"
+name = { en = "National Day of Thanksgiving" }
+since = 2014-01-01
+until = 2025-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+since = 1982-01-01
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+since = 1981-01-01
+
+[[day]]
+id = "kings_birthday_2"
+rule = "table"
+dates = { 2023 = "06-19", 2024 = "06-17", 2025 = "06-23" }
+kind = "public"
+name = { en = "King's Birthday" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+since = 1983-01-01
+
+[[day]]
+id = "queens_birthday_2"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Queen's Birthday" }

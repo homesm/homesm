@@ -1,0 +1,341 @@
+# The holidays of Angola, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Angola
+# - https://web.archive.org/web/20240617085329/https://www.siac.gv.ao/downloads/181029-Lei-Feriados.pdf
+# - https://web.archive.org/web/20230719141732/https://www.lexlink.eu/FileGet.aspx?FileId=3023486
+# - https://web.archive.org/web/20250427180154/https://www.lexlink.eu/FileGet.aspx?FileId=3023473
+# - https://web.archive.org/web/20230719141946/https://www.lexlink.eu/FileGet.aspx?FileId=3023485
+# - https://web.archive.org/web/20230719141332/https://www.lexlink.eu/FileGet.aspx?FileId=3037036
+# - https://web.archive.org/web/20230719142311/https://www.lexlink.eu/FileGet.aspx?FileId=3029035
+# - https://web.archive.org/web/20230719142347/https://www.lexlink.eu/FileGet.aspx?FileId=3002131
+# - https://web.archive.org/web/20250427180133/https://equadros.gov.ao/documents/40468/0/lei_10_11-1+(1)
+# - https://web.archive.org/web/20250427175641/https://equadros.gov.ao/documents/40468/0/Lei_no_11-18+(1)
+# - https://web.archive.org/web/20250211025045/https://www.officeholidays.com/countries/angola
+# - https://web.archive.org/web/20250323005924/https://www.timeanddate.com/holidays/angola/
+
+format = 1
+country = "AO"
+updated = 2026-12-30
+languages = ["pt"]
+source = "https://web.archive.org/web/20230719141732/https://www.lexlink.eu/FileGet.aspx?FileId=3023486"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "AO"
+name = { pt = "Angola", en = "Angola" }
+since = 1975-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { pt = "Dia do Ano Novo", en = "New Year's Day" }
+
+[[day]]
+id = "martyrs_of_colonial_repression_day"
+rule = "01-04"
+kind = "public"
+name = { pt = "Dia dos Mártires da Repressão Colonial", en = "Martyrs of Colonial Repression Day" }
+since = 1997-01-01
+until = 2011-12-31
+
+[[day]]
+id = "liberation_movement_day"
+rule = "02-04"
+kind = "public"
+name = { pt = "Dia do Início da Luta Armada", en = "Liberation Movement Day" }
+until = 2011-12-31
+
+[[day]]
+id = "liberation_movement_day_2"
+rule = "02-04"
+kind = "public"
+name = { pt = "Dia do Início da Luta Armada de Libertação Nacional", en = "Liberation Movement Day" }
+since = 2012-01-01
+
+[[day]]
+id = "day_off_for_liberation_movement_day_2"
+rule = "02-03; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia do Início da Luta Armada de Libertação Nacional (ponte)", en = "Day off for Liberation Movement Day" }
+since = 2020-01-01
+
+[[day]]
+id = "day_off_for_carnival_day"
+rule = "easter -48"
+kind = "public"
+name = { pt = "Dia do Carnaval (ponte)", en = "Day off for Carnival Day" }
+since = 2019-01-01
+
+[[day]]
+id = "carnival_day"
+rule = "easter -47"
+kind = "public"
+name = { pt = "Dia do Carnaval", en = "Carnival Day" }
+since = 1997-01-01
+
+[[day]]
+id = "international_womens_day"
+rule = "03-08"
+kind = "public"
+name = { pt = "Dia Internacional da Mulher", en = "International Women's Day" }
+since = 1997-01-01
+
+[[day]]
+id = "day_off_for_southern_africa_liberation_day"
+rule = "03-24; if sun,mon,tue,thu,sat then none; if wed then -2"
+kind = "public"
+name = { pt = "Dia da Libertação da África Austral (ponte)", en = "Day off for Southern Africa Liberation Day" }
+since = 2021-01-01
+
+[[day]]
+id = "southern_africa_liberation_day"
+rule = "03-23"
+kind = "public"
+name = { pt = "Dia da Libertação da África Austral", en = "Southern Africa Liberation Day" }
+since = 2019-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { pt = "Sexta-Feira Santa", en = "Good Friday" }
+since = 1997-01-01
+
+[[day]]
+id = "peace_and_national_reconciliation_day"
+rule = "04-04"
+kind = "public"
+name = { pt = "Dia da Paz e Reconciliação Nacional", en = "Peace and National Reconciliation Day" }
+since = 2003-01-01
+
+[[day]]
+id = "international_workers_day"
+rule = "05-01"
+kind = "public"
+name = { pt = "Dia Internacional do Trabalhador", en = "International Worker's Day" }
+
+[[day]]
+id = "africa_day"
+rule = "05-25"
+kind = "public"
+name = { pt = "Dia da África", en = "Africa Day" }
+since = 2001-01-01
+until = 2010-12-31
+
+[[day]]
+id = "international_childrens_day"
+rule = "06-01"
+kind = "public"
+name = { pt = "Dia Internacional da Criança", en = "International Children's Day" }
+since = 1997-01-01
+until = 2010-12-31
+
+[[day]]
+id = "national_heroes_day"
+rule = "09-17"
+kind = "public"
+name = { pt = "Dia do Fundador da Nação e do Herói Nacional", en = "National Heroes' Day" }
+since = 1980-01-01
+
+[[day]]
+id = "day_off_for_all_souls_day"
+rule = "11-01; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia dos Finados (ponte)", en = "Day off for All Souls' Day" }
+since = 2021-01-01
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "public"
+name = { pt = "Dia dos Finados", en = "All Souls' Day" }
+
+[[day]]
+id = "national_independence_day"
+rule = "11-11"
+kind = "public"
+name = { pt = "Dia da Independência Nacional", en = "National Independence Day" }
+since = 1996-01-01
+
+[[day]]
+id = "day_off_for_national_independence_day"
+rule = "11-10; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia da Independência Nacional (ponte)", en = "Day off for National Independence Day" }
+since = 2021-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { pt = "Dia do Natal", en = "Christmas Day" }
+since = 1996-01-01
+until = 2010-12-31
+
+[[day]]
+id = "christmas_and_family_day"
+rule = "12-25"
+kind = "public"
+name = { pt = "Dia de Natal e da Família", en = "Christmas and Family Day" }
+since = 2011-01-01
+
+[[day]]
+id = "day_off_for_africa_day"
+rule = "table"
+dates = { 2003 = "05-26", 2008 = "05-26" }
+kind = "public"
+name = { pt = "Dia da África (ponte)", en = "Day off for Africa Day" }
+
+[[day]]
+id = "day_off_for_all_souls_day_2"
+rule = "table"
+dates = { 2003 = "11-03", 2008 = "11-03" }
+kind = "public"
+name = { pt = "Dia dos Finados (ponte)", en = "Day off for All Souls' Day" }
+
+[[day]]
+id = "day_off_for_christmas_and_family_day"
+rule = "12-26; if sun,mon,tue,thu,sat then none; if wed then -2"
+kind = "public"
+name = { pt = "Dia de Natal e da Família (ponte)", en = "Day off for Christmas and Family Day" }
+since = 2018-01-01
+
+[[day]]
+id = "day_off_for_christmas_day"
+rule = "table"
+dates = { 2005 = "12-26" }
+kind = "public"
+name = { pt = "Dia do Natal (ponte)", en = "Day off for Christmas Day" }
+
+[[day]]
+id = "day_off_for_international_childrens_day"
+rule = "table"
+dates = { 2003 = "06-02", 2008 = "06-02" }
+kind = "public"
+name = { pt = "Dia Internacional da Criança (ponte)", en = "Day off for International Children's Day" }
+
+[[day]]
+id = "day_off_for_international_womens_day"
+rule = "03-07; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia Internacional da Mulher (ponte)", en = "Day off for International Women's Day" }
+since = 2022-01-01
+
+[[day]]
+id = "day_off_for_international_womens_day_2"
+rule = "table"
+dates = { 2009 = "03-09", 2015 = "03-09" }
+kind = "public"
+name = { pt = "Dia Internacional da Mulher (ponte)", en = "Day off for International Women's Day" }
+
+[[day]]
+id = "day_off_for_international_workers_day"
+rule = "04-30; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia Internacional do Trabalhador (ponte)", en = "Day off for International Worker's Day" }
+since = 2025-01-01
+
+[[day]]
+id = "day_off_for_international_workers_day_2"
+rule = "table"
+dates = { 2005 = "05-02", 2011 = "05-02", 2016 = "05-02" }
+kind = "public"
+name = { pt = "Dia Internacional do Trabalhador (ponte)", en = "Day off for International Worker's Day" }
+
+[[day]]
+id = "day_off_for_liberation_movement_day"
+rule = "table"
+dates = { 2001 = "02-05", 2007 = "02-05" }
+kind = "public"
+name = { pt = "Dia do Início da Luta Armada (ponte)", en = "Day off for Liberation Movement Day" }
+
+[[day]]
+id = "day_off_for_liberation_movement_day_3"
+rule = "table"
+dates = { 2018 = "02-05" }
+kind = "public"
+name = { pt = "Dia do Início da Luta Armada de Libertação Nacional (ponte)", en = "Day off for Liberation Movement Day" }
+
+[[day]]
+id = "day_off_for_martyrs_of_colonial_repression_d"
+rule = "table"
+dates = { 2004 = "01-05", 2009 = "01-05" }
+kind = "public"
+name = { pt = "Dia dos Mártires da Repressão Colonial (ponte)", en = "Day off for Martyrs of Colonial Repression Day" }
+
+[[day]]
+id = "day_off_for_national_heroes_day"
+rule = "09-16; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia do Fundador da Nação e do Herói Nacional (ponte)", en = "Day off for National Heroes' Day" }
+since = 2019-01-01
+
+[[day]]
+id = "day_off_for_national_heroes_day_2"
+rule = "table"
+dates = { 2000 = "09-18", 2006 = "09-18", 2017 = "09-18" }
+kind = "public"
+name = { pt = "Dia do Fundador da Nação e do Herói Nacional (ponte)", en = "Day off for National Heroes' Day" }
+
+[[day]]
+id = "day_off_for_national_independence_day_2"
+rule = "table"
+dates = { 2001 = "11-12", 2007 = "11-12", 2012 = "11-12" }
+kind = "public"
+name = { pt = "Dia da Independência Nacional (ponte)", en = "Day off for National Independence Day" }
+
+[[day]]
+id = "day_off_for_new_years_day"
+rule = "01-02; if sun,mon,tue,thu,sat then none; if wed then -2"
+kind = "public"
+name = { pt = "Dia do Ano Novo (ponte)", en = "Day off for New Year's Day" }
+since = 2018-12-31
+
+[[day]]
+id = "day_off_for_new_years_day_2"
+rule = "table"
+dates = { 2006 = "01-02" }
+kind = "public"
+name = { pt = "Dia do Ano Novo (ponte)", en = "Day off for New Year's Day" }
+
+[[day]]
+id = "day_off_for_peace_and_national_reconciliatio"
+rule = "04-03; if sun,tue,thu,fri,sat then none; if wed then +2"
+kind = "public"
+name = { pt = "Dia da Paz e Reconciliação Nacional (ponte)", en = "Day off for Peace and National Reconciliation Day" }
+since = 2019-01-01
+
+[[day]]
+id = "day_off_for_peace_and_national_reconciliatio_2"
+rule = "table"
+dates = { 2004 = "04-05", 2010 = "04-05" }
+kind = "public"
+name = { pt = "Dia da Paz e Reconciliação Nacional (ponte)", en = "Day off for Peace and National Reconciliation Day" }
+
+[[day]]
+id = "general_election_day"
+rule = "table"
+dates = { 2017 = "08-23" }
+kind = "public"
+name = { pt = "Dia de eleições gerais", en = "General Election Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { pt = "Dia do Pai", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "mothers_day"
+rule = "1st sun in may"
+kind = "observance"
+name = { pt = "Dia da Mãe", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

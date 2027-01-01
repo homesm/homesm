@@ -1,0 +1,489 @@
+{
+  "format": 1,
+  "note": "What the devices of the story's four homes would have written, had they run for a year (homesm-core, src/demo/past.rs). Times are those of the household's day plan (crate homesm-house, src/plan.rs): wake+0:10~5 is ten minutes after they get up, up to five minutes sooner or later, another few minutes each day.",
+  "days": 10,
+  "long_days": 60,
+  "homes": [
+    {
+      "home": "p_home",
+      "house": "family",
+      "meters": [
+        { "of": "sim:grid_meter energy_meter.imported", "what": ["grid_in"] },
+        { "of": "sim:grid_meter energy_meter.exported", "what": ["grid_out"] },
+        { "of": "sim:solar_inverter energy_meter.exported", "what": ["solar"] },
+        { "of": "sim:home_battery energy_meter.imported", "what": ["battery_in"] },
+        { "of": "sim:home_battery energy_meter.exported", "what": ["battery_out"] },
+        { "of": "sim:ev_charger ev_charger.energy", "what": ["car"] },
+        { "of": "sim:heat_pump energy_meter.imported", "what": ["heat_pump"] },
+        { "of": "sim:heat_pump heat_meter.energy", "what": ["heat"] },
+        { "of": "sim:heat_meter heat_meter.energy", "what": ["heat"] },
+        { "of": "sim:heat_meter heat_meter.volume", "what": ["heat"], "times": 0.17197 },
+        { "of": "sim:towel_heater energy_meter.imported", "what": [] },
+        { "of": "sim:solar_inverter energy_meter.imported", "what": [] },
+        { "of": "sim:kitchen_kettle energy_meter.imported", "what": ["kettle"] },
+        { "of": "sim:amplifier energy_meter.imported", "what": ["amplifier"] },
+        { "of": "sim:desk_plug energy_meter.imported", "what": ["desk"] },
+        { "of": "sim:zigbee_socket energy_meter.imported", "what": ["freezer"] },
+        { "of": "sim:water_meter water_meter.volume", "what": ["water"] },
+        { "of": "sim:fridge energy_meter.imported", "what": ["fridge"] },
+        { "of": "sim:cooktop energy_meter.imported", "what": ["cooking"] },
+        { "of": "sim:living_tv energy_meter.imported", "what": ["tv"] },
+        { "of": "sim:washer energy_meter.imported", "what": ["washer"] },
+        { "of": "sim:dryer energy_meter.imported", "what": ["dryer"] },
+        { "of": "sim:dishwasher energy_meter.imported", "what": ["dishwasher"] },
+        { "of": "sim:coffee_maker energy_meter.imported", "what": ["coffee"] }
+      ],
+      "charger": { "device": "sim:ev_charger", "car": "sim:car" },
+      "rooms": {
+        "kitchen": [
+          { "who": ["eva", "mark", "mia", "leo"], "when": [
+            { "from": "breakfast-0:06~2", "to": "breakfast+0:36~4" },
+            { "on": "school", "from": "noon+0:06~2", "to": "noon+0:30~4" },
+            { "on": "no_school", "from": "12:28~8", "to": "13:10~8" },
+            { "on": "school", "from": "15:41~1", "to": "16:00~4" },
+            { "from": "dinner-0:03~2", "to": "dinner+0:32~5" } ] },
+          { "who": ["mark"], "when": [{ "from": "dinner-0:52~6", "to": "dinner" }, { "from": "breakfast-0:12~3", "to": "breakfast" }] },
+          { "who": ["eva"], "when": [{ "from": "dinner+0:32", "to": "dinner+0:50~5" }] } ],
+        "living_room": [
+          { "who": ["mia", "leo"], "when": [{ "from": "dinner+0:34~5", "to": "story-0:22~4" }, { "from": "film-0:02", "to": "film_end+0:03" }] },
+          { "who": ["leo"], "when": [{ "from": "16:05~10", "to": "17:35~12" }] },
+          { "who": ["eva"], "when": [{ "each": "living_lit", "to": "dinner-0:12~4" }] },
+          { "who": ["leo"], "when": [{ "on": "free", "from": "leo_up+0:04~2", "to": "breakfast-0:05" }] },
+          { "who": ["mia"], "when": [{ "on": "free", "from": "mia_up+0:05~2", "to": "breakfast-0:05" }] },
+          { "who": ["eva", "mark"], "when": [{ "from": "tv-0:12~6", "to": "tv_end+0:08~4" }, { "on": "free", "from": "10:30~20", "to": "11:55~12" }] },
+          { "who": ["mark"], "when": [{ "from": "dinner+0:36~6", "to": "tv" }] },
+          { "who": ["vera"], "when": [{ "each": "visits", "from": "+0:06~2", "to": "+1:50~8" }] } ],
+        "office": [
+          { "who": ["eva"], "when": [
+            { "on": "work", "from": "09:04~2", "to": "09:49~3" }, { "on": "school", "from": "10:02~4", "to": "11:36~3" }, { "on": "work", "from": "11:42~3", "to": "12:33~3" },
+            { "on": "school", "from": "noon+0:38~2", "to": "14:55~1" } ] },
+          { "who": ["mark"], "when": [{ "each": "desk_lit", "to": "+1:12" }] } ],
+        "bedroom": [
+          { "who": ["eva", "mark"], "when": [{ "from": "start", "to": "wake+0:06~3" }, { "from": "good_night-0:14~5", "to": "end" }] } ],
+        "childrens_room": [
+          { "who": ["mia"], "when": [{ "on": "work", "from": "16:08~4", "to": "17:44~6" }] },
+          { "who": ["mia", "leo"], "when": [{ "from": "15:05~12", "to": "16:02~6" }, { "on": "no_film", "from": "story-0:04~2", "to": "end" }, { "on": "film", "from": "film-0:18~2", "to": "film-0:04" }, { "on": "film", "from": "film_end+0:04", "to": "end" }] },
+          { "who": ["leo"], "when": [{ "from": "start", "to": "leo_up+0:03~2" }] },
+          { "who": ["mia"], "when": [{ "from": "start", "to": "mia_up+0:03~2" }] },
+          { "who": ["eva"], "when": [{ "on": "no_film", "from": "story-0:03~2", "to": "story+0:27~3" }] } ],
+        "bathroom": [
+          { "who": ["mark"], "when": [{ "from": "wake+0:03~2", "to": "wake+0:13~3" }] },
+          { "who": ["eva"], "when": [{ "from": "wake+0:14~2", "to": "wake+0:27~3" }, { "from": "good_night-0:26~4", "to": "good_night-0:15~3" }] },
+          { "who": ["mia"], "when": [{ "from": "mia_up+0:04~2", "to": "+0:06~2" }] },
+          { "who": ["leo"], "when": [{ "from": "leo_up+0:05~2", "to": "+0:06~2" }] },
+          { "who": ["mia", "leo"], "when": [{ "from": "story-0:21~3", "to": "story-0:05~2" }] } ],
+        "hall": [{ "who": ["eva", "mark", "mia", "leo", "vera", "tom"], "when": [{ "each": "passes", "from": "-0:01", "to": "+0:03~1" }] }],
+        "laundry": [{ "who": ["eva"], "when": [{ "each": "washer", "from": "-0:07~2", "to": "+0:08~2" }, { "each": "dryer", "from": "-0:05~2", "to": "+0:06~2" }] }],
+        "technical_room": []
+      },
+      "people": [
+        { "person": "eva", "who": "eva", "by": "sim:eva_phone", "sources": ["sim:eva_phone presence.present"] },
+        { "person": "mark", "who": "mark", "by": "sim:mark_phone", "sources": ["sim:mark_phone presence.present"] },
+        { "person": "mia", "who": "mia", "by": "sim:mia_watch", "sources": ["sim:mia_tag presence.present"] },
+        { "person": "leo", "who": "leo", "by": "sim:leo_watch", "sources": ["sim:leo_tag presence.present"] }
+      ],
+      "modes": true,
+      "says": {
+        "routine:announce": 6, "rule:good_morning": 5, "rule:bedtime": 4, "rule:bag_ready": 5, "rule:dinosaur": 3,
+        "rule:doorbell_rings": 3, "rule:birthday_morning": 5, "rule:smoke_alarm": 4
+      },
+      "hunt": { "by": "mark", "days": 2, "time": "17:31", "joined": ["mia", "leo"] },
+      "bills": [
+        { "by": "eva", "month": 2, "times": 1.006, "entered": 11 },
+        { "by": "eva", "month": 1, "times": 0.994, "entered": 9 }
+      ],
+      "numbers": [
+        { "of": "sim:grid_meter power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "grid_in": 1, "grid_out": -1 } } },
+        { "of": "sim:solar_inverter power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "solar": -1 } } },
+        { "of": "sim:home_battery power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "battery_in": 1, "battery_out": -1 } } },
+        { "of": "sim:home_battery energy_storage.level", "keep": "year", "like": { "level": "battery" } },
+        { "of": "sim:ev_charger ev_charger.power", "every": 5, "like": { "power": { "car": 1 } } },
+        { "of": "sim:car vehicle.charge_level", "keep": "long", "like": { "level": "car" } },
+        { "of": "sim:heat_pump power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "heat_pump": 1 } } },
+        { "of": "sim:heat_pump heat_meter.power", "every": 5, "like": { "power": { "heat": 1 } } },
+        { "of": "sim:heat_meter heat_meter.power", "every": 5, "like": { "power": { "heat": 1 } } },
+        { "of": "sim:kitchen_kettle power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "kettle": 1 } } },
+        { "of": "sim:amplifier power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "amplifier": 1 } } },
+        { "of": "sim:desk_plug power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "desk": 1 } } },
+        { "of": "sim:zigbee_socket power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "freezer": 1 } } },
+        { "of": "sim:fridge power_measurement.power", "every": 5, "like": { "power": { "fridge": 1 } } },
+        { "of": "sim:cooktop power_measurement.power", "every": 5, "like": { "power": { "cooking": 1 } } },
+        { "of": "sim:living_tv power_measurement.power", "every": 5, "like": { "power": { "tv": 1 } } },
+        { "of": "sim:washer power_measurement.power", "every": 5, "like": { "power": { "washer": 1 } } },
+        { "of": "sim:dryer power_measurement.power", "every": 5, "like": { "power": { "dryer": 1 } } },
+        { "of": "sim:dishwasher power_measurement.power", "every": 5, "like": { "power": { "dishwasher": 1 } } },
+        { "of": "sim:coffee_maker power_measurement.power", "every": 5, "like": { "power": { "coffee": 1 } } },
+        { "of": "sim:water_meter water_meter.flow", "every": 5, "like": { "power": { "water": 1 } } },
+
+        { "of": "sim:garden_climate temperature_measurement.temperature", "keep": "long", "like": { "weather": { "what": "outdoor", "plus": 0.3 } }, "noise": 0.1 },
+        { "of": "sim:garden_climate humidity_measurement.humidity", "every": 15, "like": { "weather": { "what": "humidity" } }, "noise": 0.6, "min": 20, "max": 100 },
+        { "of": "sim:weather/now weather.temperature", "keep": "year", "every": 30, "like": { "weather": { "what": "outdoor" } } },
+        { "of": "sim:weather/now weather.humidity", "every": 30, "like": { "weather": { "what": "humidity" } }, "max": 100 },
+        { "of": "sim:weather/now weather.wind_speed", "every": 30, "like": { "weather": { "what": "wind" } }, "min": 0 },
+        { "of": "sim:weather/now weather.pressure", "every": 30, "like": { "weather": { "what": "pressure" } } },
+        { "of": "sim:weather/now weather.cloud_cover", "every": 30, "like": { "weather": { "what": "cloud" } }, "min": 0, "max": 100 },
+        { "of": "sim:weather/now weather.precipitation", "every": 30, "like": { "weather": { "what": "rain" } }, "min": 0 },
+        { "of": "sim:power_grid grid_mix.fossil_free", "keep": "year", "every": 15, "like": { "grid": "fossil_free" } },
+        { "of": "sim:power_grid grid_mix.renewable", "keep": "long", "every": 30, "like": { "grid": "renewable" } },
+        { "of": "sim:power_grid carbon_intensity.intensity", "keep": "long", "every": 30, "like": { "grid": "intensity" } },
+
+        { "of": "sim:living_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "living_room", "set": 21.6, "night": 19.6, "away": 18.6, "sun": 0.9 } }, "noise": 0.08 },
+        { "of": "sim:living_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "living_room", "base": 43 } }, "noise": 0.4 },
+        { "of": "sim:living_thermostat temperature_measurement.temperature", "like": { "room": { "room": "living_room", "set": 21.5, "night": 19.5, "away": 18.5, "sun": 0.7 } }, "noise": 0.06 },
+        { "of": "sim:living_purifier pm25_measurement.pm25", "every": 15, "like": { "busy": { "rest": 4, "person": 1.1, "film": 0 } }, "noise": 0.6, "min": 1 },
+        { "of": "sim:kitchen_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "kitchen", "set": 21.8, "night": 19.8, "away": 18.8, "sun": 0.5 } }, "noise": 0.12 },
+        { "of": "sim:kitchen_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "kitchen", "base": 45, "shower": 9 } }, "noise": 0.5 },
+        { "of": "sim:office_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "office", "set": 21, "night": 18.8, "away": 18.2, "sun": 0.6 } }, "noise": 0.08 },
+        { "of": "sim:office_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "office", "base": 42 } }, "noise": 0.4 },
+        { "of": "sim:office_climate co2_measurement.co2", "like": { "co2": { "room": "office", "each": 520, "airs": 0.65 } }, "noise": 9, "min": 405 },
+        { "of": "sim:office_climate pm25_measurement.pm25", "every": 15, "like": { "busy": { "rest": 4, "person": 0.7, "film": 0 } }, "noise": 0.5, "min": 1 },
+        { "of": "sim:bedroom_air temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "bedroom", "set": 19.4, "night": 18.2, "away": 17.6, "sun": 0.4 } }, "noise": 0.07 },
+        { "of": "sim:bedroom_air humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "bedroom", "base": 48 } }, "noise": 0.4 },
+        { "of": "sim:bedroom_air co2_measurement.co2", "like": { "co2": { "room": "bedroom", "each": 330, "airs": 0.72 } }, "noise": 10, "min": 405 },
+        { "of": "sim:bedroom_radiator temperature_measurement.temperature", "like": { "room": { "room": "bedroom", "set": 19.2, "night": 18, "away": 17.5, "sun": 0.4 } }, "noise": 0.05 },
+        { "of": "sim:kids_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "childrens_room", "set": 20.8, "night": 19.4, "away": 18.4, "sun": 0.6 } }, "noise": 0.08 },
+        { "of": "sim:kids_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "childrens_room", "base": 45 } }, "noise": 0.4 },
+        { "of": "sim:kids_radiator temperature_measurement.temperature", "like": { "room": { "room": "childrens_room", "set": 20.6, "night": 19.2, "away": 18.2, "sun": 0.6 } }, "noise": 0.05 },
+        { "of": "sim:bathroom_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "bathroom", "set": 22.6, "night": 20.6, "away": 19, "sun": 0.2 } }, "noise": 0.12 },
+        { "of": "sim:bathroom_climate humidity_measurement.humidity", "like": { "humidity": { "room": "bathroom", "base": 50, "shower": 26 } }, "noise": 0.7, "max": 88 },
+        { "of": "sim:bathroom_radiator temperature_measurement.temperature", "like": { "room": { "room": "bathroom", "set": 22.4, "night": 20.4, "away": 18.8 } }, "noise": 0.05 },
+        { "of": "sim:laundry_climate temperature_measurement.temperature", "every": 15, "keep": "long", "like": { "room": { "room": "laundry", "set": 16.8, "night": 16.4, "away": 16, "keeps": 120 } }, "noise": 0.05 },
+        { "of": "sim:laundry_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "laundry", "base": 57, "shower": 9 } }, "noise": 0.5, "max": 82 },
+        { "of": "sim:water_heater temperature_measurement.temperature", "every": 15, "keep": "long", "like": { "day": { "low": 47.5, "high": 53.5, "peak": 6 } }, "noise": 0.5 },
+
+        { "of": "sim:hall_motion illuminance_measurement.illuminance", "every": 15, "like": { "light": { "room": "hall", "window": 160, "lamp": 85 } }, "min": 0 },
+        { "of": "sim:landing_motion illuminance_measurement.illuminance", "every": 15, "like": { "light": { "room": "bathroom", "window": 210, "lamp": 70 } }, "min": 0 },
+        { "of": "sim:garage_motion illuminance_measurement.illuminance", "every": 15, "like": { "light": { "room": "technical_room", "window": 35, "lamp": 0 } }, "min": 0 },
+
+        { "of": "sim:router data_rate.received", "every": 5, "like": { "busy": { "rest": 1400000, "person": 6500000, "film": 21000000 } } },
+        { "of": "sim:router data_rate.sent", "every": 5, "like": { "busy": { "rest": 380000, "person": 900000, "film": 260000 } } },
+        { "of": "sim:nas processor.usage", "every": 15, "like": { "busy": { "rest": 7, "person": 2.4, "film": 9 } }, "max": 100 },
+        { "of": "sim:nas memory.usage", "every": 30, "like": { "busy": { "rest": 34, "person": 0.8, "film": 3 } }, "max": 100 },
+        { "of": "sim:nas temperature_measurement.temperature", "every": 30, "like": { "day": { "low": 35, "high": 39, "peak": 21 } }, "noise": 0.4 },
+        { "of": "sim:nas storage.usage", "every": 60, "keep": "long", "like": { "drain": -1.6 } },
+        { "of": "sim:office_ap network_clients.count", "every": 15, "like": { "busy": { "rest": 9, "person": 2.2, "film": 1 } } },
+        { "of": "sim:ups ups.load", "every": 15, "like": { "busy": { "rest": 20, "person": 0.7, "film": 2 } } },
+        { "of": "sim:ups power_measurement.power", "every": 15, "like": { "busy": { "rest": 62, "person": 2, "film": 6 } } },
+        { "of": "sim:dns_filter dns_queries.blocked_share", "every": 30, "like": { "day": { "low": 14, "high": 23, "peak": 20 } }, "noise": 1.5 },
+        { "of": "sim:dns_filter dns_queries.response_time", "every": 30, "like": { "day": { "low": 0.011, "high": 0.019, "peak": 20 } }, "noise": 0.002, "min": 0.004 },
+        { "of": "sim:speed_test speed_test.download", "every": 60, "like": { "day": { "low": 468000000, "high": 512000000, "peak": 4 } }, "noise": 12000000 },
+        { "of": "sim:speed_test speed_test.upload", "every": 60, "like": { "day": { "low": 94000000, "high": 101000000, "peak": 4 } }, "noise": 2500000 },
+        { "of": "sim:speed_test speed_test.latency", "every": 60, "like": { "day": { "low": 0.007, "high": 0.011, "peak": 21 } }, "noise": 0.001, "min": 0.004 },
+
+        { "of": "sim:front_door battery.level", "every": 60, "like": { "drain": 1.1 }, "max": 100 },
+        { "of": "sim:front_door_lock battery.level", "every": 60, "like": { "drain": 3.2 }, "max": 100 },
+        { "of": "sim:hall_motion battery.level", "every": 60, "like": { "drain": 2.1 }, "max": 100 },
+        { "of": "sim:bathroom_climate battery.level", "every": 60, "like": { "drain": 1.4 }, "max": 100 },
+        { "of": "sim:kids_radiator battery.level", "every": 60, "like": { "drain": 2.6 }, "max": 100 },
+        { "of": "sim:letterbox battery.level", "every": 60, "like": { "drain": 1.8 }, "max": 100 },
+        { "of": "average_temperature temperature_measurement.temperature", "like": { "mean": ["sim:living_climate temperature_measurement.temperature", "sim:kitchen_climate temperature_measurement.temperature", "sim:kids_climate temperature_measurement.temperature", "sim:bathroom_climate temperature_measurement.temperature", "sim:bedroom_air temperature_measurement.temperature", "sim:office_climate temperature_measurement.temperature"] } },
+        { "of": "surplus surplus.power", "every": 5, "like": { "power": { "grid_out": 1, "battery_in": 1, "grid_in": -1, "battery_out": -1 } } },
+        { "of": "sim:towel_heater power_measurement.power", "every": 5, "like": { "drain": 0 } },
+        { "of": "plugs_power power_measurement.power", "every": 5, "like": { "sum": ["sim:kitchen_kettle power_measurement.power", "sim:amplifier power_measurement.power", "sim:desk_plug power_measurement.power", "sim:zigbee_socket power_measurement.power"] } }
+      ],
+      "others": [
+        { "value": "battery.level", "every": 360, "like": { "drain": 1.1 }, "max": 100 },
+        { "value": "signal.strength", "every": 180, "like": { "drain": 0 }, "noise": 2.5 },
+        { "value": "signal.quality", "every": 180, "like": { "drain": 0 }, "noise": 4, "min": 0, "max": 100 },
+        { "value": "thermostat.setpoint", "every": 720, "like": { "drain": 0 } }
+      ],
+      "states": [
+        { "of": "sim:left_bedside onoff.on", "rest": false, "is": true, "year": true, "level": 45, "when": [
+          { "on": "work", "from": "wake-0:18", "to": "wake+0:12~3", "by": "rule:wake_up", "end_by": "eva" },
+          { "from": "good_night-0:16~4", "to": "good_night", "by": "eva", "end_by": "routine:good_night" } ] },
+        { "of": "sim:right_bedside onoff.on", "rest": false, "is": true, "year": true, "level": 35, "when": [
+          { "on": "work", "from": "wake-0:18", "to": "wake+0:05~2", "by": "rule:wake_up", "end_by": "mark" },
+          { "from": "good_night-0:12~4", "to": "good_night", "by": "mark", "end_by": "routine:good_night" } ] },
+        { "of": "sim:kitchen_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 85, "when": [
+          { "on": "work", "from": "breakfast-0:12~3", "to": "08:30", "dark": true, "by": "rule:good_morning", "end_by": "eva" },
+          { "on": "free", "from": "breakfast-0:12~5", "to": "breakfast+0:40~8", "dark": true, "by": "mark" },
+          { "each": "kitchen_lit", "by": "who", "end_by": "who" } ] },
+        { "of": "sim:counter_strip onoff.on", "rest": false, "is": true, "year": true, "level": 60, "when": [
+          { "on": "work", "from": "breakfast-0:08~3", "to": "08:30", "dark": true, "by": "rule:good_morning", "end_by": "eva" },
+          { "on": "free", "from": "11:35", "to": "14:10", "home": true, "by": "mark" },
+          { "each": "counter_lit", "by": "who", "end_by": "who" } ] },
+        { "of": "sim:hall_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 70, "when": [
+          { "each": "passes", "from": "-0:00:20", "to": "+0:03:30", "dark": true, "by": "rule:hall_light_on", "end_by": "rule:hall_light_off" },
+          { "from": "wake+0:20~4", "to": "+0:04", "dark": true, "by": "rule:hall_light_on", "end_by": "rule:hall_light_off" },
+          { "from": "dinner+0:40~6", "to": "+0:04", "dark": true, "by": "rule:hall_light_on", "end_by": "rule:hall_light_off" },
+          { "from": "tv_end+0:03~2", "to": "+0:05", "by": "rule:hall_light_on", "end_by": "rule:hall_light_off" } ] },
+        { "of": "sim:living_ceiling onoff.on", "rest": false, "is": true, "year": true, "level": 70, "when": [
+          { "each": "living_lit", "until": "hand", "by": "who", "end_by": "who" },
+          { "each": "living_lit", "until": "film", "by": "who", "end_by": "scene:film_night" },
+          { "each": "living_lit", "until": "night", "by": "who", "end_by": "routine:good_night" } ] },
+        { "of": "sim:living_strip onoff.on", "rest": false, "is": true, "year": true, "level": 25, "when": [
+          { "on": "free", "from": "10:20", "to": "tv", "home": true, "by": "eva" },
+          { "from": "film", "to": "film_end+0:03~1", "by": "scene:film_night", "end_by": "eva" },
+          { "from": "tv-0:01~1", "to": "tv_end+0:03~1", "by": "eva" } ] },
+        { "of": "sim:reading_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 55, "when": [
+          { "each": "reading_lit", "until": "hand", "by": "who", "end_by": "who" },
+          { "each": "reading_lit", "until": "night", "by": "who", "end_by": "routine:good_night" } ] },
+        { "of": "sim:desk_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 80, "when": [
+          { "each": "desk_lit", "by": "who", "end_by": "who" } ] },
+        { "of": "sim:landing_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 40, "when": [
+          { "from": "wake+0:02~1", "to": "wake+0:22~4", "dark": true, "by": "rule:hall_light_on", "end_by": "rule:hall_light_off" },
+          { "from": "story-0:24~3", "to": "story+0:03~2", "dark": true, "by": "mia", "end_by": "eva" },
+          { "from": "good_night-0:27~3", "to": "good_night", "by": "eva", "end_by": "routine:good_night" } ] },
+        { "of": "sim:bathroom_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 80, "when": [
+          { "from": "wake+0:03~2", "to": "wake+0:29~4", "dark": true, "by": "mark", "end_by": "eva" },
+          { "from": "story-0:22~3", "to": "story-0:04~2", "dark": true, "by": "mia", "end_by": "eva" },
+          { "from": "good_night-0:27~3", "to": "good_night-0:14~2", "by": "eva" } ] },
+        { "of": "sim:guest_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 65, "when": [
+          { "from": "breakfast+0:22~6", "to": "+0:04~1", "dark": true, "by": "leo" },
+          { "from": "dinner-0:08~4", "to": "+0:03~1", "dark": true, "by": "mia" } ] },
+        { "of": "sim:garage_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 90, "when": [
+          { "each": "car_goes", "from": "-0:03", "to": "+0:05", "dark": true, "by": "mark" },
+          { "each": "car_comes", "from": "-0:00:30", "to": "+0:06", "dark": true, "by": "mark" } ] },
+        { "of": "sim:laundry_dehumidifier onoff.on", "rest": false, "is": true, "when": [{ "each": "spare", "watts": 410, "by": "device:surplus" }] },
+        { "of": "surplus/load_1 onoff.on", "rest": false, "is": true, "when": [{ "each": "spare", "watts": 410, "by": "device:surplus" }] },
+        { "of": "surplus/load_1 surplus.reason", "rest": "off", "is": "surplus", "when": [{ "each": "spare", "watts": 410, "by": "device:surplus" }] },
+        { "of": "sim:water_heater onoff.on", "rest": false, "is": true, "when": [{ "each": "spare", "watts": 2410, "by": "device:surplus" }] },
+        { "of": "surplus/load_3 onoff.on", "rest": false, "is": true, "when": [{ "each": "spare", "watts": 2410, "by": "device:surplus" }] },
+        { "of": "surplus/load_3 surplus.reason", "rest": "off", "is": "surplus", "when": [{ "each": "spare", "watts": 2410, "by": "device:surplus" }] },
+        { "of": "sim:laundry_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 90, "when": [
+          { "each": "washer", "from": "-0:07~2", "to": "+0:08~2", "home": true, "by": "eva" },
+          { "each": "dryer", "from": "-0:05~2", "to": "+0:06~2", "home": true, "by": "eva" } ] },
+        { "of": "sim:night_light onoff.on", "rest": false, "is": true, "year": true, "level": 8, "when": [
+          { "from": "00:00", "to": "wake+0:04~2", "by": "rule:bedtime", "end_by": "rule:wake_up" },
+          { "from": "story+0:02~1", "to": "end", "by": "rule:bedtime" }, { "from": "film-0:12~2", "to": "end", "by": "eva" } ] },
+        { "of": "sim:kids_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 75, "when": [
+          { "on": "no_school", "from": "wake+0:04~2", "to": "wake+0:14~3", "dark": true, "by": "mia" },
+          { "on": "school", "from": "wake+0:10", "to": "wake+0:18", "by": "rule:wake_up", "end_by": "rule:wake_up" },
+          { "on": "free", "from": "10:05", "to": "15:30", "home": true, "by": "mia" },
+          { "each": "children_lit", "by": "who", "end_by": "who" },
+          { "from": "story-0:12~3", "to": "story+0:22~4", "by": "eva", "end_by": "rule:bedtime" },
+          { "from": "film_end+0:02", "to": "film_end+0:08", "by": "eva" } ] },
+        { "of": "sim:terrace_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 50, "when": [
+          { "on": "wed,fri,sat", "months": "05..09", "from": "sunset+0:10~8", "to": "good_night-0:35~8", "home": true, "by": "eva" } ] },
+        { "of": "sim:porch_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 35, "when": [
+          { "from": "sunset+0:10", "to": "23:00", "by": "rule:porch_dusk" }, { "is": false, "from": "good_night", "to": "end", "by": "routine:good_night" } ] },
+        { "of": "sim:hood onoff.on", "rest": false, "is": true, "year": true, "when": [{ "from": "dinner-0:33~4", "to": "dinner-0:02~3", "by": "mark" }, { "on": "free", "from": "11:41", "to": "12:19", "home": true, "by": "mark" }] },
+        { "of": "sim:cooktop onoff.on", "rest": false, "is": true, "when": [{ "from": "dinner-0:36~4", "to": "dinner-0:04~2", "by": "mark" }, { "on": "free", "from": "11:40", "to": "12:18", "home": true, "by": "mark" }] },
+        { "of": "sim:oven operational_state.state", "rest": "idle", "is": "running", "when": [{ "from": "dinner-0:46~4", "to": "dinner-0:05~3", "chance": 0.45, "by": "mark", "then": ["finished", 14] }] },
+        { "of": "sim:coffee_maker operational_state.state", "rest": "idle", "is": "running", "when": [
+          { "from": "breakfast-0:08~3", "to": "+0:04", "by": "rule:good_morning", "then": ["finished", 6] }, { "on": "free", "from": "13:15~8", "to": "+0:04", "home": true, "by": "eva", "then": ["finished", 6] }] },
+        { "of": "sim:washer operational_state.state", "rest": "idle", "is": "running", "when": [{ "each": "washer", "by": "rule:laundry_sun", "then": ["finished", 35] }] },
+        { "of": "sim:dryer operational_state.state", "rest": "idle", "is": "running", "when": [{ "each": "dryer", "by": "eva", "then": ["finished", 40] }] },
+        { "of": "sim:dishwasher operational_state.state", "rest": "idle", "is": "running", "when": [{ "each": "dishwasher", "by": "eva", "then": ["finished", 50] }] },
+        { "of": "sim:living_tv onoff.on", "rest": false, "is": true, "year": true, "when": [
+          { "from": "film", "to": "film_end", "by": "scene:film_night", "end_by": "eva" }, { "from": "tv", "to": "tv_end", "by": "mark", "end_by": "eva" }] },
+        { "of": "sim:living_tv media_playback.state", "rest": "off", "is": "playing", "when": [
+          { "from": "film", "to": "film_end", "by": "scene:film_night", "end_by": "eva" }, { "from": "tv", "to": "tv_end", "by": "mark", "end_by": "eva" }] },
+        { "of": "sim:living_speaker media_playback.state", "rest": "stopped", "is": "playing", "when": [
+          { "on": "mon,wed,sat", "from": "dinner+0:37~5", "to": "story-0:26~3", "by": "mia" }, { "on": "free", "from": "breakfast+0:20~8", "to": "breakfast+1:15~10", "by": "mark" }] },
+        { "of": "sim:kids_speaker media_playback.state", "rest": "stopped", "is": "playing", "when": [{ "from": "story+0:03~1", "to": "story+0:33~3", "by": "rule:bedtime" }] },
+
+        { "of": "sim:living_shutter window_covering.position", "rest": 100, "is": 0, "when": [
+          { "from": "00:00", "to": "wake+0:04", "end_by": "rule:good_morning" }, { "from": "sunset+0:24~5", "to": "end", "by": "eva" }] },
+        { "of": "sim:kitchen_shutter window_covering.position", "rest": 100, "is": 0, "when": [
+          { "from": "start", "to": "wake+0:04", "by": "routine:good_night", "end_by": "rule:good_morning" }, { "from": "good_night", "to": "end", "by": "routine:good_night" }] },
+        { "of": "sim:kids_shutter window_covering.position", "rest": 100, "is": 0, "when": [
+          { "from": "00:00", "to": "wake+0:06", "end_by": "rule:wake_up" }, { "from": "story-0:02", "to": "end", "by": "rule:bedtime" }, { "from": "film_end+0:04", "to": "end", "by": "eva" }] },
+        { "of": "sim:bedroom_curtains window_covering.position", "rest": 100, "is": 0, "when": [
+          { "from": "start", "to": "wake", "by": "eva", "end_by": "rule:wake_up" }, { "from": "good_night-0:20~5", "to": "end", "by": "eva" }] },
+        { "of": "sim:office_blind window_covering.position", "rest": 100, "is": 35, "when": [{ "months": "04..09", "from": "breakfast+3:00~15", "to": "home+0:30~10" }] },
+        { "of": "sim:skylight_blind window_covering.position", "rest": 100, "is": 0, "when": [{ "from": "00:00", "to": "wake+0:02" }, { "from": "sunset+0:20~5", "to": "end" }] },
+        { "of": "sim:awning window_covering.position", "rest": 0, "is": 80, "when": [{ "months": "05..09", "from": "12:30~20", "to": "17:40~20", "home": true, "dry": true, "by": "eva" }] },
+        { "of": "sim:garage_door window_covering.position", "rest": 0, "is": 100, "when": [
+          { "each": "car_goes", "from": "-0:01:30", "to": "+0:02:20", "by": "mark" }, { "each": "car_comes", "from": "-0:00:50", "to": "+0:02:50", "by": "mark" }] },
+
+        { "of": "sim:front_door contact.open", "rest": false, "is": true, "when": [
+          { "each": "passes", "from": "-0:00:12", "to": "+0:00:35" }] },
+        { "of": "sim:front_door_lock lock.state", "rest": "locked", "is": "unlocked", "when": [
+          { "each": "cleans", "from": "-0:00:25", "to": "+3:00", "by": "tom" },
+          { "each": "arrives", "from": "-0:00:25", "to": "+0:01:10", "by": "who" }, { "each": "leaves", "from": "-0:00:30", "to": "+0:01:12", "by": "who" }] },
+        { "of": "sim:terrace_door contact.open", "rest": false, "is": true, "when": [
+          { "months": "05..09", "from": "breakfast+0:45~10", "to": "breakfast+2:20~20", "home": true, "shut": 5 }, { "months": "05..09", "from": "dinner-1:30~20", "to": "dinner+1:20~15", "home": true, "shut": 5 },
+          { "from": "dinner+0:56~6", "to": "+0:05~2" }] },
+        { "of": "sim:kitchen_window contact.open", "rest": false, "is": true, "when": [{ "from": "dinner+0:12~5", "to": "+0:14~4", "chance": 0.7 }] },
+        { "of": "sim:bedroom_window contact.open", "rest": false, "is": true, "when": [{ "from": "wake+0:16~4", "to": "+0:18~4" }] },
+        { "of": "sim:kids_window contact.open", "rest": false, "is": true, "when": [{ "from": "wake+0:15~3", "to": "+0:16~4" }] },
+        { "of": "downstairs_lights onoff.on", "rest": false, "any": ["sim:living_ceiling", "sim:reading_lamp", "sim:living_strip", "sim:kitchen_lamp", "sim:counter_strip", "sim:hall_lamp", "sim:desk_lamp"] },
+        { "of": "watering flag.on", "rest": false, "is": true, "when": [{ "on": "mon,wed,fri", "from": "05:30", "to": "05:50" }] },
+        { "of": "wake_alarm alarm.state", "rest": "off", "is": "ringing", "when": [{ "on": "work", "from": "06:30", "to": "+0:04~2" }, { "on": "sat", "from": "08:30", "to": "+0:05~2" }] },
+        { "of": "workday workday.today", "rest": false, "is": true, "when": [{ "on": "work", "from": "start", "to": "end" }] },
+        { "of": "tariff choice.option", "rest": "day", "is": "night", "when": [{ "from": "00:00", "to": "05:30", "end_by": "rule:tariff_times" }, { "from": "23:30", "to": "end", "by": "rule:tariff_times" }] },
+        { "of": "mail_waiting onoff.on", "rest": false, "is": true, "when": [{ "on": "work", "from": "11:14~25", "to": "home+0:06~4", "by": "rule:letterbox_mail" }] },
+        { "of": "sim:bedroom_speaker media_playback.state", "rest": "stopped", "is": "playing", "when": [{ "on": "work", "from": "wake+0:01", "to": "+0:24~4", "by": "rule:wake_up", "end_by": "eva" }] },
+        { "of": "sim:letterbox contact.open", "rest": false, "is": true, "when": [{ "on": "work", "from": "11:12~30", "to": "+0:00:15" }, { "on": "work", "from": "home+0:06~4", "to": "+0:00:20" }] },
+        { "of": "sim:alarm alarm_panel.state", "rest": "disarmed", "is": "armed_night", "when": [
+          { "from": "start", "to": "wake-0:02", "by": "routine:good_night", "end_by": "rule:wake_up" }, { "from": "good_night+0:01", "to": "end", "by": "routine:good_night" },
+          { "each": "empty", "from": "+0:01:20", "is": "armed_away", "by": "rule:leaving_home", "end_by": "rule:coming_home" },
+          { "each": "cleans", "from": "-0:00:24", "is": "disarmed", "by": "rule:tom_comes" },
+          { "each": "cleaned", "from": "+0:05:50", "is": "armed_away", "by": "rule:tom_goes", "end_by": "rule:coming_home" }] },
+        { "of": "sim:robot_vacuum vacuum.state", "rest": "docked", "is": "cleaning", "when": [{ "on": "work", "from": "08:47~1", "to": "+0:55~4", "home": false, "by": "rule:vacuum_away", "then": ["returning", 3] }] },
+
+        { "of": "sim:hall_motion occupancy.occupied", "rest": false, "is": true, "when": [
+          { "each": "arrives", "from": "-0:00:05", "to": "+0:02:30" }, { "each": "leaves", "from": "-0:02", "to": "+0:02:15" }, { "each": "cleans", "every": 24, "for": 2 },
+          { "on": "work", "from": "wake+0:16~3", "to": "08:29", "every": 9, "for": 1.2 }, { "from": "dinner-1:10~8", "to": "good_night", "home": true, "every": 21, "for": 1.3 }] },
+        { "of": "sim:landing_motion occupancy.occupied", "rest": false, "is": true, "when": [
+          { "from": "wake+0:01", "to": "wake+0:40", "every": 5, "for": 1.5 }, { "each": "cleans", "every": 33, "for": 2 }, { "from": "story-0:25~2", "to": "story+0:28~3", "every": 8, "for": 1.4 }, { "from": "good_night-0:28~2", "to": "good_night", "every": 6, "for": 1.5 }] },
+        { "of": "sim:bathroom_motion occupancy.occupied", "rest": false, "is": true, "when": [
+          { "from": "wake+0:03~1", "to": "wake+0:29~3", "every": 2, "for": 4 }, { "from": "story-0:21~2", "to": "story-0:05~2", "every": 2, "for": 4 }, { "from": "good_night-0:26~3", "to": "good_night-0:15~2", "every": 2, "for": 4 },
+          { "each": "cleans", "from": "+0:56", "to": "+0:16~3", "every": 1, "for": 5 },
+          { "from": "10:40~60", "to": "+0:04~1", "home": true, "chance": 0.6 }] },
+        { "of": "sim:garage_motion occupancy.occupied", "rest": false, "is": true, "when": [{ "each": "car_goes", "from": "-0:03", "to": "+0:01" }, { "each": "car_comes", "from": "-0:00:30", "to": "+0:04~1" }] },
+        { "of": "sim:living_radar occupancy.occupied", "rest": false, "is": true, "when": [
+          { "from": "dinner+0:34~5", "to": "story-0:22~4" }, { "from": "tv-0:12~5", "to": "tv_end+0:08~4" }, { "from": "16:05~10", "to": "17:35~12", "home": true }, { "each": "living_lit", "to": "dinner-0:12~4" }, { "on": "free", "from": "10:30~20", "to": "11:55~12", "home": true }] },
+        { "of": "sim:cat_tag presence.present", "rest": true, "is": false, "when": [{ "from": "09:10~60", "to": "+2:40~70", "chance": 0.8 }, { "from": "20:40~35", "to": "+1:10~30", "chance": 0.5 }] },
+
+        { "of": "sim:ev_charger ev_charger.state", "rest": "suspended_by_charger", "is": "charging", "when": [{ "each": "charging" }, { "each": "car_away", "is": "available" }] },
+        { "of": "sim:ev_charger ev_charger.plugged", "rest": true, "is": false, "when": [{ "each": "car_away" }] },
+        { "of": "sim:car vehicle.charging", "rest": "plugged", "is": "charging", "when": [{ "each": "charging" }, { "each": "car_away", "is": "disconnected" }] },
+        { "of": "sim:irrigation valve.state", "rest": "closed", "is": "open", "when": [{ "each": "garden_water" }] },
+        { "of": "sim:living_thermostat thermostat.setpoint", "rest": 21.5, "is": 19.5, "when": [
+          { "from": "start", "to": "wake-0:10", "by": "routine:good_night", "end_by": "rule:good_morning" }, { "from": "good_night", "to": "end", "by": "routine:good_night" }, { "each": "empty", "from": "+0:01", "is": 18.5, "by": "rule:leaving_home", "end_by": "rule:coming_home" }] },
+        { "of": "sim:living_purifier onoff.on", "rest": true, "when": [], "year": true },
+        { "of": "sim:dns_filter onoff.on", "rest": true, "when": [], "year": true }
+      ]
+    },
+    {
+      "home": "grandma",
+      "house": "flat",
+      "days": 60,
+      "meters": [
+        { "of": "sim:gm_kettle energy_meter.imported", "what": ["kettle"] },
+        { "of": "sim:gm_tv energy_meter.imported", "what": ["tv"] },
+        { "of": "sim:gm_cooktop energy_meter.imported", "what": ["cooking"] }
+      ],
+      "rooms": {
+        "living_room": [{ "who": ["vera"], "when": [{ "from": "breakfast+0:40~10", "to": "noon-0:40~10" }, { "from": "noon+0:50~10", "to": "dinner-0:35~8" }, { "from": "tv", "to": "tv_end+0:05~3" }] }],
+        "kitchen": [{ "who": ["vera"], "when": [{ "from": "breakfast-0:04~2", "to": "breakfast+0:38~6" }, { "from": "noon-0:36~6", "to": "noon+0:42~6" }, { "from": "dinner-0:30~5", "to": "dinner+0:36~5" }] }],
+        "bedroom": [{ "who": ["vera"], "when": [{ "from": "start", "to": "wake+0:06~2" }, { "from": "good_night", "to": "end" }] }],
+        "bathroom": [{ "who": ["vera"], "when": [{ "from": "wake+0:07~2", "to": "wake+0:26~3" }, { "from": "good_night-0:19~3", "to": "good_night-0:05~2" }] }]
+      },
+      "numbers": [
+        { "of": "sim:gm_kettle power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "kettle": 1 } } },
+        { "of": "sim:gm_tv power_measurement.power", "every": 5, "like": { "power": { "tv": 1 } } },
+        { "of": "sim:gm_cooktop power_measurement.power", "every": 5, "like": { "power": { "cooking": 1 } } },
+        { "of": "sim:gm_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "living_room", "set": 22.6, "night": 21.4, "away": 22.2, "sun": 0.7 } }, "noise": 0.08 },
+        { "of": "sim:gm_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "living_room", "base": 44 } }, "noise": 0.4 },
+        { "of": "sim:gm_radiator temperature_measurement.temperature", "like": { "room": { "room": "living_room", "set": 22.5, "night": 21.3, "away": 22.1, "sun": 0.6 } }, "noise": 0.05 },
+        { "of": "sim:gm_bath_climate temperature_measurement.temperature", "every": 15, "like": { "room": { "room": "bathroom", "set": 23, "night": 22, "away": 22.6 } }, "noise": 0.1 },
+        { "of": "sim:gm_bath_climate humidity_measurement.humidity", "like": { "humidity": { "room": "bathroom", "base": 47, "shower": 24 } }, "noise": 0.6, "max": 85 },
+        { "of": "sim:gm_motion illuminance_measurement.illuminance", "every": 15, "like": { "light": { "room": "bedroom", "window": 180, "lamp": 20 } }, "min": 0 },
+        { "of": "sim:gm_front_door battery.level", "every": 60, "like": { "drain": 1.2 }, "max": 100 },
+        { "of": "sim:gm_lock battery.level", "every": 60, "like": { "drain": 2.4 }, "max": 100 }
+      ],
+      "others": [
+        { "value": "battery.level", "every": 360, "like": { "drain": 1.1 }, "max": 100 },
+        { "value": "signal.strength", "every": 180, "like": { "drain": 0 }, "noise": 2.5 },
+        { "value": "signal.quality", "every": 180, "like": { "drain": 0 }, "noise": 4, "min": 0, "max": 100 },
+        { "value": "thermostat.setpoint", "every": 720, "like": { "drain": 0 } }
+      ],
+      "states": [
+        { "of": "sim:gm_ceiling onoff.on", "rest": false, "is": true, "level": 70, "when": [
+          { "from": "wake+0:04~3", "to": "breakfast+0:45~8", "dark": true, "by": "vera" }, { "each": "living_lit", "by": "vera" }] },
+        { "of": "sim:gm_reading onoff.on", "rest": false, "is": true, "level": 45, "when": [{ "each": "reading_lit", "by": "vera" }] },
+        { "of": "sim:gm_night_light onoff.on", "rest": false, "is": true, "level": 15, "when": [{ "from": "start", "to": "wake+0:08~3", "by": "rule:night_path" }, { "from": "good_night-0:10~3", "to": "end", "by": "vera" }] },
+        { "of": "sim:gm_tv onoff.on", "rest": false, "is": true, "when": [{ "from": "tv", "to": "tv_end", "by": "vera" }, { "from": "noon+1:00~10", "to": "noon+1:50~12", "chance": 0.5, "by": "vera" }] },
+        { "of": "sim:gm_tv media_playback.state", "rest": "off", "is": "playing", "when": [{ "from": "tv", "to": "tv_end", "by": "vera" }, { "from": "noon+1:00~10", "to": "noon+1:50~12", "chance": 0.5, "by": "vera" }] },
+        { "of": "sim:gm_cooktop onoff.on", "rest": false, "is": true, "when": [{ "from": "noon-0:34~5", "to": "noon-0:02~2", "by": "vera" }, { "from": "dinner-0:22~4", "to": "dinner-0:03~2", "chance": 0.6, "by": "vera" }] },
+        { "of": "sim:gm_blind window_covering.position", "rest": 100, "is": 0, "when": [{ "from": "start", "to": "wake+0:09~3", "end_by": "vera" }, { "from": "sunset+0:25~8", "to": "end", "by": "vera" }] },
+        { "of": "sim:gm_front_door contact.open", "rest": false, "is": true, "when": [{ "each": "passes", "from": "-0:00:10", "to": "+0:00:40" }] },
+        { "of": "sim:gm_lock lock.state", "rest": "locked", "is": "unlocked", "when": [{ "each": "arrives", "from": "-0:00:20", "to": "+0:01:30", "by": "vera" }, { "each": "leaves", "from": "-0:00:40", "to": "+0:01:25", "by": "vera" }] },
+        { "of": "sim:gm_door contact.open", "rest": false, "is": true, "when": [{ "from": "breakfast+0:50~10", "to": "+0:12~4", "home": true, "shut": 5 }, { "months": "05..09", "from": "noon+0:55~10", "to": "noon+3:10~20", "home": true, "shut": 5 }] },
+        { "of": "sim:gm_radar occupancy.occupied", "rest": false, "is": true, "when": [
+          { "from": "breakfast+0:40~5", "to": "noon-0:40~5", "home": true, "every": 14, "for": 42 }, { "from": "noon+0:50~5", "to": "dinner-0:35~4", "home": true, "every": 11, "for": 55 }, { "from": "tv", "to": "tv_end+0:05~3" }] },
+        { "of": "sim:gm_motion occupancy.occupied", "rest": false, "is": true, "when": [
+          { "from": "wake", "to": "wake+0:09~2", "every": 2, "for": 2 }, { "from": "03:20~50", "to": "+0:02", "chance": 0.7 }, { "from": "good_night-0:06~2", "to": "good_night+0:06~2", "every": 2, "for": 2 }, { "from": "11:00~80", "to": "+0:02", "home": true }] }
+      ]
+    },
+    {
+      "home": "cabin",
+      "house": "cabin",
+      "days": 80,
+      "meters": [{ "of": "sim:cb_meter energy_meter.imported", "what": ["home"] }],
+      "rooms": {
+        "main_room": [{ "who": ["eva", "mark", "mia", "leo"], "when": [{ "from": "breakfast-0:20", "to": "breakfast+1:30~15" }, { "from": "dinner-1:30~15", "to": "good_night" }] }],
+        "bedroom": [{ "who": ["eva", "mark"], "when": [{ "from": "start", "to": "wake+0:10~4" }, { "from": "good_night", "to": "end" }] }]
+      },
+      "numbers": [
+        { "of": "sim:cb_meter power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "home": 1 } } },
+        { "of": "sim:cb_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "main_room", "set": 20.5, "night": 17.5, "away": 8, "sun": 0.5, "heats": 3.5, "keeps": 26, "before": 4 } }, "noise": 0.08 },
+        { "of": "sim:cb_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "main_room", "base": 60 } }, "noise": 0.4 },
+        { "of": "sim:cb_heater temperature_measurement.temperature", "like": { "room": { "room": "main_room", "set": 20.5, "night": 17.5, "away": 8, "sun": 0.4, "heats": 3.5, "keeps": 26, "before": 4 } }, "noise": 0.05 },
+        { "of": "sim:cb_bed_climate temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "bedroom", "set": 18, "night": 17, "away": 7, "sun": 0.3, "heats": 2.8, "keeps": 24, "before": 4 } }, "noise": 0.07 },
+        { "of": "sim:cb_bed_climate humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "bedroom", "base": 64 } }, "noise": 0.4 },
+        { "of": "sim:cb_radiator temperature_measurement.temperature", "every": 15, "like": { "room": { "room": "bedroom", "set": 18, "night": 17, "away": 7, "sun": 0.2, "heats": 2.8, "keeps": 24, "before": 4 } }, "noise": 0.05 },
+        { "of": "sim:cb_weather/now weather.temperature", "keep": "long", "every": 30, "like": { "weather": { "what": "outdoor" } } },
+        { "of": "sim:cb_weather/now weather.humidity", "every": 30, "like": { "weather": { "what": "humidity" } }, "max": 100 },
+        { "of": "sim:cb_weather/now weather.cloud_cover", "every": 30, "like": { "weather": { "what": "cloud" } }, "min": 0, "max": 100 },
+        { "of": "sim:cb_weather/now weather.wind_speed", "every": 30, "like": { "weather": { "what": "wind" } }, "min": 0 },
+        { "of": "sim:cb_weather/now weather.pressure", "every": 30, "like": { "weather": { "what": "pressure" } } },
+        { "of": "sim:cb_lock battery.level", "every": 60, "like": { "drain": 1.6 }, "max": 100 },
+        { "of": "sim:cb_door battery.level", "every": 60, "like": { "drain": 1 }, "max": 100 }
+      ],
+      "others": [
+        { "value": "battery.level", "every": 360, "like": { "drain": 1.1 }, "max": 100 },
+        { "value": "signal.strength", "every": 180, "like": { "drain": 0 }, "noise": 2.5 },
+        { "value": "signal.quality", "every": 180, "like": { "drain": 0 }, "noise": 4, "min": 0, "max": 100 },
+        { "value": "thermostat.setpoint", "every": 720, "like": { "drain": 0 } }
+      ],
+      "states": [
+        { "of": "sim:cb_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 80, "when": [{ "from": "breakfast-0:20~5", "to": "breakfast+0:30~8", "dark": true, "by": "mark" }, { "each": "living_lit", "by": "who", "end_by": "who" }] },
+        { "of": "sim:cb_strip onoff.on", "rest": false, "is": true, "year": true, "level": 50, "when": [{ "from": "dinner-0:40~10", "to": "good_night-0:05~3", "by": "mia", "end_by": "eva" }] },
+        { "of": "sim:cb_bed_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 40, "when": [{ "from": "good_night-0:10~4", "to": "good_night+0:25~8", "by": "eva" }] },
+        { "of": "sim:cb_porch_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 60, "when": [{ "each": "passes", "from": "-0:02", "to": "+0:12~3", "dark": true, "by": "mark" }] },
+        { "of": "sim:cb_door contact.open", "rest": false, "is": true, "when": [{ "each": "passes", "from": "-0:00:15", "to": "+0:01:30" }, { "from": "breakfast+1:18~8", "to": "+0:03~1", "home": true }] },
+        { "of": "sim:cb_lock lock.state", "rest": "locked", "is": "unlocked", "when": [{ "each": "arrives", "from": "-0:00:30", "to": "+0:20~5", "by": "mark" }, { "each": "leaves", "from": "-0:05~2", "to": "+0:10~1", "by": "mark" }, { "from": "breakfast+1:05", "to": "breakfast+2:10", "home": true, "by": "mark" }] },
+        { "of": "sim:cb_motion occupancy.occupied", "rest": false, "is": true, "when": [{ "each": "passes", "from": "-0:01", "to": "+0:06~2" }, { "from": "13:40~200", "to": "+0:01", "home": false, "chance": 0.35 }] },
+        { "of": "sim:cb_speaker media_playback.state", "rest": "stopped", "is": "playing", "when": [{ "from": "dinner+0:35~10", "to": "good_night-0:30~10", "by": "mark" }] }
+      ]
+    },
+    {
+      "home": "studio",
+      "house": "studio",
+      "days": 45,
+      "meters": [
+        { "of": "sim:st_meter energy_meter.imported", "what": ["home"] },
+        { "of": "sim:st_desk_1 energy_meter.imported", "what": ["desk"] },
+        { "of": "sim:st_desk_2 energy_meter.imported", "what": ["desk_two"] },
+        { "of": "sim:st_screen energy_meter.imported", "what": ["tv"] },
+        { "of": "sim:st_coffee energy_meter.imported", "what": ["coffee"] },
+        { "of": "sim:st_fridge energy_meter.imported", "what": ["fridge"] }
+      ],
+      "rooms": {
+        "work_room": [{ "who": ["eva"], "when": [{ "from": "start", "to": "end" }] }],
+        "meeting_room": [{ "who": ["eva"], "when": [{ "on": "mon,tue,thu", "from": "breakfast+0:22~5", "to": "breakfast+1:18~10" }] }]
+      },
+      "numbers": [
+        { "of": "sim:st_meter power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "home": 1 } } },
+        { "of": "sim:st_desk_1 power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "desk": 1 } } },
+        { "of": "sim:st_desk_2 power_measurement.power", "every": 5, "keep": "long", "like": { "power": { "desk_two": 1 } } },
+        { "of": "sim:st_screen power_measurement.power", "every": 5, "like": { "power": { "tv": 1 } } },
+        { "of": "sim:st_coffee power_measurement.power", "every": 5, "like": { "power": { "coffee": 1 } } },
+        { "of": "sim:st_fridge power_measurement.power", "every": 5, "like": { "power": { "fridge": 1 } } },
+        { "of": "sim:st_air temperature_measurement.temperature", "keep": "long", "like": { "room": { "room": "work_room", "set": 21.4, "night": 18, "away": 17.6, "sun": 0.7, "before": 1 } }, "noise": 0.08 },
+        { "of": "sim:st_air humidity_measurement.humidity", "every": 15, "like": { "humidity": { "room": "work_room", "base": 41 } }, "noise": 0.4 },
+        { "of": "sim:st_air co2_measurement.co2", "like": { "co2": { "room": "work_room", "each": 640, "airs": 0.8 } }, "noise": 9, "min": 405 },
+        { "of": "sim:st_meet_air temperature_measurement.temperature", "every": 15, "like": { "room": { "room": "meeting_room", "set": 21, "night": 17.8, "away": 17.4, "sun": 0.3, "before": 1 } }, "noise": 0.08 },
+        { "of": "sim:st_meet_air co2_measurement.co2", "like": { "co2": { "room": "meeting_room", "each": 1500, "airs": 1.1 } }, "noise": 9, "min": 405 },
+        { "of": "sim:st_switch power_measurement.power", "every": 15, "like": { "busy": { "rest": 24, "person": 0, "film": 0 } } },
+        { "of": "sim:st_ap network_clients.count", "every": 15, "like": { "busy": { "rest": 5, "person": 3, "film": 0 } } },
+        { "of": "sim:st_door battery.level", "every": 60, "like": { "drain": 1.3 }, "max": 100 }
+      ],
+      "others": [
+        { "value": "battery.level", "every": 360, "like": { "drain": 1.1 }, "max": 100 },
+        { "value": "signal.strength", "every": 180, "like": { "drain": 0 }, "noise": 2.5 },
+        { "value": "signal.quality", "every": 180, "like": { "drain": 0 }, "noise": 4, "min": 0, "max": 100 },
+        { "value": "thermostat.setpoint", "every": 720, "like": { "drain": 0 } }
+      ],
+      "states": [
+        { "of": "studio_hours flag.on", "rest": false, "is": true, "when": [{ "on": "work", "from": "08:00", "to": "18:00" }] },
+        { "of": "sim:st_desk_1 onoff.on", "rest": false, "is": true, "when": [{ "from": "wake+0:03~1", "to": "good_night", "by": "eva", "end_by": "rule:studio_all_off" }] },
+        { "of": "sim:st_desk_2 onoff.on", "rest": false, "is": true, "when": [{ "from": "wake+0:03~1", "to": "good_night", "by": "eva", "end_by": "rule:studio_all_off" }] },
+        { "of": "sim:st_ceiling onoff.on", "rest": false, "is": true, "year": true, "level": 85, "when": [{ "from": "wake~3", "to": "good_night", "by": "eva" }] },
+        { "of": "sim:st_meet_lamp onoff.on", "rest": false, "is": true, "year": true, "level": 75, "when": [{ "on": "mon,tue,thu", "from": "breakfast+0:21~4", "to": "breakfast+1:19~8", "by": "eva" }] },
+        { "of": "sim:st_screen onoff.on", "rest": false, "is": true, "year": true, "when": [{ "on": "mon,tue,thu", "from": "breakfast+0:24~4", "to": "breakfast+1:15~8", "by": "eva" }] },
+        { "of": "sim:st_coffee operational_state.state", "rest": "idle", "is": "running", "when": [{ "from": "wake+0:08~3", "to": "+0:04", "by": "eva", "then": ["finished", 6] }, { "from": "noon+0:25~10", "to": "+0:04", "then": ["finished", 6] }] },
+        { "of": "sim:st_door contact.open", "rest": false, "is": true, "when": [{ "from": "wake-0:01", "to": "+0:00:50" }, { "from": "noon+0:03~2", "to": "+0:00:40" }, { "from": "good_night-0:01", "to": "+0:00:50" }] },
+        { "of": "sim:st_lock lock.state", "rest": "locked", "is": "unlocked", "when": [{ "from": "wake-0:01:20", "to": "good_night+0:00:30", "by": "eva" }] },
+        { "of": "sim:st_window contact.open", "rest": false, "is": true, "when": [{ "from": "breakfast+1:22~6", "to": "+0:12~3" }, { "from": "noon+1:30~20", "to": "+0:10~3", "chance": 0.6 }] },
+        { "of": "sim:st_motion occupancy.occupied", "rest": false, "is": true, "when": [{ "from": "wake", "to": "good_night", "every": 9, "for": 16 }] },
+        { "of": "sim:st_meet_radar occupancy.occupied", "rest": false, "is": true, "when": [{ "on": "mon,tue,thu", "from": "breakfast+0:22~4", "to": "breakfast+1:18~8" }] },
+        { "of": "sim:st_blind window_covering.position", "rest": 0, "is": 100, "when": [{ "from": "wake+0:02~1", "to": "good_night", "by": "eva" }] }
+      ]
+    }
+  ]
+}

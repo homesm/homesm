@@ -1,0 +1,222 @@
+/* The Homes page of Multihome, and the home switcher's list (loaded with them). */
+
+.homes-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-4);
+  align-items: start;
+}
+@media (min-width: 700px) {
+  .homes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+.home-card {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+.home-card.is-current {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.home-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+  font: inherit;
+  cursor: pointer;
+}
+.home-card-main:hover {
+  background: var(--surface-3);
+}
+.home-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+.home-card-titles {
+  flex: 1;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+}
+.home-card-name {
+  min-inline-size: 0;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  overflow-wrap: anywhere;
+}
+.home-card.is-away .home-card-name {
+  color: var(--text-2);
+}
+.home-card-line {
+  margin: 0;
+}
+.home-card-warn {
+  color: var(--warn-text);
+}
+.home-card-nets,
+.home-card-attention {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+.home-card-nets li,
+.home-card-attention li {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+}
+.home-card-nets li.is-warn,
+.home-card-attention li {
+  color: var(--warn-text);
+}
+.home-card-attention li.is-alarm {
+  color: var(--danger-text);
+  font-weight: var(--fw-semibold);
+}
+.home-card-attention li.muted {
+  color: var(--text-3);
+}
+.home-card-when {
+  margin: 0;
+}
+.home-card {
+  position: relative;
+}
+.home-card-foot {
+  position: absolute;
+  inset-block-end: var(--s-2);
+  inset-inline-end: var(--s-2);
+}
+.home-card-ok {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  color: var(--ok-text);
+}
+.home-details {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s-1) var(--s-3);
+  margin: 0;
+}
+.home-details dt {
+  color: var(--text-2);
+}
+.home-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.homes-menu {
+  display: flex;
+  flex-direction: column;
+}
+.homes-menu-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px var(--s-2);
+  min-block-size: var(--tap);
+  padding: var(--s-2) var(--s-3);
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: inherit;
+  text-align: start;
+}
+.homes-menu-item:hover {
+  background: var(--surface-3);
+}
+.homes-menu-item[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.homes-menu-name {
+  font-weight: var(--fw-medium);
+}
+.homes-menu-sub {
+  flex: 1;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+.homes-code {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: var(--fs-2xl);
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--surface-3);
+  user-select: all;
+}
+
+/* "Your other homes", folded below a picker's devices. */
+.other-homes {
+  border-block-start: 1px solid var(--border);
+  padding-block-start: var(--s-2);
+}
+.other-homes > summary {
+  cursor: pointer;
+  min-block-size: var(--tap);
+  display: flex;
+  align-items: center;
+}
+.pick-home {
+  margin: var(--s-2) 0 0;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+/* Its choices where the editor's picker styles are not loaded (the card gallery). */
+.other-homes .pick-list {
+  display: flex;
+  flex-direction: column;
+}
+.other-homes .pick-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px var(--s-2);
+  min-block-size: var(--tap);
+  padding: var(--s-2) var(--s-3);
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: inherit;
+  text-align: start;
+}
+.other-homes .pick-item:hover {
+  background: var(--surface-3);
+}
+.other-homes .pick-label {
+  font-weight: var(--fw-medium);
+}
+.other-homes .pick-sub {
+  flex: 1;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+/* The homes of this installation: on a phone what can be done with one stands under its name. */
+@media (max-width: 599px) {
+  .homes-here .row {
+    flex-wrap: wrap;
+  }
+  .homes-here .row-end {
+    flex-basis: 100%;
+    justify-content: flex-start;
+  }
+}

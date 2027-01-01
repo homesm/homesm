@@ -1,0 +1,244 @@
+# The holidays of Ghana, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Ghana
+# - https://web.archive.org/web/20260418042037/https://ghalii.org/akn/gh/act/2001/601/eng@2001-06-01
+# - https://archive.org/details/public-holidays-amendment-act_2002
+# - https://archive.org/details/public-holidays-amendment-act_2019
+# - https://web.archive.org/web/20260730221237/https://repository.parliament.gh/server/api/core/bitstreams/7c2b97d5-a492-43e3-9fb0-999c7a7aadbd/content
+# - https://web.archive.org/web/20260413024626/https://www.mint.gov.gh/declaration-of-monday-7th-december-2020-as-public-holiday-by-substitution-of-the-4th-december-2020-holiday-farmers-day/
+# - https://web.archive.org/web/20250915194425/https://www.mint.gov.gh/statutory-public-holidays/
+# - https://web.archive.org/web/20260526175503/https://www.mint.gov.gh/statutory-public-holidays/
+# - https://web.archive.org/web/20260207014840/https://www.mint.gov.gh/declaration-of-monday-26th-june-2017-as-a-public-holiday/
+# - https://web.archive.org/web/20260421162520/https://www.mint.gov.gh/declaration-of-friday-1st-september-2017-as-a-public-holiday/
+# - https://web.archive.org/web/20260217002901/https://www.mint.gov.gh/declaration-of-friday-15th-june-2018-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260410123822/https://www.mint.gov.gh/declaration-of-tuesday-21st-august-2018-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260421175024/https://www.mint.gov.gh/declaration-of-wednesday-5th-june-2019-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260412234950/https://www.mint.gov.gh/declaration-of-monday-12th-august-2019-as-a-public-holiday/
+# - https://web.archive.org/web/20260419235525/https://www.mint.gov.gh/declaration-of-monday-25th-may-2020-as-a-public-holiday/
+# - https://web.archive.org/web/20260412234522/https://www.mint.gov.gh/declaration-of-friday-july-31-2020-as-public-holiday-eid-al-adha/
+# - https://web.archive.org/web/20260413104455/https://www.mint.gov.gh/declaration-of-thursday-13th-may-2021-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260413031358/https://www.mint.gov.gh/declaration-of-tuesday-20th-july-2021-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260519094152/https://www.mint.gov.gh/declaration-of-tuesday-3rd-may-2022-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260519103218/https://www.mint.gov.gh/declaration-of-monday-11th-july-2022-as-a-public-holiday/
+# - https://web.archive.org/web/20260511210513/https://www.mint.gov.gh/declaration-of-monday-24th-april-2023-as-a-public-holiday/
+# - https://web.archive.org/web/20260216224230/https://www.mint.gov.gh/declaration-of-wednesday-28th-june-2023-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260216233856/https://www.mint.gov.gh/declaration-of-thursday-11th-april-2024-as-a-statutory-public-holiday/
+# - https://web.archive.org/web/20260511204439/https://www.mint.gov.gh/declaration-of-monday-17th-june-2024-as-a-public-holiday/
+# - https://web.archive.org/web/20260413113948/https://www.mint.gov.gh/declaration-of-friday-6th-june-2025-as-a-public-holiday/
+
+format = 1
+country = "GH"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20260730221237/https://repository.parliament.gh/server/api/core/bitstreams/7c2b97d5-a492-43e3-9fb0-999c7a7aadbd/content"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GH"
+name = { en = "Ghana" }
+since = 2002-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "01-07"
+kind = "public"
+name = { en = "Constitution Day" }
+since = 2019-01-01
+
+[[day]]
+id = "independence_day"
+rule = "03-06"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "eid_ul_fitr"
+rule = "table"
+dates = { 2002 = "12-05", 2003 = "11-25", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "10-13", 2008 = "10-01", 2009 = "09-20", 2010 = "09-10", 2011 = "08-30", 2012 = "08-19", 2013 = "08-08", 2014 = "07-28", 2015 = "07-17", 2016 = "07-06", 2017 = "06-26", 2018 = "06-15", 2019 = "06-05", 2020 = "05-24", 2021 = "05-13", 2022 = "05-03", 2023 = "04-22", 2024 = "04-11", 2025 = "03-30", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Eid-ul-Fitr" }
+
+[[day]]
+id = "shaqq_day"
+rule = "table"
+dates = { 2026 = "03-21", 2027 = "03-10", 2028 = "02-27", 2029 = "02-15", 2030 = "02-05", 2031 = "01-25", 2032 = "01-15", 2033 = "01-03", 2034 = "12-13", 2035 = "12-02", 2036 = "11-20", 2037 = "11-09", 2038 = "10-30", 2039 = "10-20", 2040 = "10-08", 2041 = "09-27", 2042 = "09-16", 2043 = "09-05", 2044 = "08-25", 2045 = "08-15", 2046 = "08-04", 2047 = "07-25", 2048 = "07-13", 2049 = "07-02", 2050 = "06-21" }
+estimated = [2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Shaqq Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day" }
+since = 2026-01-01
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Workers' Day" }
+until = 2025-12-31
+
+[[day]]
+id = "eid_ul_adha"
+rule = "table"
+dates = { 2002 = "02-22", 2003 = "02-11", 2004 = "02-01", 2005 = "01-21", 2006 = "01-10", 2007 = "12-20", 2008 = "12-08", 2009 = "11-27", 2010 = "11-16", 2011 = "11-06", 2012 = "10-26", 2013 = "10-15", 2014 = "10-04", 2015 = "09-23", 2016 = "09-11", 2017 = "09-01", 2018 = "08-21", 2019 = "08-11", 2020 = "07-31", 2021 = "07-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Eid-ul-Adha" }
+
+[[day]]
+id = "african_union_day"
+rule = "05-25"
+kind = "public"
+name = { en = "African Union Day" }
+until = 2019-12-31
+
+[[day]]
+id = "republic_day"
+rule = "07-01"
+dates = { 2019 = false, 2020 = false, 2021 = false, 2022 = false, 2023 = false, 2024 = false }
+kind = "public"
+name = { en = "Republic Day" }
+
+[[day]]
+id = "founders_day_2"
+rule = "08-04"
+kind = "public"
+name = { en = "Founders' Day" }
+since = 2019-01-01
+until = 2024-12-31
+
+[[day]]
+id = "founders_day"
+rule = "09-21"
+dates = { 2019 = false, 2020 = false, 2021 = false, 2022 = false, 2023 = false, 2024 = false }
+kind = "public"
+name = { en = "Founder's Day" }
+since = 2009-01-01
+
+[[day]]
+id = "kwame_nkrumah_memorial_day"
+rule = "09-21"
+kind = "public"
+name = { en = "Kwame Nkrumah Memorial Day" }
+since = 2019-01-01
+until = 2024-12-31
+
+[[day]]
+id = "farmers_day"
+rule = "1st fri in dec"
+dates = { 2020 = "12-07" }
+kind = "public"
+name = { en = "Farmers' Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "eid_ul_adha_2"
+rule = "table"
+dates = { 2006 = "12-31", 2039 = "12-26" }
+estimated = [2006, 2039]
+kind = "public"
+name = { en = "Eid-ul-Adha" }
+
+[[day]]
+id = "eid_ul_fitr_2"
+rule = "table"
+dates = { 2033 = "12-23" }
+estimated = [2033]
+kind = "public"
+name = { en = "Eid-ul-Fitr" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2017 = "07-03", 2018 = "07-02", 2019 = "08-05", 2020 = "05-25", 2021 = "03-08", 2022 = "01-03", 2023 = "01-02", 2024 = "01-08", 2025 = "03-31", 2026 = "01-09" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_2"
+rule = "table"
+dates = { 2019 = "08-12", 2020 = "12-28", 2021 = "05-03", 2022 = "03-07", 2023 = "01-09", 2024 = "06-17", 2025 = "04-01", 2026 = "07-03" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_3"
+rule = "table"
+dates = { 2019 = "09-23", 2021 = "12-27", 2022 = "05-02", 2023 = "04-24", 2024 = "08-05", 2025 = "07-04", 2026 = "12-28" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_4"
+rule = "table"
+dates = { 2021 = "12-28", 2022 = "07-11", 2024 = "09-23", 2025 = "09-22" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_5"
+rule = "table"
+dates = { 2022 = "12-27" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "shaqq_day_2"
+rule = "table"
+dates = { 2033 = "12-24" }
+estimated = [2033]
+kind = "public"
+name = { en = "Shaqq Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

@@ -1,0 +1,7 @@
+Package: homesm
+Version: 1.0.0-1
+Architecture: riscv64
+Maintainer: HomeSM (https://github.com/homesm/homesm)
+Description: HomeSM, a smart home that runs on your hub: devices, rules, history and its own web UI on port 8090
+Priority: optional
+Required-OS-Version: 1.0.0

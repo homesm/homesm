@@ -1,0 +1,42 @@
+# Four times a day and by hand: looks whether zeesm, zwsm, mtsm, thsm or tssm
+# has released a newer beta or stable version than subsystems.lock names, and
+# opens a pull request with the new entries, or brings the open one up to date.
+# What a subsystem merged after one waits for the next. Each program is
+# fetched, held against the sums published with it, and its provenance proves
+# that the organisation's release workflow built it from the subsystem's
+# repository. The pull request is checked and merged like any other; GitHub
+# waits for a person's word before it runs the check of one a workflow opened.
+# docs/development/ci.md, "How a subsystem's release reaches the lock file"
+name: subsystems
+
+on:
+  schedule:
+    - cron: "13 1,7,13,19 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: subsystems
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: newer versions into the lock file
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    # The branch and its pull request, nothing on `main`.
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Take over what is newer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/subsystems.mjs

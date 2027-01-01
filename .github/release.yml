@@ -1,0 +1,7 @@
+# What GitHub's release notes leave out. They are the titles of the pull
+# requests merged since the release before, and a home shows them before an
+# update: a pull request that changes nothing for the people of a home has the
+# label `internal`. The dependency bot labels its own `dependencies`.
+changelog:
+  exclude:
+    labels: [internal, dependencies]

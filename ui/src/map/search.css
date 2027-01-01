@@ -1,0 +1,52 @@
+/* The address search above the home's map and the actions under it
+ * (pages/settings/Where.tsx). */
+
+.map-search {
+  display: flex;
+  gap: var(--s-2);
+  align-items: flex-end;
+}
+
+.map-search > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.map-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+
+.map-result {
+  display: block;
+  width: 100%;
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-3);
+  text-align: left;
+  background: var(--surface);
+  color: var(--text);
+  border: none;
+  border-bottom: 1px solid var(--border);
+  font: inherit;
+  cursor: pointer;
+}
+
+.map-results li:last-child .map-result {
+  border-bottom: none;
+}
+
+.map-result:hover,
+.map-result:focus-visible {
+  background: var(--surface-2);
+}
+
+.place-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-4);
+}

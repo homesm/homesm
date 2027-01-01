@@ -1,0 +1,28 @@
+# HomeSM as a systemd service. Install the program to /opt/homesm, then:
+#   useradd --system --home /var/lib/homesm --shell /usr/sbin/nologin homesm
+#   cp homesm.service homesm-phones.service /etc/systemd/system/
+#   systemctl enable --now homesm-phones homesm
+# The phones module runs as its own unit (homesm-phones.service) with an
+# ambient CAP_NET_RAW, which the core must not hold; the core connects to it
+# (--service-module phones below). Without that unit, drop the option and the
+# core runs phones itself in its reduced mode.
+[Unit]
+Description=HomeSM home automation (core and modules)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=homesm
+Group=homesm
+SupplementaryGroups=dialout
+StateDirectory=homesm
+ExecStart=/opt/homesm/homesm core --data /var/lib/homesm --ui /opt/homesm/ui --listen 0.0.0.0:8080 --service-module phones
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

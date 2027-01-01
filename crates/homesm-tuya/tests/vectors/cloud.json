@@ -1,0 +1,10 @@
+{
+  "rid": "8a6f1c2e-0b7d-4c5e-9f3a-1b2c3d4e5f60",
+  "rt": "refresh-token-1",
+  "hashKey": "e36ad45896de6f1d92b864c95e3dfdb2",
+  "secret": "f6bb2f698d15dcd1",
+  "nonce": "ABCDEFGHJKMN",
+  "body": "{\"commands\":[{\"code\":\"switch_1\",\"value\":true}]}",
+  "enc": "QUJDREVGR0hKS01OYBoLhKlMlmlCTbnuTZI2NOpxGwb/Hh19O4y++knwW0TjN24PuWEQWGC3ecDtxxkGerzFWBuQ/79izf0Pj8wb",
+  "sign": "b0201b61e10e0600e98bf24d2f796fd090e1e26f5b87cfa0eae7ca07501cca65"
+}

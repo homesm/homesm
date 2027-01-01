@@ -1,0 +1,161 @@
+# The holidays of Togo, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Togo
+# - https://web.archive.org/web/20250507123116/https://www.timeanddate.com/holidays/togo/
+# - https://web.archive.org/web/20250507123425/https://www.goethe.de/ins/tg/fr/ueb/fer.html
+# - https://web.archive.org/web/20250507123619/https://www.republiquetogolaise.com/politique/2309-3579-23-septembre-le-togo-rend-hommage-a-ses-martyrs
+# - https://web.archive.org/web/20250507123840/https://islam.zmo.de/s/westafrica/item/25841#?xywh=-405,-94,2376,1868
+# - https://en.wikipedia.org/wiki/1986_Togolese_coup_attempt
+# - https://web.archive.org/web/20250507131725/https://www.rfi.fr/fr/afrique/20140112-togo-le-13-janvier-est-plus-jour-fete
+# - https://web.archive.org/web/20250507124528/https://islam.zmo.de/s/afrique_ouest/item/25800#?xywh=-1641,0,4303,2363
+# - https://web.archive.org/web/20231202052731/https://www.holidayscalendar.com/event/anniversary-of-the-failed-attack-on-lome/
+# - https://web.archive.org/web/20150825071241/https://www.republicoftogo.com/toutes-les-rubriques/societe/le-mois-du-jeune-debute-le-18-juin
+# - https://web.archive.org/web/20250507125256/https://www.republicoftogo.com/toutes-les-rubriques/societe/le-ramadan-debute-le-6-juin
+# - https://web.archive.org/web/20250507125353/https://www.tf1info.fr/societe/le-ramadan-2017-1438-commence-le-samedi-27-mai-comment-la-date-du-debut-du-jeune-est-elle-fixee-1512235.html
+# - https://web.archive.org/web/20250507125622/https://www.republicoftogo.com/toutes-les-rubriques/societe/debut-du-ramadan-demain
+# - https://web.archive.org/web/20250507130404/https://www.republiquetogolaise.com/social/0605-3100-la-communaute-musulmane-du-togo-entame-ce-lundi-le-jeune-du-mois-de-ramadan
+# - https://web.archive.org/web/20250507125837/https://www.republiquetogolaise.com/culture/2404-4278-debut-du-mois-de-ramadan
+# - https://web.archive.org/web/20250507130643/https://www.republiquetogolaise.com/culture/1304-5393-debut-du-mois-de-ramadan
+# - https://web.archive.org/web/20250507130847/https://www.republiquetogolaise.com/culture/0304-6745-debut-du-mois-de-ramadan
+# - https://web.archive.org/web/20250507131022/https://www.republiquetogolaise.com/culture/2303-7864-debut-du-mois-de-ramadan
+# - https://web.archive.org/web/20250507131215/https://www.republiquetogolaise.com/culture/1103-9017-debut-du-mois-de-ramadan
+# - https://web.archive.org/web/20250507131439/https://www.republiquetogolaise.com/culture/2802-10360-le-jeune-de-ramadan-debute-le-1er-mars
+
+format = 1
+country = "TG"
+updated = 2026-12-30
+languages = ["fr"]
+source = "https://web.archive.org/web/20150825071241/https://www.republicoftogo.com/toutes-les-rubriques/societe/le-mois-du-jeune-debute-le-18-juin"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "TG"
+name = { fr = "Togo", en = "Togo" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Jour de l'an", en = "New Year's Day" }
+
+[[day]]
+id = "liberation_day"
+rule = "01-13"
+kind = "public"
+name = { fr = "Fête de la libération nationale", en = "Liberation Day" }
+until = 2013-12-31
+
+[[day]]
+id = "first_day_of_ramadan"
+rule = "table"
+dates = { 2000 = "11-27", 2001 = "11-16", 2002 = "11-06", 2003 = "10-26", 2004 = "10-15", 2005 = "10-04", 2006 = "09-24", 2007 = "09-13", 2008 = "09-01", 2009 = "08-22", 2010 = "08-11", 2011 = "08-01", 2012 = "07-20", 2013 = "07-09", 2014 = "06-28", 2015 = "06-18", 2016 = "06-06", 2017 = "05-27", 2018 = "05-17", 2019 = "05-06", 2020 = "04-24", 2021 = "04-13", 2022 = "04-02", 2023 = "03-23", 2024 = "03-11", 2025 = "03-01", 2026 = "02-18", 2027 = "02-08", 2028 = "01-28", 2029 = "01-16", 2030 = "01-05", 2031 = "12-15", 2032 = "12-04", 2033 = "11-23", 2034 = "11-12", 2035 = "11-01", 2036 = "10-20", 2037 = "10-10", 2038 = "09-30", 2039 = "09-19", 2040 = "09-07", 2041 = "08-28", 2042 = "08-17", 2043 = "08-06", 2044 = "07-26", 2045 = "07-15", 2046 = "07-05", 2047 = "06-24", 2048 = "06-12", 2049 = "06-02", 2050 = "05-22" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { fr = "Ramadan", en = "First Day of Ramadan" }
+
+[[day]]
+id = "eid_al_fitr"
+rule = "table"
+dates = { 2000 = "01-08", 2001 = "12-16", 2002 = "12-05", 2003 = "11-25", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "10-13", 2008 = "10-01", 2009 = "09-20", 2010 = "09-10", 2011 = "08-31", 2012 = "08-19", 2013 = "08-08", 2014 = "07-29", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-05", 2020 = "05-24", 2021 = "05-13", 2022 = "05-02", 2023 = "04-21", 2024 = "04-10", 2025 = "03-30", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { fr = "l'Aïd El-Fitr", en = "Eid al-Fitr" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fr = "Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "independence_day"
+rule = "04-27"
+kind = "public"
+name = { fr = "Fête de l'indépendance", en = "Independence Day" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Fête du travail", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fr = "Fête de l'Ascension", en = "Ascension Day" }
+
+[[day]]
+id = "eid_al_adha"
+rule = "table"
+dates = { 2000 = "03-16", 2001 = "03-05", 2002 = "02-22", 2003 = "02-11", 2004 = "02-01", 2005 = "01-21", 2006 = "01-10", 2007 = "12-20", 2008 = "12-08", 2009 = "11-27", 2010 = "11-17", 2011 = "11-07", 2012 = "10-26", 2013 = "10-15", 2014 = "10-05", 2015 = "09-24", 2016 = "09-13", 2017 = "09-02", 2018 = "08-22", 2019 = "08-11", 2020 = "07-31", 2021 = "07-20", 2022 = "07-09", 2023 = "06-28", 2024 = "06-16", 2025 = "06-07", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { fr = "Tabaski", en = "Eid al-Adha" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { fr = "Lundi de Pentecôte", en = "Pentecost Monday" }
+
+[[day]]
+id = "martyrs_day"
+rule = "06-21"
+kind = "public"
+name = { fr = "Fête des Martyrs", en = "Martyrs' Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { fr = "Assomption", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { fr = "Toussaint", en = "All Saints' Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Noël", en = "Christmas Day" }
+
+[[day]]
+id = "eid_al_adha_2"
+rule = "table"
+dates = { 2006 = "12-31", 2039 = "12-26" }
+estimated = [2006, 2039]
+kind = "public"
+name = { fr = "Tabaski", en = "Eid al-Adha" }
+
+[[day]]
+id = "eid_al_fitr_2"
+rule = "table"
+dates = { 2000 = "12-27", 2033 = "12-23" }
+estimated = [2000, 2033]
+kind = "public"
+name = { fr = "l'Aïd El-Fitr", en = "Eid al-Fitr" }
+
+[[day]]
+id = "first_day_of_ramadan_2"
+rule = "table"
+dates = { 2030 = "12-26" }
+estimated = [2030]
+kind = "public"
+name = { fr = "Ramadan", en = "First Day of Ramadan" }
+
+[[day]]
+id = "anniversary_of_the_failed_attack_on_lome"
+rule = "09-24"
+kind = "observance"
+name = { fr = "Anniversaire de l'attentat manqué contre Lomé", en = "Anniversary of the Failed Attack on Lomé" }
+since = 1987-01-01

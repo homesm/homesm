@@ -1,0 +1,124 @@
+# The public holidays of Greece, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# Labour Day as the Ministry of Labour moved it: in 2021 to 4 May and in 2022
+# to 2 May (taken from python-holidays), in 2024 to 7 May (Government Gazette
+# B 2014/2024).
+
+format = 1
+country = "GR"
+updated = 2026-12-30
+languages = ["el"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+
+[[area]]
+id = "GR"
+name = { en = "Greece", el = "Ελλάδα" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { el = "Πρωτοχρονιά", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { el = "Θεοφάνεια", en = "Epiphany" }
+
+[[day]]
+id = "clean_monday"
+rule = "orthodox -48"
+kind = "public"
+name = { el = "Καθαρά Δευτέρα", en = "Clean Monday" }
+
+[[day]]
+id = "independence_day"
+rule = "03-25"
+kind = "public"
+name = { el = "Ευαγγελισμός της Θεοτόκου", en = "Annunciation and Independence Day" }
+
+[[day]]
+id = "good_friday"
+rule = "orthodox -2"
+kind = "public"
+name = { el = "Μεγάλη Παρασκευή", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "orthodox"
+kind = "public"
+name = { el = "Κυριακή του Πάσχα", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "orthodox +1"
+kind = "public"
+name = { el = "Δευτέρα του Πάσχα", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+dates = { 2021 = "05-04", 2022 = "05-02", 2024 = "05-07" }
+kind = "public"
+name = { el = "Πρωτομαγιά", en = "Labour Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "orthodox +50"
+kind = "public"
+name = { el = "Αγίου Πνεύματος", en = "Whit Monday" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { el = "Κοίμηση της Θεοτόκου", en = "Dormition of the Mother of God" }
+
+[[day]]
+id = "ochi_day"
+rule = "10-28"
+kind = "public"
+name = { el = "Επέτειος του Όχι", en = "Ochi Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { el = "Χριστούγεννα", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { el = "Σύναξη της Υπεραγίας Θεοτόκου", en = "Synaxis of the Mother of God" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "observance"
+part = { from = "12:00" }
+name = { el = "Παραμονή Χριστουγέννων", en = "Christmas Eve" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "observance"
+part = { from = "12:00" }
+name = { el = "Παραμονή Πρωτοχρονιάς", en = "New Year's Eve" }
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { el = "Γιορτή της Μητέρας", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { el = "Γιορτή του Πατέρα", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

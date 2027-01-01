@@ -1,0 +1,25 @@
+{
+  "id": "c_812",
+  "at": "2026-11-10T19:20:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "room_lighting.changed",
+  "subject": { "kind": "room_lighting", "id": "p_kitchen", "name": "Kitchen" },
+  "undo": "possible",
+  "after": {
+    "format": 1, "on": true,
+    "lights": [{ "device": "d_kitchen_ceiling", "part": "main" }],
+    "sensors": [
+      { "device": "d_kitchen_motion", "part": "main", "turns_on": true },
+      { "device": "d_kitchen_radar", "part": "main", "turns_on": false }
+    ],
+    "periods": [
+      { "name": "day", "from": "07:00", "level": 100 },
+      { "name": "evening", "from": "19:00", "level": 60 },
+      { "name": "night", "from": "23:00", "stay_off": true }
+    ],
+    "off_after": "PT5M",
+    "dark": { "device": "d_kitchen_motion", "part": "main", "below": 30 },
+    "hold": "PT30M"
+  }
+}

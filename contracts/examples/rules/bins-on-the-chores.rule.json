@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "bins_on_the_chores",
+  "name": "Bins out every Thursday, and a tidy shopping list",
+  "enabled": true,
+  "mode": { "kind": "ignore" },
+  "when": [{ "id": "thursday", "kind": "time", "at": "18:00", "days": ["thu"] }],
+  "then": [
+    {
+      "id": "bins",
+      "do": "command",
+      "target": { "device": "d_chores", "part": "main" },
+      "capability": "list",
+      "command": "reopen",
+      "args": { "text": { "text": "Bins out" } }
+    },
+    {
+      "id": "tidy",
+      "do": "command",
+      "target": { "device": "d_shopping", "part": "main" },
+      "capability": "list",
+      "command": "clear_done"
+    }
+  ]
+}

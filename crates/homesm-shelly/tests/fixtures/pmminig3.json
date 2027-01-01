@@ -1,0 +1,28 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellypmminig3-84fce63a1b2c",
+    "mac": "84FCE63A1B2C",
+    "slot": 0,
+    "model": "S3PM-001PCEU16",
+    "gen": 3,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "PMMiniG3",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "pm1:0": {"id": 0, "name": null},
+    "sys": {"device": {"name": null, "mac": "84FCE63A1B2C", "discoverable": true}, "cfg_rev": 1}
+  },
+  "status": {
+    "pm1:0": {
+      "id": 0, "voltage": 231.2, "current": 0.142, "apower": 31.2, "freq": 50.0,
+      "aenergy": {"total": 5678.901, "by_minute": [520.000, 519.800, 521.100], "minute_ts": 1731012000},
+      "ret_aenergy": {"total": 0.000, "by_minute": [0.000, 0.000, 0.000], "minute_ts": 1731012000}
+    },
+    "sys": {"mac": "84FCE63A1B2C", "restart_required": false, "uptime": 900, "cfg_rev": 1},
+    "wifi": {"sta_ip": "192.168.1.77", "status": "got ip", "ssid": "Home", "rssi": -67}
+  }
+}

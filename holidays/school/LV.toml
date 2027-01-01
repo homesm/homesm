@@ -1,0 +1,102 @@
+# The school holidays of LV, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+# After OpenHolidays' last day (2025-08-31): Cabinet regulation 768 on the
+# school year 2026/2027, and the minister's decision of 14 December 2026 on
+# 2027/2028; the summer is that of classes 1 to 8, 10 and 11.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "LV"
+updated = 2026-12-30
+languages = ["lv", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2028-08-31
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-05
+areas = ["LV"]
+kind = "school"
+name = { lv = "Ziemas brīvdienas", de = "Winterferien", en = "Winter Holidays" }
+
+[[period]]
+from = 2025-03-10
+until = 2025-03-16
+areas = ["LV"]
+kind = "school"
+name = { lv = "Pavasara brīvdienas", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-05-31
+until = 2025-08-31
+areas = ["LV"]
+kind = "school"
+name = { lv = "Vasaras brīvdienas", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-10-19
+until = 2026-10-23
+areas = ["LV"]
+kind = "school"
+name = { lv = "Rudens brīvdienas", de = "Herbstferien", en = "Autumn Holidays" }
+source = "https://likumi.lv/ta/id/365210"
+
+[[period]]
+from = 2026-12-21
+until = 2027-01-01
+areas = ["LV"]
+kind = "school"
+name = { lv = "Ziemas brīvdienas", de = "Winterferien", en = "Winter Holidays" }
+source = "https://likumi.lv/ta/id/365210"
+
+[[period]]
+from = 2027-03-08
+until = 2027-03-12
+areas = ["LV"]
+kind = "school"
+name = { lv = "Pavasara brīvdienas", de = "Frühjahrsferien", en = "Spring Holidays" }
+source = "https://likumi.lv/ta/id/365210"
+
+[[period]]
+from = 2027-06-01
+until = 2027-08-31
+areas = ["LV"]
+kind = "school"
+name = { lv = "Vasaras brīvdienas", de = "Sommerferien", en = "Summer Holidays" }
+source = "https://likumi.lv/ta/id/365210"
+
+[[period]]
+from = 2027-10-18
+until = 2027-10-22
+areas = ["LV"]
+kind = "school"
+name = { lv = "Rudens brīvdienas", de = "Herbstferien", en = "Autumn Holidays" }
+source = "https://likumi.lv/ta/id/372979"
+
+[[period]]
+from = 2027-12-20
+until = 2027-12-31
+areas = ["LV"]
+kind = "school"
+name = { lv = "Ziemas brīvdienas", de = "Winterferien", en = "Winter Holidays" }
+source = "https://likumi.lv/ta/id/372979"
+
+[[period]]
+from = 2028-03-13
+until = 2028-03-17
+areas = ["LV"]
+kind = "school"
+name = { lv = "Pavasara brīvdienas", de = "Frühjahrsferien", en = "Spring Holidays" }
+source = "https://likumi.lv/ta/id/372979"
+
+[[period]]
+from = 2028-06-01
+until = 2028-08-31
+areas = ["LV"]
+kind = "school"
+name = { lv = "Vasaras brīvdienas", de = "Sommerferien", en = "Summer Holidays" }
+source = "https://likumi.lv/ta/id/372979"

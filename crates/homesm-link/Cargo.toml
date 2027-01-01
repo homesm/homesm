@@ -1,0 +1,36 @@
+[package]
+name = "homesm-link"
+description = "HomeSM: the app's link, both ends: the link key and its pin, the pairing code, TLS with the hybrid key exchange, the inside layer (Noise NNpsk0 with SHA-512 keyed with the phone's secret) and the secret moving forward"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-noise.workspace = true
+# The outside layer: rustls with homesm-tls's rules for the link `Own`.
+homesm-tls.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+tokio.workspace = true
+# HKDF-SHA-512, SHA-256 of the pin, constant-time comparison.
+aws-lc-rs.workspace = true
+# The link key's self-signed certificate (ECDSA P-384).
+rcgen.workspace = true
+zeroize.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+getrandom.workspace = true
+# The client's requests through the link (the secret moving forward, the test program).
+hyper.workspace = true
+hyper-util.workspace = true
+http-body-util.workspace = true
+bytes.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+
+[lints]
+workspace = true

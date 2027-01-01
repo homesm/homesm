@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 132,
+  "method": "calendar.configure",
+  "params": { "calendar": "caldav_ben_q8r2", "every": 30, "edit": true }
+}

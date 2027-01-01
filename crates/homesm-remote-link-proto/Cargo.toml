@@ -1,0 +1,25 @@
+[package]
+name = "homesm-remote-link-proto"
+description = "HomeSM: Remote Link's public protocol as plain data and checks: the tunnel's messages and proof, the licence token, the signed list of keys and signed answers, signed requests to the account service, key pairs and thumbprints, a home's name, the account service's bodies"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+base64.workspace = true
+# ECDSA P-384 and ML-DSA, signing and verifying: the library rustls already
+# uses as its provider, so a program holds one cryptography library.
+aws-lc-rs.workspace = true
+# What this crate hands out of a secret key is wiped when it is dropped.
+zeroize.workspace = true
+
+[build-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

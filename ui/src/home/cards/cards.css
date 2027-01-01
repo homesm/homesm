@@ -1,0 +1,472 @@
+/* Cards beyond a device's tile, loaded with them (home/cards/Cards.tsx). */
+
+/* A card is a tile: the kit's .card padding and gap would take the room its cell has. */
+.tile.card {
+  padding: 0;
+  gap: 0;
+}
+.card .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: 0 var(--s-3) var(--s-3);
+  min-inline-size: 0;
+}
+.card-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: 0 var(--s-2) var(--s-2);
+}
+.card-controls .tile-actions {
+  padding: 0;
+}
+.card-controls .volume-row {
+  padding-inline: var(--s-1);
+}
+
+/* What a card says under its head follows it: beside a taller card, the room left is below both (a graph, a forecast's strip and controls stay at the foot). */
+:is(.card-gauge, .card-list, .card-agenda, .card-energy, .card-activity, .card-room, .card-filter) > .tile-main:not(:last-child) {
+  flex: none;
+}
+/* A list leaves its room to its items: on a large card too its head is one line. */
+.c-large .card-list > .tile-main {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  column-gap: var(--s-3);
+}
+.c-large .card-list > .tile-main > .tile-icon {
+  grid-row: 1 / span 2;
+  inline-size: 40px;
+  block-size: 40px;
+  margin: 0;
+}
+
+/* A value with its history */
+.card-graph {
+  inline-size: 100%;
+}
+.card-graph svg {
+  display: block;
+  overflow: visible;
+}
+.card-spark-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.card-spark-area {
+  fill: var(--accent-soft);
+}
+.card-spark-rail {
+  fill: var(--surface-3);
+}
+.card-spark-band {
+  fill: var(--accent);
+}
+/* A graph of several values: a colour each, named with its value now */
+.card-spark-line.is-line-2 {
+  stroke: var(--chart-2);
+}
+.card-spark-line.is-line-3 {
+  stroke: var(--chart-3);
+}
+.card-spark-line.is-line-4 {
+  stroke: var(--chart-4);
+}
+.card-graph-keys {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: var(--s-1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.card-graph-key {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-inline-size: 0;
+}
+.card-graph-key .grow {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card-graph-dot {
+  flex: none;
+  inline-size: 10px;
+  block-size: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.is-line-2 .card-graph-dot,
+.card-graph-dot.is-line-2 {
+  background: var(--chart-2);
+}
+.is-line-3 .card-graph-dot,
+.card-graph-dot.is-line-3 {
+  background: var(--chart-3);
+}
+.is-line-4 .card-graph-dot,
+.card-graph-dot.is-line-4 {
+  background: var(--chart-4);
+}
+.c-small .card-graph-keys {
+  display: none;
+}
+/* A filter card while arranging: the names of what it shows now */
+.card-filter-names {
+  margin: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.card-graph-empty {
+  display: grid;
+  place-items: center;
+  min-block-size: 36px;
+}
+.card-graph-span {
+  align-self: flex-end;
+  margin-block-start: -4px;
+}
+.c-small .card-graph-span {
+  display: none;
+}
+
+/* A gauge: its arc as wide as the card allows; beside its words on a wide card, bigger on a large one */
+.card-gauge-body {
+  align-items: center;
+}
+.gauge-arc {
+  inline-size: min(100%, 112px);
+  block-size: auto;
+}
+.c-large .gauge-arc {
+  inline-size: min(100%, 70cqi, 15rem);
+}
+.c-wide .card-gauge,
+.c-full .card-gauge {
+  flex-direction: row;
+  align-items: start;
+}
+.c-wide .card-gauge > .tile-main,
+.c-full .card-gauge > .tile-main {
+  flex: 1;
+  min-inline-size: 0;
+  padding-inline-end: var(--s-2);
+}
+.c-wide .card-gauge-body,
+.c-full .card-gauge-body {
+  flex: none;
+  padding: var(--s-2) var(--s-3) var(--s-2) 0;
+}
+.c-wide .gauge-arc,
+.c-full .gauge-arc {
+  inline-size: 128px;
+}
+.gauge-rail,
+.gauge-fill {
+  fill: none;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+.gauge-rail {
+  stroke: var(--surface-3);
+}
+.gauge-fill {
+  stroke: var(--accent);
+}
+.gauge-value {
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--text);
+}
+.gauge-value.is-long {
+  font-size: 11px;
+}
+.card-gauge-small .tile-main {
+  padding-block-end: 0;
+}
+/* Beside a taller card the arc grows into the room it has, as far as the card is wide, and stands in its middle. */
+.card-gauge-small > .card-gauge-body {
+  flex: 1;
+  justify-content: center;
+}
+.card-gauge-small .gauge-arc {
+  flex: 1 1 92px;
+  inline-size: 100%;
+  min-block-size: 92px;
+  max-block-size: 152px;
+}
+
+/* A forecast */
+.forecast-now-card {
+  gap: 2px;
+}
+.forecast-big {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  color: var(--text-2);
+}
+.forecast-big .tile-value {
+  font-size: var(--fs-xl);
+}
+.c-large .forecast-big .tile-value,
+.c-full .forecast-big .tile-value {
+  font-size: var(--fs-2xl);
+}
+/*
+ * The hours or days side by side, as many as the strip's own width holds:
+ * slots of at least 50 px with 4 px between them, so k fit from k × 54 − 4
+ * px. Every slot asked for is drawn and those past the width are left out
+ * (display: none, so a screen reader skips them too); a large card has two
+ * rows. The card's sheet counts the same way (home/edit/sizes.tsx, SLOT).
+ */
+.card .forecast-row {
+  container: slots / inline-size;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+  gap: var(--s-1);
+  margin: 0;
+  padding: 0 var(--s-2) var(--s-3);
+  list-style: none;
+}
+/* Two rows on a large card, each as full as the other (--half: half the slots, rounded up), the slots in the middle of the room left. */
+.card .forecast-row.is-two {
+  flex: 1;
+  align-content: center;
+  grid-template-columns: repeat(auto-fit, minmax(max(50px, calc((100% - (var(--half, 6) - 1) * 4px) / var(--half, 6) - 0.5px)), 1fr));
+}
+.c-large .card-forecast > .forecast-now-card {
+  flex: none;
+}
+/* The next days in the room a taller neighbour leaves: it takes none of its own, and a row that does not fit wraps out of view (the first, empty one lets the second wrap too). */
+.card .forecast-spare {
+  flex: 1 1 0;
+  flex-flow: column wrap;
+  align-content: flex-start;
+  gap: 0 var(--s-5);
+  min-block-size: 0;
+  margin: 0;
+  padding-block: 0;
+  overflow: hidden;
+  list-style: none;
+}
+.forecast-spare > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(7em, auto);
+  align-items: center;
+  gap: var(--s-3);
+  inline-size: 100%;
+  block-size: 28px;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+.forecast-spare > :first-child {
+  block-size: 1px;
+}
+.forecast-spare .num {
+  text-align: end;
+}
+.card-forecast:has(> .forecast-spare) > .forecast-now-card {
+  flex: none;
+}
+.forecast-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-inline-size: 0;
+  text-align: center;
+  color: var(--text-2);
+}
+.forecast-slot-when {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+.forecast-slot-low {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+@container slots (width < 104px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 2),
+  .forecast-row.is-two > :nth-child(n + 3) {
+    display: none;
+  }
+}
+@container slots (width < 158px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 3),
+  .forecast-row.is-two > :nth-child(n + 5) {
+    display: none;
+  }
+}
+@container slots (width < 212px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 4),
+  .forecast-row.is-two > :nth-child(n + 7) {
+    display: none;
+  }
+}
+@container slots (width < 266px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 5),
+  .forecast-row.is-two > :nth-child(n + 9) {
+    display: none;
+  }
+}
+@container slots (width < 320px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 6),
+  .forecast-row.is-two > :nth-child(n + 11) {
+    display: none;
+  }
+}
+@container slots (width < 374px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 7) {
+    display: none;
+  }
+}
+@container slots (width < 428px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 8) {
+    display: none;
+  }
+}
+@container slots (width < 482px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 9) {
+    display: none;
+  }
+}
+@container slots (width < 536px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 10) {
+    display: none;
+  }
+}
+@container slots (width < 590px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 11) {
+    display: none;
+  }
+}
+@container slots (width < 644px) {
+  .forecast-row:not(.is-two) > :nth-child(n + 12) {
+    display: none;
+  }
+}
+.c-wide .forecast-now-card,
+.c-full .forecast-now-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: var(--s-3);
+}
+.c-wide .forecast-now-card > .forecast-big,
+.c-full .forecast-now-card > .forecast-big {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+/* A room at a glance, a list */
+.card-lines {
+  gap: 4px;
+}
+.card-line {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+.card-line.tone-on {
+  color: var(--on-text);
+}
+.card-line.tone-warn {
+  color: var(--warn-text);
+}
+.card-items {
+  gap: 2px;
+  margin: 0;
+  list-style: none;
+}
+/* The rows a card shows in the room a taller neighbour leaves it (rows.tsx): a box that takes that room and adds nothing to the card's height but its last line. */
+.card .card-items:has(+ .card-further) {
+  padding-block-end: 0;
+}
+.card .card-further {
+  padding-block: var(--s-2) calc(var(--s-3) - var(--s-2));
+}
+.card .card-further.has-more {
+  padding-block-end: var(--s-3);
+}
+.card-further {
+  flex: 1 1 0;
+  contain: size;
+  overflow: clip;
+  --line: 1.25rem;
+}
+.card-further.has-link {
+  --line: 1.85rem;
+}
+.card-further.has-more {
+  min-block-size: calc(var(--line) + var(--s-2) + var(--s-3));
+}
+.card-further > li {
+  flex: none;
+}
+.card-more {
+  block-size: var(--line);
+  line-height: var(--line);
+}
+.card-more ~ li {
+  visibility: hidden;
+}
+.card-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: 36px;
+  font-size: var(--fs-sm);
+}
+.card-item .list-check {
+  inline-size: 22px;
+  block-size: 22px;
+  accent-color: var(--accent);
+}
+
+/* Thermostats and players */
+.card-modes {
+  gap: 4px;
+}
+.card-modes .chip {
+  min-block-size: 32px;
+  padding: 0 10px;
+}
+.card-thermostat .setpoint {
+  padding-inline: var(--s-1);
+}
+
+/* A heading or a note */
+.card-heading {
+  margin: 0;
+  padding: var(--s-2) var(--s-1) 0;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  overflow-wrap: anywhere;
+}
+.card-note {
+  flex: 1;
+  padding: var(--s-3);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface-2);
+  color: var(--text-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.card-note p {
+  margin: 0;
+}
+.card-note-title {
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}

@@ -1,0 +1,45 @@
+/* "What it cost" (energy/costs.tsx), loaded with it: the totals table, numbers to the right, the net total under a rule. */
+.energy-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.energy-table th,
+.energy-table td {
+  padding: var(--s-2) var(--s-2);
+  text-align: start;
+  vertical-align: baseline;
+}
+.energy-table th:first-child {
+  padding-inline-start: 0;
+}
+.energy-table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+.energy-table .num {
+  text-align: end;
+  white-space: nowrap;
+}
+/* "Saves £1.48" may take two lines. */
+.energy-table td.num.muted {
+  white-space: normal;
+}
+.energy-note {
+  white-space: normal;
+}
+.energy-table thead th {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--text-2);
+  border-block-end: 1px solid var(--border);
+}
+.energy-table tbody th {
+  font-weight: normal;
+}
+.energy-table tbody tr + tr > * {
+  border-block-start: 1px solid var(--border);
+}
+.energy-table tfoot > tr > * {
+  border-block-start: 2px solid var(--border-strong);
+  font-weight: var(--fw-semibold);
+}

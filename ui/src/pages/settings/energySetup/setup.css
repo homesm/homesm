@@ -1,0 +1,57 @@
+/* Settings › Energy (pages/settings/EnergySetup.tsx): a part's settings and a tariff opened in place (a tariff's heading a 44 px target), a time-of-use band, the list of what comes later, and its buttons as 44 px targets on a touch screen. */
+.energy-part > summary,
+.energy-tariff > summary {
+  cursor: pointer;
+  list-style: none;
+}
+.energy-part > summary::-webkit-details-marker,
+.energy-tariff > summary::-webkit-details-marker {
+  display: none;
+}
+.energy-part[open] > summary .row-chevron {
+  transform: rotate(180deg);
+}
+.energy-part-body {
+  padding-block: var(--s-2) var(--s-3);
+}
+.energy-tariff {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: var(--s-2) var(--s-3);
+}
+.energy-tariff > summary {
+  display: flex;
+  min-block-size: var(--tap);
+}
+.energy-tariff-head {
+  font-weight: var(--fw-semibold);
+}
+.energy-tariff-body {
+  padding-block-start: var(--s-3);
+}
+fieldset.energy-band {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.energy-band > legend {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--text-2);
+}
+.energy-band + .energy-band {
+  border-block-start: 1px solid var(--border);
+  padding-block-start: var(--s-2);
+}
+.energy-change {
+  align-items: end;
+}
+.energy-later {
+  margin: 0;
+  padding-inline-start: var(--s-4);
+}
+@media (pointer: coarse) {
+  .energy-setup .btn {
+    min-block-size: var(--tap);
+  }
+}

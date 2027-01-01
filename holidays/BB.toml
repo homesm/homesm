@@ -1,0 +1,185 @@
+# The holidays of Barbados, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Barbados
+# - https://web.archive.org/web/20250415140739/https://www.timeanddate.com/holidays/barbados
+# - https://web.archive.org/web/20250427133553/https://barbadosparliament-laws.com/en/showdoc/cs/352
+# - https://web.archive.org/web/20240629135051/https://labour.gov.bb/pdf/Library/Other%20Docs/Public%20Holidays%20for%20the%20Year%202018.pdf
+# - https://web.archive.org/web/20240630134528/https://labour.gov.bb/wp-content/uploads/2020/04/Public-Holidays-for-the-Year-2021.pdf
+# - https://web.archive.org/web/20241104070357/https://gisbarbados.gov.bb/download/public-holidays-for-2022/
+# - https://web.archive.org/web/20230803161905/https://gisbarbados.gov.bb/download/public-holidays-for-2023/
+
+format = 1
+country = "BB"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250427133553/https://barbadosparliament-laws.com/en/showdoc/cs/352"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "BB"
+name = { en = "Barbados" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "errol_barrow_day"
+rule = "01-21"
+kind = "public"
+name = { en = "Errol Barrow Day" }
+since = 1989-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "national_heroes_day"
+rule = "04-28"
+kind = "public"
+name = { en = "National Heroes Day" }
+since = 1998-01-01
+
+[[day]]
+id = "may_day"
+rule = "05-01"
+kind = "public"
+name = { en = "May Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "emancipation_day"
+rule = "08-01"
+kind = "public"
+name = { en = "Emancipation Day" }
+
+[[day]]
+id = "kadooment_day"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "Kadooment Day" }
+
+[[day]]
+id = "emancipation_day_observed"
+rule = "08-08; if tue,wed,thu,fri,sat then none; if sun,mon then previous tue"
+kind = "public"
+name = { en = "Emancipation Day (observed)" }
+
+[[day]]
+id = "independence_day"
+rule = "11-30"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "day_50th_anniversary_of_caricom_holiday"
+rule = "table"
+dates = { 2023 = "07-31" }
+kind = "public"
+name = { en = "50th Anniversary of CARICOM Holiday" }
+
+[[day]]
+id = "errol_barrow_day_observed"
+rule = "01-22; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Errol Barrow Day (observed)" }
+since = 1990-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "12-01; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "may_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "May Day (observed)" }
+
+[[day]]
+id = "national_heroes_day_observed"
+rule = "04-29; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "National Heroes Day (observed)" }
+since = 2002-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2021 = "01-04" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "public_holiday_2"
+rule = "table"
+dates = { 2021 = "01-05" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

@@ -1,0 +1,241 @@
+/* The cards at a glance: energy, the clock, what happened (home/cards/energy.tsx, clock.tsx, activity.tsx), loaded with the first one shown. */
+
+/* Energy: the power now as the card's state, today's figures, the flow picture of now and the last 24 hours below. */
+.energy-body {
+  gap: var(--s-1);
+}
+.energy-line {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-2);
+  font-size: var(--fs-sm);
+}
+.energy-hours {
+  display: block;
+  inline-size: 100%;
+  block-size: clamp(48px, 30cqi, 120px);
+  margin-block-start: var(--s-1);
+}
+.energy-bar {
+  fill: var(--accent-soft);
+}
+.energy-bar.is-now {
+  fill: var(--accent);
+}
+.energy-bar.is-zero {
+  fill: var(--surface-3);
+}
+/* With the home's grid, each stream in the flow picture's colour (energy/colors.css, loaded with the picture), as Electricity's bars; the hour now on a band of its own; the zero line. */
+.energy-bar.tone-grid {
+  fill: var(--flow-grid);
+}
+.energy-bar.tone-sun {
+  fill: var(--flow-sun);
+}
+.energy-bar.tone-battery {
+  fill: var(--flow-battery);
+}
+.energy-now-col {
+  fill: var(--surface-3);
+}
+.energy-zero {
+  stroke: var(--border-strong);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+/* The home's power now: what goes to the grid while the home returns energy; greyed while the grid's value is the last known; the line while a source is not counted yet. The flow picture of now, fitted to the card. */
+.energy-dir {
+  color: var(--text-2);
+}
+.card-energy.is-stale .tile-state,
+.card-energy.is-stale .energy-dir {
+  color: var(--text-3);
+}
+.card-energy .eflow {
+  margin-block: var(--s-1);
+}
+.energy-missing {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+/* The clock: the time large, the date under it; larger on a bigger card. (.tile.card has no padding of its own.) */
+.tile.card.card-clock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2px;
+  block-size: 100%;
+  padding: var(--s-3);
+}
+.clock-time {
+  font-size: clamp(var(--fs-xl), 22cqi, 4rem);
+  font-weight: var(--fw-semibold);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.c-small .clock-time {
+  font-size: clamp(var(--fs-lg), 26cqi, var(--fs-2xl));
+}
+.c-large .clock-time,
+.c-full .clock-time {
+  font-size: clamp(var(--fs-2xl), 18cqi, 6rem);
+}
+.clock-date {
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+.c-large .clock-date,
+.c-full .clock-date {
+  font-size: var(--fs-lg);
+}
+/* Places beside the first: each its label, time, day or night, and how far
+   ahead or behind; beside the first on a wide card or the whole width, under
+   it on a large one; a small card has room for two. */
+.clock-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+.clock-label {
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+}
+.tile.card.card-clock.has-places {
+  justify-content: flex-start;
+  gap: var(--s-3);
+}
+.c-wide .tile.card.card-clock.has-places,
+.c-full .tile.card.card-clock.has-places {
+  flex-direction: row;
+  align-items: center;
+}
+/* Beside the places, the first place's time takes the width it needs, in one line. */
+.has-places .clock-time {
+  white-space: nowrap;
+}
+.c-wide .has-places .clock-lead,
+.c-full .has-places .clock-lead {
+  flex: none;
+}
+.c-wide .has-places .clock-places,
+.c-full .has-places .clock-places {
+  flex: 1 1 0;
+  inline-size: auto;
+}
+.c-wide .has-places .clock-time {
+  font-size: clamp(var(--fs-lg), 8cqi, 2.75rem);
+}
+.c-full .has-places .clock-time {
+  font-size: clamp(var(--fs-2xl), 6cqi, 4rem);
+}
+.clock-places {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
+  gap: var(--s-1) var(--s-4);
+  align-content: center;
+  inline-size: 100%;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.clock-place {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: var(--s-2);
+}
+.clock-place-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-inline-size: 0;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+.clock-place-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.clock-sun {
+  flex: none;
+  color: var(--text-3);
+}
+.clock-place-time {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+}
+.clock-place-meta {
+  grid-column: 1 / -1;
+}
+.c-small .clock-place:nth-child(n + 3),
+.c-wide .clock-place:nth-child(n + 5) {
+  display: none;
+}
+.c-small .clock-place-meta {
+  display: none;
+}
+.c-large .clock-place-time {
+  font-size: var(--fs-lg);
+}
+
+/* What happened: one line per entry, its time first. */
+.activity-list {
+  list-style: none;
+  margin: 0;
+  gap: 0;
+}
+.activity-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--s-2);
+  inline-size: 100%;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-sm);
+  text-align: start;
+  cursor: pointer;
+}
+.activity-row:disabled {
+  cursor: default;
+}
+.activity-row:not(:disabled):hover .activity-row-what {
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.activity-row-time {
+  color: var(--text-3);
+  white-space: nowrap;
+}
+.activity-row-what {
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.activity-row-who {
+  grid-column: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.c-small .activity-row {
+  grid-template-columns: 1fr;
+}
+.c-small .activity-row-what {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.c-small .activity-row-who {
+  grid-column: 1;
+}

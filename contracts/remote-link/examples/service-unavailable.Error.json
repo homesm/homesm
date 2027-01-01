@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "service_unavailable",
+    "message": "try again later",
+    "retry_after_s": 30
+  }
+}

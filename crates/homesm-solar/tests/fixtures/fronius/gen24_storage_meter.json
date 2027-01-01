@@ -1,0 +1,42 @@
+{
+  "Body": {
+    "Data": {
+      "0": {
+        "Current_AC_Sum": 4.178,
+        "Details": {
+          "Manufacturer": "Fronius",
+          "Model": "Smart Meter TS 65A-3",
+          "Serial": "1234567890"
+        },
+        "Enable": 1,
+        "EnergyReal_WAC_Minus_Absolute": 1705128.0,
+        "EnergyReal_WAC_Plus_Absolute": 1247204.0,
+        "EnergyReal_WAC_Sum_Consumed": 1247204.0,
+        "EnergyReal_WAC_Sum_Produced": 1705128.0,
+        "Frequency_Phase_Average": 49.9,
+        "Meter_Location_Current": 0.0,
+        "PowerApparent_S_Sum": 821.9,
+        "PowerFactor_Sum": 0.698,
+        "PowerReactive_Q_Sum": -501.5,
+        "PowerReal_P_Phase_1": 317.9,
+        "PowerReal_P_Phase_2": 150.0,
+        "PowerReal_P_Phase_3": 19.6,
+        "PowerReal_P_Sum": 487.7,
+        "TimeStamp": 1638104813.0,
+        "Visible": 1.0,
+        "Voltage_AC_Phase_1": 229.4
+      }
+    }
+  },
+  "Head": {
+    "RequestArguments": {
+      "Scope": "System"
+    },
+    "Status": {
+      "Code": 0,
+      "Reason": "",
+      "UserMessage": ""
+    },
+    "Timestamp": "2021-11-28T13:12:59+01:00"
+  }
+}

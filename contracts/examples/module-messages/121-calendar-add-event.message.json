@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 57,
+  "method": "command",
+  "params": {
+    "op": "op_4c81e2",
+    "device": "gcal_k3m9q2",
+    "part": "main",
+    "capability": "calendar",
+    "command": "add_event",
+    "args": { "title": "Bins out", "starts": "2026-11-12T18:00:00.000Z", "duration": "PT15M" },
+    "deadline_ms": 30000,
+    "cause": { "by": "rule", "id": "bins_reminder", "parent": "a_01JCB2Q7RS" }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "bedside_button",
+  "name": "Bedside button",
+  "enabled": true,
+  "mode": { "kind": "queue", "max": 3 },
+  "when": [
+    {
+      "id": "press",
+      "kind": "event",
+      "target": { "device": "d_bedside_button", "part": "main" },
+      "capability": "button",
+      "event": "pressed"
+    },
+    {
+      "id": "double",
+      "kind": "event",
+      "target": { "device": "d_bedside_button", "part": "main" },
+      "capability": "button",
+      "event": "multi_pressed",
+      "data": { "count": { "number": 2 } }
+    }
+  ],
+  "then": [
+    {
+      "id": "which",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "eq", "args": [ { "trigger": "id" }, { "text": "press" } ] },
+          "then": [
+            { "id": "toggle", "do": "command", "target": { "device": "d_bedside_lamp", "part": "main" }, "capability": "onoff", "command": "toggle" }
+          ]
+        }
+      ],
+      "else": [
+        { "id": "night", "do": "run_routine", "routine": "good_night", "args": { "lights_off_after": { "duration": "PT30S" } } }
+      ]
+    }
+  ]
+}

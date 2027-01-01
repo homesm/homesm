@@ -1,0 +1,371 @@
+# The holidays of Kenya, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Kenya
+# - https://web.archive.org/web/20250118013422/https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26
+# - https://web.archive.org/web/20250417082347/https://new.kenyalaw.org/akn/ke/act/2010/constitution/eng@2010-09-03
+# - https://web.archive.org/web/20250915103001/https://new.kenyalaw.org/akn/ke/officialGazette/2025-03-28/62/eng@2025-03-28
+# - https://web.archive.org/web/20250915100136/https://new.kenyalaw.org/akn/ke/officialGazette/2025-06-04/116/eng@2025-06-04
+# - https://web.archive.org/web/20260320020632/https://new.kenyalaw.org/akn/ke/officialGazette/2026-03-18/50/eng@2026-03-18
+# - https://new.kenyalaw.org/akn/ke/officialGazette/2026-05-25/90/eng@2026-05-25
+
+format = 1
+country = "KE"
+updated = 2026-12-30
+languages = ["en", "sw"]
+source = "https://web.archive.org/web/20250118013422/https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "KE"
+name = { en = "Kenya", sw = "Kenya" }
+
+[[area]]
+id = "KE:hindu"
+name = { en = "Kenya: Hindu community" }
+group = true
+
+[[area]]
+id = "KE:islamic"
+name = { en = "Kenya: Muslim community" }
+group = true
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day", sw = "Siku ya Mwaka Mpya" }
+
+[[day]]
+id = "idd_ul_fitr"
+rule = "table"
+dates = { 2000 = "01-08", 2001 = "12-16", 2002 = "12-05", 2003 = "11-25", 2004 = "11-14", 2005 = "11-03", 2006 = "10-23", 2007 = "10-13", 2008 = "10-01", 2009 = "09-20", 2010 = "09-10", 2011 = "08-30", 2012 = "08-19", 2013 = "08-08", 2014 = "07-29", 2015 = "07-18", 2016 = "07-07", 2017 = "06-26", 2018 = "06-15", 2019 = "06-05", 2020 = "05-25", 2021 = "05-14", 2022 = "05-03", 2023 = "04-21", 2024 = "04-10", 2025 = "03-31", 2026 = "03-20", 2027 = "03-09", 2028 = "02-26", 2029 = "02-14", 2030 = "02-04", 2031 = "01-24", 2032 = "01-14", 2033 = "01-02", 2034 = "12-12", 2035 = "12-01", 2036 = "11-19", 2037 = "11-08", 2038 = "10-29", 2039 = "10-19", 2040 = "10-07", 2041 = "09-26", 2042 = "09-15", 2043 = "09-04", 2044 = "08-24", 2045 = "08-14", 2046 = "08-03", 2047 = "07-24", 2048 = "07-12", 2049 = "07-01", 2050 = "06-20" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+name = { en = "Idd-ul-Fitr", sw = "Sikukuu ya Idd-ul-Fitr" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday", sw = "Ijumaa Kuu" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday", sw = "Jumatatu ya Pasaka" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day", sw = "Siku ya Kazi" }
+
+[[day]]
+id = "idd_ul_azha"
+rule = "table"
+dates = { 2000 = "03-16", 2001 = "03-05", 2002 = "02-22", 2003 = "02-11", 2004 = "02-01", 2005 = "01-21", 2006 = "01-10", 2007 = "12-20", 2008 = "12-08", 2009 = "11-27", 2010 = "11-16", 2011 = "11-06", 2012 = "10-26", 2013 = "10-15", 2014 = "10-06", 2015 = "09-24", 2016 = "09-12", 2017 = "09-01", 2018 = "08-21", 2019 = "08-12", 2020 = "07-31", 2021 = "07-20", 2022 = "07-11", 2023 = "06-28", 2024 = "06-17", 2025 = "06-06", 2026 = "05-27", 2027 = "05-16", 2028 = "05-05", 2029 = "04-24", 2030 = "04-13", 2031 = "04-02", 2032 = "03-22", 2033 = "03-11", 2034 = "03-01", 2035 = "02-18", 2036 = "02-07", 2037 = "01-26", 2038 = "01-16", 2039 = "01-05", 2040 = "12-14", 2041 = "12-04", 2042 = "11-23", 2043 = "11-12", 2044 = "10-31", 2045 = "10-21", 2046 = "10-10", 2047 = "09-30", 2048 = "09-19", 2049 = "09-08", 2050 = "08-28" }
+estimated = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050]
+kind = "public"
+areas = ["KE:islamic"]
+name = { en = "Idd-ul-Azha", sw = "Sikukuu ya Idd-ul-Azha" }
+
+[[day]]
+id = "madaraka_day"
+rule = "06-01"
+kind = "public"
+name = { en = "Madaraka Day", sw = "Siku ya Madaraka" }
+since = 2011-01-01
+
+[[day]]
+id = "mazingira_day"
+rule = "10-10"
+kind = "public"
+name = { en = "Mazingira Day", sw = "Siku ya Mazingira" }
+since = 2025-01-01
+
+[[day]]
+id = "moi_day"
+rule = "10-10"
+kind = "public"
+name = { en = "Moi Day", sw = "Siku ya Moi" }
+since = 1990-01-01
+until = 2009-12-31
+
+[[day]]
+id = "utamaduni_day"
+rule = "10-10"
+kind = "public"
+name = { en = "Utamaduni Day", sw = "Siku ya Utamaduni" }
+since = 2021-01-01
+until = 2024-12-31
+
+[[day]]
+id = "mazingira_day_observed"
+rule = "10-11; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Mazingira Day (observed)", sw = "Siku ya Mazingira (imezingatiwa)" }
+since = 2027-01-01
+
+[[day]]
+id = "kenyatta_day"
+rule = "10-20"
+kind = "public"
+name = { en = "Kenyatta Day", sw = "Siku ya Kenyatta" }
+until = 2010-12-31
+
+[[day]]
+id = "mashujaa_day"
+rule = "10-20"
+kind = "public"
+name = { en = "Mashujaa Day", sw = "Siku ya Mashujaa" }
+since = 2011-01-01
+
+[[day]]
+id = "diwali"
+rule = "table"
+dates = { 2000 = "10-26", 2001 = "11-14", 2002 = "11-04", 2003 = "10-24", 2004 = "11-11", 2005 = "11-01", 2006 = "11-20", 2007 = "11-09", 2008 = "10-28", 2009 = "11-16", 2010 = "11-05", 2011 = "10-26", 2012 = "11-13", 2013 = "11-02", 2014 = "10-22", 2015 = "11-10", 2016 = "10-29", 2017 = "10-18", 2018 = "11-06", 2019 = "10-28", 2020 = "11-14", 2021 = "11-04", 2022 = "10-24", 2023 = "11-12", 2024 = "10-31", 2025 = "11-19", 2026 = "11-08", 2027 = "10-28", 2028 = "11-15", 2029 = "11-05", 2030 = "10-26", 2031 = "11-14", 2032 = "11-02", 2033 = "10-22", 2034 = "11-10", 2035 = "10-30", 2036 = "11-17", 2037 = "11-06", 2038 = "10-27", 2039 = "11-15", 2040 = "11-04", 2041 = "10-24", 2042 = "11-12", 2043 = "11-01", 2044 = "11-18", 2045 = "11-08", 2046 = "10-28", 2047 = "11-16", 2048 = "11-05", 2049 = "10-26", 2050 = "11-13" }
+kind = "public"
+areas = ["KE:hindu"]
+name = { en = "Diwali", sw = "Diwali" }
+
+[[day]]
+id = "independence_day"
+rule = "12-12"
+kind = "public"
+name = { en = "Independence Day", sw = "Siku ya Uhuru" }
+until = 2010-12-31
+
+[[day]]
+id = "jamhuri_day"
+rule = "12-12"
+kind = "public"
+name = { en = "Jamhuri Day", sw = "Siku ya Jamhuri" }
+since = 2011-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "12-13; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)", sw = "Siku ya Uhuru (imezingatiwa)" }
+since = 1993-01-01
+until = 2010-12-31
+
+[[day]]
+id = "jamhuri_day_observed"
+rule = "12-13; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Jamhuri Day (observed)", sw = "Siku ya Jamhuri (imezingatiwa)" }
+since = 2021-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day", sw = "Siku ya Krismasi" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day", sw = "Siku ya Ndondi" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)", sw = "Siku ya Ndondi (imezingatiwa)" }
+since = 1993-01-01
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)", sw = "Siku ya Krismasi (imezingatiwa)" }
+since = 1988-01-01
+
+[[day]]
+id = "day_of_mourning_for_queen_elizabeth_ii"
+rule = "table"
+dates = { 2022 = "09-10" }
+kind = "public"
+name = { en = "Day of Mourning for Queen Elizabeth II", sw = "Siku ya Maombolezo kwa Malkia Elizabeth II" }
+
+[[day]]
+id = "day_of_mourning_for_queen_elizabeth_ii_2"
+rule = "table"
+dates = { 2022 = "09-11" }
+kind = "public"
+name = { en = "Day of Mourning for Queen Elizabeth II", sw = "Siku ya Maombolezo kwa Malkia Elizabeth II" }
+
+[[day]]
+id = "day_of_mourning_for_queen_elizabeth_ii_3"
+rule = "table"
+dates = { 2022 = "09-12" }
+kind = "public"
+name = { en = "Day of Mourning for Queen Elizabeth II", sw = "Siku ya Maombolezo kwa Malkia Elizabeth II" }
+
+[[day]]
+id = "election_day"
+rule = "table"
+dates = { 2017 = "08-08", 2022 = "08-09" }
+kind = "public"
+name = { en = "Election Day", sw = "Siku ya Uchaguzi" }
+
+[[day]]
+id = "election_day_2"
+rule = "table"
+dates = { 2017 = "10-25" }
+kind = "public"
+name = { en = "Election Day", sw = "Siku ya Uchaguzi" }
+
+[[day]]
+id = "election_day_3"
+rule = "table"
+dates = { 2017 = "10-26" }
+kind = "public"
+name = { en = "Election Day", sw = "Siku ya Uchaguzi" }
+
+[[day]]
+id = "idd_ul_azha_2"
+rule = "table"
+dates = { 2006 = "12-31", 2039 = "12-26" }
+estimated = [2006, 2039]
+kind = "public"
+areas = ["KE:islamic"]
+name = { en = "Idd-ul-Azha", sw = "Sikukuu ya Idd-ul-Azha" }
+
+[[day]]
+id = "idd_ul_fitr_2"
+rule = "table"
+dates = { 2000 = "12-27", 2033 = "12-23" }
+estimated = [2000, 2033]
+kind = "public"
+name = { en = "Idd-ul-Fitr", sw = "Sikukuu ya Idd-ul-Fitr" }
+
+[[day]]
+id = "idd_ul_fitr_observed"
+rule = "table"
+dates = { 2001 = "12-17", 2004 = "11-15", 2009 = "09-21", 2012 = "08-20", 2033 = "01-03", 2037 = "11-09", 2040 = "10-08", 2048 = "07-13" }
+estimated = [2001, 2004, 2009, 2012, 2033, 2037, 2040, 2048]
+kind = "public"
+name = { en = "Idd-ul-Fitr (observed)", sw = "Sikukuu ya Idd-ul-Fitr (imezingatiwa)" }
+
+[[day]]
+id = "inauguration_day"
+rule = "table"
+dates = { 2017 = "11-28", 2022 = "09-13", 2024 = "11-01" }
+kind = "public"
+name = { en = "Inauguration Day", sw = "Siku ya Uzinduzi" }
+
+[[day]]
+id = "kenyatta_day_observed"
+rule = "10-21; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Kenyatta Day (observed)", sw = "Siku ya Kenyatta (imezingatiwa)" }
+since = 1985-01-01
+until = 2002-12-31
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Labour Day (observed)", sw = "Siku ya Kazi (imezingatiwa)" }
+since = 1988-01-01
+
+[[day]]
+id = "madaraka_day_observed"
+rule = "06-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Madaraka Day (observed)", sw = "Siku ya Madaraka (imezingatiwa)" }
+since = 2014-01-01
+
+[[day]]
+id = "mashujaa_day_observed"
+rule = "10-21; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Mashujaa Day (observed)", sw = "Siku ya Mashujaa (imezingatiwa)" }
+since = 2013-01-01
+
+[[day]]
+id = "moi_day_2"
+rule = "table"
+dates = { 2018 = "10-10", 2019 = "10-10", 2020 = "10-10" }
+kind = "public"
+name = { en = "Moi Day", sw = "Siku ya Moi" }
+
+[[day]]
+id = "moi_day_observed"
+rule = "table"
+dates = { 2004 = "10-11" }
+kind = "public"
+name = { en = "Moi Day (observed)", sw = "Siku ya Moi (imezingatiwa)" }
+
+[[day]]
+id = "national_tree_growing_day"
+rule = "table"
+dates = { 2023 = "11-13", 2024 = "05-10" }
+kind = "public"
+name = { en = "National Tree Growing Day", sw = "Siku ya Kitaifa ya Kupanda Miti" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)", sw = "Siku ya Mwaka Mpya (imezingatiwa)" }
+since = 1989-01-01
+
+[[day]]
+id = "president_moi_memorial_day"
+rule = "table"
+dates = { 2020 = "02-11" }
+kind = "public"
+name = { en = "President Moi Memorial Day", sw = "Siku ya Kumbukumbu ya Rais Moi" }
+
+[[day]]
+id = "state_funeral_for_former_president_mwai_kiba"
+rule = "table"
+dates = { 2022 = "04-29" }
+kind = "public"
+name = { en = "State Funeral for Former President Mwai Kibaki", sw = "Mazishi ya Kiserikali ya Aliyekuwa Rais Mwai Kibaki" }
+
+[[day]]
+id = "state_funeral_for_former_prime_minister_rail"
+rule = "table"
+dates = { 2025 = "10-17" }
+kind = "public"
+name = { en = "State Funeral for Former Prime Minister Raila Odinga", sw = "Mazishi ya Kiserikali ya Aliyekuwa Waziri Mkuu Raila Odinga" }
+
+[[day]]
+id = "utamaduni_day_observed"
+rule = "table"
+dates = { 2021 = "10-11" }
+kind = "public"
+name = { en = "Utamaduni Day (observed)", sw = "Siku ya Utamaduni (imezingatiwa)" }
+
+[[day]]
+id = "visit_of_pope_francis_to_kenya"
+rule = "table"
+dates = { 2015 = "11-26" }
+kind = "public"
+name = { en = "Visit of Pope Francis to Kenya", sw = "Ziara ya Papa Francis nchini Kenya" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

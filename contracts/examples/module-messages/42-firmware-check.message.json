@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 104,
+  "method": "firmware.check",
+  "params": { "op": "op_check_3" }
+}

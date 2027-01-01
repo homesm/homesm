@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "hello",
+  "params": { "core_version": "0.34.0", "protocols": [1], "catalogue": "2026.11", "reads": ["stored"] }
+}

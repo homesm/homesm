@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 88,
+  "method": "device.replaced",
+  "params": {
+    "old": "a4c1388e2f1d0b77",
+    "new": "0c4314fffe9b2a61",
+    "parts": { "main": "main" }
+  }
+}

@@ -1,0 +1,286 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+exclude = ["tools"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.99"
+license = "Apache-2.0"
+publish = false
+
+# Every direct dependency is listed in docs/development/dependencies.md with its
+# reason, and passes the policy there before it is added here.
+[workspace.dependencies]
+homesm-base = { path = "crates/homesm-base" }
+homesm-protocol = { path = "crates/homesm-protocol" }
+homesm-modkit = { path = "crates/homesm-modkit" }
+homesm-rules = { path = "crates/homesm-rules" }
+homesm-core = { path = "crates/homesm-core" }
+homesm-wled = { path = "crates/homesm-wled" }
+homesm-sim = { path = "crates/homesm-sim" }
+# A simulated household whose powers add up: the simulated module's live figures and the demo's past.
+homesm-house = { path = "crates/homesm-house" }
+homesm-described = { path = "crates/homesm-described" }
+homesm-shelly = { path = "crates/homesm-shelly" }
+homesm-esphome = { path = "crates/homesm-esphome" }
+homesm-hub = { path = "crates/homesm-hub" }
+# Serial ports at a speed and framing of the caller's (the hub module's LTE modem, the P1 reader's cable).
+homesm-serial = { path = "crates/homesm-serial" }
+# The P1 smart meter reader (DSMR and e-MUCS telegrams over a cable or a bridge, HomeWizard's P1 meter).
+homesm-p1 = { path = "crates/homesm-p1" }
+# Solar inverters and home batteries (SunSpec, Huawei and Sungrow over Modbus TCP, Fronius, a Powerwall 2).
+homesm-solar = { path = "crates/homesm-solar" }
+homesm-hue = { path = "crates/homesm-hue" }
+homesm-online = { path = "crates/homesm-online" }
+# MQTT: the protocol crate shared by the broker (mqttsm) and HomeSM's MQTT clients, and the broker.
+homesm-mqtt = { path = "crates/homesm-mqtt" }
+homesm-mqttsm = { path = "crates/homesm-mqttsm" }
+# Calendars in iCalendar, for the online services module and the core.
+homesm-ical = { path = "crates/homesm-ical" }
+# Holidays as data: the compiled files of a pinned marketplace commit and their engine.
+homesm-holidays = { path = "crates/homesm-holidays" }
+# What the core and its modules say themselves, a file a language.
+homesm-words = { path = "crates/homesm-words" }
+# WebDAV and CalDAV in XML, for the core's CalDAV server and calsync's client.
+homesm-dav = { path = "crates/homesm-dav" }
+# Calendars of accounts and links, synced both ways (the module calsync).
+homesm-calsync = { path = "crates/homesm-calsync" }
+
+# The program's allocator in the musl builds (crates/homesm), mimalloc's version 3; its settings
+# for a small machine in .cargo/config.toml.
+mimalloc = { version = "0.1.52", default-features = false }
+
+tokio = { version = "1.54", default-features = false, features = ["rt", "macros", "net", "io-util", "sync", "time", "process", "signal", "fs"] }
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "ws", "tokio", "query"] }
+tokio-tungstenite = { version = "0.29", default-features = false, features = ["handshake"] }
+futures-util = { version = "0.3.34", default-features = false, features = ["std", "sink"] }
+bytes = "1.12"
+hyper = { version = "1.12", default-features = false, features = ["client", "http1"] }
+hyper-util = { version = "0.1.21", default-features = false, features = ["tokio"] }
+http-body-util = "0.1.5"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+serde-saphyr = "2.1"
+rusqlite = { version = "0.41", features = ["bundled"] }
+argon2 = { version = "0.6", default-features = false, features = ["alloc"] }
+sha2 = { version = "0.11", default-features = false }
+base64 = "0.23"
+getrandom = "0.4"
+nix = { version = "0.31", default-features = false, features = ["resource", "user", "signal", "process"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+tracing-core = { version = "0.1.36", default-features = false, features = ["std"] }
+tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt", "std", "ansi"] }
+# The Noise pattern NNpsk0 with SHA-256 (the ESPHome module) or SHA-512 (the app's link).
+homesm-noise = { path = "crates/homesm-noise" }
+# The app's link: both ends (pairing, the inside layer, the secret moving forward).
+homesm-link = { path = "crates/homesm-link" }
+# The Android app's end of the app's link, a library the app loads.
+homesm-link-android = { path = "crates/homesm-link-android" }
+# The Java Native Interface's types and function table (jni.h), in homesm-link-android alone.
+jni-sys = { version = "0.4.1", default-features = false }
+# A second Noise implementation, in homesm-noise's tests only. Its RustCrypto
+# resolver alone: its feature `std` turns on ring, which no crate here takes.
+snow = { version = "0.10", default-features = false, features = ["default-resolver-crypto"] }
+# The Noise pattern's primitives (homesm-noise): HMAC for its HKDF, X25519, ChaCha20-Poly1305.
+hmac = { version = "0.13", default-features = false }
+x25519-dalek = { version = "3", default-features = false, features = ["zeroize", "static_secrets"] }
+chacha20poly1305 = { version = "0.11", default-features = false, features = ["alloc"] }
+# The rules of every TLS connection, by the kind of link (crates/homesm-tls).
+homesm-tls = { path = "crates/homesm-tls" }
+# The program's cryptography library (docs/development/dependencies.md): rustls's
+# provider (with the hybrid key exchange X25519MLKEM768), AES-GCM, HMAC and PBKDF2 of
+# the Tuya, FRITZ!Box and Roborock modules, and Remote Link's keys, ECDSA P-384 and
+# ML-DSA-65 (homesm-remote-link-proto). Without its default features: no prebuilt objects, no
+# ring-compatible extras.
+aws-lc-rs = { version = "1.19", default-features = false, features = ["aws-lc-sys"] }
+# HTTPS: the Hue module's to the bridge, the online services module's to the
+# services (rustls on aws-lc-rs, its rules by link from homesm-tls; the machine's own root
+# certificates; gzip bodies); TCP keep-alive on the Hue event stream. Without
+# rustls's `prefer-post-quantum`: the order of the key exchanges is homesm-tls's
+# alone.
+rustls = { version = "0.23.46", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["aws_lc_rs", "tls12"] }
+rustls-native-certs = "0.8.5"
+miniz_oxide = { version = "0.8.9", default-features = false, features = ["with-alloc"] }
+socket2 = "0.6.5"
+# The UPnP module, and its XML; socket2 above also gives SSDP in homesm-modkit
+# its socket on port 1900 shared with other programs.
+homesm-upnp = { path = "crates/homesm-upnp" }
+quick-xml = { version = "0.42", default-features = false }
+# The Google Cast and TV modules, and protobuf for their messages: structs written by hand with
+# prost's derive, no build script and no protoc.
+homesm-cast = { path = "crates/homesm-cast" }
+prost = { version = "0.14.4", default-features = false, features = ["derive", "std"] }
+# The Bluetooth module: BlueZ on the D-Bus system bus (Linux only), and AES-CCM for
+# encrypted BTHome and Xiaomi advertisements.
+homesm-bluetooth = { path = "crates/homesm-bluetooth" }
+# What Bluetooth sensors broadcast: the decoders, shared by whatever hears them.
+homesm-ble = { path = "crates/homesm-ble" }
+zbus = { version = "6.12", default-features = false, features = ["tokio", "object-manager"] }
+aes = { version = "0.9", default-features = false }
+ccm = { version = "0.6", default-features = false }
+# The core's undo sends a request through its own API router (`ServiceExt::oneshot`);
+# already in the program through `axum`, with the same feature.
+tower = { version = "0.5.3", default-features = false, features = ["util"] }
+# The TV module (LG webOS, Samsung, Android TV).
+homesm-tv = { path = "crates/homesm-tv" }
+# The TV module's RSA key for Android TVs, made once; aws-lc-rs loads it and signs with it.
+# The TP-Link module also decrypts with it (docs/development/dependencies.md).
+rsa = { version = "0.10", default-features = false, features = ["encoding", "pkcs1v15"] }
+# The messages module: Telegram, Slack, Microsoft Teams, Matrix, email, a web request.
+homesm-messages = { path = "crates/homesm-messages" }
+
+# The Tuya module (Smart Life and Tuya Smart devices); aws-lc-rs directly for AES-GCM
+# and HMAC-SHA256 (already in the program through rustls), MD5 for the
+# signatures of Tuya's device-sharing API.
+homesm-tuya = { path = "crates/homesm-tuya" }
+# What the modules for makers' clouds share: OAuth sign-in, tokens, the secrets file.
+homesm-oauth = { path = "crates/homesm-oauth" }
+# The SmartThings module (a SmartThings home's devices through Samsung's cloud).
+homesm-smartthings = { path = "crates/homesm-smartthings" }
+# The Home Connect module (Bosch, Siemens, Neff appliances through Home Connect's cloud).
+homesm-homeconnect = { path = "crates/homesm-homeconnect" }
+# The LG ThinQ module (LG's appliances through ThinQ Connect, pushed over MQTT).
+homesm-thinq = { path = "crates/homesm-thinq" }
+# The Ring module (doorbells, cameras, the Ring Alarm through Ring's cloud).
+homesm-ring = { path = "crates/homesm-ring" }
+# The Roborock module (robot vacuums: an e-mailed code, at home and through Roborock's cloud).
+homesm-roborock = { path = "crates/homesm-roborock" }
+# The Alexa Devices module (Echo speakers and displays through Amazon's cloud).
+homesm-alexa = { path = "crates/homesm-alexa" }
+# The Spotify module (what plays on Spotify Connect devices).
+homesm-spotify = { path = "crates/homesm-spotify" }
+# The cars module (people's cars through their makers' cloud APIs).
+homesm-cars = { path = "crates/homesm-cars" }
+# zeroize wipes what is handed out of a secret key of Remote Link's (homesm-remote-link-proto).
+zeroize = { version = "1.9", default-features = false, features = ["alloc"] }
+md-5 = { version = "0.11", default-features = false }
+# The camera module (Reolink, ONVIF), and the hashes of HTTP digest authentication and
+# ONVIF's UsernameToken (md-5 above). SHA-1 0.11, on digest 0.11 like sha2, hmac and
+# md-5, is also the core's HMAC-SHA1 for the second step of signing in (TOTP).
+homesm-camera = { path = "crates/homesm-camera" }
+sha1 = { version = "0.11", default-features = false }
+# The Tasmota module.
+homesm-tasmota = { path = "crates/homesm-tasmota" }
+# The MQTT devices module (Zigbee2MQTT bridges).
+homesm-mqttdev = { path = "crates/homesm-mqttdev" }
+# The printer module (IPP).
+homesm-printer = { path = "crates/homesm-printer" }
+# The commands module: programs on this machine as commands, sensors and switches.
+homesm-commands = { path = "crates/homesm-commands" }
+# The InfluxDB export module: readings and statistics copied to InfluxDB.
+homesm-influx = { path = "crates/homesm-influx" }
+# The module that shows devices of other homes (Multihome).
+homesm-homes = { path = "crates/homesm-homes" }
+# The phones module: phones on the home network reported as presence (Linux:
+# rtnetlink for the neighbour table, and with CAP_NET_RAW a packet socket that
+# hears a phone's ARP so an arrival shows within a second).
+homesm-phones = { path = "crates/homesm-phones" }
+
+# The SMLIGHT devices module (SLZB devices and SMHUBs).
+homesm-smlight = { path = "crates/homesm-smlight" }
+# The TP-Link module (Kasa and Tapo: the legacy protocol, KLAP, Tapo's secure passthrough).
+homesm-tplink = { path = "crates/homesm-tplink" }
+# The Broadlink module (RM universal remotes: infrared and 433/315 MHz radio buttons, temperature and humidity).
+homesm-broadlink = { path = "crates/homesm-broadlink" }
+
+# The network appliances (docs/modules/unifi.md, fritz.md, servers.md, nettools.md):
+# UniFi consoles, FRITZ!Boxes, home servers (Synology, NUT, AdGuard Home), and the
+# network tools (ping, Wake on LAN, an internet speed test).
+homesm-unifi = { path = "crates/homesm-unifi" }
+homesm-fritz = { path = "crates/homesm-fritz" }
+homesm-servers = { path = "crates/homesm-servers" }
+homesm-nettools = { path = "crates/homesm-nettools" }
+
+# The Dynamic DNS module (docs/modules/ddns.md): a name kept pointing at the home's
+# internet address.
+homesm-ddns = { path = "crates/homesm-ddns" }
+
+# The EV chargers module (docs/modules/charging.md): an OCPP 1.6J central
+# system for wallboxes, and evcc's loadpoints and vehicles.
+homesm-charging = { path = "crates/homesm-charging" }
+
+# The lists a home fetches: the update channel documents (docs/contracts/update-files.md)
+# and the marketplace's catalogue (docs/contracts/marketplace.md).
+homesm-lists = { path = "crates/homesm-lists" }
+
+# The QR codes of set-up steps: the crate makes the code, the core writes it as SVG.
+qrcode = { version = "0.14.1", default-features = false }
+
+# Windows' own functions in safe Rust: the icon next to the clock, its menu and boxes (gui,
+# shell) and the person's settings of Windows (advapi). Not its feature raw-dylib: it looks for
+# some of Windows' functions in the wrong library, and the program does not start.
+winsafe = { version = "0.0.29", default-features = false, features = ["advapi", "gui", "shell"] }
+
+# Remote Link's protocol (docs/contracts/remote-access-protocol.md) as plain data and
+# checks, shared by the home and Remote Link's programs; aws-lc-rs (above) makes and
+# checks the signatures of the hub key, the relay key and the licence token
+# (ECDSA P-384 and ML-DSA-65).
+homesm-remote-link-proto = { path = "crates/homesm-remote-link-proto" }
+
+# Remote Link (docs/remote-access/remote-link.md), crates/homesm-remote-link: streams inside a
+# tunnel (yamux, with the keep-alive the contract asks for), the ACME client
+# for the home's certificate on our own HTTPS client and aws-lc-rs, and the
+# certificates the home writes itself (the hub key's, the certificate request,
+# the TLS-ALPN-01 answer).
+homesm-remote-link = { path = "crates/homesm-remote-link" }
+tokio-yamux = { version = "0.3.20", default-features = false, features = ["tokio-timer"] }
+instant-acme = { version = "0.8.5", default-features = false, features = ["aws-lc-rs", "time"] }
+rcgen = { version = "0.14.10", default-features = false, features = ["aws_lc_rs"] }
+
+[workspace.lints.rust]
+# Denied, not forbidden: a chat file's connection turns SQLite's lookaside off
+# with an unsafe call, allowed where it is made (crates/homesm-core/src/db.rs,
+# `lookaside_off`); the system is asked whether its clock is set
+# (crates/homesm-core/src/clock.rs, `says_set`); the start's code is let go of
+# with the system calls of crates/homesm-modkit/src/pages.rs (`let_go`,
+# `read_only_segments`); tests may allow it.
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "unwind"
+debug = false
+
+# The full check's build for an SMHUB while developing: the release settings with
+# thin link-time optimisation on many codegen units, so it links in parallel;
+# a little larger and slower than a release build, which only packages use.
+[profile.hub-check]
+inherits = "release"
+lto = "thin"
+codegen-units = 16
+
+# Test builds for a developer's PC: fast to build, still optimised.
+[profile.dev-fast]
+inherits = "release"
+lto = "off"
+codegen-units = 16
+incremental = true
+
+# Development and test builds carry the file and line of every place, for a backtrace, and no
+# more: whole debug information makes the workspace's many test programs several times larger and
+# slower to link. A debugger that is to show variables: CARGO_PROFILE_DEV_DEBUG=full.
+[profile.dev]
+debug = "line-tables-only"
+
+# The core's tests open databases by the hundred and hash a password for most people they make:
+# SQLite's C code (the `cc` crate takes this level) and Argon2 with its hash are optimised too.
+[profile.dev.package.libsqlite3-sys]
+opt-level = 3
+[profile.dev.package.argon2]
+opt-level = 3
+[profile.dev.package.blake2]
+opt-level = 3
+# The household behind the demo is worked out minute by minute, a year of it at the start.
+[profile.dev.package.homesm-house]
+opt-level = 3

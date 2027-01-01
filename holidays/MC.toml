@@ -1,0 +1,171 @@
+# The holidays of Monaco, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20260418044949/https://legimonaco.mc/tnc/loi/1966/02-18-798/
+# - https://web.archive.org/web/20260415115315/https://journaldemonaco.gouv.mc/Journaux/2019/Journal-8427/Circulaire-n-2019-2-Modification-de-la-circulaire-n-79-93-du-13-novembre-1979-parue-au-Journal-de-Monaco-du-23-novembre-1979-concernant-l-application-de-la-loi-n-1.020-du-5-juillet-1979-modifiant-la-loi-n-800-du-18-fevrier-1966-regissant-la-remunera
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Monaco
+# - https://web.archive.org/web/20220729194021/https://en.service-public-entreprises.gouv.mc/Employment-and-social-affairs/Employment-regulations/Leave/Public-Holidays
+# - https://web.archive.org/web/20260122031654/https://journaldemonaco.gouv.mc/Journaux/2015/Journal-8248/Communique-n-2015-12-du-15-octobre-2015-relatif-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2016
+# - https://web.archive.org/web/20220830085850/https://journaldemonaco.gouv.mc/Journaux/2016/Journal-8300/Circulaire-n-2016-09-du-10-octobre-2016-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2017
+# - https://web.archive.org/web/20260417161343/https://journaldemonaco.gouv.mc/Journaux/2017/Journal-8353/Circulaire-n-2017-9-du-18-octobre-2017-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2018
+# - https://web.archive.org/web/20260413120235/https://journaldemonaco.gouv.mc/Journaux/2018/Journal-8402/Circulaire-n-2018-12-du-24-septembre-2018-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2019
+# - https://web.archive.org/web/20260416082709/https://journaldemonaco.gouv.mc/Journaux/2019/Journal-8427/Circulaire-n-2019-1-Modification-de-la-circulaire-n-2018-12-du-24-septembre-2018-parue-au-Journal-de-Monaco-du-5-octobre-2018-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2019
+# - https://web.archive.org/web/20250909040043/https://journaldemonaco.gouv.mc/Journaux/2019/Journal-8459/Circulaire-n-2019-12-du-22-octobre-2019-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2020
+# - https://web.archive.org/web/20241004075126/https://journaldemonaco.gouv.mc/Journaux/2020/Journal-8505/Circulaire-n-2020-7-du-14-septembre-2020-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2021
+# - https://web.archive.org/web/20260210124905/https://journaldemonaco.gouv.mc/Journaux/2021/Journal-8560/Circulaire-n-2021-8-du-27-septembre-2021-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2022
+# - https://web.archive.org/web/20251208004325/https://journaldemonaco.gouv.mc/Journaux/2022/Journal-8612/Circulaire-n-2022-14-du-5-octobre-2022-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2023
+# - https://web.archive.org/web/20250906203823/https://journaldemonaco.gouv.mc/Journaux/2023/Journal-8664/Circulaire-n-2023-14-du-2-octobre-2023-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2024
+# - https://web.archive.org/web/20251006035703/https://journaldemonaco.gouv.mc/Journaux/2024/Journal-8716/Circulaire-n-2024-7-du-1er-octobre-2024-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2025
+# - https://web.archive.org/web/20260217063816/https://journaldemonaco.gouv.mc/Journaux/2025/Journal-8768/Circulaire-n-2025-8-du-1er-octobre-2025-relative-a-la-liste-des-jours-chomes-et-payes-pour-l-annee-2026
+
+format = 1
+country = "MC"
+updated = 2026-12-30
+languages = ["fr"]
+source = "https://web.archive.org/web/20260415115315/https://journaldemonaco.gouv.mc/Journaux/2019/Journal-8427/Circulaire-n-2019-2-Modification-de-la-circulaire-n-79-93-du-13-novembre-1979-parue-au-Journal-de-Monaco-du-23-novembre-1979-concernant-l-application-de-la-loi-n-1.020-du-5-juillet-1979-modifiant-la-loi-n-800-du-18-fevrier-1966-regissant-la-remunera"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MC"
+name = { fr = "Monaco", en = "Monaco" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Le jour de l'An", en = "New Year's Day" }
+
+[[day]]
+id = "saint_devotes_day"
+rule = "01-27"
+kind = "public"
+name = { fr = "Le jour de la Sainte-Dévote", en = "Saint Devote's Day" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fr = "Le Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Le jour de la Fête du Travail", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fr = "Le jour de l'Ascension", en = "Ascension Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { fr = "Le Lundi de Pentecôte", en = "Pentecost Monday" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { fr = "Le jour de la Fête Dieu", en = "Corpus Christi" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { fr = "Le jour de l'Assomption", en = "Assumption Day" }
+
+[[day]]
+id = "assumption_day_observed"
+rule = "08-16; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de l'Assomption (reporté)", en = "Assumption Day (observed)" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { fr = "Le jour de la Toussaint", en = "All Saints' Day" }
+
+[[day]]
+id = "princes_day"
+rule = "11-19"
+kind = "public"
+name = { fr = "Le jour de la Fête de S.A.S. le Prince Souverain", en = "Prince's Day" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { fr = "Le jour de l'Immaculée Conception", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Le jour de Noël", en = "Christmas Day" }
+
+[[day]]
+id = "all_saints_day_observed"
+rule = "11-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de la Toussaint (reporté)", en = "All Saints' Day (observed)" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-26; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de Noël (reporté)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "immaculate_conception_observed"
+rule = "12-09; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de l'Immaculée Conception (reporté)", en = "Immaculate Conception (observed)" }
+since = 2019-01-01
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de la Fête du Travail (reporté)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de l'An (reporté)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "princes_day_observed"
+rule = "11-20; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { fr = "Le jour de la Fête de S.A.S. le Prince Souverain (reporté)", en = "Prince's Day (observed)" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2015 = "01-07" }
+kind = "public"
+name = { fr = "Jour férié", en = "Public Holiday" }
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may; if easter +49 then +7"
+kind = "observance"
+name = { fr = "Fête des mères", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { fr = "Fête des pères", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

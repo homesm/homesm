@@ -1,0 +1,69 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "7be20c", "seq": 0 },
+    "devices": [
+      {
+        "device": "lg_a8237f123456",
+        "identifiers": [
+          { "scheme": "mac", "value": "a8:23:7f:12:34:56" },
+          { "scheme": "vendor", "value": "upnp:uuid:6c1a5d6e-0e43-4d0b-a6f2-8c7e4f3b2a19" }
+        ],
+        "maker": "LG Electronics",
+        "model": "OLED55C9PLA",
+        "versions": { "software": "webOS 4.9.0 (05.30.25)" },
+        "kind": "tv",
+        "suggested_name": "Living room TV",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "onoff" },
+              { "capability": "volume", "values": ["muted"] },
+              { "capability": "media_playback" },
+              {
+                "capability": "tv_remote",
+                "features": ["apps", "inputs"],
+                "values": ["app", "input"],
+                "limits": {
+                  "key": { "options": ["up", "down", "left", "right", "ok", "back", "home", "menu", "info", "guide", "exit", "channel_up", "channel_down", "digit_0", "digit_1", "digit_2", "digit_3", "digit_4", "digit_5", "digit_6", "digit_7", "digit_8", "digit_9", "play", "pause", "stop", "rewind", "fast_forward", "record", "volume_up", "volume_down", "mute", "power", "input", "red", "green", "yellow", "blue", "subtitles"] },
+                  "app": { "options": ["Live TV", "Netflix", "YouTube", "Prime Video", "Spotify"] },
+                  "input": { "options": ["TV", "HDMI 1", "PlayStation", "HDMI 3"] }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "android_f4f5d8b2a913",
+        "identifiers": [ { "scheme": "mac", "value": "f4:f5:d8:b2:a9:13" } ],
+        "maker": "Google",
+        "model": "Chromecast",
+        "versions": { "software": "4.2.0" },
+        "kind": "tv",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "onoff" },
+              { "capability": "volume", "values": ["muted"] },
+              {
+                "capability": "tv_remote",
+                "features": ["apps"],
+                "values": ["app"],
+                "limits": {
+                  "key": { "options": ["up", "down", "left", "right", "ok", "back", "home", "menu", "info", "guide", "channel_up", "channel_down", "previous_channel", "digit_0", "digit_1", "digit_2", "digit_3", "digit_4", "digit_5", "digit_6", "digit_7", "digit_8", "digit_9", "play", "pause", "play_pause", "stop", "rewind", "fast_forward", "next", "previous", "record", "volume_up", "volume_down", "mute", "power", "input", "red", "green", "yellow", "blue", "subtitles"] },
+                  "app": { "options": ["YouTube", "Netflix", "Prime Video", "Disney+", "Spotify", "Plex"] }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

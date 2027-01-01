@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "5e20a1", "seq": 41 },
+    "readings": [
+      { "device": "prices_k3x9qa", "part": "now", "capability": "electricity_price", "value": "price", "data": 0.5081, "at": 1794268800004, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "now", "capability": "electricity_price", "value": "starts", "data": "2026-11-10T00:00:00.000Z", "at": 1794268800004, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "now", "capability": "electricity_price", "value": "currency", "data": "EUR", "at": 1794268800004, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "hour_30", "capability": "electricity_price", "value": "price", "data": null, "at": 1794268800004, "quality": "unknown" },
+      { "device": "calendar_7hd2ma", "part": "main", "capability": "calendar", "value": "event", "data": "Dentist", "at": 1794301200002, "quality": "fresh" },
+      { "device": "calendar_7hd2ma", "part": "main", "capability": "calendar", "value": "next_event", "data": "Choir, Bins", "at": 1794301200002, "quality": "fresh" },
+      { "device": "calendar_7hd2ma", "part": "main", "capability": "calendar", "value": "next_starts", "data": "2026-11-10T17:00:00.000Z", "at": 1794301200002, "quality": "fresh" },
+      { "device": "calendar_7hd2ma", "part": "main", "capability": "calendar", "value": "today", "data": "Dentist, Choir, Bins", "at": 1794301200002, "quality": "fresh" }
+    ]
+  }
+}

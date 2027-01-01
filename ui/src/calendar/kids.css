@@ -1,0 +1,463 @@
+/* The Kids view (kids.tsx), for a child of about six and the kitchen's wall
+   panel: big, round and warm. A sky over the greeting that follows the day,
+   each event in its person's colour, today as a winding road of stepping
+   stones, the week as colourful bubbles, sleeps as moons, a night sky for
+   them, and big tiles for wishes. Every target is at least 56 px, text keeps
+   a contrast of at least 4.5:1 on its background in light and dark, and
+   meaning never rests on colour alone (an emoji or a word says it too).
+   Only transform and opacity move, a few times at most, and nothing with
+   reduced motion. One column on a phone, two on a tablet, three on a
+   1280 × 800 wall panel, larger there to read from across the kitchen. */
+.kids-page {
+  --k-green: #1f7a4d; --k-teal: #0f7470; --k-blue: #1f5fbf; --k-indigo: #4a4fc4; --k-violet: #7a44b8; --k-pink: #b0306a;
+  --k-red: #bb3527; --k-orange: #a94e0d; --k-amber: #876000; --k-olive: #5a6a10; --k-brown: #7a5232; --k-slate: #4f5d6b;
+  /* Text on a person's colour. */
+  --k-on: #fff;
+  --k-gold: #f2b632; --k-gold-soft: #fff3c4; --k-gold-ink: #5c4200;
+  --road: #eadfca; --road-done: #f6cf5a; --road-dots: #fff;
+  --kc: var(--accent);
+  --k-card: 0 1px 0 rgb(16 28 22 / 0.04), 0 10px 28px rgb(16 28 22 / 0.07);
+  display: grid; gap: var(--s-4); font-family: ui-rounded, 'SF Pro Rounded', var(--font); font-size: 1.125rem; color: var(--text);
+}
+:where(:root[data-mode='dark']) .kids-page {
+  --k-green: #4cc38a; --k-teal: #3fbab3; --k-blue: #6d9eff; --k-indigo: #8f93f5; --k-violet: #b58cf0; --k-pink: #f07aac;
+  --k-red: #f2786a; --k-orange: #f39a52; --k-amber: #e0b43c; --k-olive: #a7bd4a; --k-brown: #c49a74; --k-slate: #9aa8b6;
+  --k-on: #0d1210;
+  --k-gold: #e8b23a; --k-gold-soft: #3d3110; --k-gold-ink: #ffe08a;
+  --road: #2e3a33; --road-done: #8a6d1e; --road-dots: rgb(255 255 255 / 0.3);
+  --k-card: 0 0 0 1px var(--border);
+}
+/* A person's colour as text on its own tint, worked out where the colour is set. */
+.kids-page, .kids-now, .kids-next, .kids-stop { --kc-ink: color-mix(in srgb, var(--kc) 62%, var(--text)); }
+/* One column that never grows past the card: a long word (a German compound) wraps inside it. */
+.kids-card { position: relative; padding: var(--s-5); border-radius: 28px; background: var(--surface); box-shadow: var(--k-card); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-3); align-content: start; }
+.kids-h { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); flex-wrap: wrap; margin: 0; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.01em; }
+.kids-h h2 { margin: 0; font-size: inherit; font-weight: inherit; }
+.kids-h > :first-child { min-inline-size: 0; overflow-wrap: anywhere; }
+.kids-two { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
+.kids-label { font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--kc-ink); }
+.kids-page .btn, .kids-page .icon-btn, .kids-page .segmented button, .kids-page select { min-block-size: 56px; min-inline-size: 56px; }
+.kids-page .btn, .kids-page .segmented, .kids-page .segmented button { border-radius: var(--r-full); }
+.kids-page .icon-btn { border-radius: 50%; }
+
+/* The greeting under a sky that follows the home's day. */
+.kids-hello {
+  --sky-bg: linear-gradient(180deg, #8fd0ff, #d6efff); --sky-ink: #0f2233; --sky-chip: rgb(255 255 255 / 0.72); --sky-chip-ink: #14202a;
+  --sun: #ffd23c; --sun-glow: rgb(255 214 70 / 0.35); --cloud: rgb(255 255 255 / 0.9);
+  grid-template-columns: auto 1fr; align-items: center; gap: var(--s-3) var(--s-4); overflow: hidden; isolation: isolate;
+  min-block-size: 150px; background: var(--sky-bg); color: var(--sky-ink); box-shadow: none; container-type: inline-size;
+}
+.kids-hello[data-sky='dawn'] { --sky-bg: linear-gradient(180deg, #ffcfa8 0%, #ffe5c8 45%, #d4ebff 100%); --sky-ink: #2a1a10; --sun: #ff9b3d; --sun-glow: rgb(255 160 70 / 0.4); --cloud: rgb(255 255 255 / 0.7); }
+.kids-hello[data-sky='dusk'] { --sky-bg: linear-gradient(180deg, #ffb59e 0%, #f8c7d6 50%, #cdbdf3 100%); --sky-ink: #2a1530; --sun: #ff6a45; --sun-glow: rgb(255 110 80 / 0.35); --cloud: rgb(255 240 245 / 0.55); }
+.kids-hello[data-sky='night'] {
+  --sky-bg: radial-gradient(1.5px 1.5px at 12% 28%, #fff 50%, transparent 51%), radial-gradient(2px 2px at 26% 70%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 41% 18%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 57% 56%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 66% 22%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 74% 80%, #fff 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 88% 46%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 94% 12%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 6% 88%, #fff 50%, transparent 51%),
+    linear-gradient(180deg, #0f1846 0%, #243078 100%);
+  --sky-ink: #fff; --sky-chip: rgb(255 255 255 / 0.14); --sky-chip-ink: #fff; --sun: #fff1b8; --cloud: transparent;
+}
+:where(:root[data-mode='dark']) .kids-hello { --sky-bg: linear-gradient(180deg, #123a63, #1e5486); --sky-ink: #f2f8ff; --sky-chip: rgb(255 255 255 / 0.14); --sky-chip-ink: #fff; --sun: #f5c94a; --sun-glow: rgb(245 201 74 / 0.22); --cloud: rgb(255 255 255 / 0.16); }
+:where(:root[data-mode='dark']) .kids-hello[data-sky='dawn'] { --sky-bg: linear-gradient(180deg, #4b2b3d 0%, #6e3f3a 50%, #2c3d5e 100%); --sky-ink: #fff3e8; --sun: #f08a3a; --sun-glow: rgb(240 138 58 / 0.3); --cloud: rgb(255 255 255 / 0.12); }
+:where(:root[data-mode='dark']) .kids-hello[data-sky='dusk'] { --sky-bg: linear-gradient(180deg, #3b2052 0%, #6a2f4c 55%, #8a4636 100%); --sky-ink: #fff0f4; --sun: #ff7650; --sun-glow: rgb(255 118 80 / 0.28); --cloud: rgb(255 255 255 / 0.1); }
+:where(:root[data-mode='dark']) .kids-hello[data-sky='night'] { --sky-ink: #fff; }
+.kids-sky { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.kids-sky i { position: absolute; display: block; }
+/* The sun high in the day, rising at dawn, setting at dusk; a crescent moon at night. */
+.kids-sun { inline-size: 92px; block-size: 92px; border-radius: 50%; inset-block-start: -22px; inset-inline-end: 9%; background: var(--sun); box-shadow: 0 0 0 16px var(--sun-glow), 0 0 0 36px color-mix(in srgb, var(--sun-glow) 50%, transparent); }
+.kids-hello[data-sky='dawn'] .kids-sun, .kids-hello[data-sky='dusk'] .kids-sun { inset-block-start: auto; inset-block-end: -56px; inline-size: 120px; block-size: 120px; }
+.kids-hello[data-sky='dusk'] .kids-sun { inset-inline-end: 22%; }
+.kids-hello[data-sky='night'] .kids-sun { inline-size: 64px; block-size: 64px; inset-block-start: 16px; inset-inline-end: 8%; background: transparent; box-shadow: 14px 8px 0 0 var(--sun); }
+.kids-cloud { inline-size: 150px; block-size: 64px; inset-block-start: 14px; inset-inline-end: 30%;
+  background: radial-gradient(circle at 28% 66%, var(--cloud) 0 22px, transparent 23px), radial-gradient(circle at 52% 44%, var(--cloud) 0 30px, transparent 31px), radial-gradient(circle at 76% 66%, var(--cloud) 0 20px, transparent 21px); }
+.kids-cloud.is-small { inline-size: 100px; block-size: 46px; inset-block-start: auto; inset-block-end: -6px; inset-inline-end: auto; inset-inline-start: 58%; transform: scale(0.75); }
+@container (max-width: 560px) {
+  .kids-cloud { inset-block-start: -18px; inset-inline-end: 4%; transform: scale(0.8); }
+  .kids-cloud.is-small { display: none; }
+  .kids-sun { inline-size: 72px; block-size: 72px; inset-inline-end: -12px; }
+  .kids-hello[data-sky='dawn'] .kids-sun, .kids-hello[data-sky='dusk'] .kids-sun { inline-size: 96px; block-size: 96px; inset-block-end: -50px; inset-inline-end: 6%; }
+}
+.kids-hello .avatar { inline-size: 84px; block-size: 84px; font-size: 2rem; box-shadow: 0 0 0 4px rgb(255 255 255 / 0.75); }
+.kids-hello-text { display: grid; gap: var(--s-1); min-inline-size: 0; }
+.kids-hello-text b { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.01em; }
+.kids-hello-text span { font-size: 1.15rem; font-weight: 600; }
+/* On a phone the greeting fits a line in most languages, the moon is smaller, and the words end where it begins. */
+@container (max-width: 560px) {
+  .kids-hello[data-sky='night'] .kids-hello-text { padding-inline-end: 44px; }
+  .kids-hello-text b { font-size: 1.6rem; }
+  .kids-hello[data-sky='night'] .kids-sun { inline-size: 42px; block-size: 42px; inset-block-start: 10px; inset-inline-end: 18px; box-shadow: 9px 5px 0 0 var(--sun); }
+}
+.kids-hello-acts { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: center; }
+.kids-weather { display: inline-flex; align-items: center; gap: var(--s-2); min-block-size: 56px; padding: 0 var(--s-4); border-radius: var(--r-full); background: var(--sky-chip); color: var(--sky-chip-ink); font-weight: 600; }
+.kids-weather > :first-child { font-size: 2rem; }
+/* What to take to an event away from home: "Swimming: 🌧️ take an umbrella". */
+.kids-weather-at { margin: 0; font-weight: 600; color: var(--text-2); }
+.kids-read.btn { min-block-size: 60px; padding-inline: var(--s-5); font-size: 1.2rem; font-weight: 800; box-shadow: 0 4px 0 rgb(0 0 0 / 0.18); }
+.kids-clock { font-size: 3.2rem; font-weight: 800; letter-spacing: -0.02em; }
+
+/* Now and next: the ring in the colour of whose it is. */
+.kids-now { container-type: inline-size; background: linear-gradient(160deg, color-mix(in srgb, var(--kc) 12%, var(--surface)), var(--surface) 65%); }
+.kids-now-main { display: flex; align-items: center; gap: var(--s-4); }
+.kids-ring { position: relative; inline-size: 140px; block-size: 140px; flex: none; }
+.kids-ring svg { inline-size: 100%; block-size: 100%; transform: rotate(-90deg); }
+.kids-ring circle { fill: none; stroke-width: 11; }
+.kids-ring-track { stroke: color-mix(in srgb, var(--kc) 16%, var(--surface-3)); }
+.kids-ring-fill { stroke: var(--kc); stroke-linecap: round; }
+.kids-now-main.is-free .kids-ring-fill { stroke: var(--accent); }
+.kids-ring-icon { position: absolute; inset: 0; display: grid; place-items: center; font-size: 72px; line-height: 1; animation: kids-pop 0.7s var(--ease-out) 1 both; }
+.kids-now-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-1); justify-items: start; min-inline-size: 0; }
+.kids-now-title { font-size: clamp(1.8rem, 4.4vw, 2.6rem); line-height: 1.05; font-weight: 800; overflow-wrap: anywhere; hyphens: auto; max-inline-size: 100%; }
+.kids-now-left { display: inline-flex; align-items: center; gap: var(--s-1); padding: 2px var(--s-3); border-radius: var(--r-full); background: color-mix(in srgb, var(--kc) 14%, var(--surface)); color: var(--kc-ink); font-weight: 800; }
+.kids-now-until { color: var(--text-2); font-weight: 600; }
+.kids-now-who { display: flex; }
+.kids-now-who .avatar { box-shadow: 0 0 0 3px var(--surface); }
+.kids-now-who .avatar + .avatar { margin-inline-start: -8px; }
+.kids-busy-now { display: flex; align-items: center; gap: var(--s-2); margin: 0; color: var(--text-2); font-weight: 600; }
+.kids-next { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-1) var(--s-2); min-block-size: 64px; padding: var(--s-2) var(--s-4); border: 3px dashed color-mix(in srgb, var(--kc) 55%, var(--surface)); border-radius: 22px; background: color-mix(in srgb, var(--kc) 9%, var(--surface)); color: var(--text); font: inherit; text-align: start; cursor: pointer; }
+.kids-next-icon { font-size: 2.2rem; line-height: 1; }
+.kids-next b { min-inline-size: 0; font-size: 1.2rem; overflow-wrap: anywhere; hyphens: auto; }
+@media (min-width: 600px) {
+  .kids-ring { inline-size: 168px; block-size: 168px; }
+  .kids-ring-icon { font-size: 88px; }
+}
+/* A narrow card: the ring on top, the words under it. */
+@container (max-width: 460px) {
+  .kids-page:not(.is-panel) .kids-now-main { flex-direction: column; text-align: center; }
+  .kids-page:not(.is-panel) .kids-now-text { justify-items: center; }
+  .kids-page:not(.is-panel) .kids-now-who { justify-content: center; }
+}
+
+/* Today as a winding road of stepping stones. */
+.kids-road-scroll { container-type: inline-size; }
+.kids-road-wrap { position: relative; padding-block: var(--s-2); }
+.kids-road-line { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+.kids-road-line path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.kids-road-bed { stroke: var(--road); stroke-width: 30; }
+.kids-road-done { stroke: var(--road-done); stroke-width: 30; }
+.kids-road-dots { stroke: var(--road-dots); stroke-width: 5; stroke-dasharray: 0.1 15; }
+.kids-road { position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-3); }
+.kids-sign { justify-self: center; }
+.kids-sign h3 { display: inline-flex; align-items: center; gap: var(--s-2); margin: 0; padding: 6px var(--s-4); border-radius: var(--r-full); background: var(--sign); color: var(--sign-ink); font-size: 1.2rem; font-weight: 800; box-shadow: 0 3px 0 rgb(0 0 0 / 0.07); }
+:is(.kids-sign, .kids-part).is-morning { --sign: #fff0c2; --sign-ink: #553a00; }
+:is(.kids-sign, .kids-part).is-afternoon { --sign: #d6eeff; --sign-ink: #0c3858; }
+:is(.kids-sign, .kids-part).is-evening { --sign: #e4dcff; --sign-ink: #2c1d5e; }
+:where(:root[data-mode='dark']) :is(.kids-sign, .kids-part).is-morning { --sign: #4a3b12; --sign-ink: #ffe8a6; }
+:where(:root[data-mode='dark']) :is(.kids-sign, .kids-part).is-afternoon { --sign: #143651; --sign-ink: #d3ebff; }
+:where(:root[data-mode='dark']) :is(.kids-sign, .kids-part).is-evening { --sign: #2e2553; --sign-ink: #e6deff; }
+.kids-road-empty { justify-self: center; padding: 2px var(--s-3); border-radius: var(--r-full); background: var(--surface); color: var(--text-2); font-size: 1rem; }
+.kids-stop { position: relative; margin-inline-start: calc(var(--wave, 0) * 10cqi); }
+.kids-stop.is-now { margin-block: var(--s-3); }
+.kids-stop-in { display: flex; align-items: center; gap: var(--s-3); inline-size: 100%; min-block-size: 72px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: start; cursor: pointer; }
+button.kids-stop-in:focus-visible { outline: none; }
+button.kids-stop-in:focus-visible .kids-stop-text { box-shadow: 0 0 0 3px var(--focus); }
+.kids-stone {
+  position: relative; flex: none; display: grid; place-items: center; inline-size: 68px; block-size: 68px; border-radius: 50%; font-size: 2.3rem; line-height: 1;
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--kc) 6%, var(--surface)), color-mix(in srgb, var(--kc) 24%, var(--surface)));
+  border: 4px solid var(--kc); box-shadow: 0 5px 0 color-mix(in srgb, var(--kc) 45%, var(--surface));
+}
+.kids-stone-who { position: absolute; inset-block-start: -10px; inset-inline-start: -10px; box-shadow: 0 0 0 3px var(--surface); }
+.kids-stone-face { inline-size: 100%; block-size: 100%; font-size: 1.6rem; }
+.kids-stone-star { position: absolute; inset-block-end: -10px; inset-inline-end: -10px; display: grid; place-items: center; inline-size: 32px; block-size: 32px; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 3px var(--k-gold); font-size: 1.05rem; }
+.kids-stop-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; min-inline-size: 0; padding: var(--s-2) var(--s-4); border-radius: 20px; background: color-mix(in srgb, var(--kc) 11%, var(--surface)); border-inline-start: 6px solid var(--kc); }
+.kids-stop-text b { font-size: 1.18rem; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
+.kids-stop-text > span:not(.kids-stop-mark, .visually-hidden) { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 1rem; font-weight: 600; }
+.kids-stop-mark { justify-self: start; padding: 0 10px; border-radius: var(--r-full); background: var(--kc); color: var(--k-on); font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+.kids-stop.is-busy .kids-stone { background: var(--surface-3); border-color: color-mix(in srgb, var(--kc) 55%, var(--surface)); }
+.kids-stop.is-busy .kids-stop-text { background: var(--surface-2); border-inline-start-color: color-mix(in srgb, var(--kc) 55%, var(--surface)); }
+.kids-stop.is-next .kids-stone { border-style: dashed; }
+.kids-stop.is-next .kids-stop-text { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--kc) 45%, transparent); }
+/* The stone on now: bigger, a glow that pulses four times and rests, the reader standing on it. */
+.kids-stop.is-now .kids-stone { inline-size: 84px; block-size: 84px; font-size: 2.9rem; }
+.kids-stop.is-now .kids-stone::before { content: ''; position: absolute; inset: -16px; z-index: -1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--kc) 40%, transparent) 45%, transparent 70%); }
+.kids-stop.is-now .kids-stone::after { content: ''; position: absolute; inset: -8px; border-radius: 50%; border: 4px solid var(--kc); opacity: 0; animation: kids-glow 1.6s ease-out 0.4s 4; }
+.kids-stop.is-now .kids-stop-text { background: color-mix(in srgb, var(--kc) 18%, var(--surface)); box-shadow: 0 0 0 3px var(--kc); }
+.kids-stop.is-now .kids-stone-who { display: none; }
+.kids-walker { position: absolute; z-index: 2; inset-block-start: -30px; inset-inline-start: -22px; pointer-events: none; }
+.kids-walker .avatar { inline-size: 46px; block-size: 46px; font-size: 1.1rem; box-shadow: 0 0 0 3px var(--surface), 0 4px 10px rgb(0 0 0 / 0.2); animation: kids-hop 0.9s var(--ease-out) 0.3s 3; }
+.kids-walker.is-free { inset: auto; translate: -50% -50%; }
+.kids-stop.is-job .kids-stone { inline-size: 52px; block-size: 52px; font-size: 1.7rem; border-width: 3px; border-color: var(--k-gold); background: var(--k-gold-soft); box-shadow: none; }
+.kids-stop.is-job .kids-stop-in { min-block-size: 56px; cursor: default; }
+.kids-stop.is-job .kids-stop-text { background: var(--k-gold-soft); border-color: var(--k-gold); }
+.kids-stop.is-job .kids-stop-text b { font-size: 1.05rem; }
+/* Wide: stones on both sides of the road, each a row below the one before. */
+@container (min-width: 600px) {
+  .kids-road { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-auto-rows: minmax(50px, auto); column-gap: 88px; row-gap: 0; }
+  .kids-sign, .kids-road-empty { grid-column: 1 / -1; grid-row: var(--row); align-self: center; margin-block: var(--s-2); }
+  .kids-stop { grid-column: var(--col); grid-row: var(--row) / span 2; align-self: center; margin: 0; padding-block: var(--s-1); }
+  .kids-stop.is-left .kids-stop-in { flex-direction: row-reverse; text-align: end; }
+  .kids-stop.is-left .kids-stop-text { justify-items: end; border-inline-start: 0; border-inline-end: 6px solid var(--kc); }
+  .kids-stop.is-left.is-busy .kids-stop-text { border-inline-end-color: color-mix(in srgb, var(--kc) 55%, var(--surface)); }
+  .kids-stop.is-left .kids-stop-mark { justify-self: end; }
+  .kids-stop.is-left .kids-walker { inset-inline-start: auto; inset-inline-end: -22px; }
+  .kids-stop.is-left.is-job .kids-stop-text { border-color: var(--k-gold); }
+}
+
+/* A wall panel's day: morning, afternoon and evening side by side, each a column of small stones in its part's tint. */
+.kids-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; align-items: stretch; }
+.kids-part { display: flex; flex-direction: column; gap: 6px; min-inline-size: 0; padding: 6px; border-radius: 22px; background: color-mix(in srgb, var(--sign) 55%, var(--surface)); }
+.kids-part-h { display: flex; align-items: center; justify-content: center; gap: var(--s-1); margin: 0; padding: 2px var(--s-2); border-radius: var(--r-full); background: var(--sign); color: var(--sign-ink); font-size: 1rem; font-weight: 800; text-align: center; overflow-wrap: anywhere; }
+.kids-part-stops { list-style: none; margin: 0; padding: 8px 0 0; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 10px; }
+.kids-part .kids-road-empty { justify-self: stretch; text-align: center; background: none; }
+.kids-part .kids-more { align-self: center; min-block-size: 44px; }
+.kids-part .kids-stop, .kids-part .kids-stop.is-now { margin: 0; }
+.kids-part .kids-stop-in { gap: 4px; min-block-size: 56px; }
+.kids-part .kids-stone { inline-size: 36px; block-size: 36px; font-size: 1.25rem; border-width: 3px; box-shadow: 0 3px 0 color-mix(in srgb, var(--kc) 45%, var(--surface)); }
+.kids-part .kids-stop.is-now .kids-stone { inline-size: 42px; block-size: 42px; font-size: 1.5rem; }
+.kids-part .kids-stop.is-now .kids-stone::before { inset: -8px; }
+.kids-part .kids-stop.is-job .kids-stone { inline-size: 32px; block-size: 32px; font-size: 1.1rem; }
+.kids-part .kids-stone-who { inline-size: 22px; block-size: 22px; inset-block-start: -7px; inset-inline-start: -7px; font-size: 0.6rem; }
+.kids-part .kids-stone-star { inline-size: 22px; block-size: 22px; inset-block-end: -6px; inset-inline-end: -6px; font-size: 0.75rem; box-shadow: 0 0 0 2px var(--k-gold); }
+.kids-part .kids-walker { inset-block-start: -16px; inset-inline-start: -12px; }
+.kids-part .kids-walker .avatar { inline-size: 30px; block-size: 30px; font-size: 0.8rem; }
+.kids-part .kids-stop-text { position: relative; padding: 4px 6px; border-radius: 14px; border-inline-start-width: 4px; }
+.kids-part .kids-stop-text b, .kids-part .kids-stop.is-job .kids-stop-text b { font-size: 0.95rem; line-height: 1.15; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.kids-part .kids-stop-text > span:not(.kids-stop-mark, .visually-hidden) { gap: 3px; font-size: 0.85rem; white-space: nowrap; }
+.kids-part .kids-stop-text svg { inline-size: 12px; block-size: 12px; }
+/* Now and next on the tile's top edge, so that their tiles are no taller than the others. */
+.kids-part .kids-stop-mark { position: absolute; inset-block-start: -9px; inset-inline-end: 6px; font-size: 0.68rem; line-height: 1.5; padding: 0 6px; }
+.kids-part .kids-stop:is(.is-now, .is-next) .kids-stop-text { padding-block-start: 8px; }
+
+/* Sleeps until: under a night sky, a moon a night up to a week, then the number. */
+.kids-sleeps { overflow: hidden; isolation: isolate; background: linear-gradient(180deg, #1b2459 0%, #2d2c74 100%); color: #fff; box-shadow: none; }
+.kids-stars-sky { position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(1.5px 1.5px at 8% 20%, #fff 50%, transparent 51%), radial-gradient(2px 2px at 22% 64%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 38% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 61% 30%, #fff 50%, transparent 51%), radial-gradient(2px 2px at 79% 9%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 93% 52%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 70% 88%, #fff 50%, transparent 51%); }
+:where(:root[data-mode='dark']) .kids-sleeps { background: linear-gradient(180deg, #121844 0%, #1f1f57 100%); box-shadow: 0 0 0 1px #2c3166; }
+.kids-sleep { display: flex; align-items: center; gap: var(--s-3); min-block-size: 80px; padding: var(--s-2) var(--s-3); border: 0; border-radius: 22px; background: rgb(255 255 255 / 0.1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14); color: #fff; font: inherit; text-align: start; cursor: pointer; }
+.kids-sleep:focus-visible { outline: 3px solid #ffe58a; outline-offset: 2px; }
+.kids-sleep-icon { display: grid; place-items: center; flex: none; inline-size: 64px; block-size: 64px; border-radius: 50%; background: rgb(255 255 255 / 0.16); font-size: 2.4rem; line-height: 1; }
+.kids-sleep { min-inline-size: 0; }
+.kids-sleep-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; min-inline-size: 0; }
+.kids-sleep-text > span { color: #e6e9ff; font-size: 1rem; }
+.kids-sleep-text > b { font-size: 1.2rem; overflow-wrap: anywhere; hyphens: auto; }
+.kids-sleep-today { color: #ffe58a; }
+/* The number of sleeps, big, in the words around it ("3 sleeps until"). */
+.kids-sleep-n { margin-inline-end: 0.15em; color: #ffe58a; font-size: 1.9rem; line-height: 1; vertical-align: -0.12em; }
+.kids-moons { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
+.kids-moons i { font-style: normal; font-size: 1.55rem; line-height: 1.1; }
+.kids-moons b { margin-inline-start: var(--s-1); padding: 0 var(--s-3); border-radius: var(--r-full); background: #ffe58a; color: #2a2300; font-size: 1.5rem; line-height: 1.3; }
+
+/* The week as colourful day bubbles: a hue a weekday, the weekend sunny, today ringed. */
+.kids-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--s-2); }
+.kids-day {
+  --day: #ffe3e8; --stripe: rgb(255 255 255 / 0.5); position: relative; display: grid; justify-items: center; align-content: start; gap: 2px; min-block-size: 136px; padding: var(--s-3) 2px var(--s-2);
+  border: 0; border-radius: 40px; background: var(--day); box-shadow: inset 0 -5px 0 rgb(0 0 0 / 0.06); color: var(--text); font: inherit; text-align: center; cursor: pointer;
+}
+.kids-day.is-wd1 { --day: #ffe8cf; }
+.kids-day.is-wd2 { --day: #fff3c4; }
+.kids-day.is-wd3 { --day: #ddf4da; }
+.kids-day.is-wd4 { --day: #dcebff; }
+.kids-day.is-weekend { --day: linear-gradient(180deg, #ffe9a3, #ffcdb8); }
+:where(:root[data-mode='dark']) .kids-day { --day: #3b2430; --stripe: rgb(255 255 255 / 0.07); }
+:where(:root[data-mode='dark']) .kids-day.is-wd1 { --day: #3c2d1e; }
+:where(:root[data-mode='dark']) .kids-day.is-wd2 { --day: #393318; }
+:where(:root[data-mode='dark']) .kids-day.is-wd3 { --day: #1f3423; }
+:where(:root[data-mode='dark']) .kids-day.is-wd4 { --day: #1c2c43; }
+:where(:root[data-mode='dark']) .kids-day.is-weekend { --day: linear-gradient(180deg, #4a3c14, #4a2a2a); }
+.kids-day b { font-size: 1.55rem; line-height: 1.15; }
+.kids-day-name { font-size: 0.95rem; font-weight: 700; }
+.kids-day-name.is-long { font-size: 0.78rem; }
+.kids-day-icons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px; max-inline-size: 4.2em; font-size: 1.5rem; line-height: 1.2; }
+.kids-day-icons i { font-style: normal; }
+.kids-day-icons small { font-size: 0.85rem; font-weight: 800; color: var(--text-2); }
+.kids-day.is-today { box-shadow: 0 0 0 4px var(--accent), inset 0 -5px 0 rgb(0 0 0 / 0.06); }
+.kids-day.is-today .kids-day-name { padding: 0 var(--s-2); border-radius: var(--r-full); background: var(--accent); color: var(--text-on-accent); }
+.kids-day.is-shown:not(.is-today) { box-shadow: 0 0 0 4px var(--text-2); }
+.kids-day.is-past { --day: var(--surface-3); }
+.kids-day.is-past .kids-day-icons { opacity: 0.6; }
+.kids-day.is-party { background: repeating-linear-gradient(135deg, transparent 0 10px, var(--stripe) 10px 20px), var(--day); }
+.kids-day.is-birthday { background: radial-gradient(4px 4px at 20% 80%, #ff6f91 50%, transparent 52%), radial-gradient(4px 4px at 80% 70%, #4aa3ff 50%, transparent 52%), radial-gradient(3px 3px at 70% 92%, #ffc23d 50%, transparent 52%), radial-gradient(3px 3px at 30% 95%, #3fc98a 50%, transparent 52%), var(--day); }
+.kids-day-badge { position: absolute; z-index: 1; inset-block-start: -14px; inset-inline-end: -6px; display: grid; place-items: center; inline-size: 30px; block-size: 30px; border-radius: 50%; background: var(--surface); box-shadow: 0 2px 6px rgb(0 0 0 / 0.15); font-size: 1.2rem; }
+/* Today's chip has the top: its badge sits at the foot. */
+.kids-day.is-today .kids-day-badge { inset-block-start: auto; inset-block-end: -12px; }
+.kids-day.is-break { box-shadow: 0 0 0 2px var(--border-strong); }
+.kids-day-tag { padding: 0 6px; border-radius: var(--r-full); background: var(--surface); font-size: 0.75rem; font-weight: 800; }
+@media (max-width: 599px) {
+  .kids-days { grid-template-columns: 1fr; }
+  .kids-day { grid-template-columns: minmax(4.6em, max-content) 2.4em minmax(0, 1fr) auto; justify-items: start; align-items: center; column-gap: 4px; min-block-size: 60px; border-radius: 24px; padding: var(--s-2) var(--s-4); }
+  .kids-day-icons { max-inline-size: none; justify-content: start; }
+  /* In the row's last column, never over an icon. */
+  .kids-day-badge, .kids-day.is-today .kids-day-badge { position: static; grid-column: 4; grid-row: 1; }
+  .kids-day-tag { grid-column: 3 / -1; grid-row: 2; }
+}
+
+/* Today's jobs and the stars they bring. */
+.kids-stars { display: inline-flex; align-items: center; gap: var(--s-1); min-block-size: 44px; padding: 0 var(--s-4); border-radius: var(--r-full); background: var(--k-gold-soft); color: var(--k-gold-ink); box-shadow: inset 0 0 0 2px var(--k-gold); font-size: 1.35rem; }
+.kids-stars.is-pop { animation: kids-pop 0.55s var(--ease-out) 1; }
+.kids-job-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.kids-job { display: flex; align-items: center; gap: var(--s-3); inline-size: 100%; min-block-size: 72px; padding: var(--s-2) var(--s-3); border: 0; border-radius: 22px; background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--border); color: var(--text); font: inherit; font-weight: 600; text-align: start; cursor: pointer; }
+.kids-job-box { display: grid; place-items: center; inline-size: 52px; block-size: 52px; border-radius: 50%; background: var(--surface); box-shadow: inset 0 0 0 4px var(--border-strong); flex: none; }
+.kids-job.is-done { background: var(--ok-soft); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--ok) 40%, transparent); }
+.kids-job.is-done .kids-job-box { background: var(--ok); color: var(--text-on-accent); box-shadow: none; animation: kids-pop 0.45s var(--ease-out) 1; }
+.kids-job-icon { font-size: 2.1rem; line-height: 1; }
+.kids-job-stars { padding: 2px var(--s-2); border-radius: var(--r-full); background: var(--k-gold-soft); color: var(--k-gold-ink); font-weight: 800; white-space: nowrap; }
+.kids-flying, .kids-spark { position: fixed; z-index: 90; display: grid; place-items: center; inline-size: 44px; block-size: 44px; margin: -22px 0 0 -22px; font-size: 30px; line-height: 1; pointer-events: none; }
+.kids-spark { font-size: 18px; }
+
+/* Wishes: big colourful tiles, the chosen one bouncing, a paper plane when sent. */
+.kids-wishes { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: var(--s-3); }
+.kids-wish-pick {
+  --wc: #ffe1ea; --wc-strong: #c42a5f; position: relative; display: grid; justify-items: center; align-content: center; gap: var(--s-1); min-block-size: 116px; padding: var(--s-2);
+  border: 0; border-radius: 26px; background: var(--wc); box-shadow: inset 0 -5px 0 rgb(0 0 0 / 0.07); color: var(--text); font: inherit; font-size: 1.15rem; font-weight: 800; cursor: pointer;
+}
+.kids-wish-pick:nth-child(4n + 2) { --wc: #dcefff; --wc-strong: #1c64c4; }
+.kids-wish-pick:nth-child(4n + 3) { --wc: #fff0bd; --wc-strong: #8a6100; }
+.kids-wish-pick:nth-child(4n + 4) { --wc: #d8f5e6; --wc-strong: #137a52; }
+:where(:root[data-mode='dark']) .kids-wish-pick { --wc: #4a2333; --wc-strong: #ff8fb3; }
+:where(:root[data-mode='dark']) .kids-wish-pick:nth-child(4n + 2) { --wc: #17324f; --wc-strong: #7ab8ff; }
+:where(:root[data-mode='dark']) .kids-wish-pick:nth-child(4n + 3) { --wc: #3d3412; --wc-strong: #ffd34d; }
+:where(:root[data-mode='dark']) .kids-wish-pick:nth-child(4n + 4) { --wc: #173a2b; --wc-strong: #5fd3a0; }
+.kids-wish-icon { font-size: 3rem; line-height: 1.1; }
+/* A wish's name stays inside its tile: it wraps, by syllables where the language allows. */
+.kids-wish-name { min-inline-size: 0; max-inline-size: 100%; overflow-wrap: break-word; hyphens: auto; line-height: 1.15; text-align: center; }
+.kids-wish-pick.is-on { box-shadow: 0 0 0 4px var(--wc-strong), inset 0 -5px 0 rgb(0 0 0 / 0.07); animation: kids-bounce 0.6s var(--ease-out) 1; }
+.kids-wish-tick { position: absolute; inset-block-start: 8px; inset-inline-end: 8px; padding: 3px; border-radius: 50%; background: var(--wc-strong); color: var(--k-on); }
+.kids-wishers { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
+.kids-wisher { display: inline-flex; align-items: center; gap: var(--s-2); min-inline-size: 0; max-inline-size: 100%; min-block-size: 60px; padding: var(--s-1) var(--s-4) var(--s-1) var(--s-1); border: 3px solid var(--border); border-radius: var(--r-full); background: var(--surface); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.kids-wisher-name { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kids-wisher .avatar { flex: none; }
+.kids-wisher .avatar { inline-size: 48px; block-size: 48px; }
+.kids-wisher.is-on { border-color: var(--accent); background: var(--accent-soft); }
+.kids-send.btn { min-block-size: 64px; font-size: 1.2rem; font-weight: 800; }
+.kids-send .btn-label { display: inline-flex; align-items: center; gap: var(--s-2); }
+/* "Send to Mum and Dad" wraps on a narrow card (a wall panel's column) rather than run out of the button. */
+.kids-send.btn { white-space: normal; line-height: 1.15; text-align: start; }
+/* The pictures of who gets a wish, overlapping a little, in a ring of the button's colour. */
+.kids-send-who { display: inline-flex; flex: none; }
+.kids-send-who .avatar { box-shadow: 0 0 0 2px var(--accent); }
+.kids-send-who .avatar + .avatar { margin-inline-start: -8px; }
+.kids-plane { inline-size: 28px; block-size: 28px; flex: none; color: currentColor; }
+.kids-plane path { fill: currentColor; }
+.kids-plane-b { opacity: 0.72; }
+.kids-plane-c { opacity: 0.5; }
+.kids-said { display: flex; align-items: center; gap: var(--s-3); margin: 0; padding: var(--s-3) var(--s-4); border-radius: 22px; background: var(--accent-soft); font-weight: 700; }
+.kids-said:empty { position: absolute; padding: 0; }
+.kids-send.btn[aria-disabled='true'] { opacity: 0.55; cursor: default; }
+.kids-send.btn[aria-disabled='true']:active { transform: none; }
+.kids-plane.is-flying { inline-size: 48px; block-size: 48px; color: var(--accent); animation: kids-fly 1.2s var(--ease-out) 1 both; }
+
+/* "+n more" in a card's head on a wall panel: the items that did not fit whole come next. */
+.kids-more { flex: none; min-block-size: 56px; padding: 0 var(--s-4); border: 0; border-radius: var(--r-full); background: var(--surface-3); color: var(--text); font: inherit; font-size: 1rem; font-weight: 800; white-space: nowrap; cursor: pointer; }
+.kids-sleeps .kids-more { background: rgb(255 255 255 / 0.16); color: #fff; }
+
+.kids-all { text-align: center; }
+.kids-all .link { min-block-size: 56px; padding: 0 var(--s-4); border: 0; background: none; color: var(--accent-text); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+
+/* Confetti and the celebration: once, never with reduced motion. */
+.kids-confetti { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; pointer-events: none; }
+.kids-confetti-text { padding: var(--s-5) var(--s-6); border-radius: 28px; background: var(--surface); box-shadow: var(--shadow-3); font-size: clamp(1.6rem, 5vw, 2.4rem); font-weight: 800; text-align: center; animation: kids-pop 0.6s var(--ease-out) 1 both; }
+.kids-confetti-bits { position: absolute; inset: 0; overflow: hidden; }
+.kids-confetti-bits i { position: absolute; inset-block-start: -8%; font-size: 2rem; font-style: normal; animation: kids-fall var(--t, 2.6s) cubic-bezier(0.25, 0.1, 0.5, 1) var(--d, 0s) 1 both; }
+.kids-confetti-bits i.is-paper { inline-size: 11px; block-size: 18px; border-radius: 3px; background: var(--kc); }
+
+@keyframes kids-fall { from { transform: translate(0, 0) rotate(0); } to { transform: translate(var(--x, 0), 115vh) rotate(var(--r, 260deg)); } }
+@keyframes kids-pop { 0% { transform: scale(0.6); opacity: 0; } 60% { transform: scale(1.12); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes kids-bounce { 0%, 100% { transform: translateY(0); } 30% { transform: translateY(-12px) scale(1.04); } 60% { transform: translateY(0); } 80% { transform: translateY(-4px); } }
+@keyframes kids-hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-9px); } }
+@keyframes kids-glow { 0% { transform: scale(1); opacity: 0.85; } 100% { transform: scale(1.55); opacity: 0; } }
+@keyframes kids-fly { 0% { transform: translate(-140px, 70px) rotate(-25deg) scale(0.5); opacity: 0; } 50% { opacity: 1; } 100% { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .kids-page *, .kids-page *::before, .kids-page *::after { animation: none !important; }
+  .kids-confetti-bits { display: none; }
+}
+.kids-page.is-still *, .kids-page.is-still *::before, .kids-page.is-still *::after { animation: none !important; }
+
+/* A wall panel: three columns at 1280 × 800, larger, to read from across the kitchen. */
+.kids-page.is-panel { padding: var(--s-3); min-block-size: 100vh; box-sizing: border-box; font-size: 1.2rem; }
+.kids-columns { display: grid; grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.44fr) minmax(0, 0.88fr); gap: var(--s-3); align-items: start; }
+.kids-page.is-panel .kids-hello { flex: none; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--s-5); min-block-size: 0; padding-block: var(--s-3); }
+/* The clock and the greeting each their own block, a line between them. */
+.kids-page.is-panel .kids-hello-text { padding-inline-start: var(--s-5); border-inline-start: 3px solid color-mix(in srgb, var(--sky-ink) 25%, transparent); }
+.kids-page.is-panel .kids-hello-acts { grid-column: auto; }
+.kids-page.is-panel .kids-clock { font-size: 4.4rem; line-height: 1; }
+.kids-page.is-panel .kids-card { padding: var(--s-3) var(--s-4); gap: var(--s-2); }
+.kids-page.is-panel .kids-h { font-size: 1.45rem; }
+.kids-page.is-panel .kids-now-main { gap: var(--s-3); }
+.kids-page.is-panel .kids-ring { inline-size: 100px; block-size: 100px; }
+.kids-page.is-panel .kids-ring-icon { font-size: 56px; }
+.kids-page.is-panel .kids-now-title { font-size: 2rem; }
+.kids-page.is-panel .kids-now-left { font-size: 1rem; }
+.kids-page.is-panel .kids-wishes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
+.kids-page.is-panel .kids-wish-pick { gap: 0; min-block-size: 64px; padding: var(--s-1) var(--s-2); border-radius: 22px; font-size: 1rem; }
+.kids-page.is-panel .kids-wish-icon { font-size: 1.6rem; line-height: 1.15; }
+.kids-page.is-panel .kids-wishers .kids-label { flex-basis: 100%; }
+/* The head of sleeps and jobs keeps its height whether "+n more" is in it or not, so that what fits stays as measured. */
+.kids-page.is-panel :is(.kids-sleeps, .kids-jobs) .kids-h { min-block-size: 56px; flex-wrap: nowrap; font-size: 1.3rem; }
+.kids-page.is-panel .kids-more { padding: 0 var(--s-3); font-size: 0.95rem; }
+/* The Now card a little shorter: how far on, until when and whose, in one row that wraps. */
+.kids-page.is-panel .kids-now-text { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-1) var(--s-2); }
+.kids-page.is-panel .kids-now-text > :is(.kids-label, .kids-now-title) { flex-basis: 100%; }
+.kids-page.is-panel .kids-now-until { font-size: 1rem; }
+.kids-page.is-panel .kids-wisher { min-block-size: 56px; }
+.kids-page.is-panel .kids-wisher .avatar { inline-size: 40px; block-size: 40px; }
+.kids-page.is-panel .kids-send.btn { min-block-size: 58px; }
+.kids-page.is-panel .kids-job { gap: var(--s-2); min-block-size: 56px; padding: var(--s-1) var(--s-2); font-size: 1.05rem; line-height: 1.2; }
+.kids-page.is-panel .kids-job-box { inline-size: 40px; block-size: 40px; }
+.kids-page.is-panel .kids-job-icon { font-size: 1.6rem; }
+.kids-page.is-panel .kids-job-stars { padding-inline: 6px; }
+.kids-page.is-panel .kids-sleep { min-block-size: 56px; padding-block: var(--s-1); }
+.kids-page.is-panel .kids-sleep-icon { inline-size: 48px; block-size: 48px; font-size: 1.9rem; }
+.kids-page.is-panel .kids-sleep-text { gap: 0; line-height: 1.25; }
+.kids-page.is-panel .kids-sleep-text > span { font-size: 0.95rem; }
+.kids-page.is-panel .kids-sleep-text > b { font-size: 1.1rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.kids-page.is-panel .kids-moons i { font-size: 1.2rem; }
+.kids-page.is-panel .kids-moons b { font-size: 1.2rem; }
+.kids-page.is-panel .kids-day { min-block-size: 100px; }
+/* Room under the bubbles for today's badge at its foot, inside the card. */
+.kids-page.is-panel .kids-days { padding-block-end: 12px; }
+/* Today's chip fits a narrow bubble, in a language with a long word for it too. */
+.kids-page.is-panel .kids-day.is-today .kids-day-name { max-inline-size: 100%; padding-inline: 4px; font-size: 0.68rem; letter-spacing: -0.01em; }
+.kids-page.is-panel .kids-clock { font-size: 4rem; }
+/* A panel of 1280 × 800 shows the whole day at once: each column fills the
+   height left under the greeting, and each card shows only what fits it
+   whole, with "+n more" for the rest (the day's parts each on their own). */
+@media (min-width: 1200px) and (min-height: 760px) {
+  /* The panel's own frame (shell/panel.css) keeps its padding around the page. */
+  .kids-page.is-panel { block-size: calc(100vh - var(--s-5) - var(--s-6)); min-block-size: 0; display: flex; flex-direction: column; gap: var(--s-3); overflow: hidden; }
+  .kids-page.is-panel .kids-columns { flex: 1 1 auto; min-block-size: 0; align-items: stretch; }
+  .kids-page.is-panel .kids-columns > .stack { display: flex; flex-direction: column; gap: var(--s-3); min-block-size: 0; margin: calc(-1 * var(--s-3)); padding: var(--s-3); overflow-y: auto; scrollbar-width: none; }
+  .kids-page.is-panel .kids-columns > .stack > * { min-block-size: 0; overflow-y: auto; scrollbar-width: thin; grid-auto-rows: max-content; }
+  /* Sleeps and jobs take the height their column leaves them, at least one item's, and show only the items that fit it whole; a
+     column whose cards need more than the panel has scrolls (the margin and padding above keep their shadows). */
+  .kids-page.is-panel .kids-columns > .stack > :is(.kids-sleeps, .kids-jobs) { flex: 1 0 146px; overflow: hidden; }
+  /* The hunt is one row: what it is, and the button into it. */
+  .kids-page.is-panel .kids-columns > .stack > .kids-hunt { flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding-block: var(--s-2); overflow: visible; }
+  .kids-page.is-panel .kids-hunt .kids-h { font-size: 1.3rem; }
+  .kids-page.is-panel .kids-hunt > p { display: none; }
+  .kids-page.is-panel .kids-columns > .stack > .kids-wish { flex: 0 0 auto; }
+  .kids-page.is-panel .kids-columns > .stack > .kids-path { flex: 1 1 auto; display: flex; flex-direction: column; overflow: hidden; }
+  .kids-page.is-panel .kids-parts { flex: 1 1 auto; min-block-size: 0; grid-template-rows: minmax(0, 1fr); }
+  .kids-page.is-panel .kids-part { min-block-size: 0; }
+  .kids-page.is-panel .kids-part-stops { flex: 1 1 0; min-block-size: 0; overflow: hidden; }
+  /* Now and the week take the height they need, so they never scroll (a badge at a bubble's foot stays in sight). */
+  .kids-page.is-panel .kids-columns > .stack > :is(.kids-week, .kids-now) { flex: 0 0 auto; overflow: visible; }
+  .kids-page.is-panel .kids-day { min-block-size: 84px; padding-block: var(--s-2) var(--s-1); }
+  .kids-page.is-panel .kids-day b { font-size: 1.35rem; }
+  .kids-page.is-panel .kids-day-icons { font-size: 1.15rem; }
+}
+/* A tablet's height (1280 × 800): room for the jobs and the sleeps before what is said elsewhere. */
+@media (min-width: 1200px) and (min-height: 760px) and (max-height: 899px) {
+  .kids-page.is-panel :is(.kids-wishers .kids-label, .kids-now > .kids-weather-at) { display: none; }
+  .kids-page.is-panel .kids-wish-pick { min-block-size: 56px; }
+}
+@media (min-width: 1024px) and (max-width: 1399px) {
+  .kids-page.is-panel .kids-now-title { font-size: 1.6rem; }
+  .kids-page.is-panel .kids-ring { inline-size: 88px; block-size: 88px; }
+  .kids-page.is-panel .kids-ring-icon { font-size: 48px; }
+}
+/* A lower or a narrower panel (1024 × 600, 1024 × 768): the page scrolls, now, sleeps, jobs and wishes on the left, the day and the week on the right. */
+@media (min-width: 1024px) and (max-height: 759px), (min-width: 1024px) and (max-width: 1199px) {
+  .kids-page.is-panel .kids-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  .kids-page.is-panel .kids-columns > .stack:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+  .kids-page.is-panel .kids-columns > .stack:nth-child(3) { grid-column: 1; grid-row: 2; }
+  .kids-page.is-panel .kids-clock { font-size: 3rem; }
+}
+/* Beside the clock and the greeting there is no room for the weather and the reading aloud: they go below. */
+@media (max-width: 1199px) {
+  .kids-page.is-panel .kids-hello-acts { grid-column: 1 / -1; }
+}
+@media (max-width: 1023px) {
+  .kids-columns { grid-template-columns: 1fr; }
+}
+@media print {
+  .kids-hello-acts, .kids-wish, .kids-road-line, .kids-sky { display: none; }
+}

@@ -1,0 +1,70 @@
+{
+  "jsonrpc": "2.0",
+  "id": 7,
+  "result": {
+    "flow_id": "f_51ce",
+    "step": {
+      "kind": "choice",
+      "title": "4 of 5 values read in 61 ms",
+      "text": "Poll power_state: GET /cm?cmnd=Power: HTTP 200 in 23 ms.\nAnswer: {\"POWER\":\"ON\"}\nPoll energy: GET /cm?cmnd=Status%208: HTTP 200 in 38 ms.\nAnswer: {\"StatusSNS\":{\"ENERGY\":{\"Total\":\"x\",\"Power\":12.5,\"Voltage\":231,\"Current\":0.054}}}",
+      "table": {
+        "columns": [
+          { "id": "value", "title": "Value", "key": "value" },
+          { "id": "result", "title": "Result", "key": "result" },
+          { "id": "read", "title": "Read as", "key": "read" },
+          { "id": "sent", "title": "The device sent", "key": "sent" },
+          { "id": "source", "title": "From", "key": "source" },
+          { "id": "time", "title": "Time", "key": "time" }
+        ],
+        "rows": [
+          {
+            "value": { "kind": "text", "text": "on (main, onoff)" },
+            "result": { "kind": "status", "status": "ok" },
+            "read": { "kind": "text", "text": "true" },
+            "sent": { "kind": "text", "text": "\"ON\"" },
+            "source": { "kind": "text", "text": "power_state at /POWER" },
+            "time": { "kind": "duration", "ms": 23 }
+          },
+          {
+            "value": { "kind": "text", "text": "power (main, power_measurement)" },
+            "result": { "kind": "status", "status": "ok" },
+            "read": { "kind": "number", "number": 12.5, "unit": "watt" },
+            "sent": { "kind": "text", "text": "12.5" },
+            "source": { "kind": "text", "text": "energy at /StatusSNS/ENERGY/Power" },
+            "time": { "kind": "duration", "ms": 38 }
+          },
+          {
+            "value": { "kind": "text", "text": "voltage (main, power_measurement)" },
+            "result": { "kind": "status", "status": "ok" },
+            "read": { "kind": "number", "number": 231, "unit": "volt" },
+            "sent": { "kind": "text", "text": "231" },
+            "source": { "kind": "text", "text": "energy at /StatusSNS/ENERGY/Voltage" },
+            "time": { "kind": "duration", "ms": 38 }
+          },
+          {
+            "value": { "kind": "text", "text": "current (main, power_measurement)" },
+            "result": { "kind": "status", "status": "ok" },
+            "read": { "kind": "number", "number": 0.054, "unit": "ampere" },
+            "sent": { "kind": "text", "text": "0.054" },
+            "source": { "kind": "text", "text": "energy at /StatusSNS/ENERGY/Current" },
+            "time": { "kind": "duration", "ms": 38 }
+          },
+          {
+            "value": { "kind": "text", "text": "imported (main, energy_meter)" },
+            "result": { "kind": "status", "status": "failed", "text": "scale and offset need a number" },
+            "sent": { "kind": "text", "text": "\"x\"" },
+            "source": { "kind": "text", "text": "energy at /StatusSNS/ENERGY/Total" },
+            "time": { "kind": "duration", "ms": 38 }
+          }
+        ]
+      },
+      "choices": [
+        { "id": "read", "title": "Read again", "text": "Read every value once more." },
+        { "id": "cmd:main/onoff/turn_on", "title": "Send turn_on (main, onoff)", "text": "Turn on" },
+        { "id": "settings", "title": "Change the settings" },
+        { "id": "edit", "title": "Change the description" },
+        { "id": "save", "title": "Save it" }
+      ]
+    }
+  }
+}

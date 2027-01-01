@@ -1,0 +1,160 @@
+# The holidays of Caribbean Netherlands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250620050728/https://english.rijksdienstcn.com/social-affairs-work/employment/official-holidays
+# - https://web.archive.org/web/20250323122427/https://www.rijksdienstcn.com/sociale-zaken-werk/arbeid/officiele-feestdagen
+# - https://web.archive.org/web/20250323125431/https://papiamentu.rijksdienstcn.com/asuntunan-sosial-i-labor/labor/dia-di-fiesta-ofisial
+# - https://web.archive.org/web/20250625203706/https://lokaleregelgeving.overheid.nl/CVDR10375/1
+# - https://web.archive.org/web/20250515183744/https://sunwisebonaire.com/blog/dia-di-rincon-2025-on-bonaire/
+
+format = 1
+country = "BQ"
+updated = 2026-12-30
+languages = ["nl"]
+source = "https://web.archive.org/web/20250620050728/https://english.rijksdienstcn.com/social-affairs-work/employment/official-holidays"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "BQ"
+name = { nl = "Caribisch Nederland", en = "Caribbean Netherlands" }
+since = 2011-01-01
+
+[[area]]
+id = "BQ-BON"
+name = { nl = "Bonaire", en = "Bonaire" }
+since = 2011-01-01
+
+[[area]]
+id = "BQ-SAB"
+name = { nl = "Saba", en = "Saba" }
+since = 2011-01-01
+
+[[area]]
+id = "BQ-STA"
+name = { nl = "Sint Eustatius", en = "Sint Eustatius" }
+since = 2011-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { nl = "Nieuwjaarsdag", en = "New Year's Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { nl = "Goede vrijdag", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { nl = "Eerste paasdag", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { nl = "Tweede paasdag", en = "Easter Monday" }
+
+[[day]]
+id = "kings_day"
+rule = "04-26; if sun,mon,tue,wed,thu,fri then +1"
+kind = "public"
+name = { nl = "Koningsdag", en = "King's Day" }
+since = 2014-01-01
+
+[[day]]
+id = "bon_rincon_day"
+rule = "04-30"
+kind = "public"
+areas = ["BQ-BON"]
+name = { nl = "Rincondag", en = "Rincon Day" }
+since = 2020-01-01
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { nl = "Dag van de Arbeid", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { nl = "Hemelvaartsdag", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { nl = "Eerste pinksterdag", en = "Whit Sunday" }
+
+[[day]]
+id = "sta_emancipation_day"
+rule = "07-01"
+kind = "public"
+areas = ["BQ-STA"]
+name = { nl = "Emancipatiedag", en = "Emancipation Day" }
+since = 2022-01-01
+
+[[day]]
+id = "sab_carnival_monday"
+rule = "last mon in jul"
+kind = "public"
+areas = ["BQ-SAB"]
+name = { nl = "Dag na de carnavalsoptocht", en = "Carnival Monday" }
+
+[[day]]
+id = "bon_bonaire_day"
+rule = "09-06"
+kind = "public"
+areas = ["BQ-BON"]
+name = { nl = "Bonairedag", en = "Bonaire Day" }
+
+[[day]]
+id = "sta_statia_day"
+rule = "11-16"
+kind = "public"
+areas = ["BQ-STA"]
+name = { nl = "Statiadag", en = "Statia Day" }
+
+[[day]]
+id = "sab_saba_day"
+rule = "1st fri in dec"
+kind = "public"
+areas = ["BQ-SAB"]
+name = { nl = "Sabadag", en = "Saba Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { nl = "Eerste kerstdag", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { nl = "Tweede kerstdag", en = "Second Day of Christmas" }
+
+[[day]]
+id = "bon_bridge_holiday"
+rule = "table"
+dates = { 2025 = "05-02" }
+kind = "public"
+areas = ["BQ-BON"]
+name = { nl = "Brugdag", en = "Bridge Holiday" }
+
+[[day]]
+id = "queens_day"
+rule = "table"
+dates = { 2011 = "04-30", 2012 = "04-30", 2013 = "04-30" }
+kind = "public"
+name = { nl = "Koninginnedag", en = "Queen's Day" }

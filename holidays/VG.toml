@@ -1,0 +1,266 @@
+# The holidays of British Virgin Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_British_Virgin_Islands
+# - https://web.archive.org/web/20250522154946/https://laws.gov.vg/Laws/public-holidays-amendment-act-2021
+# - https://web.archive.org/web/20250401075439/https://www.timeanddate.com/holidays/british-virgin-islands/
+# - https://web.archive.org/web/20250317055722/https://www.bvi.gov.vg/media-centre/2015-public-holidays
+# - https://web.archive.org/web/20250323113905/https://www.bvi.gov.vg/media-centre/2016-public-holidays
+# - https://web.archive.org/web/20250515155409/https://bvi.gov.vg/media-centre/2017-public-holidays
+# - https://web.archive.org/web/20250318095807/https://www.bvi.gov.vg/media-centre/2018-public-holidays
+# - https://web.archive.org/web/20250315162108/https://www.bvi.gov.vg/media-centre/2019-public-holidays
+# - https://web.archive.org/web/20250111172241/https://www.bvi.gov.vg/media-centre/2020-public-holidays
+# - https://web.archive.org/web/20250417222246/http://www.bvi.gov.vg/media-centre/2021-public-holidays-revised
+# - https://web.archive.org/web/20250420005523/https://www.bvi.gov.vg/media-centre/revised-2022-public-holidays
+# - https://web.archive.org/web/20250111170511/https://bvi.gov.vg/media-centre/updatedofficialholidays20231
+# - https://web.archive.org/web/20250502194703/https://www.bvi.gov.vg/media-centre/cabinet-approves-2024-public-holidays
+# - https://web.archive.org/web/20250124122752/https://bvi.gov.vg/media-centre/cabinet-approves-2025-holidays
+# - https://web.archive.org/web/20261222205334/https://gov.vg/sites/default/files/2025-11/press_release_cabinet_approves_2026_public_holidays.pdf
+# - https://web.archive.org/web/20261224113548/https://gov.vg/news/2027-public-holidays-now-available
+
+format = 1
+country = "VG"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250522154946/https://laws.gov.vg/Laws/public-holidays-amendment-act-2021"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "VG"
+name = { en = "British Virgin Islands" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "the_anniversary_of_the_birth_of_hamilton_lav"
+rule = "1st mon in mar"
+dates = { 2026 = "03-09", 2027 = "03-08" }
+kind = "public"
+name = { en = "The Anniversary of the Birth of Hamilton Lavity Stoutt" }
+
+[[day]]
+id = "commonwealth_day"
+rule = "2nd mon in mar"
+kind = "public"
+name = { en = "Commonwealth Day" }
+until = 2020-12-31
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "sovereigns_birthday"
+rule = "2nd fri in jun"
+dates = { 2023 = "06-16" }
+kind = "public"
+name = { en = "Sovereign's Birthday" }
+since = 2020-01-01
+
+[[day]]
+id = "sovereigns_birthday_2"
+rule = "2nd sat in jun"
+kind = "public"
+name = { en = "Sovereign's Birthday" }
+until = 2018-12-31
+
+[[day]]
+id = "territory_day"
+rule = "07-01"
+dates = { 2015 = "06-29" }
+kind = "public"
+name = { en = "Territory Day" }
+since = 1978-01-01
+until = 2019-12-31
+
+[[day]]
+id = "virgin_islands_day"
+rule = "1st mon in jul"
+kind = "public"
+name = { en = "Virgin Islands Day" }
+since = 2021-01-01
+
+[[day]]
+id = "emancipation_monday"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "Emancipation Monday" }
+since = 2021-01-01
+
+[[day]]
+id = "festival_monday"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "Festival Monday" }
+until = 2020-12-31
+
+[[day]]
+id = "emancipation_tuesday"
+rule = "tue >= 08-02"
+kind = "public"
+name = { en = "Emancipation Tuesday" }
+since = 2021-01-01
+
+[[day]]
+id = "festival_tuesday"
+rule = "tue >= 08-02"
+kind = "public"
+name = { en = "Festival Tuesday" }
+until = 2020-12-31
+
+[[day]]
+id = "emancipation_wednesday"
+rule = "wed >= 08-03"
+kind = "public"
+name = { en = "Emancipation Wednesday" }
+since = 2021-01-01
+
+[[day]]
+id = "festival_wednesday"
+rule = "wed >= 08-03"
+kind = "public"
+name = { en = "Festival Wednesday" }
+until = 2020-12-31
+
+[[day]]
+id = "heroes_and_foreparents_day"
+rule = "3rd mon in oct"
+kind = "public"
+name = { en = "Heroes and Foreparents Day" }
+since = 2021-01-01
+
+[[day]]
+id = "saint_ursulas_day"
+rule = "10-21"
+dates = { 2015 = "10-19" }
+kind = "public"
+name = { en = "Saint Ursula's Day" }
+until = 2019-12-31
+
+[[day]]
+id = "the_great_march_of_1949_and_restoration_day"
+rule = "4th mon in nov"
+kind = "public"
+name = { en = "The Great March of 1949 and Restoration Day" }
+since = 2021-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+since = 2004-01-01
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+since = 2004-01-01
+
+[[day]]
+id = "day_250th_anniversary_of_freedom_at_nottingh"
+rule = "table"
+dates = { 2026 = "06-30" }
+kind = "public"
+name = { en = "250th Anniversary of Freedom at Nottingham Estate, Long Look" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+since = 2000-01-01
+
+[[day]]
+id = "queen_elizabeth_iis_platinum_jubilee"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Queen Elizabeth II's Platinum Jubilee" }
+
+[[day]]
+id = "saint_ursulas_day_2"
+rule = "table"
+dates = { 2020 = "10-23" }
+kind = "public"
+name = { en = "Saint Ursula's Day" }
+
+[[day]]
+id = "saint_ursulas_day_observed"
+rule = "10-20; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Saint Ursula's Day (observed)" }
+since = 2000-01-01
+until = 2018-12-31
+
+[[day]]
+id = "sovereigns_birthday_3"
+rule = "table"
+dates = { 2019 = "06-07" }
+kind = "public"
+name = { en = "Sovereign's Birthday" }
+
+[[day]]
+id = "state_funeral_of_honourable_ralph_t_oneal"
+rule = "table"
+dates = { 2019 = "12-11" }
+kind = "public"
+name = { en = "State Funeral of Honourable Ralph T. O'Neal" }
+
+[[day]]
+id = "territory_day_2"
+rule = "table"
+dates = { 2020 = "06-29" }
+kind = "public"
+name = { en = "Territory Day" }
+
+[[day]]
+id = "territory_day_observed"
+rule = "06-30; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Territory Day (observed)" }
+since = 2000-01-01
+until = 2018-12-31
+
+[[day]]
+id = "the_kings_coronation"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "public"
+name = { en = "The King's Coronation" }

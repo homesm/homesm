@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "away_mode",
+  "name": "When the home is away",
+  "description": "When the home's mode becomes Away (nobody is home, or someone chose it), the lights go off and the heating goes down; coming back from a holiday, the heating goes up again.",
+  "enabled": true,
+  "when": [
+    { "id": "away", "kind": "home_mode", "to": "away" },
+    { "id": "back", "kind": "home_mode", "from": "holiday", "to": "home" }
+  ],
+  "then": [
+    {
+      "id": "which",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "eq", "args": [ { "trigger": "id" }, { "text": "away" } ] },
+          "then": [
+            { "id": "off", "do": "command", "target": { "place": "p_home", "kind": "light", "include_inner_places": true }, "capability": "onoff", "command": "turn_off" },
+            { "id": "cool", "do": "command", "target": { "device": "d_thermostat", "part": "main" }, "capability": "thermostat", "command": "set_setpoint", "args": { "setpoint": { "number": 17, "unit": "celsius" } } }
+          ]
+        }
+      ],
+      "else": [
+        { "id": "warm", "do": "command", "target": { "device": "d_thermostat", "part": "main" }, "capability": "thermostat", "command": "set_setpoint", "args": { "setpoint": { "number": 21, "unit": "celsius" } } }
+      ]
+    }
+  ]
+}

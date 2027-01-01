@@ -1,0 +1,18 @@
+{
+  "id": "c_640",
+  "at": "2026-11-09T18:05:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "presence.changed",
+  "subject": { "kind": "household", "id": "home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "activity": { "parts": [], "window": "PT10M", "at_most": "PT1H" }
+  },
+  "after": {
+    "format": 1,
+    "activity": { "parts": [], "window": "PT10M", "at_most": "PT1H" },
+    "home_mode": { "away_when_empty": true, "night_with_quiet_hours": false, "night_when_asleep": true }
+  }
+}

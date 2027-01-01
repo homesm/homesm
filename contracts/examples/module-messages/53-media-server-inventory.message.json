@@ -1,0 +1,20 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "b71e02", "seq": 0 },
+    "devices": [
+      {
+        "device": "upnp_4d696e69444c4e41000c29a1b2c3",
+        "identifiers": [ { "scheme": "vendor", "value": "upnp:uuid:4d696e69-444c-4e41-000c-29a1b2c3" } ],
+        "maker": "Synology",
+        "model": "DS220+",
+        "kind": "media_server",
+        "availability": "online",
+        "parts": [
+          { "part": "main", "label": "Media Server on NAS", "capabilities": [ { "capability": "media_library" } ] }
+        ]
+      }
+    ]
+  }
+}

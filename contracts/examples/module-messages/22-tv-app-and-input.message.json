@@ -1,0 +1,22 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "7be20c", "seq": 6 },
+    "readings": [
+      {
+        "device": "lg_a8237f123456", "part": "main", "capability": "tv_remote", "value": "app",
+        "data": "Netflix", "at": 1783342805120, "quality": "fresh",
+        "cause": { "by": "person", "id": "p_owner" }
+      },
+      {
+        "device": "lg_a8237f123456", "part": "main", "capability": "tv_remote", "value": "input",
+        "data": null, "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "android_f4f5d8b2a913", "part": "main", "capability": "volume", "value": "volume",
+        "data": 35, "at": 1783342806400, "quality": "fresh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+# The holidays of Congo - Kinshasa, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_the_Democratic_Republic_of_the_Congo
+# - https://web.archive.org/web/20220329181351/http://www.leganet.cd/Legislation/DroitSocial/O.79.154.23.06.1979.htm
+# - https://web.archive.org/web/20230419184344/http://leganet.cd/Legislation/Divers/Ordonnance.14.10.14.mai.2014.htm
+# - https://web.archive.org/web/20250113230411/http://www.droitcongolais.info/files/143.03.23_Ordonnance-du-30-mars-2023_jours-feries.pdf
+# - https://web.archive.org/web/20250104233847/https://www.leganet.cd/Legislation/Droit%20administratif/Urbanismevoiries/Div/L.009.05.08.2002.htm
+
+format = 1
+country = "CD"
+updated = 2026-12-30
+languages = ["fr"]
+source = "https://web.archive.org/web/20220329181351/http://www.leganet.cd/Legislation/DroitSocial/O.79.154.23.06.1979.htm"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "CD"
+name = { fr = "Congo-Kinshasa", en = "Congo - Kinshasa" }
+since = 1980-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Nouvel an", en = "New Year's Day" }
+
+[[day]]
+id = "martyrs_day"
+rule = "01-04"
+kind = "public"
+name = { fr = "Martyrs de l'indépendance", en = "Martyrs' Day" }
+since = 2015-01-01
+
+[[day]]
+id = "national_hero_laurent_desire_kabila_day"
+rule = "01-16"
+kind = "public"
+name = { fr = "Journée du héros national Laurent Désiré Kabila", en = "National Hero Laurent Désiré Kabila Day" }
+since = 2015-01-01
+
+[[day]]
+id = "national_hero_patrice_emery_lumumba_day_obse"
+rule = "01-16; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée du héros national Patrice Emery Lumumba (observé)", en = "National Hero Patrice Emery Lumumba Day (observed)" }
+since = 2016-01-01
+
+[[day]]
+id = "national_hero_patrice_emery_lumumba_day"
+rule = "01-17"
+kind = "public"
+name = { fr = "Journée du héros national Patrice Emery Lumumba", en = "National Hero Patrice Emery Lumumba Day" }
+since = 2015-01-01
+
+[[day]]
+id = "day_of_the_struggle_of_simon_kimbangu_and_af"
+rule = "04-06"
+kind = "public"
+name = { fr = "Journée du combat de Simon Kimbangu et de la conscience africaine", en = "Day of the Struggle of Simon Kimbangu and African Consciousness" }
+since = 2023-01-01
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Fête du travail", en = "Labour Day" }
+
+[[day]]
+id = "revolution_and_armed_forces_day"
+rule = "05-17"
+kind = "public"
+name = { fr = "Journée de la Révolution et des Forces Armées", en = "Revolution and Armed Forces Day" }
+since = 2014-01-01
+
+[[day]]
+id = "anniversary_of_the_popular_movement_of_the_r"
+rule = "05-20"
+kind = "public"
+name = { fr = "Anniversaire du Mouvement populaire de la révolution", en = "Anniversary of the Popular Movement of the Revolution" }
+until = 2013-12-31
+
+[[day]]
+id = "anniversary_of_the_new_revolutionary_constit"
+rule = "06-24"
+kind = "public"
+name = { fr = "Anniversaire de la nouvelle Constitution révolutionnaire", en = "Anniversary of the New Revolutionary Constitution" }
+until = 2013-12-31
+
+[[day]]
+id = "independence_day"
+rule = "06-30"
+kind = "public"
+name = { fr = "Journée de l'indépendance", en = "Independence Day" }
+
+[[day]]
+id = "parents_day_observed"
+rule = "07-31; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Fête des parents (observé)", en = "Parents' Day (observed)" }
+
+[[day]]
+id = "parents_day"
+rule = "08-01"
+kind = "public"
+name = { fr = "Fête des parents", en = "Parents' Day" }
+
+[[day]]
+id = "congolese_genocide_memorial_day"
+rule = "08-02"
+kind = "public"
+name = { fr = "Journée commémorative du génocide Congolais", en = "Congolese Genocide Memorial Day" }
+since = 2024-01-01
+
+[[day]]
+id = "youth_day"
+rule = "10-14"
+kind = "public"
+name = { fr = "Journée de la Jeunesse", en = "Youth Day" }
+until = 2013-12-31
+
+[[day]]
+id = "anniversary_of_the_countrys_name_change"
+rule = "10-27"
+kind = "public"
+name = { fr = "Anniversaire du changement du nom de notre Pays", en = "Anniversary of the Country's Name Change" }
+until = 2013-12-31
+
+[[day]]
+id = "armed_forces_day"
+rule = "11-17"
+kind = "public"
+name = { fr = "Fête des Forces armées zaïroises", en = "Armed Forces Day" }
+until = 2013-12-31
+
+[[day]]
+id = "anniversary_of_the_new_regime"
+rule = "11-24"
+kind = "public"
+name = { fr = "Anniversaire du nouveau régime", en = "Anniversary of the New Regime" }
+until = 2013-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Noël", en = "Christmas Day" }
+
+[[day]]
+id = "anniversary_of_the_countrys_name_change_obse"
+rule = "10-26; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Anniversaire du changement du nom de notre Pays (observé)", en = "Anniversary of the Country's Name Change (observed)" }
+until = 2013-12-31
+
+[[day]]
+id = "anniversary_of_the_new_regime_observed"
+rule = "11-23; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Anniversaire du nouveau régime (observé)", en = "Anniversary of the New Regime (observed)" }
+until = 2013-12-31
+
+[[day]]
+id = "anniversary_of_the_new_revolutionary_constit_2"
+rule = "06-23; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Anniversaire de la nouvelle Constitution révolutionnaire (observé)", en = "Anniversary of the New Revolutionary Constitution (observed)" }
+until = 2012-12-31
+
+[[day]]
+id = "anniversary_of_the_popular_movement_of_the_r_2"
+rule = "05-19; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Anniversaire du Mouvement populaire de la révolution (observé)", en = "Anniversary of the Popular Movement of the Revolution (observed)" }
+until = 2012-12-31
+
+[[day]]
+id = "armed_forces_day_observed"
+rule = "11-16; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Fête des Forces armées zaïroises (observé)", en = "Armed Forces Day (observed)" }
+until = 2013-12-31
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-24; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Noël (observé)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "congolese_genocide_memorial_day_observed"
+rule = "08-01; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée commémorative du génocide Congolais (observé)", en = "Congolese Genocide Memorial Day (observed)" }
+since = 2026-01-01
+
+[[day]]
+id = "day_of_the_struggle_of_simon_kimbangu_and_af_2"
+rule = "04-05; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée du combat de Simon Kimbangu et de la conscience africaine (observé)", en = "Day of the Struggle of Simon Kimbangu and African Consciousness (observed)" }
+since = 2025-01-01
+
+[[day]]
+id = "independence_day_observed"
+rule = "06-29; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée de l'indépendance (observé)", en = "Independence Day (observed)" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "04-30; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Fête du travail (observé)", en = "Labour Day (observed)" }
+
+[[day]]
+id = "martyrs_day_observed"
+rule = "01-03; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Martyrs de l'indépendance (observé)", en = "Martyrs' Day (observed)" }
+since = 2015-01-01
+
+[[day]]
+id = "national_hero_laurent_desire_kabila_day_obse"
+rule = "01-15; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée du héros national Laurent Désiré Kabila (observé)", en = "National Hero Laurent Désiré Kabila Day (observed)" }
+since = 2022-01-01
+
+[[day]]
+id = "new_years_day_observed"
+rule = "12-31; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Nouvel an (observé)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "revolution_and_armed_forces_day_observed"
+rule = "05-16; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée de la Révolution et des Forces Armées (observé)", en = "Revolution and Armed Forces Day (observed)" }
+since = 2015-01-01
+
+[[day]]
+id = "youth_day_observed"
+rule = "10-13; if sun,mon,tue,wed,thu,fri then none"
+kind = "public"
+name = { fr = "Journée de la Jeunesse (observé)", en = "Youth Day (observed)" }
+until = 2012-12-31

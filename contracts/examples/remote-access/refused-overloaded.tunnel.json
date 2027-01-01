@@ -1,0 +1,8 @@
+{
+  "type": "refused",
+  "reason": "overloaded",
+  "retry_after_s": 30,
+  "try": [
+    "b.eu1.relay.brand.example"
+  ]
+}

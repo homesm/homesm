@@ -1,0 +1,199 @@
+/*
+ * The flow picture (energy/Flow.tsx): its parts, in the energy views' own
+ * colours (energy/colors.css). Lines and nodes take their colour from
+ * `color` (currentColor), set by their tone.
+ */
+
+.eflow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-4);
+  min-inline-size: 0;
+}
+.eflow.is-narrow {
+  flex-direction: column;
+}
+.eflow-svg {
+  display: block;
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  overflow: visible;
+  font-family: var(--font);
+}
+
+/* Every word stands centred on its place: its pill's middle, its circle's, the house's. */
+.eflow text {
+  text-anchor: middle;
+}
+
+.eflow .tone-grid { color: var(--flow-grid); }
+.eflow .tone-sun { color: var(--flow-sun); }
+.eflow .tone-battery { color: var(--flow-battery); }
+.eflow .tone-car { color: var(--flow-car); }
+.eflow .tone-home,
+.eflow .tone-room,
+.eflow .tone-device { color: var(--flow-home); }
+.eflow .tone-rest { color: var(--flow-rest); }
+.eflow .tone-estimated { color: var(--flow-estimated); }
+.eflow .tone-losses { color: var(--flow-losses); }
+.eflow .tone-gas { color: var(--flow-gas); }
+.eflow .tone-water { color: var(--flow-water); }
+.eflow .tone-heat { color: var(--flow-heat); }
+.eflow .is-stale { color: var(--flow-stale); }
+
+/* The lines: three weights, an arrowhead each, the rest dashed. */
+.eflow-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.85;
+}
+.eflow-line.is-w1 { stroke-width: 2.5; }
+.eflow-line.is-w2 { stroke-width: 4.5; }
+.eflow-line.is-w3 { stroke-width: 7; }
+.eflow-line.is-rest { stroke-dasharray: 5 5; }
+.eflow-arrow {
+  fill: currentColor;
+}
+/* A dash moving along a line, as the Flow view's lit wire; drawn only while the lines move. */
+.eflow-dash {
+  fill: none;
+  stroke: var(--flow-dash);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: 3 11;
+}
+.eflow-dash.is-moving {
+  animation: eflow-move 1.2s linear infinite;
+}
+@keyframes eflow-move {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+/* A line's number. */
+.eflow-pill rect {
+  fill: var(--surface);
+  stroke: var(--border);
+}
+.eflow-pill text {
+  fill: var(--text-2);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The nodes. */
+.eflow-ring-node {
+  fill: var(--surface);
+  stroke: currentColor;
+  stroke-width: 2.5;
+}
+.eflow-ring-node.is-rest {
+  stroke-dasharray: 4 3;
+}
+.eflow-low-carbon {
+  fill: none;
+  stroke: var(--flow-low-carbon);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.eflow-name {
+  fill: var(--text);
+  font-size: 12px;
+  font-weight: var(--fw-semibold);
+}
+.eflow-value {
+  fill: var(--text-2);
+  font-size: 11px;
+  font-weight: normal;
+  font-variant-numeric: tabular-nums;
+}
+.eflow .is-stale .eflow-name,
+.eflow .is-stale .eflow-value {
+  fill: var(--text-3);
+}
+.eflow-focus {
+  fill: none;
+  stroke: none;
+}
+.eflow .is-tappable {
+  cursor: pointer;
+}
+.eflow .is-tappable:focus {
+  outline: none;
+}
+.eflow .is-tappable:focus-visible .eflow-focus,
+.eflow .is-tappable:focus-visible .eflow-house-body {
+  stroke: var(--focus);
+  stroke-width: 2;
+}
+
+/* The house: its outline a ring split by where its energy came from. */
+.eflow-house-body {
+  fill: var(--surface-2);
+  stroke: none;
+}
+.eflow-ring {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 7;
+  stroke-linejoin: round;
+}
+.eflow-ring.is-empty {
+  stroke: var(--border-strong);
+}
+.eflow-house-value {
+  fill: var(--text);
+  font-size: 15px;
+  font-weight: var(--fw-bold);
+}
+
+/* Gas, water and heat: tiles of their own, beside the picture or, in one column, under it. */
+.eflow-tiles {
+  display: grid;
+  gap: var(--s-2);
+  flex: none;
+  inline-size: 148px;
+}
+.eflow.is-narrow .eflow-tiles {
+  inline-size: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+.eflow-tile {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+}
+button.eflow-tile {
+  cursor: pointer;
+}
+button.eflow-tile:focus-visible {
+  outline: 2px solid var(--focus);
+}
+.eflow-tile-icon {
+  grid-row: span 2;
+}
+.eflow-tile-name {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+.eflow-tile-value {
+  font-weight: var(--fw-semibold);
+}
+/* What a tile's value leaves out, under it. */
+.eflow-tile-note {
+  grid-column: 2;
+  font-size: var(--fs-xs);
+  color: var(--text-2);
+}
