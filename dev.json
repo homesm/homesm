@@ -1,73 +1,18 @@
 {
   "kind": "channel",
   "channel": "dev",
-  "version": "1.0.1-dev.1",
-  "build": "2f954f52e6ea",
-  "made": 1798854940,
-  "released": 1798854961,
-  "issued": 1798854961,
-  "notes": "https://github.com/homesm/homesm/releases/tag/v1.0.1-dev.1",
-  "changes": "- The packages take zeesm 0.9.0-beta.2, zwsm 0.9.0-beta.2",
+  "version": "0.9.9-dev.2",
+  "build": "a96c1bec5be7",
+  "made": 1798839458,
+  "released": 1798839463,
+  "issued": 1798839463,
+  "notes": "https://github.com/homesm/homesm/releases/tag/early-demo",
   "files": [
     {
-      "platform": "aarch64-android",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-android-aarch64.tar.gz",
-      "sha512": "9c18ce49262104f911c06c1e672da8b2cbc7c0015bcc3db38136f2cd9990f2dacba3867fe11c03da83e8f5fa49cbc737ff8056b847375e6fd84a7d1b82f8a05c",
-      "size": 55102474
-    },
-    {
-      "platform": "armv7-android",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-android-armv7.tar.gz",
-      "sha512": "81ac1083c289d2c35e3addbade85877b7c2cc34e9ba3ab0a26f737f18c78e3b6ed4f7ebf25d45d0d24540828b0cb40c839ed9d8fc7c72d89d38e5b735b2faa7f",
-      "size": 53079116
-    },
-    {
-      "platform": "aarch64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-linux-aarch64.tar.gz",
-      "sha512": "855678669d6fb306cbfc3ed96b95cce367196efa1d542bb54ed1be9b188f2581d63e1f8a211f30ea3a619502b5394e2c60591583f4db4d9e11660525048131dc",
-      "size": 65500737
-    },
-    {
-      "platform": "armv7-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-linux-armv7.tar.gz",
-      "sha512": "a13fbade553b80200982c9cb9256957fa4911dc5a0e56115cbbdc6f0a70e0973797b74c7e222e7c66e04a56842c973e21e0e93bfbf2b6d687e025f045429b0d0",
-      "size": 58715412
-    },
-    {
-      "platform": "riscv64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-linux-riscv64.tar.gz",
-      "sha512": "d421ad0fdd341c1f08942309656e90910db25d51158ab8279791199274f8f55d70b74de0508655efcbae588061e83e9bed380659c2eecf30eccd991e1b7f8e1d",
-      "size": 58993122
-    },
-    {
       "platform": "x86_64-linux-musl",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-linux-x86_64.tar.gz",
-      "sha512": "c1b9aabb750f50a802fa46d03f17f1c0c64412a4c2c7672389c4dace132c4bfc1da0223d54bff525221badf8eec0dce6a4f41b5f9bd76e2a16cafcc34a8bb19a",
-      "size": 68891946
-    },
-    {
-      "platform": "aarch64-macos",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-macos-aarch64.tar.gz",
-      "sha512": "b5b8aaba43ebc2526fc6d4ecb08eb1b6ab2da957351aa67bf8c53ed8a71173475c4d0d4529cb40281f20062c47c19204726b2ef4f099d21d8daa9470dda4b218",
-      "size": 37735304
-    },
-    {
-      "platform": "x86_64-macos",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-macos-x86_64.tar.gz",
-      "sha512": "35ec8cb914493f369f5daec9589421bc95596f13f31a43577e36189f8efbdfac528d97c7b9c5660be8c34a16b14ea1b92c486178880740197fff0a4f73cec121",
-      "size": 39474321
-    },
-    {
-      "platform": "x86_64-windows",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-1.0.1-dev.1-windows-x86_64.zip",
-      "sha512": "42299d07d32a93edbce8143c0b274db086b36a7d4c5b623ead63067a0e61422f70f9680ba02c2e110f09066badf3257c120c7288f573f438aacedf1b57da5fc4",
-      "size": 65524083
-    },
-    {
-      "platform": "android-app",
-      "url": "https://github.com/homesm/homesm/releases/download/v1.0.1-dev.1/homesm-server-1.0.1-dev.1-android.apk",
-      "sha512": "208eff086d4734e87a0668851e5ae29b3fc599f4d65d31635ccf501a25cac65dc2bf10d7c92c6aa8a5fae9bab94fb62b3e554d48b6815a83b959b614dfe61e3a",
-      "size": 96503752
+      "url": "https://github.com/homesm/homesm/releases/download/early-demo/homesm-early-2-linux-x86_64.tar.gz",
+      "sha512": "8a486e97b637ede0625a761e5303036378f6388e7b8568c8137bf104ac6a7c7c04a05870585383269c488ae9977a899fbc0a61c1aa3b76062eaf4b941c5e9e9c",
+      "size": 63416165
     }
   ]
 }
