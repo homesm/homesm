@@ -1,0 +1,26 @@
+{
+  "telematicData": {
+    "vehicle.drivetrain.batteryManagement.header": {"value": "63.5", "unit": "%", "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.drivetrain.electricEngine.kombiRemainingElectricRange": {"value": "287", "unit": "km", "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.drivetrain.totalRemainingRange": {"value": "287", "unit": "km", "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.drivetrain.electricEngine.charging.hvStatus": {"value": "CHARGING", "unit": null, "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.body.chargingPort.status": {"value": "CONNECTED", "unit": null, "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.powertrain.electric.battery.charging.power": {"value": "7200", "unit": "W", "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.powertrain.electric.battery.stateOfCharge.target": {"value": "80", "unit": "%", "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.drivetrain.electricEngine.charging.timeRemaining": {"value": "85", "unit": "min", "timestamp": "2026-11-11T09:41:12Z"},
+    "vehicle.cabin.infotainment.navigation.currentLocation.latitude": {"value": "48.17712", "unit": "degrees", "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.infotainment.navigation.currentLocation.longitude": {"value": "11.55663", "unit": "degrees", "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.door.lock.status": {"value": "SECURED", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.door.row1.driver.isOpen": {"value": "false", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.door.row1.passenger.isOpen": {"value": "false", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.door.row2.driver.isOpen": {"value": "false", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.door.row2.passenger.isOpen": {"value": "false", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.body.trunk.door.isOpen": {"value": "false", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.window.row1.driver.status": {"value": "CLOSED", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.window.row1.passenger.status": {"value": "INTERMEDIATE", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.window.row2.driver.status": {"value": "CLOSED", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.window.row2.passenger.status": {"value": "CLOSED", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.cabin.hvac.preconditioning.status.comfortState": {"value": "NOT_ACTIVE", "unit": null, "timestamp": "2026-11-11T09:35:00Z"},
+    "vehicle.vehicle.travelledDistance": {"value": "12873.4", "unit": null, "timestamp": "2026-11-11T09:35:00Z"}
+  }
+}

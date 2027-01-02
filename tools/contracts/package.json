@@ -1,0 +1,16 @@
+{
+  "name": "homesm-contract-checks",
+  "private": true,
+  "type": "module",
+  "description": "Checks HomeSM's contracts and the links in its documents; its packages also serve tools/holidays.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node validate.mjs && node links.mjs"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "js-yaml": "4.3.3",
+    "smol-toml": "1.9.1"
+  }
+}

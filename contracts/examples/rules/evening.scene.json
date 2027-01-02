@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "type": "scene",
+  "id": "evening",
+  "name": "Evening",
+  "settings": [
+    { "target": { "device": "d_living_ceiling", "part": "main" }, "capability": "level", "command": "set_level", "args": { "level": { "number": 40, "unit": "percent" } } },
+    { "target": { "device": "d_living_ceiling", "part": "main" }, "capability": "color_temperature", "command": "set_color_temperature", "args": { "kelvin": { "number": 2700, "unit": "kelvin" } } },
+    { "target": { "device": "d_tv_strip", "part": "main" }, "capability": "light_effect", "command": "set_effect", "args": { "effect": { "option": "candle" } } },
+    { "target": { "device": "d_hall_lamp", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+  ]
+}

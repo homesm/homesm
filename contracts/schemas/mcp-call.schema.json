@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/mcp-call.schema.json",
+  "title": "An example call of an MCP tool",
+  "description": "The `name` and `arguments` of a `tools/call` request. The contract check also checks the arguments against the named tool's inputSchema in contracts/mcp/tools.json.",
+  "type": "object",
+  "required": ["name", "arguments"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "type": "string", "pattern": "^[a-z][a-z_]{2,40}$" },
+    "arguments": { "type": "object" }
+  }
+}

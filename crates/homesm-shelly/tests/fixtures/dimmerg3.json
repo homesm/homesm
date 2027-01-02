@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": null,
+    "id": "shellydimmerg3-34987a123456",
+    "mac": "34987A123456",
+    "slot": 0,
+    "model": "S3DM-0010WW",
+    "gen": 3,
+    "fw_id": "20241011-114455/1.4.4-g6d2a586",
+    "ver": "1.4.4",
+    "app": "DimmerG3",
+    "auth_en": false,
+    "auth_domain": null
+  },
+  "config": {
+    "input:0": {"id": 0, "name": null, "type": "switch", "enable": true, "invert": false},
+    "input:1": {"id": 1, "name": null, "type": "switch", "enable": true, "invert": false},
+    "light:0": {
+      "id": 0, "name": "Hall", "initial_state": "restore_last", "auto_on": false, "auto_off": false,
+      "transition_duration": 3, "min_brightness_on_toggle": 3,
+      "night_mode": {"enable": false, "brightness": 50, "active_between": []},
+      "button_fade_rate": 3, "button_presets": {"button_doublepush": {"brightness": 100}},
+      "in_mode": "dim", "range_map": null
+    },
+    "sys": {"device": {"name": null, "mac": "34987A123456", "discoverable": true}, "cfg_rev": 12}
+  },
+  "status": {
+    "input:0": {"id": 0, "state": false},
+    "input:1": {"id": 1, "state": false},
+    "light:0": {
+      "id": 0, "source": "init", "output": false, "brightness": 40,
+      "temperature": {"tC": 38.1, "tF": 100.6},
+      "aenergy": {"total": 56.789, "by_minute": [0.000, 0.000, 0.000], "minute_ts": 1731012000},
+      "apower": 0.0, "current": 0.000, "voltage": 229.8
+    },
+    "sys": {"mac": "34987A123456", "restart_required": false, "uptime": 5400, "cfg_rev": 12},
+    "wifi": {"sta_ip": "192.168.1.74", "status": "got ip", "ssid": "Home", "rssi": -54}
+  }
+}

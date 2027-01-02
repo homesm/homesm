@@ -1,0 +1,11 @@
+{
+  "id": "c_731",
+  "at": "2026-11-12T19:40:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "energy_budget.changed",
+  "subject": { "kind": "energy_budget", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": { "format": 1, "cost": 80 },
+  "after": { "format": 1, "cost": 90, "energy_wh": 300000 }
+}

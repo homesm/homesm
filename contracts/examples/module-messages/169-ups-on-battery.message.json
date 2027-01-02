@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": {
+      "session": "a25n01",
+      "seq": 31
+    },
+    "events": [
+      {
+        "device": "ups_9b2219a12345",
+        "part": "main",
+        "capability": "ups",
+        "event": "on_battery",
+        "at": 1794402000120
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "kind": "catalogue",
+  "issued": 1798448400,
+  "withdrawn": [],
+  "items": [
+    {
+      "level": "official",
+      "author": {
+        "name": "HomeSM"
+      },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.motion_light",
+        "name": "Light on with motion",
+        "summary": "Turns lights on when a motion sensor sees someone, and off when it has seen no one for a while.",
+        "version": "1.0.1",
+        "item": "recipe",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com"
+        },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en",
+          "de",
+          "fr"
+        ],
+        "files": [
+          {
+            "path": "motion-light.recipe.json",
+            "sha256": "1fb354e2cc551871f28cd77c3020f23894cfc4f7e2b7e21c620988ffd057314e"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.motion_light/1.0.1/homesm.motion_light-1.0.1.tar",
+          "sha256": "4dae9c92aeb5b6b326590f065f1d68b21ca52373e940528c56e33af2fd5684dc",
+          "size": 5120
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "author": {
+        "name": "HomeSM"
+      },
+      "manifest": {
+        "format": 1,
+        "id": "homesm.left_open",
+        "name": "Tell when something is left open",
+        "summary": "Tells everyone at home when a door, a window or the fridge has been open for longer than you say.",
+        "version": "1.1.0",
+        "item": "recipe",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com"
+        },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en",
+          "de",
+          "fr"
+        ],
+        "files": [
+          {
+            "path": "left-open.recipe.json",
+            "sha256": "4dac516e9daf96fe37f13730acdb384cfd1c64f276973101cb2b8c25fa84b19a"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.left_open/1.1.0/homesm.left_open-1.1.0.tar",
+          "sha256": "5025c90e25f1ea0109e36dcb43d5577462adcfabf13b780c24d9da33efba1a63",
+          "size": 8192
+        }
+      ]
+    }
+  ]
+}

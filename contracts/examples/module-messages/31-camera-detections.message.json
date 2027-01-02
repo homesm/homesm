@@ -1,0 +1,22 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "c4a91e", "seq": 4 },
+    "readings": [
+      {
+        "device": "reolink_ec71db3a5c10", "part": "main", "capability": "camera", "value": "motion",
+        "data": true, "at": 1783342811532, "quality": "fresh"
+      },
+      {
+        "device": "reolink_ec71db3a5c10", "part": "main", "capability": "camera", "value": "person",
+        "data": true, "at": 1783342811532, "quality": "fresh"
+      },
+      {
+        "device": "onvif_bcbac2f1a0e4", "part": "main", "capability": "camera", "value": "stream",
+        "data": "rtsp://192.168.1.30:554/Streaming/Channels/101?transportmode=unicast&profile=Profile_1",
+        "at": 1783342790004, "quality": "fresh"
+      }
+    ]
+  }
+}

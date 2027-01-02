@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "b81f2c", "seq": 18 },
+    "events": [
+      {
+        "device": "0x84fd27fffe3b11d0",
+        "part": "main",
+        "capability": "button",
+        "event": "multi_pressed",
+        "data": { "count": 2 },
+        "at": 1783342811532
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+# A plug on the home network that answers over HTTPS with a certificate it
+# made itself, and wants a key in a header. The module accepts the
+# certificate the plug shows when it is added and remembers it for that
+# plug; the key goes only to the address the person enters, in the header
+# X-Api-Key, and only once that certificate is accepted. The plug announces
+# itself by mDNS as _example-plug._tcp under a name of its own with its model
+# in its TXT entries, so "Add a device" finds it and puts its address in the
+# form.
+format: 1
+id: example.https_plug
+maker: Example
+model: HTTPS plug
+title: Plug over HTTPS with a key in a header
+protocol: http
+kind: plug
+match:
+  - {mdns_service: _example-plug._tcp, mdns_name: "^example-plug-[0-9a-f]{6}$", mdns_txt: {model: EP1}}
+settings:
+  host: {type: string, format: hostname, title: Address of the plug}
+  api_key: {type: string, format: password, title: API key}
+connection:
+  http: {base: "https://{host}:8443", auth: header, header: X-Api-Key, key: "{api_key}", timeout: PT5S}
+polls:
+  - id: state
+    every: PT10S
+    http: {method: GET, path: /api/state}
+parts:
+  - id: main
+    capabilities:
+      - capability: onoff
+        values:
+          "on": {http: {poll: state, pointer: /on}}
+        commands:
+          turn_on:
+            http: {method: POST, path: /api/state, body: {"on": true}}
+          turn_off:
+            http: {method: POST, path: /api/state, body: {"on": false}}
+      - capability: power_measurement
+        values:
+          power: {http: {poll: state, pointer: /power}}

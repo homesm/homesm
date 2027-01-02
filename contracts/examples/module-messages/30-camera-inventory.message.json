@@ -1,0 +1,88 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "c4a91e", "seq": 0 },
+    "devices": [
+      {
+        "device": "reolink_ec71db3a5c10",
+        "identifiers": [
+          { "scheme": "mac", "value": "ec:71:db:3a:5c:10" },
+          { "scheme": "serial", "value": "192168001020" },
+          { "scheme": "ip", "value": "192.168.1.20" }
+        ],
+        "maker": "Reolink",
+        "model": "Reolink Video Doorbell WiFi",
+        "versions": { "hardware": "DB_566128M5MP_W", "software": "v3.0.0.3215_2308291313" },
+        "kind": "doorbell",
+        "suggested_name": "Front door",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "camera", "features": ["snapshot"], "values": ["motion", "person", "stream", "small_stream"] }
+            ]
+          },
+          {
+            "part": "doorbell",
+            "kind": "doorbell",
+            "capabilities": [ { "capability": "button" } ]
+          }
+        ]
+      },
+      {
+        "device": "reolink_ec71db123456",
+        "identifiers": [
+          { "scheme": "mac", "value": "ec:71:db:12:34:56" },
+          { "scheme": "ip", "value": "192.168.1.21" }
+        ],
+        "maker": "Reolink",
+        "model": "RLC-811A",
+        "versions": { "hardware": "IPC_523128M8MP", "software": "v3.1.0.2368_23062508" },
+        "kind": "camera",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "camera", "features": ["snapshot"], "values": ["motion", "person", "vehicle", "animal", "stream", "small_stream"] }
+            ]
+          },
+          {
+            "part": "spotlight",
+            "kind": "light",
+            "label": "Spotlight",
+            "capabilities": [ { "capability": "onoff" }, { "capability": "level", "limits": { "level": { "min": 1, "max": 100 } } } ]
+          },
+          {
+            "part": "siren",
+            "kind": "siren",
+            "capabilities": [ { "capability": "siren" } ]
+          }
+        ]
+      },
+      {
+        "device": "onvif_bcbac2f1a0e4",
+        "identifiers": [
+          { "scheme": "mac", "value": "bc:ba:c2:f1:a0:e4" },
+          { "scheme": "serial", "value": "DS-2CD2043G2-I20210512AAWRG12345678" },
+          { "scheme": "ip", "value": "192.168.1.30" }
+        ],
+        "maker": "HIKVISION",
+        "model": "DS-2CD2043G2-I",
+        "versions": { "hardware": "88", "software": "V5.7.3 build 220112" },
+        "kind": "camera",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "camera", "features": ["snapshot"], "values": ["motion", "stream", "small_stream"] }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

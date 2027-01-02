@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "c41d07", "seq": 151 },
+    "events": [
+      { "device": "slzb_58e6c5123456_r2", "part": "main", "capability": "network_radio", "event": "crashed", "at": 1794384002410 }
+    ]
+  }
+}

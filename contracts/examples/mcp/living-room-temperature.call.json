@@ -1,0 +1,10 @@
+{
+  "name": "read_history",
+  "arguments": {
+    "device": "d_living_room_sensor",
+    "capability": "temperature_measurement",
+    "value": "temperature",
+    "last": "P7D",
+    "resolution": "1h"
+  }
+}

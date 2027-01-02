@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 15,
+  "method": "setup.step",
+  "params": {
+    "flow_id": "f_5d81",
+    "input": {
+      "config": "[Interface]\nPrivateKey = ZXhhbXBsZSBwcml2YXRlIGtleSwgbm90IHJlYWwhISE=\nAddress = 10.8.0.2/24\n\n[Peer]\nPublicKey = Zm9yIGV4YW1wbGVzIG9ubHksIG5vdCBhIHJlYWwga2U=\nEndpoint = vpn.example.org:51820\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
+    }
+  }
+}

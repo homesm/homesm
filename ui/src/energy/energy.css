@@ -1,0 +1,47 @@
+/* The Energy page's own (pages/Energy.tsx, energy/): the block that holds the place of the figures while they are first read, and of an Overview card at its height while its chunk loads (energy/quiet.tsx), the line naming a period before now, the totals' columns with a comparison, a card's "Save as CSV", a 44 px target, the tabs scrolling on a phone, and Now's parts. */
+.energy-loading {
+  min-block-size: 200px;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  animation: pulse 1.4s var(--ease) infinite;
+}
+.energy-period-line {
+  font-weight: var(--fw-medium);
+}
+/* The comparison stays beside ‹, however long its words are. */
+.cluster:has(.energy-step) > .field {
+  max-inline-size: calc(100% - 44px - 2 * var(--s-2));
+}
+/* ‹ and › while a billing cycle is read (pages/Energy.tsx): shown as disabled, kept in the Tab order. */
+.icon-btn.energy-step[aria-disabled='true'] {
+  opacity: 0.45;
+  background: transparent;
+}
+/* The totals with a comparison under each figure (energy/compare.tsx): columns wide enough for its line. */
+.module-stats.energy-compared {
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+
+/* A card's "Save as CSV" and "All hours as CSV" (energy/overview.tsx), each a 44 px target. */
+.energy-actions .btn {
+  min-block-size: var(--tap);
+}
+
+/* The page's tabs (pages/Energy.tsx): wider than the page, as on a phone, they scroll, reaching into the page's margins, where
+   they fade, so a tab cut at an edge shows that more are there; the tab shown is scrolled into view with room on its far side,
+   where the next one shows cut and faded. */
+.energy-tabs {
+  margin-inline: calc(-1 * var(--s-4));
+  padding-inline: var(--s-4);
+  scroll-padding-inline: var(--s-7);
+  mask-image: linear-gradient(to right, transparent, #000 var(--s-4), #000 calc(100% - var(--s-4)), transparent);
+}
+
+/* Now (energy/Now.tsx): a part whose value is the last known, greyed. */
+.energy-now .is-stale .row-title,
+.energy-now .is-stale .num {
+  color: var(--text-3);
+}
+.energy-now .is-stale .meter-fill {
+  background: var(--border-strong);
+}

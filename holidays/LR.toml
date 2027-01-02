@@ -1,0 +1,90 @@
+# The holidays of Liberia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+
+format = 1
+country = "LR"
+updated = 2026-12-30
+languages = ["en"]
+source = "http://archive.today/2026.01.22-053103/http://www.liberlii.org/lr/legis/codes/pacolt25lcolr654/"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "LR"
+name = { en = "Liberia" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "armed_forces_day"
+rule = "02-11"
+kind = "public"
+name = { en = "Armed Forces Day" }
+
+[[day]]
+id = "decoration_day"
+rule = "2nd wed in mar"
+kind = "public"
+name = { en = "Decoration Day" }
+
+[[day]]
+id = "j_j_roberts_memorial_birthday"
+rule = "03-15"
+kind = "public"
+name = { en = "J. J. Roberts Memorial Birthday" }
+
+[[day]]
+id = "fasting_and_prayer_day"
+rule = "2nd fri in apr"
+kind = "public"
+name = { en = "Fasting and Prayer Day" }
+
+[[day]]
+id = "national_unification_and_integration_day"
+rule = "05-14"
+kind = "public"
+name = { en = "National Unification and Integration Day" }
+
+[[day]]
+id = "independence_day"
+rule = "07-26"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "national_flag_day"
+rule = "08-24"
+kind = "public"
+name = { en = "National Flag Day" }
+
+[[day]]
+id = "thanksgiving_day"
+rule = "1st thu in nov"
+kind = "public"
+name = { en = "Thanksgiving Day" }
+
+[[day]]
+id = "tubman_administration_goodwill_day"
+rule = "11-29"
+kind = "public"
+name = { en = "Tubman Administration Goodwill Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "inauguration_day"
+rule = "table"
+dates = { 2006 = "01-02", 2012 = "01-02", 2018 = "01-01", 2024 = "01-01" }
+kind = "public"
+name = { en = "Inauguration Day" }

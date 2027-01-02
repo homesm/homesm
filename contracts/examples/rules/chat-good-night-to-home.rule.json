@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "good_night_to_home",
+  "name": "Good night, Home",
+  "description": "Someone writes \"@Home good night\" in Family: the home runs Good night and locks the front door as that person, then replies to their message with how many lights are still on.",
+  "enabled": true,
+  "when": [
+    {
+      "id": "said",
+      "kind": "message",
+      "in": "home",
+      "words": { "contains": [ "good night" ] }
+    }
+  ],
+  "then": [
+    { "id": "night", "do": "run_routine", "routine": "good_night" },
+    { "id": "lock", "do": "command", "target": { "device": "d_front_door", "part": "main" }, "capability": "lock", "command": "lock" },
+    {
+      "id": "answer",
+      "do": "send_message",
+      "to": "reply",
+      "reply_to": "trigger",
+      "text": [
+        { "text": "Good night. " },
+        { "expr": { "count": { "place": "p_home", "kind": "light", "include_inner_places": true }, "capability": "onoff", "value": "on" } },
+        { "text": " lights are still on." }
+      ],
+      "quiet": true
+    }
+  ]
+}

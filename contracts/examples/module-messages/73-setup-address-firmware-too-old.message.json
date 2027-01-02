@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 52,
+  "result": {
+    "flow_id": "f_5e0b",
+    "step": {
+      "kind": "error",
+      "title": "The firmware of slzb-kitchen is too old",
+      "text": "HomeSM works with this device from firmware v3.4.5.dev1 on. It runs v2.7.6. Update its firmware, then add it again.",
+      "firmware_required": {
+        "version": "v3.4.5.dev1",
+        "installed": "v2.7.6",
+        "name": "slzb-kitchen",
+        "model": "SLZB-06M"
+      }
+    }
+  }
+}

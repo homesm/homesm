@@ -1,0 +1,61 @@
+// The UI's own templates in Estonian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Reisiasjade pakkimine",
+    kind: "todo",
+    items: [
+      { text: "Pass või ID-kaart", important: true, tags: ["dokumendid"] },
+      { text: "Piletid ja broneeringud", important: true, tags: ["dokumendid"] },
+      { text: "Telefonilaadija", tags: ["tehnika"] },
+      { text: "Reisiadapter", tags: ["tehnika"] },
+      { text: "Kõrvaklapid", tags: ["tehnika"] },
+      { text: "Ravimid", tags: ["tervis"] },
+      { text: "Hambahari ja hambapasta", tags: ["pesemine"] },
+      { text: "Šampoon ja seep", tags: ["pesemine"] },
+      { text: "Päikesekreem", tags: ["pesemine"] },
+      { text: "Aluspesu ja sokid", tags: ["riided"] },
+      { text: "Pidžaama", tags: ["riided"] },
+      { text: "Jope", tags: ["riided"] },
+      { text: "Mugavad jalanõud", tags: ["riided"] },
+      { text: "Päikeseprillid" },
+      { text: "Raamat või e-luger" },
+      { text: "Veepudel" },
+      { text: "Võtmed", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Iganädalane koristus",
+    kind: "chores",
+    items: [
+      { text: "Tõmba põrandad tolmuimejaga üle", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Pese vannituba", icon: "🧽", stars: 3 },
+      { text: "Vaheta voodipesu", icon: "🛏️", stars: 2 },
+      { text: "Kasta taimi", icon: "🪴", stars: 1 },
+      { text: "Vii prügi välja", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Tühjenda nõudepesumasin", icon: "🍽️", stars: 1 },
+      { text: "Pese pesu", icon: "🧺", stars: 2 },
+      { text: "Korista oma tuba", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Pidu",
+    kind: "shopping",
+    items: [
+      { text: "Krõpsud", section: "sweets" },
+      { text: "Pähklid", section: "pantry" },
+      { text: "Leib", section: "bakery" },
+      { text: "Juust", section: "dairy" },
+      { text: "Puuviljad", section: "produce" },
+      { text: "Mahl", section: "drinks" },
+      { text: "Mullivesi", section: "drinks" },
+      { text: "Jää", section: "frozen" },
+      { text: "Salvrätikud", section: "household" },
+      { text: "Küünlad", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

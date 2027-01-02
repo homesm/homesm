@@ -1,0 +1,103 @@
+[package]
+name = "homesm"
+description = "HomeSM: one program, started in several roles (core, modules)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "homesm"
+path = "src/main.rs"
+
+[dependencies]
+homesm-core.workspace = true
+homesm-modkit.workspace = true
+homesm-sim.workspace = true
+homesm-described.workspace = true
+homesm-wled.workspace = true
+homesm-shelly.workspace = true
+homesm-hub.workspace = true
+homesm-esphome.workspace = true
+homesm-hue.workspace = true
+homesm-upnp.workspace = true
+homesm-online.workspace = true
+homesm-calsync.workspace = true
+homesm-cast.workspace = true
+homesm-bluetooth.workspace = true
+homesm-tv.workspace = true
+homesm-messages.workspace = true
+homesm-tuya.workspace = true
+homesm-camera.workspace = true
+homesm-tasmota.workspace = true
+homesm-mqttdev.workspace = true
+homesm-printer.workspace = true
+homesm-commands.workspace = true
+homesm-influx.workspace = true
+homesm-homes.workspace = true
+homesm-phones.workspace = true
+homesm-smlight.workspace = true
+homesm-unifi.workspace = true
+homesm-fritz.workspace = true
+homesm-servers.workspace = true
+homesm-nettools.workspace = true
+homesm-ddns.workspace = true
+homesm-charging.workspace = true
+homesm-mqttsm.workspace = true
+homesm-smartthings.workspace = true
+homesm-homeconnect.workspace = true
+homesm-thinq.workspace = true
+homesm-ring.workspace = true
+homesm-roborock.workspace = true
+homesm-alexa.workspace = true
+homesm-spotify.workspace = true
+homesm-tplink.workspace = true
+homesm-broadlink.workspace = true
+homesm-p1.workspace = true
+homesm-solar.workspace = true
+homesm-cars.workspace = true
+# What the icon on a Windows PC says (src/tray/words.rs).
+homesm-words.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+# The icon next to the clock on a Windows PC, its menu and its boxes, and the start with Windows
+# (src/tray).
+[target.'cfg(windows)'.dependencies]
+winsafe.workspace = true
+
+# The allocator of the musl builds (src/main.rs) but 32-bit ARM's: there mimalloc asks the
+# linker for libatomic, which zig's toolchain does not have, and musl's own allocator stays.
+[target.'cfg(all(target_env = "musl", not(target_arch = "arm")))'.dependencies]
+mimalloc.workspace = true
+
+[dev-dependencies]
+homesm-base.workspace = true
+# The app of the marketplace's tests (examples/desk-plug.rs), a module of its own.
+homesm-protocol.workspace = true
+serde.workspace = true
+# The work a browser does at a demo's door (tests/demo_door.rs).
+sha2.workspace = true
+# A terminal of the test, whose window is closed (tests/desktop.rs).
+nix = { workspace = true, features = ["term"] }
+# The whole program's test of the messages module (tests/messages.rs).
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+serde_json.workspace = true
+# The whole program's test of several homes (tests/multihome.rs): an event connection.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+# The whole program's test of the marketplace (tests/marketplace.rs): the core
+# runs in the test pointed at another catalogue (its feature `testing`, which
+# only tests turn on), and a server of the test serves that over HTTPS.
+homesm-core = { workspace = true, features = ["testing"] }
+axum.workspace = true
+tower.workspace = true
+aws-lc-rs.workspace = true
+homesm-tls.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+
+[lints]
+workspace = true

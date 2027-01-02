@@ -1,0 +1,29 @@
+{
+  "iss": "https://api.brand.example",
+  "sub": "h_7xq2m9k4c8v1z6p3t5w0r2",
+  "iat": 1794009600,
+  "exp": 1794031200,
+  "host": "k7f2q9.mybrand.example",
+  "group": "eu1",
+  "relays": [
+    {
+      "id": "a.eu1",
+      "host": "a.eu1.relay.brand.example",
+      "port": 443,
+      "key": "nIq6qJcgPycIAywn5Qgvz1ZOQgNnKCPLED1RD5kFRSA",
+      "ec": "BF76Vcz3jrewb4hIkG7ZpQN1_3hG4BT4D1aYjZbt5K9Lxh8xg6JVWoCcGzvLe6VFoHKXijBLVAU0_H-dxXqvj1Pr4DCX0M_CXnA9tE-5gb-vryBJg9ph0ZeiXufZ57YkBQ"
+    },
+    {
+      "id": "b.eu1",
+      "host": "b.eu1.relay.brand.example",
+      "port": 443,
+      "key": "CiPvBf70sP2wk-n1IecUAX_ZAMgB8eXUfjmqVZSlsOs",
+      "ec": "BJE3uoWdzomXRfQsGUccZVW9F5uXP_L3wiaRhxoImNviiT3Bs3CLMvl-Te66JPufr-7NICt5s3qeiLG-uI5Khb26oEwaTpMsvuHP-xdrQTnR7U58qo6AGlXnETRPdWHHOg"
+    }
+  ],
+  "acme": {
+    "directory": "https://acme-v02.api.letsencrypt.org/directory",
+    "fallback": "https://acme.second-authority.example/directory"
+  },
+  "account": "https://account.brand.example"
+}

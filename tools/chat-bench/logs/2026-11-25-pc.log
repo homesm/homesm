@@ -1,0 +1,104 @@
+chat-bench all on 6b76a619a5a6, 2026-11-25T02:39:00.721Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit b9c8cd3; the chat build /target/chat-bench/bin/homesm-chat, the build before /target/chat-bench/bin/homesm-base
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  base ready ms: 120, 110, 150, 120, 110 (median 120.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 3104, 3052, 3068, 3052, 3072 (median 3068.0)
+  base RssAnon KiB: 3944, 3896, 3904, 3888, 3916 (median 3904.0)
+  base RssAnon KiB with more connections: 4792, 4716, 4732, 4740, 4736 (median 4736.0)
+  base open files: 31, 31, 31, 31, 31 (median 31.0)
+  base chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 10, 8, 9, 10, 8 (median 9.0)
+  base processor ms in 60 s idle: 0, 10, 10, 0, 10 (median 10.0)
+  base bytes written in 60 s idle: 53248, 36864, 36864, 53248, 36864 (median 36864.0)
+  base threads that woke: homesm-base:9 homesm-db:1 | homesm-base:7 homesm-db:1 | homesm-base:8 homesm-db:1 | homesm-base:9 homesm-db:1 | homesm-base:7 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): homesm-base:36 [heap]:40 anonymous:4548 [stack]:112
+  chat ready ms: 110, 120, 160, 130, 150 (median 130.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 3280, 3252, 3276, 3264, 3292 (median 3276.0)
+  chat RssAnon KiB: 4168, 4136, 4156, 4156, 4180 (median 4156.0)
+  chat RssAnon KiB with more connections: 5036, 5024, 5032, 5020, 5060 (median 5032.0)
+  chat open files: 31, 31, 31, 31, 31 (median 31.0)
+  chat chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 8, 9, 11, 8, 11 (median 9.0)
+  chat processor ms in 60 s idle: 0, 0, 0, 0, 0 (median 0.0)
+  chat bytes written in 60 s idle: 36864, 53248, 36864, 36864, 53248 (median 36864.0)
+  chat threads that woke: homesm-chat:7 homesm-db:1 | homesm-chat:8 homesm-db:1 | homesm-chat:10 homesm-db:1 | homesm-chat:7 homesm-db:1 | homesm-chat:10 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): homesm-chat:40 [heap]:40 anonymous:4900 [stack]:108
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 208.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 252.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon difference with 12 connections: 296.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 31 / 31 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 9 | target the same | meets
+== turned off again: the chat build, chat turned on, used, turned off; against it never on
+  off ready ms: 110, 110, 130, 120, 100 (median 110.0)
+  off RssAnon KiB of the core alone, 2 s after its start: 3280, 3256, 3264, 3280, 3280 (median 3280.0)
+  off RssAnon KiB: 4156, 4136, 4152, 4156, 4156 (median 4156.0)
+  off RssAnon KiB with more connections: 5036, 5008, 5024, 5036, 5036 (median 5036.0)
+  off open files: 31, 31, 31, 31, 31 (median 31.0)
+  off chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  off threads: 2, 2, 2, 2, 2 (median 2.0)
+  off wake-ups in 60 s idle: 9, 10, 10, 11, 10 (median 10.0)
+  off processor ms in 60 s idle: 0, 10, 10, 0, 10 (median 10.0)
+  off bytes written in 60 s idle: 36864, 36864, 57344, 36864, 36864 (median 36864.0)
+  off threads that woke: homesm-chat:8 homesm-db:1 | homesm-chat:9 homesm-db:1 | homesm-chat:9 homesm-db:1 | homesm-chat:10 homesm-db:1 | homesm-chat:9 homesm-db:1
+  off: the kept chat file: p_home/chat.db:98304
+  FIGURE turned off again: RssAnon less never on (medians, 6 connections): 0.0 KiB | target the same as never on (within 16 KiB) | meets
+  FIGURE turned off again: RssAnon less never on, 12 connections: 4.0 KiB | target within 16 KiB | meets
+  FIGURE turned off again: chat files open: 0 | target 0 (the file kept on the disk, closed) | meets
+  FIGURE turned off again: open files / never on: 31 / 31 | target the same | meets
+  FIGURE turned off again: threads / never on: 2 / 2 | target the same | meets
+  FIGURE turned off again: wake-ups in an idle 60 s / never on: 10 / 9 | target the same, but for chat's one timer | meets
+== on and idle: 6 people, their 6 connections, 30 conversations
+  idle ready ms: 110, 120, 160, 160, 130 (median 130.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 3468, 3504, 3496, 3488, 3464 (median 3488.0)
+  idle RssAnon KiB: 4516, 4544, 4548, 4540, 4516 (median 4540.0)
+  idle open files: 35, 35, 35, 35, 35 (median 35.0)
+  idle chat files open: 1, 1, 1, 1, 1 (median 1.0)
+  idle threads: 2, 2, 2, 2, 2 (median 2.0)
+  idle wake-ups in 60 s idle: 12, 12, 15, 12, 13 (median 12.0)
+  idle processor ms in 60 s idle: 0, 0, 10, 0, 10 (median 0.0)
+  idle bytes written in 60 s idle: 36864, 36864, 36864, 53248, 36864 (median 36864.0)
+  idle threads that woke: homesm-chat:10 homesm-db:2 | homesm-chat:10 homesm-db:2 | homesm-chat:11 homesm-db:4 | homesm-chat:10 homesm-db:2 | homesm-chat:11 homesm-db:2
+  idle: after the file closed: RssAnon 4368 KiB, chat files open 0
+  FIGURE on and idle: the chat file closed, seconds after its last use: 357.8 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+  FIGURE on and idle: RssAnon held, file open, less never on (medians, 6 connections): 384.0 KiB | target at most 32 KiB | MISSES
+  FIGURE on and idle: RssAnon held after the file closed, less never on: 212.0 KiB | target at most 32 KiB | MISSES
+  FIGURE on and idle: wake-ups in an idle 60 s / never on: 12 / 9 | target no wake-up of its own | MISSES
+  FIGURE on and idle: threads / never on: 2 / 2 | target no task of its own | meets
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone)
+  load: before, 12 connections: RssAnon 5456 KiB, chat files 1
+  load: the machine 0 % busy in the 5 s before
+  load: idle 300 s: seconds=300.0 wakeups=361 threads_ended=0 cpu_ms=80 write_bytes=188416 cancelled_write_bytes=0 syscw=42 threads=2
+  load: 1194 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8226 threads_ended=0 cpu_ms=22620 write_bytes=30076928 cancelled_write_bytes=0 syscw=29237 threads=2
+  load: frames each connection got: 2397, 2197, 2396, 2196, 2396, 2196, 2396, 2196, 2396, 2196, 2396, 2196; chat alerts to the phones: 995, 995, 995, 995, 995, 995
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 18.811 ms | target at most 2 ms | MISSES
+  FIGURE written for one message (1194 messages, less an idle run), no read marks: 24874 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median / 95 in 100: 32.3 / 36.8 ms
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 536.0 KiB | target at most 0.5 MiB (512 KiB) more | MISSES
+  load: RssAnon at the end 5568 KiB, at its highest 5568 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=6375 threads_ended=0 cpu_ms=13190 write_bytes=17272832 cancelled_write_bytes=0 syscw=22498 threads=2
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28665 B
+  FIGURE processor time for one message with its readers' marks: 21.997 ms
+  FIGURE from the writer's POST to another person's page: median of 21: 29.8 ms | target at most 50 ms | meets
+  FIGURE the same, 95 of 100 within: 33.1 ms (max 44.2) | target 200 ms | meets
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 32.2 ms (95 in 100: 36.6)
+  FIGURE the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 22.5 / 27.4 ms
+  FIGURE the same while 6 people write: median / 95 in 100: 19.1 / 26.7 ms (60 messages meanwhile) | target held up by at most one stored step (32.2 ms) | meets
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 16.4 ms (4.4, 11.4, 16.4, 18.5, 17.1) | target at most 100 ms | meets
+  FIGURE the same, asked again: median of 21: 2.6 ms | target at most 100 ms | meets
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family
+  wide: 64 connections; RssAnon before 13140 KiB, after 15008 KiB; idle 60 ms, busy 59890 ms in 150.0 s
+  wide: frames each connection got: min 600, max 601; any closed: false
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 202.128 ms | target at most 8 ms | MISSES
+== chat files open at once: one installation with 6 homes, chat on in each
+  files: after each home's overview, the chat files open: p_home:4[p_home p_home_4 p_home_5 p_home_6] p_home_2:4[p_home p_home_2 p_home_5 p_home_6] p_home_3:4[p_home p_home_2 p_home_3 p_home_6] p_home_4:4[p_home p_home_2 p_home_3 p_home_4] p_home_5:4[p_home_2 p_home_3 p_home_4 p_home_5] p_home_6:4[p_home_3 p_home_4 p_home_5 p_home_6] p_home:4[p_home p_home_4 p_home_5 p_home_6] p_home_2:4[p_home p_home_2 p_home_5 p_home_6] p_home_3:4[p_home p_home_2 p_home_3 p_home_6] p_home_4:4[p_home p_home_2 p_home_3 p_home_4] p_home_5:4[p_home_2 p_home_3 p_home_4 p_home_5] p_home_6:4[p_home_3 p_home_4 p_home_5 p_home_6] p_home:4[p_home p_home_4 p_home_5 p_home_6] p_home_2:4[p_home p_home_2 p_home_5 p_home_6] p_home_3:4[p_home p_home_2 p_home_3 p_home_6] p_home_4:4[p_home p_home_2 p_home_3 p_home_4] p_home_5:4[p_home_2 p_home_3 p_home_4 p_home_5] p_home_6:4[p_home_3 p_home_4 p_home_5 p_home_6]
+  FIGURE chat files open at once, 6 homes used in turn: 4 | target at most 4; a fifth closes the one used longest ago | meets
+  FIGURE opening a chat file (a home's overview with its file closed, less the same with it open; small files): median: 1.2 ms (closed 2.2, open 1.0) | target at most 20 ms | meets
+== at the limits: a building of 500 people, 64 connections open; chat never on, then on in 8 flats
+FAILED: POST /people: {"status":429,"json":{"error":{"code":"limit_reached","message":"a home has at most 100 people"}}}

@@ -1,0 +1,121 @@
+# The holidays of Madagascar, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250114061412/https://www.officeholidays.com/countries/madagascar
+# - https://web.archive.org/web/20250413112126/https://www.timeanddate.com/holidays/madagascar/
+
+format = 1
+country = "MG"
+updated = 2026-12-30
+languages = ["mg", "fr", "en"]
+source = "https://web.archive.org/web/20250114061412/https://www.officeholidays.com/countries/madagascar"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MG"
+name = { mg = "Madagasikara", fr = "Madagascar", en = "Madagascar" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { mg = "Taom-baovao", fr = "Jour de l'an", en = "New Year's Day" }
+
+[[day]]
+id = "womens_day"
+rule = "03-08"
+kind = "public"
+name = { mg = "Fetin'ny vehivavy", fr = "Journée de la femme", en = "Women's Day" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { mg = "Fetin'ny paska", fr = "Dimanche de Pâques", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { mg = "Alatsinain'ny paska", fr = "Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "martyrs_day"
+rule = "03-29"
+kind = "public"
+name = { mg = "Fetin'ny mahery fo", fr = "Journée des Martyrs", en = "Martyrs' Day" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { mg = "Fetin'ny asa", fr = "Fête du Travail", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { mg = "Fiakaran'ny Jesosy kristy tany an-danitra", fr = "Ascension", en = "Ascension Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { mg = "Pentekosta", fr = "Pentecôte", en = "Pentecost" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { mg = "Alatsinain'ny pentekosta", fr = "Lundi de Pentecôte", en = "Pentecost Monday" }
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may"
+dates = { 2004 = "06-06", 2007 = "06-03", 2009 = "06-07", 2012 = "06-03", 2020 = "06-07", 2023 = "06-04", 2034 = "06-04", 2039 = "06-05", 2042 = "06-01", 2045 = "06-04", 2050 = "06-05" }
+kind = "public"
+name = { mg = "Fetin'ny reny", fr = "Fête des Mères", en = "Mother's Day" }
+since = 1972-01-01
+until = 2098-12-31
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "public"
+name = { mg = "Fetin'ny ray", fr = "Fête des Pères", en = "Father's Day" }
+
+[[day]]
+id = "independence_day"
+rule = "06-26"
+kind = "public"
+name = { mg = "Fetin'ny fahaleovantena", fr = "Jour de l'indépendance", en = "Independence Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { mg = "Fiakaran'ny Masina Maria tany an-danitra", fr = "Assomption", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { mg = "Fetin'ny olo-masina", fr = "Toussaint", en = "All Saints' Day" }
+
+[[day]]
+id = "republic_day"
+rule = "12-11"
+kind = "public"
+name = { mg = "Fetin'ny Repoblika", fr = "Jour de la République", en = "Republic Day" }
+since = 2011-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { mg = "Fetin'ny noely", fr = "Noël", en = "Christmas Day" }

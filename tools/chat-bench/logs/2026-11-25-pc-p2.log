@@ -1,0 +1,372 @@
+chat-bench never on 45090ab69e26, 2026-11-25T13:13:23.521Z; core at http://127.0.0.1:18390; starts 3, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 92 % busy in the 5 s before
+  this script from commit a859bf6; the chat build /target/chat-bench/bin/homesm-chat-p2, the build before /target/chat-bench/bin/homesm-base-p1
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  base ready ms: 120, 120, 140 (median 120.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 2660, 2644, 2656 (median 2656.0)
+  base RssAnon KiB: 3488, 3472, 3484 (median 3484.0)
+  base RssAnon KiB with more connections: 4328, 4304, 4308 (median 4308.0)
+  base VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  base open files: 31, 31, 31 (median 31.0)
+  base chat files open: 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 9, 10, 11 (median 10.0)
+  base processor ms in 60 s idle: 0, 10, 0 (median 0.0)
+  base bytes written in 60 s idle: 36864, 36864, 36864 (median 36864.0)
+  base the machine's 1-minute load average at the readings (24 processors): 22.83, 5.92, 7.17 (median 7.2)
+  base threads that woke: homesm-base-p1:8 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:10 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): [heap]:32 homesm-base-p1:36 anonymous:4132 [stack]:108
+  chat ready ms: 130, 110, 110 (median 110.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 2656, 2648, 2652 (median 2652.0)
+  chat RssAnon KiB: 3516, 3504, 3508 (median 3508.0)
+  chat RssAnon KiB with more connections: 4348, 4344, 4336 (median 4344.0)
+  chat VmSwap KiB (own memory in swap): 0, 0, 0 (median 0.0)
+  chat open files: 31, 31, 31 (median 31.0)
+  chat chat files open: 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 8, 9, 10 (median 9.0)
+  chat processor ms in 60 s idle: 0, 10, 0 (median 0.0)
+  chat bytes written in 60 s idle: 36864, 36864, 36864 (median 36864.0)
+  chat the machine's 1-minute load average at the readings (24 processors): 2.26, 1.69, 1.65 (median 1.7)
+  chat threads that woke: homesm-chat-p2:7 homesm-db:1 | homesm-chat-p2:8 homesm-db:1 | homesm-chat-p2:9 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): [heap]:32 anonymous:4176 [stack]:112 homesm-chat-p2:40
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: -4.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 24.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon difference with 12 connections: 36.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 31 / 31 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 10 | target the same | meets
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  meets    never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: -4.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 24.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon difference with 12 connections: 36.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  meets    never turned on: open files, chat build / before: 31 / 31 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  meets    never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 10 (target the same)
+chat-bench load on 4feaa1e4d225, 2026-11-25T13:23:55.971Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 63 % busy in the 5 s before
+  this script from commit a859bf6; the chat build /target/chat-bench/bin/homesm-chat-p2, the build before /target/chat-bench/bin/homesm-base-p1
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone)
+  load: before, 12 connections: RssAnon 4856 KiB, chat files 1; load 5.90 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=59 threads_ended=0 cpu_ms=50 write_bytes=188416 cancelled_write_bytes=0 syscw=43 syscr=601 rchar=508400 threads=2 load1=4.67 load5=3.59 load15=5.06 cpus=24
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=7894 threads_ended=0 cpu_ms=5360 write_bytes=34488320 cancelled_write_bytes=0 syscw=30873 syscr=3892 rchar=14366289 threads=2 load1=7.82 load5=4.97 load15=4.89 cpus=24
+  load: processor ms a message, minute by minute: 1.9, 1.7, 3.2, 8.6, 10.6, 8.5, 2.4, 1.7, 1.5, 3.8
+  load: per message 6.5 wake-ups, 25.7 writes (syscw), 2.2 reads (syscr) of 11162 B (rchar; minute by minute 2755, 8319, 10947, 12676, 13098, 15475, 12744, 12778, 15453, 16079); frames to a page: changed chats 1196, changed chat:<cv> 1196, changed chat_count 1; to a phone: changed chats 1196, chat_alert 996, changed chat_count 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 4.398 ms | target at most 2 ms | MISSES | load 7.82 of 24 processors
+  FIGURE written for one message (1196 messages, less an idle run), no read marks: 28521 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median / 95 in 100: 6.2 / 26.7 ms | load 7.82 of 24 processors
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 580.0 KiB | target at most 0.5 MiB (512 KiB) more | MISSES
+  load: RssAnon at the end 4924 KiB, at its highest 4924 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=5943 threads_ended=0 cpu_ms=1860 write_bytes=18231296 cancelled_write_bytes=0 syscw=22250 syscr=2782 rchar=10449885 threads=2 load1=2.46 load5=4.55 load15=4.84 cpus=24; load 2.46 of 24 processors
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 30273 B
+  FIGURE processor time for one message with its readers' marks: 3.037 ms | load 2.46 of 24 processors
+  FIGURE from the writer's POST to another person's page: median of 21: 3.3 ms | target at most 50 ms | meets | load 7.82 of 24 processors
+  FIGURE the same, 95 of 100 within: 24.5 ms (max 193.7) | target 200 ms | meets | load 7.82 of 24 processors
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 9.0 ms (95 in 100: 27.7) | load 7.82 of 24 processors
+  FIGURE the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 16.4 / 27.3 ms | load 3.28 of 24 processors
+  FIGURE the same while 6 people write: median / 95 in 100: 12.2 / 24.0 ms (61 messages meanwhile) | target held up by at most one stored step (9.0 ms) | meets | load 3.28 of 24 processors
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 2.3 ms (18.4, 3.0, 2.3, 2.2, 1.9) | target at most 100 ms | meets | load 3.28 of 24 processors
+  FIGURE the same, asked again: median of 21: 1.3 ms | target at most 100 ms | meets | load 3.28 of 24 processors
+== figures
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 4.398 ms (target at most 2 ms) [load 7.82 of 24 processors]
+           written for one message (1196 messages, less an idle run), no read marks: 28521 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median / 95 in 100: 6.2 / 26.7 ms [load 7.82 of 24 processors]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 580.0 KiB (target at most 0.5 MiB (512 KiB) more)
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 30273 B
+           processor time for one message with its readers' marks: 3.037 ms [load 2.46 of 24 processors]
+  meets    from the writer's POST to another person's page: median of 21: 3.3 ms (target at most 50 ms) [load 7.82 of 24 processors]
+  meets    the same, 95 of 100 within: 24.5 ms (max 193.7) (target 200 ms) [load 7.82 of 24 processors]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 9.0 ms (95 in 100: 27.7) [load 7.82 of 24 processors]
+           the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 16.4 / 27.3 ms [load 3.28 of 24 processors]
+  meets    the same while 6 people write: median / 95 in 100: 12.2 / 24.0 ms (61 messages meanwhile) (target held up by at most one stored step (9.0 ms)) [load 3.28 of 24 processors]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 2.3 ms (18.4, 3.0, 2.3, 2.2, 1.9) (target at most 100 ms) [load 3.28 of 24 processors]
+  meets    the same, asked again: median of 21: 1.3 ms (target at most 100 ms) [load 3.28 of 24 processors]
+chat-bench wide on 867fcae5ecc5, 2026-11-25T13:49:17.644Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 2 % busy in the 5 s before
+  this script from commit a859bf6 with changes; the chat build /target/chat-bench/bin/homesm-chat-p2, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2375 threads_ended=0 cpu_ms=2540 write_bytes=13426688 cancelled_write_bytes=0 syscw=25035 syscr=10926 rchar=43198048 threads=2 load1=7.24 load5=4.21 load15=4.36 cpus=24; processor ms a message, minute by minute: 4.3, 8.8
+  wide: per message 7.9 wake-ups, 84.5 writes (syscw), 36.5 reads of 145831 B; frames to a connection: changed chat:<cv> 296, changed chats 296, changed chat_count 1
+  wide: 64 connections; RssAnon before 12144 KiB, after 13156 KiB; idle 20 ms in 150.0 s
+  wide: frames each connection got: min 600, max 601; any closed: false
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 8.514 ms | target at most 8 ms | MISSES | load 7.24 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 8.514 ms (target at most 8 ms) [load 7.24 of 24 processors]
+chat-bench where on 7c8719b23f3b, 2026-11-25T13:54:49.612Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 4 % busy in the 5 s before
+  this script from commit a859bf6 with changes; the chat build /target/chat-bench/bin/homesm-chat-p2, the build before /target/chat-bench/bin/homesm-base-p1
+== where a message's processor time goes: 6 people, 30 conversations, 120 messages a minute for 60 s in each set-up
+  where: 200 characters, no event connection: 3.534 ms a message (116 messages; minute by minute 3.5), 6.2 wake-ups and 11.3 writes a message, 0.5 reads of 1249 B; load 2.76 of 24 processors
+  where: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 1.293 ms a message (116 messages; minute by minute 1.3), 6.4 wake-ups and 11.8 writes a message, 2.0 reads of 6381 B; load 1.91 of 24 processors
+    frames to the first connection: chat_alert 96; to the second: chat_alert 96
+  where: 200 characters, 6 pages holding Family only: 3.534 ms a message (116 messages; minute by minute 3.5), 6.2 wake-ups and 17.0 writes a message, 0.8 reads of 7082 B; load 1.40 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  where: 200 characters, 6 phones holding the overview and the badge only: 1.552 ms a message (116 messages; minute by minute 1.6), 6.4 wake-ups and 18.0 writes a message, 3.0 reads of 10548 B; load 4.07 of 24 processors
+    frames to the first connection: changed chats 116, chat_alert 96
+  where: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 2.069 ms a message (116 messages; minute by minute 2.1), 6.2 wake-ups and 24.0 writes a message, 2.4 reads of 11521 B; load 2.97 of 24 processors
+    frames to the first connection: changed chat:<cv> 116, changed chats 116; to the second: changed chats 116, chat_alert 96
+  where: 4,000 characters, no event connection: 1.466 ms a message (116 messages; minute by minute 1.5), 6.9 wake-ups and 19.6 writes a message, 22.2 reads of 88162 B; load 2.14 of 24 processors
+  where: 4,000 characters, 6 pages holding Family only: 2.414 ms a message (116 messages; minute by minute 2.4), 6.8 wake-ups and 22.0 writes a message, 28.8 reads of 118201 B; load 8.11 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  FIGURE where it goes: 200 characters, no event connection: 3.534 ms of processor time a message | load 2.76 of 24 processors
+  FIGURE where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 1.293 ms of processor time a message | load 1.91 of 24 processors
+  FIGURE where it goes: 200 characters, 6 pages holding Family only: 3.534 ms of processor time a message | load 1.40 of 24 processors
+  FIGURE where it goes: 200 characters, 6 phones holding the overview and the badge only: 1.552 ms of processor time a message | load 4.07 of 24 processors
+  FIGURE where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 2.069 ms of processor time a message | load 2.97 of 24 processors
+  FIGURE where it goes: 4,000 characters, no event connection: 1.466 ms of processor time a message | load 2.14 of 24 processors
+  FIGURE where it goes: 4,000 characters, 6 pages holding Family only: 2.414 ms of processor time a message | load 8.11 of 24 processors
+== figures
+           where it goes: 200 characters, no event connection: 3.534 ms of processor time a message [load 2.76 of 24 processors]
+           where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 1.293 ms of processor time a message [load 1.91 of 24 processors]
+           where it goes: 200 characters, 6 pages holding Family only: 3.534 ms of processor time a message [load 1.40 of 24 processors]
+           where it goes: 200 characters, 6 phones holding the overview and the badge only: 1.552 ms of processor time a message [load 4.07 of 24 processors]
+           where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 2.069 ms of processor time a message [load 2.97 of 24 processors]
+           where it goes: 4,000 characters, no event connection: 1.466 ms of processor time a message [load 2.14 of 24 processors]
+           where it goes: 4,000 characters, 6 pages holding Family only: 2.414 ms of processor time a message [load 8.11 of 24 processors]
+  (14:05 to 14:45 UTC, left out of this log: a second run of homesm-chat-p2 was stopped, and a runner of it that went on unseen ran beside the first readings of homesm-chat-p2b, on the same data folder; what follows is homesm-chat-p2b alone, built from a52951f2)
+chat-bench load on 65a113bb6a87, 2026-11-25T14:43:28.355Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 41 % busy in the 5 s before
+  this script from commit 1d8792d; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone)
+  load: before, 12 connections: RssAnon 4836 KiB, chat files 1; load 8.68 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=60 threads_ended=0 cpu_ms=30 write_bytes=184320 cancelled_write_bytes=0 syscw=38 syscr=272 rchar=63904 threads=2 load1=0.74 load5=4.44 load15=4.92 cpus=24
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=7969 threads_ended=0 cpu_ms=6440 write_bytes=30859264 cancelled_write_bytes=0 syscw=29121 syscr=4055 rchar=13601766 threads=2 load1=0.45 load5=1.92 load15=3.44 cpus=24
+  load: processor ms a message, minute by minute: 4.7, 5.4, 5.4, 6.5, 1.6, 3.2, 6.8, 7.0, 5.4, 7.5
+  load: per message 6.6 wake-ups, 24.3 writes (syscw), 2.9 reads (syscr) of 11266 B (rchar; minute by minute 2619, 9070, 11528, 10504, 16461, 11630, 13883, 12483, 12449, 13232); frames to a page: changed chats 1196, changed chat:<cv> 1196, changed chat_count 1; to a phone: changed chats 1196, chat_alert 996, changed chat_count 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 5.334 ms | target at most 2 ms | MISSES | load 0.74 of 24 processors
+  FIGURE written for one message (1196 messages, less an idle run), no read marks: 25494 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median / 95 in 100: 7.3 / 26.9 ms | load 0.74 of 24 processors
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 560.0 KiB | target at most 0.5 MiB (512 KiB) more | MISSES
+  load: RssAnon at the end 4904 KiB, at its highest 4904 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=5935 threads_ended=0 cpu_ms=4100 write_bytes=17342464 cancelled_write_bytes=0 syscw=21620 syscr=2468 rchar=9268788 threads=2 load1=6.47 load5=3.43 load15=3.48 cpus=24; load 6.47 of 24 processors
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28789 B
+  FIGURE processor time for one message with its readers' marks: 6.829 ms | load 6.47 of 24 processors
+  FIGURE from the writer's POST to another person's page: median of 21: 3.7 ms | target at most 50 ms | meets | load 3.01 of 24 processors
+  FIGURE the same, 95 of 100 within: 9.4 ms (max 14.7) | target 200 ms | meets | load 3.01 of 24 processors
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 4.5 ms (95 in 100: 9.9) | load 3.01 of 24 processors
+  FIGURE the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 6.9 / 15.6 ms | load 1.70 of 24 processors
+  FIGURE the same while 6 people write: median / 95 in 100: 4.2 / 10.2 ms (61 messages meanwhile) | target held up by at most one stored step (4.5 ms) | meets | load 1.70 of 24 processors
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 2.1 ms (2.8, 1.9, 1.8, 2.1, 2.1) | target at most 100 ms | meets | load 1.50 of 24 processors
+  FIGURE the same, asked again: median of 21: 0.9 ms | target at most 100 ms | meets | load 1.46 of 24 processors
+== figures
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 5.334 ms (target at most 2 ms) [load 0.74 of 24 processors]
+           written for one message (1196 messages, less an idle run), no read marks: 25494 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median / 95 in 100: 7.3 / 26.9 ms [load 0.74 of 24 processors]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 560.0 KiB (target at most 0.5 MiB (512 KiB) more)
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28789 B
+           processor time for one message with its readers' marks: 6.829 ms [load 6.47 of 24 processors]
+  meets    from the writer's POST to another person's page: median of 21: 3.7 ms (target at most 50 ms) [load 3.01 of 24 processors]
+  meets    the same, 95 of 100 within: 9.4 ms (max 14.7) (target 200 ms) [load 3.01 of 24 processors]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 4.5 ms (95 in 100: 9.9) [load 3.01 of 24 processors]
+           the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 6.9 / 15.6 ms [load 1.70 of 24 processors]
+  meets    the same while 6 people write: median / 95 in 100: 4.2 / 10.2 ms (61 messages meanwhile) (target held up by at most one stored step (4.5 ms)) [load 1.70 of 24 processors]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 2.1 ms (2.8, 1.9, 1.8, 2.1, 2.1) (target at most 100 ms) [load 1.50 of 24 processors]
+  meets    the same, asked again: median of 21: 0.9 ms (target at most 100 ms) [load 1.46 of 24 processors]
+chat-bench wide on fb8264819e62, 2026-11-25T15:08:48.764Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 9 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2308 threads_ended=0 cpu_ms=3070 write_bytes=14041088 cancelled_write_bytes=0 syscw=24968 syscr=8468 rchar=32493526 threads=2 load1=4.99 load5=3.24 load15=3.15 cpus=24; processor ms a message, minute by minute: 13.0, 11.1
+  wide: per message 7.7 wake-ups, 84.3 writes (syscw), 28.2 reads of 109686 B; frames to a connection: changed chats 296, changed chat:<cv> 296, changed chat_count 1
+  wide: 64 connections; RssAnon before 12152 KiB, after 13192 KiB; idle 10 ms in 150.0 s
+  wide: frames each connection got: min 600, max 601; any closed: false
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 10.338 ms | target at most 8 ms | MISSES | load 4.99 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 10.338 ms (target at most 8 ms) [load 4.99 of 24 processors]
+chat-bench where on c043ffe4ea0f, 2026-11-25T15:14:19.702Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 16 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== where a message's processor time goes: 6 people, 30 conversations, 120 messages a minute for 60 s in each set-up
+  where: 200 characters, no event connection: 4.483 ms a message (116 messages; minute by minute 4.5), 6.2 wake-ups and 11.2 writes a message, 0.8 reads of 1508 B; load 1.83 of 24 processors
+  where: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 6.638 ms a message (116 messages; minute by minute 6.6), 6.1 wake-ups and 11.8 writes a message, 0.6 reads of 6023 B; load 0.72 of 24 processors
+    frames to the first connection: chat_alert 96; to the second: chat_alert 96
+  where: 200 characters, 6 pages holding Family only: 8.362 ms a message (116 messages; minute by minute 8.4), 6.1 wake-ups and 17.7 writes a message, 2.2 reads of 7017 B; load 0.27 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  where: 200 characters, 6 phones holding the overview and the badge only: 9.483 ms a message (116 messages; minute by minute 9.5), 6.2 wake-ups and 18.0 writes a message, 1.5 reads of 9836 B; load 0.17 of 24 processors
+    frames to the first connection: changed chats 116, chat_alert 96
+  where: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 3.879 ms a message (116 messages; minute by minute 3.9), 6.1 wake-ups and 23.6 writes a message, 5.8 reads of 14027 B; load 1.81 of 24 processors
+    frames to the first connection: changed chats 116, changed chat:<cv> 116; to the second: changed chats 116, chat_alert 96
+  where: 4,000 characters, no event connection: 4.310 ms a message (116 messages; minute by minute 4.3), 6.6 wake-ups and 19.6 writes a message, 15.7 reads of 67380 B; load 0.74 of 24 processors
+  where: 4,000 characters, 6 pages holding Family only: 1.724 ms a message (116 messages; minute by minute 1.7), 7.4 wake-ups and 23.2 writes a message, 20.3 reads of 78774 B; load 4.53 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  FIGURE where it goes: 200 characters, no event connection: 4.483 ms of processor time a message | load 1.83 of 24 processors
+  FIGURE where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 6.638 ms of processor time a message | load 0.72 of 24 processors
+  FIGURE where it goes: 200 characters, 6 pages holding Family only: 8.362 ms of processor time a message | load 0.27 of 24 processors
+  FIGURE where it goes: 200 characters, 6 phones holding the overview and the badge only: 9.483 ms of processor time a message | load 0.17 of 24 processors
+  FIGURE where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 3.879 ms of processor time a message | load 1.81 of 24 processors
+  FIGURE where it goes: 4,000 characters, no event connection: 4.310 ms of processor time a message | load 0.74 of 24 processors
+  FIGURE where it goes: 4,000 characters, 6 pages holding Family only: 1.724 ms of processor time a message | load 4.53 of 24 processors
+== figures
+           where it goes: 200 characters, no event connection: 4.483 ms of processor time a message [load 1.83 of 24 processors]
+           where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 6.638 ms of processor time a message [load 0.72 of 24 processors]
+           where it goes: 200 characters, 6 pages holding Family only: 8.362 ms of processor time a message [load 0.27 of 24 processors]
+           where it goes: 200 characters, 6 phones holding the overview and the badge only: 9.483 ms of processor time a message [load 0.17 of 24 processors]
+           where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 3.879 ms of processor time a message [load 1.81 of 24 processors]
+           where it goes: 4,000 characters, no event connection: 4.310 ms of processor time a message [load 0.74 of 24 processors]
+           where it goes: 4,000 characters, 6 pages holding Family only: 1.724 ms of processor time a message [load 4.53 of 24 processors]
+chat-bench load on 6b936c03fda4, 2026-11-25T15:24:33.407Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 3 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone)
+  load: before, 12 connections: RssAnon 4868 KiB, chat files 1; load 5.59 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=64 threads_ended=0 cpu_ms=20 write_bytes=188416 cancelled_write_bytes=0 syscw=40 syscr=574 rchar=502880 threads=2 load1=4.68 load5=6.93 load15=4.75 cpus=24
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8144 threads_ended=0 cpu_ms=4860 write_bytes=32038912 cancelled_write_bytes=0 syscw=29704 syscr=5287 rchar=19660208 threads=2 load1=4.50 load5=4.59 load15=4.34 cpus=24
+  load: processor ms a message, minute by minute: 3.3, 6.1, 7.8, 9.1, 1.8, 1.7, 2.3, 3.6, 3.0, 1.5
+  load: per message 6.7 wake-ups, 24.8 writes (syscw), 3.5 reads (syscr) of 15597 B (rchar; minute by minute 5145, 15487, 16033, 16579, 17569, 19139, 19673, 17603, 18969, 18316); frames to a page: changed chat:<cv> 1196, changed chats 1193, changed chat_count 1; to a phone: changed chats 1193, chat_alert 996, changed chat_count 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 4.030 ms | target at most 2 ms | MISSES | load 4.68 of 24 processors
+  FIGURE written for one message (1196 messages, less an idle run), no read marks: 26473 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median / 95 in 100: 5.5 / 26.1 ms | load 4.68 of 24 processors
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 628.0 KiB | target at most 0.5 MiB (512 KiB) more | MISSES
+  load: RssAnon at the end 4968 KiB, at its highest 4972 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=5905 threads_ended=0 cpu_ms=4350 write_bytes=17158144 cancelled_write_bytes=0 syscw=21984 syscr=3432 rchar=13007312 threads=2 load1=5.47 load5=4.33 load15=4.33 cpus=24; load 5.47 of 24 processors
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28473 B
+  FIGURE processor time for one message with its readers' marks: 7.265 ms | load 5.47 of 24 processors
+  FIGURE from the writer's POST to another person's page: median of 21: 6.2 ms | target at most 50 ms | meets | load 7.27 of 24 processors
+  FIGURE the same, 95 of 100 within: 23.5 ms (max 26.8) | target 200 ms | meets | load 7.27 of 24 processors
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 9.4 ms (95 in 100: 28.3) | load 7.27 of 24 processors
+  FIGURE the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 4.4 / 8.9 ms | load 2.77 of 24 processors
+  FIGURE the same while 6 people write: median / 95 in 100: 4.4 / 12.8 ms (61 messages meanwhile) | target held up by at most one stored step (9.4 ms) | meets | load 2.77 of 24 processors
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 1.9 ms (6.0, 2.1, 1.9, 1.8, 1.9) | target at most 100 ms | meets | load 2.87 of 24 processors
+  FIGURE the same, asked again: median of 21: 1.1 ms | target at most 100 ms | meets | load 2.77 of 24 processors
+== figures
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 4.030 ms (target at most 2 ms) [load 4.68 of 24 processors]
+           written for one message (1196 messages, less an idle run), no read marks: 26473 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median / 95 in 100: 5.5 / 26.1 ms [load 4.68 of 24 processors]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 628.0 KiB (target at most 0.5 MiB (512 KiB) more)
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 28473 B
+           processor time for one message with its readers' marks: 7.265 ms [load 5.47 of 24 processors]
+  meets    from the writer's POST to another person's page: median of 21: 6.2 ms (target at most 50 ms) [load 7.27 of 24 processors]
+  meets    the same, 95 of 100 within: 23.5 ms (max 26.8) (target 200 ms) [load 7.27 of 24 processors]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 9.4 ms (95 in 100: 28.3) [load 7.27 of 24 processors]
+           the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 4.4 / 8.9 ms [load 2.77 of 24 processors]
+  meets    the same while 6 people write: median / 95 in 100: 4.4 / 12.8 ms (61 messages meanwhile) (target held up by at most one stored step (9.4 ms)) [load 2.77 of 24 processors]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 1.9 ms (6.0, 2.1, 1.9, 1.8, 1.9) (target at most 100 ms) [load 2.87 of 24 processors]
+  meets    the same, asked again: median of 21: 1.1 ms (target at most 100 ms) [load 2.77 of 24 processors]
+chat-bench wide on e9737bd8536b, 2026-11-25T15:49:54.579Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 25 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2257 threads_ended=0 cpu_ms=3290 write_bytes=13570048 cancelled_write_bytes=0 syscw=25030 syscr=8184 rchar=32138112 threads=2 load1=1.93 load5=1.88 load15=3.11 cpus=24; processor ms a message, minute by minute: 9.4, 16.1
+  wide: per message 7.6 wake-ups, 84.5 writes (syscw), 27.4 reads of 108518 B; frames to a connection: changed chat:<cv> 296, changed chats 296, changed chat_count 1
+  wide: 64 connections; RssAnon before 12152 KiB, after 13160 KiB; idle 20 ms in 150.0 s
+  wide: frames each connection got: min 600, max 601; any closed: false
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 11.047 ms | target at most 8 ms | MISSES | load 1.93 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 11.047 ms (target at most 8 ms) [load 1.93 of 24 processors]
+chat-bench where on c50095e492f3, 2026-11-25T15:55:26.266Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 39 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== where a message's processor time goes: 6 people, 30 conversations, 120 messages a minute for 60 s in each set-up
+  where: 200 characters, no event connection: 1.293 ms a message (116 messages; minute by minute 1.3), 6.4 wake-ups and 11.3 writes a message, 0.8 reads of 2343 B; load 13.44 of 24 processors
+  where: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 1.293 ms a message (116 messages; minute by minute 1.3), 7.9 wake-ups and 12.3 writes a message, 2.9 reads of 9912 B; load 8.14 of 24 processors
+    frames to the first connection: chat_alert 96; to the second: chat_alert 96
+  where: 200 characters, 6 pages holding Family only: 4.914 ms a message (116 messages; minute by minute 4.9), 6.1 wake-ups and 17.3 writes a message, 2.6 reads of 9758 B; load 2.37 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  where: 200 characters, 6 phones holding the overview and the badge only: 2.931 ms a message (116 messages; minute by minute 2.9), 7.0 wake-ups and 18.0 writes a message, 2.7 reads of 14497 B; load 7.90 of 24 processors
+    frames to the first connection: changed chats 116, chat_alert 96
+  where: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 9.569 ms a message (116 messages; minute by minute 9.6), 6.1 wake-ups and 23.7 writes a message, 6.9 reads of 18759 B; load 2.30 of 24 processors
+    frames to the first connection: changed chats 116, changed chat:<cv> 116; to the second: changed chats 116, chat_alert 96
+  where: 4,000 characters, no event connection: 5.259 ms a message (116 messages; minute by minute 5.3), 6.5 wake-ups and 18.9 writes a message, 16.1 reads of 69298 B; load 0.87 of 24 processors
+  where: 4,000 characters, 6 pages holding Family only: 5.948 ms a message (116 messages; minute by minute 5.9), 6.5 wake-ups and 21.9 writes a message, 22.6 reads of 88661 B; load 0.61 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  FIGURE where it goes: 200 characters, no event connection: 1.293 ms of processor time a message | load 13.44 of 24 processors
+  FIGURE where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 1.293 ms of processor time a message | load 8.14 of 24 processors
+  FIGURE where it goes: 200 characters, 6 pages holding Family only: 4.914 ms of processor time a message | load 2.37 of 24 processors
+  FIGURE where it goes: 200 characters, 6 phones holding the overview and the badge only: 2.931 ms of processor time a message | load 7.90 of 24 processors
+  FIGURE where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 9.569 ms of processor time a message | load 2.30 of 24 processors
+  FIGURE where it goes: 4,000 characters, no event connection: 5.259 ms of processor time a message | load 0.87 of 24 processors
+  FIGURE where it goes: 4,000 characters, 6 pages holding Family only: 5.948 ms of processor time a message | load 0.61 of 24 processors
+== figures
+           where it goes: 200 characters, no event connection: 1.293 ms of processor time a message [load 13.44 of 24 processors]
+           where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 1.293 ms of processor time a message [load 8.14 of 24 processors]
+           where it goes: 200 characters, 6 pages holding Family only: 4.914 ms of processor time a message [load 2.37 of 24 processors]
+           where it goes: 200 characters, 6 phones holding the overview and the badge only: 2.931 ms of processor time a message [load 7.90 of 24 processors]
+           where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 9.569 ms of processor time a message [load 2.30 of 24 processors]
+           where it goes: 4,000 characters, no event connection: 5.259 ms of processor time a message [load 0.87 of 24 processors]
+           where it goes: 4,000 characters, 6 pages holding Family only: 5.948 ms of processor time a message [load 0.61 of 24 processors]
+chat-bench load on 5f94431e5cab, 2026-11-25T16:05:39.917Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 4 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone)
+  load: before, 12 connections: RssAnon 4848 KiB, chat files 1; load 0.62 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=65 threads_ended=0 cpu_ms=30 write_bytes=188416 cancelled_write_bytes=0 syscw=43 syscr=600 rchar=504370 threads=2 load1=5.70 load5=3.49 load15=3.55 cpus=24
+  load: 1195 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=7827 threads_ended=0 cpu_ms=9410 write_bytes=31387648 cancelled_write_bytes=0 syscw=29172 syscr=3628 rchar=12864965 threads=2 load1=0.21 load5=0.96 load15=2.23 cpus=24
+  load: processor ms a message, minute by minute: 3.4, 5.7, 6.3, 4.4, 8.9, 9.5, 9.2, 10.7, 9.9, 10.3
+  load: per message 6.4 wake-ups, 24.3 writes (syscw), 2.0 reads (syscr) of 9922 B (rchar; minute by minute 2470, 8694, 10094, 10333, 11391, 11630, 12688, 14088, 13208, 13232); frames to a page: changed chat:<cv> 1195, changed chats 1195, changed chat_count 1; to a phone: changed chats 1195, chat_alert 995, changed chat_count 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 7.824 ms | target at most 2 ms | MISSES | load 5.70 of 24 processors
+  FIGURE written for one message (1195 messages, less an idle run), no read marks: 25950 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median / 95 in 100: 19.3 / 28.3 ms | load 5.70 of 24 processors
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 600.0 KiB | target at most 0.5 MiB (512 KiB) more | MISSES
+  load: RssAnon at the end 4940 KiB, at its highest 4944 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=5865 threads_ended=0 cpu_ms=8650 write_bytes=16642048 cancelled_write_bytes=0 syscw=22028 syscr=2489 rchar=9144784 threads=2 load1=0.47 load5=0.52 load15=1.60 cpus=24; load 0.47 of 24 processors
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 27607 B
+  FIGURE processor time for one message with its readers' marks: 14.463 ms | load 0.47 of 24 processors
+  FIGURE from the writer's POST to another person's page: median of 21: 18.6 ms | target at most 50 ms | meets | load 0.32 of 24 processors
+  FIGURE the same, 95 of 100 within: 23.3 ms (max 29.7) | target 200 ms | meets | load 0.32 of 24 processors
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 22.9 ms (95 in 100: 27.6) | load 0.32 of 24 processors
+  FIGURE the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 12.5 / 24.7 ms | load 0.65 of 24 processors
+  FIGURE the same while 6 people write: median / 95 in 100: 13.1 / 25.2 ms (60 messages meanwhile) | target held up by at most one stored step (22.9 ms) | meets | load 0.65 of 24 processors
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 9.6 ms (5.6, 6.4, 9.9, 10.8, 9.6) | target at most 100 ms | meets | load 0.60 of 24 processors
+  FIGURE the same, asked again: median of 21: 2.0 ms | target at most 100 ms | meets | load 0.65 of 24 processors
+== figures
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 7.824 ms (target at most 2 ms) [load 5.70 of 24 processors]
+           written for one message (1195 messages, less an idle run), no read marks: 25950 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median / 95 in 100: 19.3 / 28.3 ms [load 5.70 of 24 processors]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 600.0 KiB (target at most 0.5 MiB (512 KiB) more)
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 27607 B
+           processor time for one message with its readers' marks: 14.463 ms [load 0.47 of 24 processors]
+  meets    from the writer's POST to another person's page: median of 21: 18.6 ms (target at most 50 ms) [load 0.32 of 24 processors]
+  meets    the same, 95 of 100 within: 23.3 ms (max 29.7) (target 200 ms) [load 0.32 of 24 processors]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 22.9 ms (95 in 100: 27.6) [load 0.32 of 24 processors]
+           the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 12.5 / 24.7 ms [load 0.65 of 24 processors]
+  meets    the same while 6 people write: median / 95 in 100: 13.1 / 25.2 ms (60 messages meanwhile) (target held up by at most one stored step (22.9 ms)) [load 0.65 of 24 processors]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 9.6 ms (5.6, 6.4, 9.9, 10.8, 9.6) (target at most 100 ms) [load 0.60 of 24 processors]
+  meets    the same, asked again: median of 21: 2.0 ms (target at most 100 ms) [load 0.65 of 24 processors]
+chat-bench wide on 4cd1b38c52d4, 2026-11-25T16:31:03.169Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== 4,000 characters to 64 connections: 8 people with 8 connections each, all holding Family
+  wide: 296 messages in 150.0 s: seconds=150.0 wakeups=2204 threads_ended=0 cpu_ms=3900 write_bytes=13832192 cancelled_write_bytes=0 syscw=24894 syscr=8128 rchar=32118509 threads=2 load1=0.66 load5=0.54 load15=1.09 cpus=24; processor ms a message, minute by minute: 11.5, 18.2
+  wide: per message 7.4 wake-ups, 84.0 writes (syscw), 26.9 reads of 108395 B; frames to a connection: changed chat:<cv> 296, changed chats 296, changed chat_count 1
+  wide: 64 connections; RssAnon before 12136 KiB, after 13152 KiB; idle 40 ms in 150.0 s
+  wide: frames each connection got: min 600, max 601; any closed: false
+  FIGURE a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 13.041 ms | target at most 8 ms | MISSES | load 0.66 of 24 processors
+== figures
+  MISSES   a message of 4,000 characters to 64 connections: processor time of the core (296 messages, less idle): 13.041 ms (target at most 8 ms) [load 0.66 of 24 processors]
+chat-bench where on 9819a4bbfc8c, 2026-11-25T16:36:35.144Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 4 % busy in the 5 s before
+  this script from commit 1d8792d with changes; the chat build /target/chat-bench/bin/homesm-chat-p2b, the build before /target/chat-bench/bin/homesm-base-p1
+== where a message's processor time goes: 6 people, 30 conversations, 120 messages a minute for 60 s in each set-up
+  where: 200 characters, no event connection: 4.655 ms a message (116 messages; minute by minute 4.7), 6.1 wake-ups and 11.9 writes a message, -0.5 reads of 1715 B; load 0.97 of 24 processors
+  where: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 5.603 ms a message (116 messages; minute by minute 5.6), 6.2 wake-ups and 12.7 writes a message, 2.2 reads of 7370 B; load 0.83 of 24 processors
+    frames to the first connection: chat_alert 96; to the second: chat_alert 96
+  where: 200 characters, 6 pages holding Family only: 7.586 ms a message (116 messages; minute by minute 7.6), 6.1 wake-ups and 17.8 writes a message, 2.4 reads of 7829 B; load 0.31 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  where: 200 characters, 6 phones holding the overview and the badge only: 9.052 ms a message (116 messages; minute by minute 9.1), 6.3 wake-ups and 18.8 writes a message, 3.3 reads of 11572 B; load 0.17 of 24 processors
+    frames to the first connection: changed chats 116, chat_alert 96
+  where: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 9.914 ms a message (116 messages; minute by minute 9.9), 6.0 wake-ups and 24.4 writes a message, 3.5 reads of 12631 B; load 0.20 of 24 processors
+    frames to the first connection: changed chats 116, changed chat:<cv> 116; to the second: changed chats 116, chat_alert 96
+  where: 4,000 characters, no event connection: 5.948 ms a message (116 messages; minute by minute 5.9), 6.6 wake-ups and 19.3 writes a message, 14.7 reads of 57920 B; load 0.47 of 24 processors
+  where: 4,000 characters, 6 pages holding Family only: 7.586 ms a message (116 messages; minute by minute 7.6), 6.4 wake-ups and 19.8 writes a message, 14.1 reads of 53141 B; load 0.40 of 24 processors
+    frames to the first connection: changed chat:<cv> 116
+  FIGURE where it goes: 200 characters, no event connection: 4.655 ms of processor time a message | load 0.97 of 24 processors
+  FIGURE where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 5.603 ms of processor time a message | load 0.83 of 24 processors
+  FIGURE where it goes: 200 characters, 6 pages holding Family only: 7.586 ms of processor time a message | load 0.31 of 24 processors
+  FIGURE where it goes: 200 characters, 6 phones holding the overview and the badge only: 9.052 ms of processor time a message | load 0.17 of 24 processors
+  FIGURE where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 9.914 ms of processor time a message | load 0.20 of 24 processors
+  FIGURE where it goes: 4,000 characters, no event connection: 5.948 ms of processor time a message | load 0.47 of 24 processors
+  FIGURE where it goes: 4,000 characters, 6 pages holding Family only: 7.586 ms of processor time a message | load 0.40 of 24 processors
+== figures
+           where it goes: 200 characters, no event connection: 4.655 ms of processor time a message [load 0.97 of 24 processors]
+           where it goes: 200 characters, 12 connections holding nothing of chat (alerts still go to each): 5.603 ms of processor time a message [load 0.83 of 24 processors]
+           where it goes: 200 characters, 6 pages holding Family only: 7.586 ms of processor time a message [load 0.31 of 24 processors]
+           where it goes: 200 characters, 6 phones holding the overview and the badge only: 9.052 ms of processor time a message [load 0.17 of 24 processors]
+           where it goes: 200 characters, as in load: 6 pages with Family, the overview and the badge, 6 phones: 9.914 ms of processor time a message [load 0.20 of 24 processors]
+           where it goes: 4,000 characters, no event connection: 5.948 ms of processor time a message [load 0.47 of 24 processors]
+           where it goes: 4,000 characters, 6 pages holding Family only: 7.586 ms of processor time a message [load 0.40 of 24 processors]

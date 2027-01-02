@@ -1,0 +1,24 @@
+{
+  "id": "c_512",
+  "at": "2026-09-01T07:00:00.000Z",
+  "by": "u_mark",
+  "by_name": "Mark",
+  "what": "energy_sharing.changed",
+  "subject": { "kind": "energy_sharing", "id": "p_common", "name": "Common areas" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "solar": [{ "device": "d_roof_inverter", "part": "main" }],
+    "common": [{ "device": "d_lift", "part": "main" }, { "device": "d_stair_lights", "part": "main" }],
+    "key": { "kind": "by_use" },
+    "solar_price": { "per_kwh": 0.15 },
+    "common_price": { "per_kwh": 0.25 }
+  },
+  "after": {
+    "format": 1,
+    "solar": [{ "device": "d_roof_inverter", "part": "main" }],
+    "common": [],
+    "key": { "kind": "fixed", "shares": [{ "home": "p_flat_a", "share": 0.5 }, { "home": "p_flat_b", "share": 0.3 }] },
+    "solar_price": { "per_kwh": 0.15 }
+  }
+}

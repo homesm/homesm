@@ -1,0 +1,38 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "4c19ad", "seq": 9 },
+    "readings": [
+      {
+        "device": "sonos_48a6b8c3d2e1", "part": "main", "capability": "media_playback", "value": "state",
+        "data": "playing", "at": 1783342805120, "quality": "fresh",
+        "cause": { "by": "person", "id": "p_owner" }
+      },
+      {
+        "device": "sonos_48a6b8c3d2e1", "part": "main", "capability": "media_playback", "value": "title",
+        "data": "Paper Boats", "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "sonos_48a6b8c3d2e1", "part": "main", "capability": "media_playback", "value": "artist",
+        "data": "The Small Rooms", "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "sonos_48a6b8c3d2e1", "part": "main", "capability": "media_playback", "value": "album",
+        "data": "Blue Hour", "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "sonos_48a6b8c3d2e1", "part": "main", "capability": "media_playback", "value": "art",
+        "data": "http://192.168.1.20:1400/getaa?s=1&u=x-file-cifs%3a%2f%2fnas%2fmusic%2fpaper-boats.flac", "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "upnp_75802409bccb40e7a19c7f9a2e1c0b33", "part": "main", "capability": "data_rate", "value": "received",
+        "data": 48210000, "at": 1783342800000, "quality": "fresh"
+      },
+      {
+        "device": "upnp_75802409bccb40e7a19c7f9a2e1c0b33", "part": "main", "capability": "data_rate", "value": "sent",
+        "data": 2130000, "at": 1783342800000, "quality": "fresh"
+      }
+    ]
+  }
+}

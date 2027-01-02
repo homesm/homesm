@@ -1,0 +1,30 @@
+# The Tailscale module with a tun device: the machine itself is on the tailnet,
+# every service of it included. Only this process holds CAP_NET_ADMIN; the core
+# connects to its socket (homesm core's --service-module tailscale) and never
+# starts it. The endpoint and data folder match the core's runtime
+# (/var/lib/homesm/run) and data (/var/lib/homesm/modules/tailscale). Not for a
+# machine that also runs Tailscale's own app, which routes the same addresses.
+# Without this unit the core starts the module itself, without rights: the
+# tailnet then reaches HomeSM's web page only. Enable it beside HomeSM:
+#   systemctl enable --now homesm-tailscale homesm
+[Unit]
+Description=HomeSM Tailscale module (its own process for CAP_NET_ADMIN)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=homesm
+Group=homesm
+StateDirectory=homesm
+AmbientCapabilities=CAP_NET_ADMIN
+CapabilityBoundingSet=CAP_NET_ADMIN
+DeviceAllow=/dev/net/tun rw
+ExecStart=/opt/homesm/tssm module --service --tun --endpoint /var/lib/homesm/run/modules/tailscale.sock --data /var/lib/homesm/modules/tailscale --memory-mib 16
+Restart=on-failure
+RestartSec=5
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

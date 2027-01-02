@@ -1,0 +1,94 @@
+# Crawlers that are refused: search engines, AI crawlers and fetchers, SEO
+# tools, archives. One token per line; a request is refused (403) when its
+# user agent contains a token, compared without regard to case. Lines that
+# start with # are comments.
+#
+# Who reads this file: the edge in front of the public sites, and a home's own
+# server for requests that arrive through the relay. /robots.txt is always
+# answered, and the endpoints for AI assistants (MCP, OAuth and their metadata)
+# are never refused by this list: a connected assistant is a wanted client.
+#
+# The tokens are the ones the operators publish (read on 13 November 2026).
+
+# Google
+Googlebot
+Storebot-Google
+Google-InspectionTool
+GoogleOther
+Google-CloudVertexBot
+AdsBot-Google
+Mediapartners-Google
+# Google's fetchers that act for a user and, as Google states, generally
+# ignore robots.txt
+Google-Read-Aloud
+FeedFetcher-Google
+Google-GeminiNotebook
+Google-Agent
+GoogleMessages
+Google-Pinpoint
+Google-Site-Verification
+# Microsoft
+bingbot
+adidxbot
+BingPreview
+MicrosoftPreview
+BingVideoPreview
+# OpenAI
+GPTBot
+OAI-SearchBot
+ChatGPT-User
+OAI-AdsBot
+# Anthropic
+ClaudeBot
+Claude-SearchBot
+Claude-User
+# Perplexity
+PerplexityBot
+Perplexity-User
+# Common Crawl
+CCBot
+# ByteDance
+Bytespider
+# Amazon
+Amazonbot
+Amzn-SearchBot
+Amzn-User
+# Apple
+Applebot
+# Meta
+meta-externalagent
+meta-externalfetcher
+meta-webindexer
+meta-externalads
+facebookexternalhit
+# DuckDuckGo
+DuckAssistBot
+DuckDuckBot
+# Mistral
+MistralAI-User
+MistralAI-Index
+MistralAI-Training
+# Other search engines
+YandexBot
+Baiduspider
+PetalBot
+SeznamBot
+Sogou
+Yahoo! Slurp
+# SEO tools, datasets and archives
+AhrefsBot
+SemrushBot
+MJ12bot
+DotBot
+DataForSeoBot
+BLEXBot
+serpstatbot
+Diffbot
+cohere-ai
+AI2Bot
+Timpibot
+ImagesiftBot
+Omgilibot
+YouBot
+archive.org_bot
+ia_archiver

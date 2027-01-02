@@ -1,0 +1,187 @@
+# The public holidays of Poland, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# 12 November 2018, a day off by the law of 7 November 2018 (Dz.U. 2018
+# poz. 2117).
+
+format = 1
+country = "PL"
+updated = 2026-12-30
+languages = ["pl"]
+source = "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001965"
+notices = ["Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "PL"
+name = { en = "Poland", pl = "Polska" }
+
+[[area]]
+id = "PL-02"
+name = { pl = "Województwo dolnośląskie", en = "Lower Silesia" }
+
+[[area]]
+id = "PL-04"
+name = { pl = "Województwo kujawsko-pomorskie", en = "Kuyavia-Pomerania" }
+
+[[area]]
+id = "PL-06"
+name = { pl = "Województwo lubelskie", en = "Lublin" }
+
+[[area]]
+id = "PL-08"
+name = { pl = "Województwo lubuskie", en = "Lubusz" }
+
+[[area]]
+id = "PL-10"
+name = { pl = "Województwo łódzkie", en = "Łódź" }
+
+[[area]]
+id = "PL-12"
+name = { pl = "Województwo małopolskie", en = "Lesser Poland" }
+
+[[area]]
+id = "PL-14"
+name = { pl = "Województwo mazowieckie", en = "Mazovia" }
+
+[[area]]
+id = "PL-16"
+name = { pl = "Województwo opolskie", en = "Opole" }
+
+[[area]]
+id = "PL-18"
+name = { pl = "Województwo podkarpackie", en = "Subcarpathia" }
+
+[[area]]
+id = "PL-20"
+name = { pl = "Województwo podlaskie", en = "Podlachia" }
+
+[[area]]
+id = "PL-22"
+name = { pl = "Województwo pomorskie", en = "Pomerania" }
+
+[[area]]
+id = "PL-24"
+name = { pl = "Województwo śląskie", en = "Silesia" }
+
+[[area]]
+id = "PL-26"
+name = { pl = "Województwo świętokrzyskie", en = "Holy Cross" }
+
+[[area]]
+id = "PL-28"
+name = { pl = "Województwo warmińsko-mazurskie", en = "Warmia-Masuria" }
+
+[[area]]
+id = "PL-30"
+name = { pl = "Województwo wielkopolskie", en = "Greater Poland" }
+
+[[area]]
+id = "PL-32"
+name = { pl = "Województwo zachodniopomorskie", en = "West Pomerania" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { pl = "Nowy Rok", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { pl = "Święto Trzech Króli", en = "Epiphany" }
+since = 2011-01-01
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { pl = "Wielkanoc", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { pl = "Poniedziałek Wielkanocny", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { pl = "Święto Pracy", en = "Labour Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "05-03"
+kind = "public"
+name = { pl = "Święto Narodowe Trzeciego Maja", en = "Constitution Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { pl = "Zielone Świątki", en = "Whit Sunday" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { pl = "Boże Ciało", en = "Corpus Christi" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { pl = "Wniebowzięcie Najświętszej Maryi Panny", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { pl = "Wszystkich Świętych", en = "All Saints’ Day" }
+
+[[day]]
+id = "independence_day"
+rule = "11-11"
+kind = "public"
+name = { pl = "Narodowe Święto Niepodległości", en = "Independence Day" }
+
+[[day]]
+id = "independence_100"
+rule = "table"
+dates = { 2018 = "11-12" }
+kind = "public"
+name = { pl = "Święto Narodowe z okazji Setnej Rocznicy Odzyskania Niepodległości", en = "Centenary of Independence" }
+source = "https://api.sejm.gov.pl/eli/acts/DU/2018/2117/text.html"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { pl = "Wigilia Bożego Narodzenia", en = "Christmas Eve" }
+since = 2025-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { pl = "Boże Narodzenie (pierwszy dzień)", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { pl = "Boże Narodzenie (drugi dzień)", en = "Second Day of Christmas" }
+
+[[day]]
+id = "mothers_day"
+rule = "05-26"
+kind = "observance"
+name = { pl = "Dzień Matki", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "06-23"
+kind = "observance"
+name = { pl = "Dzień Ojca", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

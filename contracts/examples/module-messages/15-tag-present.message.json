@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "b7e2f0", "seq": 4 },
+    "readings": [
+      {
+        "device": "ib_5f0c2a7d91e3", "part": "main", "capability": "presence", "value": "present",
+        "data": true, "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "ib_5f0c2a7d91e3", "part": "main", "capability": "presence", "value": "distance",
+        "data": 2.8, "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "ib_5f0c2a7d91e3", "part": "main", "capability": "signal", "value": "strength",
+        "data": -68, "at": 1783342805120, "quality": "fresh"
+      },
+      {
+        "device": "bt_a4c138565384", "part": "main", "capability": "temperature_measurement", "value": "temperature",
+        "data": 21.5, "at": 1783342803410, "quality": "fresh"
+      }
+    ]
+  }
+}

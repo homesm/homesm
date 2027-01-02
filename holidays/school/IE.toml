@@ -1,0 +1,176 @@
+# The school holidays of IE, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+# After OpenHolidays' last day (2026-04-12): Circular 0018/2026, appendix A. In
+# February primary schools close on the Thursday and Friday, and may close the
+# whole week, as post-primary schools do.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "IE"
+updated = 2026-12-30
+languages = ["en", "ga", "de"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2029-04-08
+
+[[period]]
+from = 2024-12-20
+until = 2025-01-05
+areas = ["IE"]
+kind = "school"
+name = { en = "Christmas", ga = "Nollaig", de = "Weihnachten" }
+
+[[period]]
+from = 2025-02-17
+until = 2025-02-21
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+
+[[period]]
+from = 2025-02-20
+until = 2025-02-21
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+
+[[period]]
+from = 2025-04-11
+until = 2025-04-27
+areas = ["IE"]
+kind = "school"
+name = { en = "Easter", ga = "Cáisc", de = "Ostern" }
+
+[[period]]
+from = 2025-10-27
+until = 2025-10-31
+areas = ["IE"]
+kind = "school"
+name = { en = "October mid-term break", ga = "Sos lár-téarma Dheireadh Fómhair", de = "Semesterferien im Oktober" }
+
+[[period]]
+from = 2025-12-19
+until = 2026-01-04
+areas = ["IE"]
+kind = "school"
+name = { en = "Christmas", ga = "Nollaig", de = "Weihnachten" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-02-20
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+
+[[period]]
+from = 2026-02-19
+until = 2026-02-20
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+
+[[period]]
+from = 2026-03-27
+until = 2026-04-12
+areas = ["IE"]
+kind = "school"
+name = { en = "Easter", ga = "Cáisc", de = "Ostern" }
+
+[[period]]
+from = 2026-10-26
+until = 2026-10-30
+areas = ["IE"]
+kind = "school"
+name = { en = "October mid-term break", ga = "Sos lár-téarma Dheireadh Fómhair", de = "Semesterferien im Oktober" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2026-12-23
+until = 2027-01-05
+areas = ["IE"]
+kind = "school"
+name = { en = "Christmas", ga = "Nollaig", de = "Weihnachten" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2027-02-15
+until = 2027-02-19
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2027-03-20
+until = 2027-04-04
+areas = ["IE"]
+kind = "school"
+name = { en = "Easter", ga = "Cáisc", de = "Ostern" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2027-10-25
+until = 2027-10-29
+areas = ["IE"]
+kind = "school"
+name = { en = "October mid-term break", ga = "Sos lár-téarma Dheireadh Fómhair", de = "Semesterferien im Oktober" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2027-12-23
+until = 2028-01-05
+areas = ["IE"]
+kind = "school"
+name = { en = "Christmas", ga = "Nollaig", de = "Weihnachten" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2028-02-21
+until = 2028-02-25
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2028-04-08
+until = 2028-04-23
+areas = ["IE"]
+kind = "school"
+name = { en = "Easter", ga = "Cáisc", de = "Ostern" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2028-10-30
+until = 2028-11-03
+areas = ["IE"]
+kind = "school"
+name = { en = "October mid-term break", ga = "Sos lár-téarma Dheireadh Fómhair", de = "Semesterferien im Oktober" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2028-12-23
+until = 2029-01-07
+areas = ["IE"]
+kind = "school"
+name = { en = "Christmas", ga = "Nollaig", de = "Weihnachten" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2029-02-12
+until = 2029-02-16
+areas = ["IE"]
+kind = "school"
+name = { en = "February mid-term break", ga = "Sos lár-téarma na Feabhra", de = "Semesterferien im Februar" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"
+
+[[period]]
+from = 2029-03-24
+until = 2029-04-08
+areas = ["IE"]
+kind = "school"
+name = { en = "Easter", ga = "Cáisc", de = "Ostern" }
+source = "https://www.gov.ie/en/department-of-education/circulars/standardisation-of-the-school-year-in-respect-of-primary-post-primary-schools-for-the-years-202627-202728-and-202829"

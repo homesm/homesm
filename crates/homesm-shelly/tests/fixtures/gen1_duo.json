@@ -1,0 +1,167 @@
+{
+ "shelly": {
+  "type": "SHBDUO-1",
+  "mac": "98CDAC1D2E3F",
+  "auth": false,
+  "fw": "20230913-112003/v1.14.0-gcb84623",
+  "longid": 1,
+  "num_outputs": 1,
+  "num_meters": 1
+ },
+ "settings": {
+  "device": {
+   "type": "SHBDUO-1",
+   "mac": "98CDAC1D2E3F",
+   "hostname": "ShellyBulbDuo-98CDAC1D2E3F"
+  },
+  "name": null,
+  "login": {
+   "enabled": false,
+   "unprotected": false,
+   "username": "admin"
+  },
+  "coiot": {
+   "enabled": true,
+   "update_period": 15,
+   "peer": ""
+  },
+  "lights": [
+   {
+    "name": "Reading lamp",
+    "ison": true,
+    "default_state": "last"
+   }
+  ]
+ },
+ "status": {
+  "lights": [
+   {
+    "ison": true,
+    "source": "http",
+    "has_timer": false,
+    "brightness": 55,
+    "white": 50,
+    "temp": 4000,
+    "transition": 0
+   }
+  ],
+  "meters": [
+   {
+    "power": 5.0,
+    "is_valid": true,
+    "total": 100
+   }
+  ]
+ },
+ "cit_d": {
+  "blk": [
+   {
+    "I": 1,
+    "D": "light_0"
+   },
+   {
+    "I": 2,
+    "D": "device"
+   }
+  ],
+  "sen": [
+   {
+    "I": 9103,
+    "T": "EVC",
+    "D": "cfgChanged",
+    "R": "U16",
+    "L": 2
+   },
+   {
+    "I": 1101,
+    "T": "S",
+    "D": "output",
+    "R": "0/1",
+    "L": 1
+   },
+   {
+    "I": 5101,
+    "T": "S",
+    "D": "brightness",
+    "R": "0/100",
+    "L": 1
+   },
+   {
+    "I": 5103,
+    "T": "S",
+    "D": "colorTemp",
+    "U": "K",
+    "R": "2700/6500",
+    "L": 1
+   },
+   {
+    "I": 5104,
+    "T": "S",
+    "D": "whiteLevel",
+    "R": "0/100",
+    "L": 1
+   },
+   {
+    "I": 4101,
+    "T": "P",
+    "D": "power",
+    "U": "W",
+    "R": [
+     "0/9",
+     "-1"
+    ],
+    "L": 1
+   },
+   {
+    "I": 4103,
+    "T": "E",
+    "D": "energy",
+    "U": "Wmin",
+    "R": [
+     "U32",
+     "-1"
+    ],
+    "L": 1
+   }
+  ]
+ },
+ "cit_s": {
+  "G": [
+   [
+    0,
+    9103,
+    0
+   ],
+   [
+    0,
+    1101,
+    1
+   ],
+   [
+    0,
+    5101,
+    55
+   ],
+   [
+    0,
+    5103,
+    4000
+   ],
+   [
+    0,
+    5104,
+    50
+   ],
+   [
+    0,
+    4101,
+    5
+   ],
+   [
+    0,
+    4103,
+    101
+   ]
+  ]
+ }
+}

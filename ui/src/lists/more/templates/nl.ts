@@ -1,0 +1,61 @@
+// The UI's own templates in Dutch (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Inpakken voor een reis",
+    kind: "todo",
+    items: [
+      { text: "Paspoort of ID-kaart", important: true, tags: ["papieren"] },
+      { text: "Tickets en reserveringen", important: true, tags: ["papieren"] },
+      { text: "Oplader voor de telefoon", tags: ["techniek"] },
+      { text: "Reisstekker", tags: ["techniek"] },
+      { text: "Koptelefoon", tags: ["techniek"] },
+      { text: "Medicijnen", tags: ["gezondheid"] },
+      { text: "Tandenborstel en tandpasta", tags: ["verzorging"] },
+      { text: "Shampoo en zeep", tags: ["verzorging"] },
+      { text: "Zonnebrandcrème", tags: ["verzorging"] },
+      { text: "Ondergoed en sokken", tags: ["kleding"] },
+      { text: "Pyjama", tags: ["kleding"] },
+      { text: "Jas", tags: ["kleding"] },
+      { text: "Gemakkelijke schoenen", tags: ["kleding"] },
+      { text: "Zonnebril" },
+      { text: "Boek of e-reader" },
+      { text: "Waterfles" },
+      { text: "Sleutels", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Wekelijkse schoonmaak",
+    kind: "chores",
+    items: [
+      { text: "Stofzuigen", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Badkamer schoonmaken", icon: "🧽", stars: 3 },
+      { text: "Bedden verschonen", icon: "🛏️", stars: 2 },
+      { text: "Planten water geven", icon: "🪴", stars: 1 },
+      { text: "Containers buitenzetten", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Vaatwasser uitruimen", icon: "🍽️", stars: 1 },
+      { text: "De was doen", icon: "🧺", stars: 2 },
+      { text: "Je kamer opruimen", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Een feestje",
+    kind: "shopping",
+    items: [
+      { text: "Chips", section: "sweets" },
+      { text: "Nootjes", section: "pantry" },
+      { text: "Brood", section: "bakery" },
+      { text: "Kaas", section: "dairy" },
+      { text: "Fruit", section: "produce" },
+      { text: "Sap", section: "drinks" },
+      { text: "Bruiswater", section: "drinks" },
+      { text: "IJsblokjes", section: "frozen" },
+      { text: "Servetten", section: "household" },
+      { text: "Kaarsen", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

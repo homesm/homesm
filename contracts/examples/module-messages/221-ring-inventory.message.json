@@ -1,0 +1,30 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "9d02b7", "seq": 0 },
+    "devices": [
+      {
+        "device": "ring_4417082",
+        "identifiers": [ { "scheme": "vendor", "value": "ring:4417082" } ],
+        "maker": "Ring",
+        "model": "Floodlight Cam Plus",
+        "model_id": "cocoa_floodlight",
+        "kind": "camera",
+        "availability": "online",
+        "suggested_name": "Drive",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [ { "capability": "camera", "features": ["snapshot"], "still_every_s": 60 } ]
+          },
+          {
+            "part": "spotlight",
+            "kind": "light",
+            "capabilities": [ { "capability": "onoff" } ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+#!/sbin/openrc-run
+# HomeSM on an SMHUB: its own address (port 8090), the app's link (port 8443), its own sign-in.
+
+description="HomeSM home automation (core and modules)"
+
+# The phones module runs as its own service (homesm-phones) with an ambient
+# CAP_NET_RAW, which the core must not hold: the core connects to it rather
+# than starting it (--service-module phones).
+supervisor="supervise-daemon"
+command="/opt/homesm/bin/homesm"
+command_args="core --data /opt/homesm/data --ui /opt/homesm/ui --listen 0.0.0.0:8090 --link-listen 0.0.0.0:8443 --service-module phones"
+# The Thread module (thsm, when installed) runs as its own service too (homesm-thread), with the
+# network rights its border routing needs.
+if [ -x /opt/homesm/bin/thsm ]; then
+	command_args="$command_args --service-module thread"
+fi
+command_user="homesm:homesm"
+output_log="/var/log/homesm.log"
+error_log="/var/log/homesm.log"
+pidfile="/var/run/homesm.pid"
+respawn_delay=5
+respawn_max=5
+respawn_period=600
+retry="TERM/15/KILL/5"
+
+depend() {
+	need localmount net
+	after smhub-services
+}
+
+start_pre() {
+	checkpath --directory --mode 0750 --owner homesm:homesm /opt/homesm/data
+	checkpath --file --mode 0640 --owner homesm:homesm ${output_log}
+	rm -f "/run/openrc/supervise-${RC_SVCNAME}.sock"
+	return 0
+}

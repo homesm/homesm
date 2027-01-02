@@ -1,0 +1,218 @@
+# The holidays of Vanuatu, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Vanuatu
+# - https://web.archive.org/web/20250419100625/https://www.timeanddate.com/holidays/vanuatu
+# - https://web.archive.org/web/20250419062251/https://gov.vu/index.php/events/holidays
+
+format = 1
+country = "VU"
+updated = 2026-12-30
+languages = ["en", "fr"]
+source = "https://web.archive.org/web/20250419062251/https://gov.vu/index.php/events/holidays"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "VU"
+name = { en = "Vanuatu", fr = "Vanuatu" }
+since = 1981-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day", fr = "Nouvel An" }
+
+[[day]]
+id = "father_lini_day"
+rule = "02-21"
+kind = "public"
+name = { en = "Father Lini Day", fr = "Journée du Père Lini" }
+since = 1999-01-01
+
+[[day]]
+id = "father_lini_day_observed"
+rule = "02-22; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Father Lini Day (observed)", fr = "Journée du Père Lini (observé)" }
+since = 1999-01-01
+
+[[day]]
+id = "custom_chiefs_day"
+rule = "03-05"
+kind = "public"
+name = { en = "Custom Chief's Day", fr = "Fête des Chefs coutumiers" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday", fr = "Vendredi saint" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday", fr = "Lundi de Pâques" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day", fr = "Fête du Travail" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { en = "Ascension Day", fr = "Ascension" }
+
+[[day]]
+id = "childrens_day"
+rule = "07-24"
+kind = "public"
+name = { en = "Children's Day", fr = "Journée Mondiale des Enfants" }
+
+[[day]]
+id = "independence_day"
+rule = "07-30"
+kind = "public"
+name = { en = "Independence Day", fr = "Jour de l'Indépendance" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { en = "Assumption Day", fr = "Fête de l'Assomption" }
+
+[[day]]
+id = "assumption_day_observed"
+rule = "08-16; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Assumption Day (observed)", fr = "Fête de l'Assomption (observé)" }
+
+[[day]]
+id = "constitution_day"
+rule = "10-05"
+kind = "public"
+name = { en = "Constitution Day", fr = "Fête de la Constitution" }
+
+[[day]]
+id = "unity_day"
+rule = "11-29"
+kind = "public"
+name = { en = "Unity Day", fr = "Fête de l'Unité" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day", fr = "Fête de Noël" }
+
+[[day]]
+id = "family_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Family Day", fr = "Fête de Famille" }
+
+[[day]]
+id = "family_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Family Day (observed)", fr = "Fête de Famille (observé)" }
+
+[[day]]
+id = "childrens_day_observed"
+rule = "07-25; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Children's Day (observed)", fr = "Journée Mondiale des Enfants (observé)" }
+
+[[day]]
+id = "constitution_day_observed"
+rule = "10-06; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Constitution Day (observed)", fr = "Fête de la Constitution (observé)" }
+
+[[day]]
+id = "custom_chiefs_day_observed"
+rule = "03-06; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Custom Chief's Day (observed)", fr = "Fête des Chefs coutumiers (observé)" }
+
+[[day]]
+id = "day_40th_independence_anniversary"
+rule = "table"
+dates = { 2020 = "07-23" }
+kind = "public"
+name = { en = "40th Independence Anniversary", fr = "40e anniversaire de l'Indépendance" }
+
+[[day]]
+id = "day_40th_independence_anniversary_2"
+rule = "table"
+dates = { 2020 = "07-27" }
+kind = "public"
+name = { en = "40th Independence Anniversary", fr = "40e anniversaire de l'Indépendance" }
+
+[[day]]
+id = "day_40th_independence_anniversary_3"
+rule = "table"
+dates = { 2020 = "07-28" }
+kind = "public"
+name = { en = "40th Independence Anniversary", fr = "40e anniversaire de l'Indépendance" }
+
+[[day]]
+id = "day_40th_independence_anniversary_4"
+rule = "table"
+dates = { 2020 = "07-29" }
+kind = "public"
+name = { en = "40th Independence Anniversary", fr = "40e anniversaire de l'Indépendance" }
+
+[[day]]
+id = "day_40th_independence_anniversary_5"
+rule = "table"
+dates = { 2020 = "07-31" }
+kind = "public"
+name = { en = "40th Independence Anniversary", fr = "40e anniversaire de l'Indépendance" }
+
+[[day]]
+id = "election_day"
+rule = "table"
+dates = { 2012 = "10-30", 2022 = "10-13", 2025 = "01-16" }
+kind = "public"
+name = { en = "Election Day", fr = "Jour des élections" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "07-31; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)", fr = "Jour de l'Indépendance (observé)" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Labour Day (observed)", fr = "Fête du Travail (observé)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)", fr = "Nouvel An (observé)" }
+
+[[day]]
+id = "referendum_day"
+rule = "table"
+dates = { 2024 = "05-29" }
+kind = "public"
+name = { en = "Referendum Day", fr = "Jour du référendum" }
+
+[[day]]
+id = "unity_day_observed"
+rule = "11-30; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Unity Day (observed)", fr = "Fête de l'Unité (observé)" }

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 112,
+  "method": "device.refresh",
+  "params": { "device": "0x000b57fffe8a1c22" }
+}

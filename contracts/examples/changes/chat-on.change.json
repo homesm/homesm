@@ -1,0 +1,17 @@
+{
+  "id": "c_811",
+  "at": "2026-11-20T08:00:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "chat.changed",
+  "subject": { "kind": "chat", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "on": false,
+    "keep": { "messages": 365, "people_pictures": 90, "home_pictures": 30 }
+  },
+  "after": {
+    "format": 1, "on": true,
+    "keep": { "messages": 365, "people_pictures": 90, "home_pictures": 30 }
+  }
+}

@@ -1,0 +1,124 @@
+# The holidays of French Polynesia, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/French_Polynesia
+# - https://en.wikipedia.org/wiki/Public_holidays_in_France
+
+format = 1
+country = "PF"
+updated = 2026-12-30
+languages = ["fr"]
+source = "https://en.wikipedia.org/wiki/French_Polynesia"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "PF"
+name = { fr = "Polynésie française", en = "French Polynesia" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Jour de l'an", en = "New Year's Day" }
+
+[[day]]
+id = "missionary_day"
+rule = "03-05"
+kind = "public"
+name = { fr = "Arrivée de l'Évangile", en = "Missionary Day" }
+since = 1978-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { fr = "Vendredi saint", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fr = "Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Fête du Travail", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fr = "Ascension", en = "Ascension Day" }
+
+[[day]]
+id = "victory_day"
+rule = "05-08"
+kind = "public"
+name = { fr = "Fête de la Victoire", en = "Victory Day" }
+since = 1982-01-01
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+dates = { 2005 = false, 2006 = false, 2007 = false }
+kind = "public"
+name = { fr = "Lundi de Pentecôte", en = "Pentecost Monday" }
+
+[[day]]
+id = "internal_autonomy_day"
+rule = "06-29"
+kind = "public"
+name = { fr = "Fête de l'autonomie", en = "Internal Autonomy Day" }
+since = 1985-01-01
+until = 2024-12-31
+
+[[day]]
+id = "national_day"
+rule = "07-14"
+kind = "public"
+name = { fr = "Fête nationale", en = "National Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { fr = "Assomption", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { fr = "Toussaint", en = "All Saints' Day" }
+
+[[day]]
+id = "armistice_day"
+rule = "11-11"
+kind = "public"
+name = { fr = "Armistice", en = "Armistice Day" }
+
+[[day]]
+id = "matarii"
+rule = "11-20"
+kind = "public"
+name = { fr = "Matāri'i", en = "Matāri'i" }
+since = 2025-01-01
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Noël", en = "Christmas Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may; if easter +49 then +7"
+kind = "observance"
+name = { fr = "Fête des mères", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

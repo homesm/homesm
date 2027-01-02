@@ -1,0 +1,19 @@
+{
+  "id": "c_743",
+  "at": "2026-11-24T18:10:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "presence.changed",
+  "subject": { "kind": "household", "id": "home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "activity": { "parts": [], "window": "PT10M", "at_most": "PT1H" }
+  },
+  "after": {
+    "format": 1,
+    "activity": { "parts": [], "window": "PT10M", "at_most": "PT1H" },
+    "holiday": { "from": "2027-08-03", "until": "2027-08-10", "end_on_return": true, "event": { "calendar": "d_family", "event": "a7k2@homesm" } },
+    "holiday_from_calendars": "suggest"
+  }
+}

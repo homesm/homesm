@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 214,
+  "result": {
+    "calendar": "google_amy_7k2m",
+    "total": 1,
+    "start": 0,
+    "items": [
+      {
+        "occurrence": "h5w1c0p8",
+        "event": "h5w1c0p8",
+        "starts": 1795795200000,
+        "ends": 1795798800000,
+        "title": "Team lunch",
+        "meeting": true,
+        "attendees": ["acc_amy_google"]
+      }
+    ],
+    "version": 42
+  }
+}

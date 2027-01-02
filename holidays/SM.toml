@@ -1,0 +1,150 @@
+# The holidays of San Marino, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_San_Marino
+# - https://web.archive.org/web/20250627182751/https://www.bcsm.sm/funzioni/funzioni-statutarie/sistema-dei-pagamenti/calendario-festività
+# - https://web.archive.org/web/20250627182741/https://www.bcsm.sm/en/functions/statutory-functions/payment-system/bank-holiday-calendar
+# - https://web.archive.org/web/20250122105136/https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17018406.html
+
+format = 1
+country = "SM"
+updated = 2026-12-30
+languages = ["it"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_San_Marino"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "SM"
+name = { it = "San Marino", en = "San Marino" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { it = "Capodanno", en = "New Year's Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { it = "Epifania", en = "Epiphany" }
+
+[[day]]
+id = "anniversary_of_the_liberation_of_the_republi"
+rule = "02-05"
+kind = "public"
+name = { it = "Anniversario della Liberazione della Repubblica e Festa di Sant'Agata", en = "Anniversary of the Liberation of the Republic and Feast of Saint Agatha" }
+
+[[day]]
+id = "anniversary_of_the_arengo"
+rule = "03-25"
+kind = "public"
+name = { it = "Anniversario dell'Arengo", en = "Anniversary of the Arengo" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { it = "Pasqua", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { it = "Lunedì dell'angelo", en = "Easter Monday" }
+
+[[day]]
+id = "investiture_of_captains_regent"
+rule = "04-01"
+kind = "public"
+name = { it = "Investitura Capitani Reggenti", en = "Investiture of Captains Regent" }
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { it = "Festa dei lavoratori", en = "Workers' Day" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { it = "Corpus Domini", en = "Corpus Christi" }
+
+[[day]]
+id = "anniversary_of_the_fall_of_fascism_and_freed"
+rule = "07-28"
+kind = "public"
+name = { it = "Anniversario della Caduta del Fascismo e Festa della Libertà", en = "Anniversary of the Fall of Fascism and Freedom Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { it = "Assunzione della B.V. Maria", en = "Assumption Day" }
+
+[[day]]
+id = "saint_marinus_day_anniversary_of_the_foundin"
+rule = "09-03"
+kind = "public"
+name = { it = "San Marino, Anniversario di Fondazione della Repubblica", en = "Saint Marinus' Day, Anniversary of the Founding of the Republic" }
+
+[[day]]
+id = "investiture_of_captains_regent_2"
+rule = "10-01"
+kind = "public"
+name = { it = "Investitura Capitani Reggenti", en = "Investiture of Captains Regent" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { it = "Tutti i Santi", en = "All Saints' Day" }
+
+[[day]]
+id = "commemoration_of_the_dead"
+rule = "11-02"
+kind = "public"
+name = { it = "Commemorazione dei defunti", en = "Commemoration of the Dead" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { it = "Immacolata Concezione", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { it = "Natale", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { it = "Santo Stefano", en = "Saint Stephen's Day" }
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { it = "Festa del papà", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "bank"
+name = { it = "Vigilia di Natale", en = "Christmas Eve" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "bank"
+name = { it = "Ultimo dell'anno", en = "New Year's Eve" }

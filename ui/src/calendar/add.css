@@ -1,0 +1,4 @@
+/* What the Calendar tab's typed field read, as chips (add.tsx). */
+.cal-reads { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-block-start: var(--s-2); }
+.cal-read { display: inline-flex; align-items: center; gap: 4px; padding: 2px var(--s-2); border: 0; border-radius: var(--r-full); background: var(--accent-soft); color: var(--accent-text); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
+.cal-read.is-clash { background: var(--warn-soft); color: var(--warn-text); cursor: default; }

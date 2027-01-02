@@ -1,0 +1,61 @@
+// The UI's own templates in Japanese (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "旅行の荷物",
+    kind: "todo",
+    items: [
+      { text: "パスポートか身分証明書", important: true, tags: ["書類"] },
+      { text: "チケットと予約の控え", important: true, tags: ["書類"] },
+      { text: "スマートフォンの充電器", tags: ["電子機器"] },
+      { text: "変換プラグ", tags: ["電子機器"] },
+      { text: "ヘッドホン", tags: ["電子機器"] },
+      { text: "薬", tags: ["健康"] },
+      { text: "歯ブラシと歯磨き粉", tags: ["洗面用具"] },
+      { text: "シャンプーと石けん", tags: ["洗面用具"] },
+      { text: "日焼け止め", tags: ["洗面用具"] },
+      { text: "下着と靴下", tags: ["衣類"] },
+      { text: "パジャマ", tags: ["衣類"] },
+      { text: "上着", tags: ["衣類"] },
+      { text: "歩きやすい靴", tags: ["衣類"] },
+      { text: "サングラス" },
+      { text: "本か電子書籍リーダー" },
+      { text: "水筒" },
+      { text: "鍵", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "毎週の掃除",
+    kind: "chores",
+    items: [
+      { text: "床に掃除機をかける", icon: "🧹", part: "morning", stars: 2 },
+      { text: "お風呂と洗面所を掃除する", icon: "🧽", stars: 3 },
+      { text: "シーツを替える", icon: "🛏️", stars: 2 },
+      { text: "植物に水をやる", icon: "🪴", stars: 1 },
+      { text: "ごみを出す", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "食洗機の食器を片付ける", icon: "🍽️", stars: 1 },
+      { text: "洗濯をする", icon: "🧺", stars: 2 },
+      { text: "自分の部屋を片付ける", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "パーティー",
+    kind: "shopping",
+    items: [
+      { text: "ポテトチップス", section: "sweets" },
+      { text: "ナッツ", section: "pantry" },
+      { text: "パン", section: "bakery" },
+      { text: "チーズ", section: "dairy" },
+      { text: "果物", section: "produce" },
+      { text: "ジュース", section: "drinks" },
+      { text: "炭酸水", section: "drinks" },
+      { text: "氷", section: "frozen" },
+      { text: "紙ナプキン", section: "household" },
+      { text: "ろうそく", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

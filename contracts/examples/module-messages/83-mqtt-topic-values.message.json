@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "5e0a7c", "seq": 8 },
+    "readings": [
+      {
+        "device": "dev_r7c1v9t4hn", "part": "main", "capability": "message_topic", "value": "text",
+        "data": "19.5", "at": 1783342811532, "quality": "fresh"
+      },
+      {
+        "device": "dev_r7c1v9t4hn", "part": "main", "capability": "message_topic", "value": "number",
+        "data": 19.5, "at": 1783342811532, "quality": "fresh"
+      }
+    ]
+  }
+}

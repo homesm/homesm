@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel">HomeSM läuft</string>
+    <string name="running">HomeSM läuft</string>
+    <string name="running_at">Telefone und Computer zu Hause öffnen %1$s</string>
+    <string name="running_no_network">Wartet auf ein Netzwerk</string>
+    <string name="stop">Beenden</string>
+    <string name="starting">HomeSM startet…</string>
+</resources>

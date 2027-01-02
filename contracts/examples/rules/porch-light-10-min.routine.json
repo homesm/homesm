@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "type": "routine",
+  "id": "porch_light_10_min",
+  "name": "Porch light for 10 minutes",
+  "mode": { "kind": "restart" },
+  "steps": [
+    { "id": "on", "do": "command", "target": { "device": "d_porch_light", "part": "main" }, "capability": "onoff", "command": "turn_on" },
+    { "id": "wait", "do": "delay", "for": { "duration": "PT10M" } },
+    { "id": "off", "do": "command", "target": { "device": "d_porch_light", "part": "main" }, "capability": "onoff", "command": "turn_off" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/service-root-keys.schema.json",
+  "title": "The service root's public keys",
+  "description": "The keys file built into homes and relays (contracts/keys/service-root-keys.json, empty in the repository; another file is named at build time with HOMESM_SERVICE_ROOT_KEYS). Its keys sign the list of the account service's keys and nothing else. A file that holds keys holds both algorithms; a key made for tests (root-ec-test-<name>, root-ml-test-<name>) is not built into a program of the release profile unless HOMESM_SERVICE_ROOT_KEYS_TEST=1. See docs/contracts/remote-access-protocol.md.",
+  "type": "object",
+  "required": ["keys"],
+  "additionalProperties": false,
+  "properties": {
+    "keys": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["kid", "alg", "public_key"],
+        "additionalProperties": false,
+        "properties": {
+          "kid": { "type": "string", "pattern": "^root-(ec|ml)-([0-9]{4}|reserve-[0-9]{4}|test-[a-z0-9-]{1,32})$", "description": "root-ec-2027 and root-ml-2027 (working keys), root-ec-reserve-2027 and root-ml-reserve-2027 (reserve keys, made and kept offline), root-ec-test-<name> and root-ml-test-<name> (tests)." },
+          "alg": { "enum": ["ES384", "ML-DSA-87"] },
+          "public_key": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$", "maxLength": 3456, "description": "base64url without padding: the 97-byte P-384 point, or the 2,592-byte ML-DSA-87 key." },
+          "not_after": { "type": "integer", "minimum": 0, "description": "No list is accepted on this key's signature after this time." }
+        }
+      }
+    }
+  }
+}

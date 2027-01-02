@@ -1,0 +1,195 @@
+# The holidays of Guernsey, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Guernsey
+# - https://web.archive.org/web/20230930101458/https://guernseylegalresources.gg/ordinances/guernsey-bailiwick/p/public-holidays/
+# - https://web.archive.org/web/20250407162243/http://www.thegazette.co.uk/all-notices
+# - https://web.archive.org/web/20250118084112/https://gov.gg/holidaydates
+
+format = 1
+country = "GG"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250407162243/http://www.thegazette.co.uk/all-notices"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "GG"
+name = { en = "Guernsey" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "may_day_bank_holiday"
+rule = "1st mon in may"
+dates = { 2020 = "05-08" }
+kind = "public"
+name = { en = "May Day Bank Holiday" }
+since = 1980-01-01
+
+[[day]]
+id = "liberation_day"
+rule = "05-09"
+dates = { 2010 = "05-10" }
+kind = "public"
+name = { en = "Liberation Day" }
+
+[[day]]
+id = "spring_bank_holiday"
+rule = "last mon in may"
+dates = { 2002 = "06-04", 2012 = "06-04", 2022 = "06-02" }
+kind = "public"
+name = { en = "Spring Bank Holiday" }
+since = 1973-01-01
+
+[[day]]
+id = "summer_bank_holiday"
+rule = "last mon in aug"
+kind = "public"
+name = { en = "Summer Bank Holiday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_substitute_day_2"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (substitute day)" }
+until = 2004-12-31
+
+[[day]]
+id = "christmas_day_substitute_day"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (substitute day)" }
+since = 2005-01-01
+
+[[day]]
+id = "boxing_day_substitute_day"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (substitute day)" }
+since = 2009-01-01
+
+[[day]]
+id = "christmas_day_substitute_day_2"
+rule = "table"
+dates = { 2004 = "12-28" }
+kind = "public"
+name = { en = "Christmas Day (substitute day)" }
+
+[[day]]
+id = "diamond_jubilee_of_elizabeth_ii"
+rule = "table"
+dates = { 2012 = "06-05" }
+kind = "public"
+name = { en = "Diamond Jubilee of Elizabeth II" }
+
+[[day]]
+id = "extra_public_holiday_for_the_coronation_of_k"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "public"
+name = { en = "Extra Public Holiday for the Coronation of King Charles III" }
+
+[[day]]
+id = "golden_jubilee_of_elizabeth_ii"
+rule = "table"
+dates = { 2002 = "06-03" }
+kind = "public"
+name = { en = "Golden Jubilee of Elizabeth II" }
+
+[[day]]
+id = "millennium_celebrations"
+rule = "table"
+dates = { 2000 = "01-03" }
+kind = "public"
+name = { en = "Millennium Celebrations" }
+
+[[day]]
+id = "new_years_day_substitute_day"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+dates = { 2000 = false }
+kind = "public"
+name = { en = "New Year's Day (substitute day)" }
+since = 1978-01-01
+
+[[day]]
+id = "queens_platinum_jubilee_bank_holiday"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Queen's Platinum Jubilee Bank Holiday" }
+
+[[day]]
+id = "state_funeral_of_queen_elizabeth_ii"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+name = { en = "State Funeral of Queen Elizabeth II" }
+
+[[day]]
+id = "the_visit_of_her_majesty_queen_elizabeth_ii"
+rule = "table"
+dates = { 2001 = "07-12" }
+kind = "public"
+name = { en = "The visit of Her Majesty Queen Elizabeth II" }
+
+[[day]]
+id = "the_visit_of_his_majesty_king_charles_iii_an"
+rule = "table"
+dates = { 2024 = "07-16" }
+kind = "public"
+name = { en = "The visit of His Majesty King Charles III and Queen Camilla" }
+
+[[day]]
+id = "wedding_of_william_and_catherine"
+rule = "table"
+dates = { 2011 = "04-29" }
+kind = "public"
+name = { en = "Wedding of William and Catherine" }
+
+[[day]]
+id = "mothers_day"
+rule = "easter -21"
+kind = "observance"
+name = { en = "Mothering Sunday" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

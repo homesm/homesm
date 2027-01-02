@@ -1,0 +1,16 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "7c41d2", "seq": 13 },
+    "readings": [
+      { "device": "carbon_r4t8wz", "part": "main", "capability": "carbon_intensity", "value": "intensity", "data": 254, "at": 1795856400000, "quality": "fresh" },
+      { "device": "carbon_r4t8wz", "part": "main", "capability": "grid_mix", "value": "fossil_free", "data": 63, "at": 1795856401000, "quality": "fresh" },
+      { "device": "carbon_r4t8wz", "part": "main", "capability": "grid_mix", "value": "renewable", "data": 51, "at": 1795856401000, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "now", "capability": "electricity_price", "value": "price", "data": 0.3355, "at": 1795857300000, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "now", "capability": "electricity_price", "value": "starts", "data": "2026-11-28T09:15:00.000Z", "at": 1795857300000, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "now", "capability": "electricity_price", "value": "currency", "data": "EUR", "at": 1795857300000, "quality": "fresh" },
+      { "device": "prices_k3x9qa", "part": "now", "capability": "grid_mix", "value": "renewable", "data": null, "at": 1795857300000, "quality": "unknown" }
+    ]
+  }
+}

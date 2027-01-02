@@ -1,0 +1,37 @@
+[package]
+name = "homesm-calsync"
+description = "HomeSM: calendars of accounts and links, synced both ways (the module calsync): Google, Microsoft (personal accounts), iCloud and any CalDAV server, and iCalendar links; its store in private/calsync.db"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+# HTTPS to the providers: the module kit's client.
+homesm-modkit = { workspace = true, features = ["https"] }
+# Google's and Microsoft's sign-in, and their tokens.
+homesm-oauth.workspace = true
+# A series expanded into its occurrences, as the core's own calendars are.
+homesm-ical.workspace = true
+# CalDAV's XML.
+homesm-dav.workspace = true
+# The store: accounts, calendars, objects, base copies, the outbox.
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+# CalDAV's Basic sign-in.
+base64.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+# The fake servers of recorded answers and the fake core.
+homesm-oauth = { workspace = true, features = ["testing"] }
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+
+[lints]
+workspace = true

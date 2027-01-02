@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "unknown_key",
+    "message": "no home or relay has this key"
+  }
+}

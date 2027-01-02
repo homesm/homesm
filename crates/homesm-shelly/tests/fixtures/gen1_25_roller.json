@@ -1,0 +1,352 @@
+{
+ "shelly": {
+  "type": "SHSW-25",
+  "mac": "C45BBE6A1B2C",
+  "auth": false,
+  "fw": "20230913-112234/v1.14.0-gcb84623",
+  "longid": 1,
+  "num_outputs": 2,
+  "num_meters": 2,
+  "num_rollers": 1
+ },
+ "settings": {
+  "device": {
+   "type": "SHSW-25",
+   "mac": "C45BBE6A1B2C",
+   "hostname": "shellyswitch25-C45BBE6A1B2C",
+   "num_outputs": 2,
+   "num_meters": 2,
+   "num_rollers": 1,
+   "mode": "roller"
+  },
+  "name": null,
+  "mode": "roller",
+  "login": {
+   "enabled": false,
+   "unprotected": false,
+   "username": "admin"
+  },
+  "coiot": {
+   "enabled": true,
+   "update_period": 15,
+   "peer": ""
+  },
+  "relays": [
+   {
+    "name": null,
+    "btn_type": "toggle"
+   },
+   {
+    "name": null,
+    "btn_type": "toggle"
+   }
+  ],
+  "rollers": [
+   {
+    "maxtime": 20.0,
+    "default_state": "stop",
+    "swap": false,
+    "input_mode": "openclose",
+    "button_type": "toggle",
+    "state": "stop",
+    "power": 0.0,
+    "is_valid": true,
+    "safety_switch": false,
+    "positioning": true
+   }
+  ]
+ },
+ "status": {
+  "relays": [
+   {
+    "ison": false
+   },
+   {
+    "ison": false
+   }
+  ],
+  "rollers": [
+   {
+    "state": "stop",
+    "source": "input",
+    "power": 0.0,
+    "is_valid": true,
+    "safety_switch": false,
+    "overtemperature": false,
+    "stop_reason": "normal",
+    "last_direction": "open",
+    "current_pos": 100,
+    "calibrating": false,
+    "positioning": true
+   }
+  ],
+  "meters": [
+   {
+    "power": 0.0,
+    "is_valid": true,
+    "total": 120
+   },
+   {
+    "power": 0.0,
+    "is_valid": true,
+    "total": 80
+   }
+  ],
+  "inputs": [
+   {
+    "input": 0,
+    "event": "",
+    "event_cnt": 0
+   },
+   {
+    "input": 0,
+    "event": "",
+    "event_cnt": 0
+   }
+  ],
+  "temperature": 38.2,
+  "voltage": 230.1
+ },
+ "cit_d": {
+  "blk": [
+   {
+    "I": 1,
+    "D": "relay_0"
+   },
+   {
+    "I": 2,
+    "D": "relay_1"
+   },
+   {
+    "I": 3,
+    "D": "roller_0"
+   },
+   {
+    "I": 4,
+    "D": "device"
+   }
+  ],
+  "sen": [
+   {
+    "I": 9103,
+    "T": "EVC",
+    "D": "cfgChanged",
+    "R": "U16",
+    "L": 4
+   },
+   {
+    "I": 1102,
+    "T": "S",
+    "D": "roller",
+    "R": "open/close/stop",
+    "L": 3
+   },
+   {
+    "I": 1103,
+    "T": "S",
+    "D": "rollerPos",
+    "R": [
+     "0/100",
+     "-1"
+    ],
+    "L": 3
+   },
+   {
+    "I": 2101,
+    "T": "S",
+    "D": "input",
+    "R": "0/1",
+    "L": 1
+   },
+   {
+    "I": 2102,
+    "T": "EV",
+    "D": "inputEvent",
+    "R": [
+     "S/L",
+     ""
+    ],
+    "L": 1
+   },
+   {
+    "I": 2103,
+    "T": "EVC",
+    "D": "inputEventCnt",
+    "R": "U16",
+    "L": 1
+   },
+   {
+    "I": 2201,
+    "T": "S",
+    "D": "input",
+    "R": "0/1",
+    "L": 2
+   },
+   {
+    "I": 2202,
+    "T": "EV",
+    "D": "inputEvent",
+    "R": [
+     "S/L",
+     ""
+    ],
+    "L": 2
+   },
+   {
+    "I": 2203,
+    "T": "EVC",
+    "D": "inputEventCnt",
+    "R": "U16",
+    "L": 2
+   },
+   {
+    "I": 4102,
+    "T": "P",
+    "D": "rollerPower",
+    "U": "W",
+    "R": [
+     "0/2300",
+     "-1"
+    ],
+    "L": 3
+   },
+   {
+    "I": 4104,
+    "T": "E",
+    "D": "rollerEnergy",
+    "U": "Wmin",
+    "R": [
+     "U32",
+     "-1"
+    ],
+    "L": 3
+   },
+   {
+    "I": 6103,
+    "T": "A",
+    "D": "rollerStopReason",
+    "R": "normal/safety_switch/obstacle/overpower",
+    "L": 3
+   },
+   {
+    "I": 3104,
+    "T": "T",
+    "D": "deviceTemp",
+    "U": "C",
+    "R": [
+     "-40/300",
+     "999"
+    ],
+    "L": 4
+   },
+   {
+    "I": 6101,
+    "T": "A",
+    "D": "overtemp",
+    "R": [
+     "0/1",
+     "-1"
+    ],
+    "L": 4
+   },
+   {
+    "I": 9101,
+    "T": "S",
+    "D": "mode",
+    "R": "relay/roller",
+    "L": 4
+   },
+   {
+    "I": 4108,
+    "T": "V",
+    "D": "voltage",
+    "U": "V",
+    "L": 4
+   }
+  ]
+ },
+ "cit_s": {
+  "G": [
+   [
+    0,
+    9103,
+    1
+   ],
+   [
+    0,
+    1102,
+    "close"
+   ],
+   [
+    0,
+    1103,
+    64
+   ],
+   [
+    0,
+    2101,
+    0
+   ],
+   [
+    0,
+    2102,
+    ""
+   ],
+   [
+    0,
+    2103,
+    0
+   ],
+   [
+    0,
+    2201,
+    0
+   ],
+   [
+    0,
+    2202,
+    ""
+   ],
+   [
+    0,
+    2203,
+    0
+   ],
+   [
+    0,
+    4102,
+    120.5
+   ],
+   [
+    0,
+    4104,
+    12
+   ],
+   [
+    0,
+    6103,
+    "normal"
+   ],
+   [
+    0,
+    3104,
+    38.5
+   ],
+   [
+    0,
+    6101,
+    0
+   ],
+   [
+    0,
+    9101,
+    "roller"
+   ],
+   [
+    0,
+    4108,
+    230.0
+   ]
+  ]
+ }
+}

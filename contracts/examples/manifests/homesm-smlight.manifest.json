@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "homesm.smlight",
+  "name": "SMLIGHT devices",
+  "summary": "SLZB coordinators and SMHUBs on the home network: their state, their radios and their firmware.",
+  "version": "0.1.0",
+  "item": "module",
+  "publisher": {
+    "id": "homesm",
+    "name": "HomeSM",
+    "url": "https://home-sm.com"
+  },
+  "licence": "Apache-2.0",
+  "homesm": ">=0.1.0 <1.0.0",
+  "languages": [
+    "en"
+  ],
+  "files": [
+    {
+      "path": "texts/en.json",
+      "sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+    }
+  ],
+  "module": {
+    "protocol": [
+      1
+    ],
+    "runs": {
+      "role": "smlight"
+    },
+    "memory_mib": 32,
+    "runs_on_smhub": true,
+    "offers": [
+      "network_link",
+      "network_radio",
+      "program",
+      "restart",
+      "memory",
+      "storage",
+      "uptime",
+      "temperature_measurement",
+      "signal",
+      "internet_connection",
+      "processor",
+      "onoff"
+    ],
+    "setup": [
+      "add",
+      "reconnect"
+    ]
+  }
+}

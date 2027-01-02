@@ -1,0 +1,46 @@
+#!/bin/sh
+# HomeSM runs as its own user, with its data in /opt/homesm/data. The data
+# folder is never touched by installing or removing the package.
+if ! id homesm >/dev/null 2>&1; then
+    adduser -S -D -H -h /opt/homesm -s /sbin/nologin homesm 2>/dev/null || adduser -D -H -s /sbin/nologin homesm
+fi
+# The Zigbee module opens the hub's radio ports; the hub module its infrared
+# (/dev/lirc*, group gpio).
+for g in dialout uucp gpio; do
+    grep -q "^$g:" /etc/group || continue
+    usermod -a -G "$g" homesm 2>/dev/null || adduser homesm "$g" 2>/dev/null || true
+done
+# The hub module reads the hub's buttons (/dev/input/event*, group input).
+if grep -q "^input:" /etc/group; then
+    usermod -a -G input homesm 2>/dev/null || adduser homesm input 2>/dev/null || true
+fi
+# The Bluetooth module talks to BlueZ on the system bus. Where BlueZ admits only
+# the group bluetooth (not on an SMHUB, where every user may), HomeSM joins it.
+if grep -q "^bluetooth:" /etc/group; then
+    usermod -a -G bluetooth homesm 2>/dev/null || adduser homesm bluetooth 2>/dev/null || true
+fi
+mkdir -p /opt/homesm/data
+chown homesm:homesm /opt/homesm/data
+chmod 0750 /opt/homesm/data
+if [ -x /sbin/openrc-run ]; then
+    cp -f /var/lib/opkg/info/homesm.openrc /etc/init.d/homesm
+    chmod 0755 /etc/init.d/homesm
+    ln -sf /etc/init.d/homesm /etc/runlevels/default/homesm
+    # The phones module runs as its own service with an ambient CAP_NET_RAW,
+    # which the core must not hold; the core connects to it. It is started
+    # first, so its socket is there when the core looks for it.
+    cp -f /var/lib/opkg/info/homesm.openrc-phones /etc/init.d/homesm-phones
+    chmod 0755 /etc/init.d/homesm-phones
+    ln -sf /etc/init.d/homesm-phones /etc/runlevels/default/homesm-phones
+    rc-service homesm-phones restart || rc-service homesm-phones start || true
+    # The Thread module (thsm) likewise, with CAP_NET_ADMIN and CAP_NET_RAW for its Thread
+    # interface, routes and router advertisements.
+    if [ -x /opt/homesm/bin/thsm ]; then
+        cp -f /var/lib/opkg/info/homesm.openrc-thread /etc/init.d/homesm-thread
+        chmod 0755 /etc/init.d/homesm-thread
+        ln -sf /etc/init.d/homesm-thread /etc/runlevels/default/homesm-thread
+        rc-service homesm-thread restart || rc-service homesm-thread start || true
+    fi
+    rc-service homesm restart || rc-service homesm start || true
+fi
+exit 0

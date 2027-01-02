@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 57,
+  "method": "command",
+  "params": {
+    "op": "op_2a91fe",
+    "device": "sonos_48a6b8c3d2e1",
+    "part": "main",
+    "capability": "media_playback",
+    "command": "play_url",
+    "args": { "url": "http://radio.example.org/stream.mp3" },
+    "deadline_ms": 10000,
+    "cause": { "by": "person", "id": "p_owner" }
+  }
+}

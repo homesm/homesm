@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 131,
+  "method": "command",
+  "params": {
+    "op": "op_c4w7r2k9xe",
+    "device": "google_amy_7k2m",
+    "part": "main",
+    "capability": "calendar",
+    "command": "change_event",
+    "args": { "event": "e2z6r4", "starts": 1795528800000, "ends": 1795532400000 },
+    "deadline_ms": 10000,
+    "cause": { "by": "person", "id": "u_amy" }
+  }
+}

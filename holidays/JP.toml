@@ -1,0 +1,350 @@
+# The holidays of Japan, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Japan
+# - https://web.archive.org/web/20240913161809/https://www.boj.or.jp/en/about/outline/holi.htm
+
+format = 1
+country = "JP"
+updated = 2026-12-30
+languages = ["ja"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Japan"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "JP"
+name = { ja = "日本", en = "Japan" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { ja = "元日", en = "New Year's Day" }
+
+[[day]]
+id = "coming_of_age_day"
+rule = "2nd mon in jan"
+kind = "public"
+name = { ja = "成人の日", en = "Coming of Age Day" }
+since = 2000-01-01
+
+[[day]]
+id = "foundation_day"
+rule = "02-11"
+kind = "public"
+name = { ja = "建国記念の日", en = "Foundation Day" }
+
+[[day]]
+id = "emperors_birthday"
+rule = "02-23"
+kind = "public"
+name = { ja = "天皇誕生日", en = "Emperor's Birthday" }
+since = 2020-01-01
+
+[[day]]
+id = "vernal_equinox_day"
+rule = "03-20"
+dates = { 2027 = "03-21", 2031 = "03-21", 2035 = "03-21", 2039 = "03-21", 2043 = "03-21", 2047 = "03-21" }
+kind = "public"
+name = { ja = "春分の日", en = "Vernal Equinox Day" }
+since = 2024-01-01
+
+[[day]]
+id = "substitute_holiday_9"
+rule = "table"
+dates = { 2001 = "02-12", 2002 = "09-16", 2005 = "03-21", 2007 = "02-12", 2010 = "03-22", 2012 = "12-24", 2016 = "03-21", 2018 = "12-24", 2021 = "08-09", 2024 = "09-23", 2027 = "03-22", 2033 = "03-21", 2046 = "09-24" }
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+
+[[day]]
+id = "greenery_day_2"
+rule = "04-29"
+kind = "public"
+name = { ja = "みどりの日", en = "Greenery Day" }
+since = 1989-01-01
+until = 2006-12-31
+
+[[day]]
+id = "showa_day"
+rule = "04-29"
+kind = "public"
+name = { ja = "昭和の日", en = "Showa Day" }
+since = 2007-01-01
+
+[[day]]
+id = "constitution_day"
+rule = "05-03"
+kind = "public"
+name = { ja = "憲法記念日", en = "Constitution Day" }
+
+[[day]]
+id = "greenery_day"
+rule = "05-04"
+kind = "public"
+name = { ja = "みどりの日", en = "Greenery Day" }
+since = 2007-01-01
+
+[[day]]
+id = "national_holiday"
+rule = "05-04"
+dates = { 2003 = false }
+kind = "public"
+name = { ja = "国民の休日", en = "National Holiday" }
+since = 1988-01-01
+until = 2006-12-31
+
+[[day]]
+id = "childrens_day"
+rule = "05-05"
+kind = "public"
+name = { ja = "こどもの日", en = "Children's Day" }
+
+[[day]]
+id = "marine_day"
+rule = "3rd mon in jul"
+dates = { 2020 = "07-23", 2021 = "07-22" }
+kind = "public"
+name = { ja = "海の日", en = "Marine Day" }
+since = 2003-01-01
+
+[[day]]
+id = "marine_day_2"
+rule = "07-20"
+kind = "public"
+name = { ja = "海の日", en = "Marine Day" }
+since = 1996-01-01
+until = 2002-12-31
+
+[[day]]
+id = "mountain_day"
+rule = "08-11"
+dates = { 2020 = "08-10", 2021 = "08-08" }
+kind = "public"
+name = { ja = "山の日", en = "Mountain Day" }
+since = 2016-01-01
+
+[[day]]
+id = "respect_for_the_aged_day_2"
+rule = "09-15"
+kind = "public"
+name = { ja = "敬老の日", en = "Respect for the Aged Day" }
+until = 2002-12-31
+
+[[day]]
+id = "respect_for_the_aged_day"
+rule = "3rd mon in sep"
+kind = "public"
+name = { ja = "敬老の日", en = "Respect for the Aged Day" }
+since = 2003-01-01
+
+[[day]]
+id = "autumnal_equinox_day_2"
+rule = "09-22"
+kind = "public"
+name = { ja = "秋分の日", en = "Autumnal Equinox Day" }
+since = 2076-01-01
+until = 2098-12-31
+
+[[day]]
+id = "autumnal_equinox_day"
+rule = "09-23"
+dates = { 2012 = "09-22", 2016 = "09-22", 2020 = "09-22", 2024 = "09-22", 2028 = "09-22", 2032 = "09-22", 2036 = "09-22", 2040 = "09-22" }
+kind = "public"
+name = { ja = "秋分の日", en = "Autumnal Equinox Day" }
+since = 1972-01-01
+until = 2043-12-31
+
+[[day]]
+id = "physical_education_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { ja = "体育の日", en = "Physical Education Day" }
+since = 2000-01-01
+until = 2019-12-31
+
+[[day]]
+id = "sports_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { ja = "スポーツの日", en = "Sports Day" }
+since = 2022-01-01
+
+[[day]]
+id = "culture_day"
+rule = "11-03"
+kind = "public"
+name = { ja = "文化の日", en = "Culture Day" }
+
+[[day]]
+id = "labour_thanksgiving_day"
+rule = "11-23"
+kind = "public"
+name = { ja = "勤労感謝の日", en = "Labour Thanksgiving Day" }
+
+[[day]]
+id = "emperors_birthday_2"
+rule = "12-23"
+kind = "public"
+name = { ja = "天皇誕生日", en = "Emperor's Birthday" }
+since = 1989-01-01
+until = 2018-12-31
+
+[[day]]
+id = "autumnal_equinox_day_3"
+rule = "table"
+dates = { 2044 = "09-22", 2045 = "09-22", 2046 = "09-23", 2047 = "09-23", 2048 = "09-22", 2049 = "09-22", 2050 = "09-23" }
+kind = "public"
+name = { ja = "秋分の日", en = "Autumnal Equinox Day" }
+
+[[day]]
+id = "emperors_enthronement_day"
+rule = "table"
+dates = { 2019 = "05-01" }
+kind = "public"
+name = { ja = "天皇の即位の日", en = "Emperor's Enthronement Day" }
+
+[[day]]
+id = "emperors_enthronement_day_2"
+rule = "table"
+dates = { 2019 = "10-22" }
+kind = "public"
+name = { ja = "即位礼正殿の儀が行われる日", en = "Emperor's Enthronement Day" }
+
+[[day]]
+id = "national_holiday_2"
+rule = "table"
+dates = { 2009 = "09-22", 2015 = "09-22", 2019 = "04-30", 2026 = "09-22", 2032 = "09-21", 2037 = "09-22", 2043 = "09-22", 2049 = "09-21" }
+kind = "public"
+name = { ja = "国民の休日", en = "National Holiday" }
+
+[[day]]
+id = "national_holiday_3"
+rule = "table"
+dates = { 2019 = "05-02" }
+kind = "public"
+name = { ja = "国民の休日", en = "National Holiday" }
+
+[[day]]
+id = "sports_day_2"
+rule = "table"
+dates = { 2020 = "07-24", 2021 = "07-23" }
+kind = "public"
+name = { ja = "スポーツの日", en = "Sports Day" }
+
+[[day]]
+id = "substitute_holiday"
+rule = "04-30; if sun,fri,sat then none; if tue,wed,thu then +6"
+dates = { 2003 = false }
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 2001-01-01
+
+[[day]]
+id = "substitute_holiday_10"
+rule = "table"
+dates = { 2001 = "12-24", 2007 = "12-24" }
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+
+[[day]]
+id = "substitute_holiday_2"
+rule = "02-18; if mon,wed,thu,fri,sat then none; if sun then -6; if tue then +6"
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 2018-01-01
+
+[[day]]
+id = "substitute_holiday_3"
+rule = "11-24; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 1975-01-01
+
+[[day]]
+id = "substitute_holiday_4"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 1978-01-01
+until = 2096-12-31
+
+[[day]]
+id = "substitute_holiday_5"
+rule = "11-04; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 1974-01-01
+
+[[day]]
+id = "substitute_holiday_6"
+rule = "08-12; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 2019-01-01
+
+[[day]]
+id = "substitute_holiday_7"
+rule = "03-21; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 2044-01-01
+until = 2095-12-31
+
+[[day]]
+id = "substitute_holiday_8"
+rule = "09-24; if sun,tue,wed,thu,fri,sat then none"
+dates = { 2012 = false }
+kind = "public"
+name = { ja = "振替休日", en = "Substitute Holiday" }
+since = 1984-01-01
+until = 2035-12-31
+
+[[day]]
+id = "vernal_equinox_day_2"
+rule = "table"
+dates = { 2000 = "03-20", 2001 = "03-20", 2002 = "03-21", 2003 = "03-21", 2004 = "03-20", 2005 = "03-20", 2006 = "03-21", 2007 = "03-21", 2008 = "03-20", 2009 = "03-20", 2010 = "03-21", 2011 = "03-21", 2012 = "03-20", 2013 = "03-20", 2014 = "03-21", 2015 = "03-21", 2016 = "03-20", 2017 = "03-20", 2018 = "03-21", 2019 = "03-21", 2020 = "03-20", 2021 = "03-20", 2022 = "03-21", 2023 = "03-21" }
+kind = "public"
+name = { ja = "春分の日", en = "Vernal Equinox Day" }
+
+[[day]]
+id = "bank_holiday"
+rule = "01-01"
+kind = "bank"
+name = { ja = "銀行休業日", en = "Bank Holiday" }
+
+[[day]]
+id = "bank_holiday_2"
+rule = "01-02"
+kind = "bank"
+name = { ja = "銀行休業日", en = "Bank Holiday" }
+
+[[day]]
+id = "bank_holiday_3"
+rule = "01-03"
+kind = "bank"
+name = { ja = "銀行休業日", en = "Bank Holiday" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { ja = "母の日", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { ja = "父の日", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "bank_holiday_4"
+rule = "12-31"
+kind = "bank"
+name = { ja = "銀行休業日", en = "Bank Holiday" }

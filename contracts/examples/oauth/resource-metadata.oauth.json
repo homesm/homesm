@@ -1,0 +1,7 @@
+{
+  "resource": "https://k7f2q9.mybrand.example/mcp/v1",
+  "authorization_servers": ["https://k7f2q9.mybrand.example"],
+  "scopes_supported": ["see", "control"],
+  "bearer_methods_supported": ["header"],
+  "resource_name": "HomeSM"
+}

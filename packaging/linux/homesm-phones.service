@@ -1,0 +1,34 @@
+# The phones module as its own systemd unit, so only it holds CAP_NET_RAW and
+# the core does not. The core connects to its socket (homesm core's
+# --service-module phones) and never starts it; the endpoint and data folder
+# match the core's runtime (/var/lib/homesm/run) and data
+# (/var/lib/homesm/modules/phones). Enable it beside HomeSM:
+#   systemctl enable --now homesm-phones homesm
+# --service keeps it running with no input: started by the core, a module ends
+# when the core's pipe on its input closes.
+[Unit]
+Description=HomeSM phones presence (its own process for CAP_NET_RAW)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=homesm
+Group=homesm
+StateDirectory=homesm
+# systemd grants cap_net_raw as an ambient capability to this process alone,
+# so it may open a packet socket and the core, without this line, may not.
+AmbientCapabilities=CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_RAW
+# The allocator of the musl builds commits the pages of its larger blocks as
+# they fill, so that the module's memory cap counts what it uses: the option the
+# core gives the modules it starts (crates/homesm-core/src/host.rs).
+Environment=MIMALLOC_PAGE_COMMIT_ON_DEMAND=1
+ExecStart=/opt/homesm/homesm module phones --service --endpoint /var/lib/homesm/run/modules/phones.sock --data /var/lib/homesm/modules/phones --memory-mib 32
+Restart=on-failure
+RestartSec=5
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

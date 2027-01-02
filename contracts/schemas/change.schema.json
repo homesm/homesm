@@ -1,0 +1,2014 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/change.schema.json",
+  "title": "A change of the home's configuration, with the versions before and after it",
+  "description": "One entry of the record of changes in home.db, as the API answers it (docs/contracts/api.md, \"The record of changes\"). `before` and `after` are the subject as it was before the change and as the change left it, each with its format number; they are answered by GET /changes/{id} only, not in lists.",
+  "type": "object",
+  "required": [
+    "id",
+    "at",
+    "what",
+    "subject",
+    "undo"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^c_[0-9]{1,19}$"
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "by": {
+      "type": "string",
+      "pattern": "^u_[a-z0-9_]{1,62}$",
+      "description": "The person who made the change; absent when the core or a module made it."
+    },
+    "by_name": {
+      "type": "string",
+      "description": "That person's name."
+    },
+    "what": {
+      "type": "string",
+      "pattern": "^[a-z_]+.[a-z_]+$",
+      "description": "What was done to what: `place.added`, `place.changed`, `place.removed`, `device.changed`, `device.removed`, `device.replaced`, `helper.added`, `helper.changed`, `list.added`, `calendar.added`, `calendar.changed` (a calendar's settings: its colour, levels, grants, mark, trust, interval and what its owner shares), `calendar_settings.changed` (a home's calendar settings), `person.added`, `person.changed`, `person.presence`, `person.removed`, `person.group_removed` (a group of the person's was removed and its rights became their own), `group.added`, `group.changed`, `group.removed`, `group.parent_removed` (the group a group sat inside was removed: it moved up a level with that group's rights added to its own), `menu_preset.added`, `menu_preset.changed`, `menu_preset.removed`, `menu_everyone.changed` (what a home's menus leave out for everyone), `menu_person.changed` (what administrators turn on and off in one person's menu in a home), `person.second_step_on`, `person.second_step_off`, `person.password_set` (a person's password set, by the person or by someone else: `by` says who; no versions, and what a person's chat settings answer, with `person.second_step_off`, when someone else did it), `presence.changed`, `quiet_hours.changed`, `energy_budget.changed` (a home's energy budget and goal set or removed), `energy_bill.added` and `energy_bill.removed` (a bill entered or removed, subject its id; no versions), `energy_fix.added` and `energy_fix.removed` (an hour's fix made or undone, subject its id; no versions), `zones.changed` (a home's zones for people), `adaptive_lighting.changed`, `holidays.changed` (a home's holiday areas, or a person's own), `room_lighting.changed` (a room's Room Lighting set; no `before` for a new one), `room_lighting.removed`, `system.changed`, `tariffs.changed` (a home's tariffs set, or taken back to the installation's default: no `after` then), `energy_sharing.changed` (how a building's flats share its solar and its common use, in the common areas' record: no `before` when sharing was off, no `after` when it is turned off), `energy_settings.changed` (a home's energy settings), `energy_role.answered` (a role question answered: the energy settings of each part it covers, subject the device), `energy_role.replaced` (a meter replaced: the old part's and the new one's energy settings, subject the new part's device), `home.changed`, `chat.changed` (chat turned on or off in a home, or its keeping times), `energy.on` and `energy.off` (energy turned on or off in a home, subject the home's id; its data stays either way), `module.on`, `module.off`, `network.stopped`, `network.started`, `network.changed` (the homes it serves), `radio.changed`, `screen.changed`, `screen.removed`, `rule.saved`, `rule.deleted`, `routine.saved`, `routine.deleted`, `scene.saved`, `scene.deleted`, `recipe.saved`, `recipe.deleted`, `marketplace_item.installed`, `marketplace_item.updated`, `marketplace_item.removed` (an item of the marketplace: its `before` and `after` are its name and version), `card.added`, `card.changed`, `card.removed` (a card of the installation's own, added from a file: its `before` and `after` are its name), `setup.done`. Other kinds may be added; a reader shows one it does not know by its subject."
+    },
+    "subject": {
+      "type": "object",
+      "required": [
+        "kind",
+        "id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "type": "string",
+          "pattern": "^[a-z_]+$",
+          "description": "`place`, `device` (also an answer to a role question and a meter replaced), `person`, `group` (a group of people), `menu_preset` (a menu preset), `menu_everyone` (what a home's menus leave out for everyone, by the home's place id), `menu_person` (what administrators turn on and off in one person's menu in a home, `p_home/u_amy`: the home's place id and the person's), `presence` (a person's presence settings), `household` (the household's settings), `calendar` (a calendar's settings, by its device's id), `calendar_settings` (a home's calendar settings, by the home's place id), `holidays` (a home's holiday areas, by the home's place id; a person's own, `p_home/u_amy`, keep no versions), `quiet_hours` (a home's quiet hours), `energy_budget` (a home's energy budget and goal), `zones` (a home's zones for people), `adaptive_lighting` (a home's Adaptive Lighting), `room_lighting` (a room's Room Lighting), `system`, `tariffs` (a home's tariffs, by the home's place id), `energy_sharing` (how a building's flats share its solar and its common use, by the common areas' place id), `energy_settings` (a home's energy settings, by the home's place id), `home` (a home's own time zone and location), `chat` (a home's chat settings), `energy` (a home's energy switch, by the home's place id), `module`, `network` (a module's network), `radio`, `screen`, `rule`, `routine`, `scene`, `recipe`, `marketplace_item` (an item installed from the marketplace), `card` (a card of the installation's own, by its item's id), `setup`. A helper and a list are devices."
+        },
+        "id": {
+          "type": "string",
+          "description": "The subject's id: `p_hall`, `d_lamp`, `u_amy` (also for a person's presence settings), a module's or a document's id; a marketplace item's id (`homesm.motion_light`); a network's `<module>/<network>` and a radio's `<module>/<network>/<radio>`, each part with the characters outside A-Z, a-z, 0-9 and -._~ written as %XX; `home` for the home's settings, the household's and the home screen everyone shares, the home's id (`p_home`) for its quiet hours, its tariffs, a building's sharing of its solar (the common areas' id), its energy settings, its energy budget and goal, its zones, its Adaptive Lighting, its chat settings and what its menus leave out for everyone, `p_home/u_amy` for what administrators turn on and off in a person's menu there, the room's id for its Room Lighting, `person:u_amy` for a person's own home screen."
+        },
+        "name": {
+          "type": "string",
+          "description": "Its name now, or the last name the record knows when it is gone."
+        }
+      }
+    },
+    "undo": {
+      "type": "string",
+      "enum": [
+        "possible",
+        "changed_since",
+        "not_kept",
+        "not_possible"
+      ],
+      "description": "possible: undoing puts `before` back. changed_since: the subject changed again after this change; the later change is undone first. not_kept: its versions were dropped by the record's limits. not_possible: a change that is not undone (a device, a person or a group of people removed, a person's group removed, a group moved up because the group it sat inside was removed, a menu preset removed, a password, a second step turned on or off, a network stopped or started, an item of the marketplace installed, updated or removed, a card of the installation's own added, changed or removed, the first run)."
+    },
+    "undoes": {
+      "type": "string",
+      "pattern": "^c_[0-9]{1,19}$",
+      "description": "The change this one undid."
+    },
+    "undone_by": {
+      "type": "string",
+      "pattern": "^c_[0-9]{1,19}$",
+      "description": "The change that undid this one."
+    },
+    "before": {
+      "$ref": "#/$defs/version",
+      "description": "Absent for something added."
+    },
+    "after": {
+      "$ref": "#/$defs/version",
+      "description": "Absent for something removed."
+    }
+  },
+  "$defs": {
+    "version": {
+      "description": "The subject as one version, in the shape of its kind: subject.kind says which. Rules, routines, scenes and recipes are their documents; a home screen is its arrangement; a helper is its settings.",
+      "anyOf": [
+        {
+          "$ref": "#/$defs/place"
+        },
+        {
+          "$ref": "#/$defs/device"
+        },
+        {
+          "$ref": "#/$defs/helper"
+        },
+        {
+          "$ref": "#/$defs/person"
+        },
+        {
+          "$ref": "#/$defs/group"
+        },
+        {
+          "$ref": "#/$defs/menu_preset"
+        },
+        {
+          "$ref": "#/$defs/menu_everyone"
+        },
+        {
+          "$ref": "#/$defs/menu_person"
+        },
+        {
+          "$ref": "#/$defs/presence"
+        },
+        {
+          "$ref": "#/$defs/household"
+        },
+        {
+          "$ref": "#/$defs/calendar"
+        },
+        {
+          "$ref": "#/$defs/calendar_settings"
+        },
+        {
+          "$ref": "#/$defs/holidays"
+        },
+        {
+          "$ref": "#/$defs/quiet_hours"
+        },
+        {
+          "$ref": "#/$defs/energy_budget"
+        },
+        {
+          "$ref": "#/$defs/zones"
+        },
+        {
+          "$ref": "#/$defs/adaptive_lighting"
+        },
+        {
+          "$ref": "#/$defs/room_lighting"
+        },
+        {
+          "$ref": "#/$defs/system"
+        },
+        {
+          "$ref": "#/$defs/tariffs"
+        },
+        {
+          "$ref": "#/$defs/energy_sharing"
+        },
+        {
+          "$ref": "#/$defs/energy_settings"
+        },
+        {
+          "$ref": "#/$defs/energy_role"
+        },
+        {
+          "$ref": "#/$defs/home"
+        },
+        {
+          "$ref": "#/$defs/chat"
+        },
+        {
+          "$ref": "#/$defs/energy"
+        },
+        {
+          "$ref": "#/$defs/module"
+        },
+        {
+          "$ref": "#/$defs/radio"
+        },
+        {
+          "$ref": "#/$defs/network"
+        },
+        {
+          "$ref": "#/$defs/hardware"
+        },
+        {
+          "$ref": "#/$defs/screen"
+        },
+        {
+          "$ref": "rule.schema.json"
+        }
+      ]
+    },
+    "place": {
+      "type": "object",
+      "required": [
+        "format",
+        "name",
+        "type",
+        "order"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "home",
+            "floor",
+            "room",
+            "zone"
+          ]
+        },
+        "parent": {
+          "type": "string"
+        },
+        "order": {
+          "type": "integer"
+        },
+        "icon": {
+          "type": "string"
+        }
+      }
+    },
+    "device": {
+      "description": "What a person sets on a device, a helper or a list: its home, name, place and declared kind, whether it is hidden, its own icon, and its parts' own names, kinds, estimates of energy and energy settings.",
+      "type": "object",
+      "required": [
+        "format",
+        "name",
+        "kind",
+        "hidden",
+        "parts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "home": {
+          "type": "string",
+          "description": "The home of this installation it is in (`p_…`); left out for the first home. An undo that puts another home back moves the device there, from the home it is in now."
+        },
+        "place": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "icon": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,39}$"
+        },
+        "parts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "estimate": {
+                "description": "Its estimate of energy, as the API's EnergyEstimate; left out while it has none.",
+                "type": "object",
+                "required": [
+                  "watts"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "watts": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 10000
+                  },
+                  "off_watts": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1000
+                  },
+                  "constant": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "energy": {
+                "$ref": "#/$defs/part_energy"
+              }
+            }
+          }
+        }
+      }
+    },
+    "helper": {
+      "description": "A helper's settings as home.db keeps them, with their own format number: the API's HelperSettings.",
+      "type": "object",
+      "required": [
+        "format",
+        "type"
+      ],
+      "properties": {
+        "format": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "type": {
+          "type": "string",
+          "not": {
+            "enum": [
+              "rule",
+              "routine",
+              "scene",
+              "recipe"
+            ]
+          }
+        }
+      }
+    },
+    "presence": {
+      "description": "A person's presence settings (the API's PresenceSettings).",
+      "type": "object",
+      "required": [
+        "format",
+        "role",
+        "tracking",
+        "share",
+        "sources",
+        "leave_delay"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "role": {
+          "enum": [
+            "resident",
+            "visitor"
+          ]
+        },
+        "tracking": {
+          "type": "boolean"
+        },
+        "tracking_off_by": {
+          "enum": [
+            "person",
+            "administrator"
+          ]
+        },
+        "share": {
+          "enum": [
+            "household",
+            "administrators"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string",
+                "pattern": "^d_[a-z0-9_]{1,62}$"
+              },
+              "part": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "leave_delay": {
+          "$ref": "common.schema.json#/$defs/duration"
+        },
+        "own_location": {
+          "type": "boolean",
+          "description": "Whether the person's own phone says where they are: the web UI while it is open, later the phone app. Left out in a version from before: off."
+        },
+        "on_map": {
+          "type": "boolean",
+          "description": "Whether those who see the person's presence see them on the map. Left out in a version from before: on."
+        },
+        "on_map_off_by": {
+          "enum": [
+            "person",
+            "administrator"
+          ]
+        }
+      }
+    },
+    "room_lighting": {
+      "description": "A room's Room Lighting, every setting (the API's RoomLightingSettings).",
+      "type": "object",
+      "required": [
+        "format",
+        "on",
+        "lights",
+        "sensors",
+        "periods",
+        "off_after",
+        "hold"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "on": {
+          "type": "boolean"
+        },
+        "lights": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string",
+                "pattern": "^d_[a-z0-9_]{1,62}$"
+              },
+              "part": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              }
+            }
+          }
+        },
+        "sensors": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part",
+              "turns_on"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string",
+                "pattern": "^d_[a-z0-9_]{1,62}$"
+              },
+              "part": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "turns_on": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "periods": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "from"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "enum": [
+                  "morning",
+                  "day",
+                  "evening",
+                  "night"
+                ]
+              },
+              "from": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              },
+              "level": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              },
+              "stay_off": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "off_after": {
+          "$ref": "common.schema.json#/$defs/duration"
+        },
+        "dark": {
+          "type": "object",
+          "required": [
+            "device",
+            "part",
+            "below"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "device": {
+              "type": "string",
+              "pattern": "^d_[a-z0-9_]{1,62}$"
+            },
+            "part": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            },
+            "below": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 100000
+            }
+          }
+        },
+        "hold": {
+          "$ref": "common.schema.json#/$defs/duration"
+        }
+      }
+    },
+    "adaptive_lighting": {
+      "description": "A home's Adaptive Lighting, every setting (the API's AdaptiveLightingSettings); a home that never set it has the defaults, with no light following.",
+      "type": "object",
+      "required": [
+        "format",
+        "places",
+        "lights",
+        "except",
+        "warmest",
+        "coolest",
+        "brightness",
+        "lowest_level"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "places": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "string",
+            "pattern": "^p_[a-z0-9_]{1,62}$"
+          }
+        },
+        "lights": {
+          "type": "array",
+          "maxItems": 200,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string",
+                "pattern": "^d_[a-z0-9_]{1,62}$"
+              },
+              "part": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              }
+            }
+          }
+        },
+        "except": {
+          "type": "array",
+          "maxItems": 200,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string",
+                "pattern": "^d_[a-z0-9_]{1,62}$"
+              },
+              "part": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              }
+            }
+          }
+        },
+        "warmest": {
+          "type": "integer",
+          "minimum": 1500,
+          "maximum": 9900
+        },
+        "coolest": {
+          "type": "integer",
+          "minimum": 1600,
+          "maximum": 10000
+        },
+        "brightness": {
+          "type": "boolean"
+        },
+        "lowest_level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        }
+      }
+    },
+    "zones": {
+      "description": "A home's zones for people (the API's ZoneSettings): the home's own circle and the others, each with its id; a home that never set them has the home's circle of 100 m and none else.",
+      "type": "object",
+      "required": [
+        "format",
+        "home_radius",
+        "zones"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "home_radius": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 1000
+        },
+        "zones": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "latitude",
+              "longitude",
+              "radius"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^z_[a-z0-9_]{1,62}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              },
+              "icon": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{0,39}$"
+              },
+              "latitude": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "longitude": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              "radius": {
+                "type": "integer",
+                "minimum": 50,
+                "maximum": 50000
+              }
+            }
+          }
+        }
+      }
+    },
+    "energy_budget": {
+      "description": "A home's energy budget and goal per billing period (the API's EnergyBudgetSettings): `cost` in the home's currency and `energy_wh` in watt-hours, each left out when none; a home that never set them, or removed them, has neither.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "cost": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1000000
+        },
+        "energy_wh": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000
+        }
+      }
+    },
+    "quiet_hours": {
+      "description": "A home's quiet hours, every setting (the API's QuietHoursSettings); a home that never set them has the defaults, switched off.",
+      "type": "object",
+      "required": [
+        "format",
+        "on",
+        "from",
+        "until",
+        "days",
+        "places",
+        "light_level",
+        "warm_light",
+        "volume",
+        "silent_notifications",
+        "dim_at_start"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "on": {
+          "type": "boolean"
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "until": {
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "days": {
+          "type": "array",
+          "maxItems": 7,
+          "items": {
+            "enum": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ]
+          }
+        },
+        "places": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "string",
+            "pattern": "^p_[a-z0-9_]{1,62}$"
+          }
+        },
+        "light_level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "warm_light": {
+          "type": "boolean"
+        },
+        "volume": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "silent_notifications": {
+          "type": "boolean"
+        },
+        "dim_at_start": {
+          "type": "boolean"
+        }
+      }
+    },
+    "household": {
+      "description": "The household's settings: the sensors that confirm the home is empty, a holiday (with the calendar's event it follows), whether calendars only suggest the holiday or a trusted calendar sets it, and what changes the home's mode by itself (the API's HouseholdActivity, Holiday and HomeModeSettings).",
+      "type": "object",
+      "required": [
+        "format",
+        "activity"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "activity": {
+          "type": "object",
+          "required": [
+            "parts",
+            "window",
+            "at_most"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "parts": {
+              "type": "array",
+              "maxItems": 20,
+              "items": {
+                "type": "object",
+                "required": [
+                  "device",
+                  "part"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "device": {
+                    "type": "string",
+                    "pattern": "^d_[a-z0-9_]{1,62}$"
+                  },
+                  "part": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "window": {
+              "$ref": "common.schema.json#/$defs/duration"
+            },
+            "at_most": {
+              "$ref": "common.schema.json#/$defs/duration"
+            }
+          }
+        },
+        "holiday": {
+          "type": "object",
+          "required": [
+            "until"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "from": {
+              "type": "string",
+              "format": "date"
+            },
+            "until": {
+              "type": "string",
+              "format": "date"
+            },
+            "end_on_return": {
+              "type": "boolean"
+            },
+            "event": {
+              "description": "The calendar's event the holiday follows (the API's Holiday.event), without its title.",
+              "type": "object",
+              "required": [
+                "calendar",
+                "event"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "calendar": {
+                  "type": "string",
+                  "pattern": "^d_[a-z0-9_]{1,62}$"
+                },
+                "event": {
+                  "type": "string",
+                  "maxLength": 256
+                },
+                "automatic": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "home_mode": {
+          "description": "What changes the home's mode by itself (the API's HomeModeSettings); left out, each is on.",
+          "type": "object",
+          "required": [
+            "away_when_empty",
+            "night_with_quiet_hours",
+            "night_when_asleep"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "away_when_empty": {
+              "type": "boolean"
+            },
+            "night_with_quiet_hours": {
+              "type": "boolean"
+            },
+            "night_when_asleep": {
+              "type": "boolean"
+            }
+          }
+        },
+        "holiday_from_calendars": {
+          "description": "suggest (the default): a calendar's event that covers every resident suggests the holiday; automatic: one on a trusted calendar sets it.",
+          "enum": [
+            "suggest",
+            "automatic"
+          ]
+        }
+      }
+    },
+    "person": {
+      "description": "A person's name, colour, own rights and groups. A password and a sign-in are never part of a version.",
+      "type": "object",
+      "required": [
+        "format",
+        "name",
+        "rights"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "colour": {
+          "type": "string",
+          "pattern": "^[a-z]{1,16}$"
+        },
+        "rights": {
+          "type": "object",
+          "required": [
+            "home"
+          ]
+        },
+        "groups": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^g_[a-z0-9_]{1,62}$"
+          },
+          "description": "The groups the person is in, in the home's order; empty for none."
+        }
+      }
+    },
+    "group": {
+      "description": "A group of people: its name (left out for a ready-made group that keeps its own), which ready-made group it is, its rights, how presence counts its people and the group it sits inside (left out at the top). Who is in it is part of each person's version.",
+      "type": "object",
+      "required": [
+        "format",
+        "rights",
+        "role"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "preset": {
+          "type": "string",
+          "enum": [
+            "hosts",
+            "young_ones",
+            "inner_circle",
+            "guests"
+          ]
+        },
+        "rights": {
+          "type": "object",
+          "required": [
+            "home"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "resident",
+            "visitor"
+          ]
+        },
+        "parent": {
+          "type": "string",
+          "pattern": "^g_[a-z0-9_]{1,62}$"
+        }
+      }
+    },
+    "menu_preset": {
+      "description": "A menu preset: its name, the main menu items, Settings sections and home screen's tools it hides, and the groups and people it is given to.",
+      "type": "object",
+      "required": [
+        "format",
+        "name",
+        "menu",
+        "settings",
+        "groups",
+        "people"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "menu": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,31}$"
+          }
+        },
+        "settings": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,31}$"
+          }
+        },
+        "home_screen": {
+          "type": "array",
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "edit",
+              "more_options"
+            ]
+          },
+          "description": "The home screen's tools it hides: `edit` and `more_options`. Absent in a version from before they were kept: none."
+        },
+        "groups": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "string",
+            "pattern": "^g_[a-z0-9_]{1,62}$"
+          }
+        },
+        "people": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "string",
+            "pattern": "^u_[a-z0-9_]{1,62}$"
+          }
+        }
+      }
+    },
+    "menu_everyone": {
+      "description": "What a home's menus leave out for everyone: the main menu items left out of every person's menu there, but for a person an administrator turned one on for. A home that never set it has none.",
+      "type": "object",
+      "required": [
+        "format",
+        "hidden"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "hidden": {
+          "type": "array",
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,31}$"
+          }
+        }
+      }
+    },
+    "menu_person": {
+      "description": "What administrators turn on and off in one person's menu in a home: `shown` in it whatever everyone's setting and their presets hide, `hidden` left out of it. A person never set has both empty.",
+      "type": "object",
+      "required": [
+        "format",
+        "shown",
+        "hidden"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "shown": {
+          "type": "array",
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,31}$"
+          }
+        },
+        "hidden": {
+          "type": "array",
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,31}$"
+          }
+        }
+      }
+    },
+    "system": {
+      "description": "The home's settings.",
+      "type": "object",
+      "required": [
+        "format",
+        "name",
+        "time_zone"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "time_zone": {
+          "type": "string"
+        },
+        "location": {
+          "type": "object",
+          "required": [
+            "latitude",
+            "longitude"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "latitude": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "longitude": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            }
+          }
+        },
+        "units": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "temperature": {
+              "type": "string",
+              "enum": [
+                "celsius",
+                "fahrenheit"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "tariffs": {
+      "description": "A home's own tariffs, as `GET /energy/tariffs` gives them without `own` (the API's EnergyTariffsSettings); none while the home uses the installation's default.",
+      "type": "object",
+      "required": [
+        "format",
+        "currency",
+        "media"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "media": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "electricity": {
+              "$ref": "#/$defs/tariffs_medium"
+            },
+            "electricity_export": {
+              "$ref": "#/$defs/tariffs_medium"
+            },
+            "gas": {
+              "$ref": "#/$defs/tariffs_medium"
+            },
+            "water": {
+              "$ref": "#/$defs/tariffs_medium"
+            },
+            "heat": {
+              "$ref": "#/$defs/tariffs_medium"
+            }
+          }
+        }
+      }
+    },
+    "energy_sharing": {
+      "description": "How a building's flats share its solar and its common areas' use (the API's EnergySharing, without `since`): `energy_sharing.changed`, subject the common areas; none while nothing is shared.",
+      "type": "object",
+      "required": [
+        "format",
+        "solar",
+        "common",
+        "key"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "solar": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string"
+              },
+              "part": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "common": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string"
+              },
+              "part": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "key": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "by_use",
+                "fixed",
+                "equal"
+              ]
+            },
+            "shares": {
+              "type": "array",
+              "maxItems": 50,
+              "items": {
+                "type": "object",
+                "required": [
+                  "home",
+                  "share"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "home": {
+                    "type": "string",
+                    "pattern": "^p_[a-z0-9_]{1,62}$"
+                  },
+                  "share": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "solar_price": {
+          "type": "object",
+          "required": [
+            "per_kwh"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "per_kwh": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000
+            }
+          }
+        },
+        "common_price": {
+          "type": "object",
+          "required": [
+            "per_kwh"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "per_kwh": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000
+            }
+          }
+        }
+      }
+    },
+    "energy_settings": {
+      "description": "A home's energy settings (the API's EnergySettings): `energy_settings.changed`.",
+      "type": "object",
+      "required": [
+        "format",
+        "phases_apart"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "phases_apart": {
+          "type": "boolean"
+        },
+        "main_fuse": {
+          "description": "The home's main fuse (the API's EnergyMainFuse), once set; left out until then.",
+          "type": "object",
+          "required": [
+            "amps",
+            "phases",
+            "volts"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "amps": {
+              "type": "integer",
+              "minimum": 6,
+              "maximum": 400
+            },
+            "phases": {
+              "enum": [
+                1,
+                3
+              ]
+            },
+            "volts": {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 400
+            }
+          }
+        }
+      }
+    },
+    "energy_role": {
+      "description": "The energy settings of the parts a change of their roles covers: each part an answer to a role question covers (`energy_role.answered`), or the old part and the new one of a meter replaced (`energy_role.replaced`). An undo puts them back through the core's own path, not through PATCH /devices/{id}: `declined`, `replaces` and `until` included.",
+      "type": "object",
+      "required": [
+        "format",
+        "parts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 64,
+          "items": {
+            "type": "object",
+            "required": [
+              "device",
+              "part"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "device": {
+                "type": "string",
+                "pattern": "^d_[a-z0-9_]{1,62}$"
+              },
+              "part": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "energy": {
+                "$ref": "#/$defs/part_energy",
+                "description": "Its whole energy settings; left out when it has none."
+              }
+            }
+          }
+        }
+      }
+    },
+    "part_energy": {
+      "description": "A part's energy settings as the core keeps them: the API's PartEnergy, and `new_serial` behind a `replaced` question.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "grid",
+            "solar",
+            "battery",
+            "charger",
+            "consumer",
+            "home",
+            "gas",
+            "water",
+            "heat"
+          ]
+        },
+        "parent": {
+          "type": "object",
+          "required": [
+            "device",
+            "part"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "device": {
+              "type": "string"
+            },
+            "part": {
+              "type": "string"
+            }
+          }
+        },
+        "invert": {
+          "type": "boolean"
+        },
+        "excluded": {
+          "type": "boolean"
+        },
+        "declined": {
+          "type": "array",
+          "maxItems": 9,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "grid",
+              "solar",
+              "battery",
+              "charger",
+              "consumer",
+              "home",
+              "gas",
+              "water",
+              "heat"
+            ]
+          }
+        },
+        "replaces": {
+          "type": "object",
+          "required": [
+            "device",
+            "part",
+            "at"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "device": {
+              "type": "string"
+            },
+            "part": {
+              "type": "string"
+            },
+            "at": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        },
+        "until": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "capacity_wh": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 10000000,
+          "description": "A home battery's usable capacity as a person typed it, on a part whose role is `battery`."
+        },
+        "new_serial": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When a role part's device first reported a new serial, while its `replaced` question waits."
+        },
+        "made_by": {
+          "description": "A heat part's electricity, the part that counts the electricity that made its heat, on a part whose role is `heat`.",
+          "type": "object",
+          "required": [
+            "device",
+            "part"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "device": {
+              "type": "string"
+            },
+            "part": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "tariffs_medium": {
+      "type": "object",
+      "required": [
+        "tariffs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "billing_day": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 31
+        },
+        "tariffs": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "description": "As the API's EnergyTariff gives it.",
+            "type": "object",
+            "required": [
+              "valid_from",
+              "price"
+            ],
+            "properties": {
+              "valid_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "price": {
+                "type": "object",
+                "required": [
+                  "kind"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "fixed",
+                      "time_of_use",
+                      "device",
+                      "share"
+                    ]
+                  }
+                }
+              },
+              "standing_charge": {
+                "type": "object"
+              },
+              "capacity_fee": {
+                "type": "object"
+              },
+              "calorific_value": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "module": {
+      "type": "object",
+      "required": [
+        "format",
+        "enabled"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "hardware": {
+      "description": "The hardware behind a device, for `device.replaced`: its module, its id within the module, and the core's part ids that the module names otherwise (core part to module part). Undoing a replacement links the device to its hardware before, and gives the new device its own id again.",
+      "type": "object",
+      "required": [
+        "format",
+        "module",
+        "module_device"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "module": {
+          "type": "string"
+        },
+        "module_device": {
+          "type": "string"
+        },
+        "parts": {
+          "type": "object",
+          "maxProperties": 200,
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "home": {
+      "description": "A home's own time zone and location; left out, the installation's.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "time_zone": {
+          "type": "string"
+        },
+        "location": {
+          "type": "object",
+          "required": [
+            "latitude",
+            "longitude"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "latitude": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "longitude": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            }
+          }
+        }
+      }
+    },
+    "energy": {
+      "description": "A home's energy switch: whether energy is on there. Undoing a turn-on turns it off again; the home's energy data stays either way.",
+      "type": "object",
+      "required": [
+        "format",
+        "on"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "on": {
+          "type": "boolean"
+        }
+      }
+    },
+    "chat": {
+      "description": "A home's chat settings (the API's ChatSettingsChange): whether chat is on, and its keeping times in days. Undoing a turn-on turns chat off and keeps the chat file.",
+      "type": "object",
+      "required": [
+        "format",
+        "on",
+        "keep"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "on": {
+          "type": "boolean"
+        },
+        "keep": {
+          "type": "object",
+          "required": [
+            "messages",
+            "people_pictures",
+            "home_pictures"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "messages": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 365
+            },
+            "people_pictures": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 365
+            },
+            "home_pictures": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 365
+            }
+          }
+        }
+      }
+    },
+    "radio": {
+      "description": "A radio of a module's network: the room people put it in, if any.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "place": {
+          "type": "string"
+        }
+      }
+    },
+    "network": {
+      "description": "A module's network: the homes it serves; left out, every home.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "homes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 50,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^p_[a-z0-9_]{1,62}$"
+          }
+        }
+      }
+    },
+    "screen": {
+      "description": "How a home screen is arranged: the API's Screen, format 1.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "favourites": {
+          "type": "array"
+        },
+        "room_order": {
+          "type": "array"
+        },
+        "hidden_rooms": {
+          "type": "array"
+        },
+        "rooms": {
+          "type": "object"
+        },
+        "pages": {
+          "type": "array"
+        }
+      }
+    },
+    "calendar": {
+      "description": "A calendar's settings (the API's CalendarChange, whole): `calendar.changed`.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "soon": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1440
+        },
+        "colour": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "owner": {
+          "type": "string",
+          "pattern": "^(home|u_[a-z0-9_]{1,62})$"
+        },
+        "people": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "string",
+            "pattern": "^u_[a-z0-9_]{1,62}$"
+          }
+        },
+        "levels": {
+          "type": "object",
+          "description": "The API's CalendarLevels.",
+          "required": [
+            "others"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "others": {
+              "enum": [
+                "full",
+                "titles",
+                "busy",
+                "hidden"
+              ]
+            },
+            "people": {
+              "type": "object",
+              "maxProperties": 100,
+              "additionalProperties": {
+                "enum": [
+                  "full",
+                  "titles",
+                  "busy",
+                  "hidden"
+                ]
+              }
+            },
+            "groups": {
+              "type": "object",
+              "maxProperties": 50,
+              "additionalProperties": {
+                "enum": [
+                  "full",
+                  "titles",
+                  "busy",
+                  "hidden"
+                ]
+              }
+            }
+          }
+        },
+        "grants": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "edit": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "people": {
+                  "type": "array",
+                  "maxItems": 100,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^u_[a-z0-9_]{1,62}$"
+                  }
+                },
+                "groups": {
+                  "type": "array",
+                  "maxItems": 50,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^g_[a-z0-9_]{1,62}$"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "mark": {
+          "enum": [
+            "none",
+            "days_off",
+            "vacation"
+          ]
+        },
+        "trusted": {
+          "type": "boolean"
+        },
+        "edit": {
+          "type": "boolean"
+        },
+        "every": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 60
+        },
+        "ai": {
+          "type": "boolean"
+        },
+        "speakers": {
+          "type": "boolean"
+        },
+        "package": {
+          "type": "boolean"
+        }
+      }
+    },
+    "calendar_settings": {
+      "description": "A home's calendar settings (the API's CalendarHomeSettings): `calendar_settings.changed`.",
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "personal_level": {
+          "enum": [
+            "full",
+            "titles",
+            "busy",
+            "hidden"
+          ]
+        }
+      }
+    },
+    "holidays": {
+      "description": "A home's holiday areas, the home's own first, the kinds that count as days off and whether school holidays are taken in (the API's HolidaySetting): `holidays.changed`.",
+      "type": "object",
+      "required": [
+        "format",
+        "areas"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": 1
+        },
+        "areas": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "string",
+            "maxLength": 48
+          }
+        },
+        "school": {
+          "const": true
+        },
+        "kinds": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "public",
+              "bank",
+              "government",
+              "school",
+              "optional",
+              "observance",
+              "local"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

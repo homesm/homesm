@@ -1,0 +1,22 @@
+{
+  "id": "c_702",
+  "at": "2026-11-10T14:20:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "group.changed",
+  "subject": { "kind": "group", "id": "g_weekend_guests", "name": "Weekend guests" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "name": "Weekend guests",
+    "rights": { "home": "none", "places": { "p_guest_room": "control" }, "protected_kinds": false, "home_network_only": true },
+    "role": "visitor"
+  },
+  "after": {
+    "format": 1,
+    "name": "Weekend guests",
+    "rights": { "home": "none", "places": { "p_guest_room": "control" }, "protected_kinds": false, "home_network_only": true },
+    "role": "visitor",
+    "parent": "g_guests"
+  }
+}

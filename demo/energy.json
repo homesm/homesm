@@ -1,0 +1,85 @@
+[
+  {"at": "setup", "do": [
+    {"method": "PATCH", "path": "/system", "body": {"energy_on": true}},
+    {"home": "cabin", "method": "PATCH", "path": "/system", "body": {"energy_on": true}},
+    {"home": "studio", "method": "PATCH", "path": "/system", "body": {"energy_on": true}},
+    {"method": "PUT", "path": "/energy/tariffs", "body": {"currency": "GBP", "media": {"electricity": {"billing_day": 1, "tariffs": [{"valid_from": null, "price": {"kind": "time_of_use", "bands": [{"days": "every_day", "from": "23:30", "to": "05:30", "per_unit": 0.085}, {"days": "every_day", "from": "05:30", "to": "23:30", "per_unit": 0.265}]}, "standing_charge": {"amount": 0.53, "per": "day"}}]}, "electricity_export": {"tariffs": [{"valid_from": null, "price": {"kind": "fixed", "per_unit": 0.12}}]}, "water": {"tariffs": [{"valid_from": null, "price": {"kind": "fixed", "per_unit": 3.9}, "standing_charge": {"amount": 7.5, "per": "month"}}]}}}},
+    {"method": "POST", "path": "/energy/roles/answer", "body": {"device": "sim:grid_meter", "ask": "grid", "yes": true}},
+    {"method": "POST", "path": "/energy/roles/answer", "body": {"device": "sim:solar_inverter", "ask": "solar", "yes": true}},
+    {"method": "POST", "path": "/energy/roles/answer", "body": {"device": "sim:ev_charger", "ask": "charger", "yes": true}},
+    {"method": "PATCH", "path": "/devices/sim:heat_meter", "body": {"parts": {"main": {"energy": {"made_by": {"device": "sim:heat_pump", "part": "main"}}}}}},
+    {"method": "PATCH", "path": "/energy/roles", "body": {"main_fuse": {"amps": 25, "phases": 3, "volts": 230}}}
+  ] },
+  {"at": "setup", "as": "mark", "do": [
+    {"method": "PATCH", "path": "/devices/sim:living_ceiling", "body": {"parts": {"main": {"estimate": {"watts": 14}}}}},
+    {"method": "PATCH", "path": "/devices/sim:living_strip", "body": {"parts": {"main": {"estimate": {"watts": 11}}}}},
+    {"method": "PATCH", "path": "/devices/sim:reading_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:kitchen_lamp", "body": {"parts": {"main": {"estimate": {"watts": 16}}}}},
+    {"method": "PATCH", "path": "/devices/sim:counter_strip", "body": {"parts": {"main": {"estimate": {"watts": 12}}}}},
+    {"method": "PATCH", "path": "/devices/sim:hall_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:landing_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:bathroom_lamp", "body": {"parts": {"main": {"estimate": {"watts": 10}}}}},
+    {"method": "PATCH", "path": "/devices/sim:guest_lamp", "body": {"parts": {"main": {"estimate": {"watts": 6}}}}},
+    {"method": "PATCH", "path": "/devices/sim:left_bedside", "body": {"parts": {"main": {"estimate": {"watts": 8}}}}},
+    {"method": "PATCH", "path": "/devices/sim:right_bedside", "body": {"parts": {"main": {"estimate": {"watts": 8}}}}},
+    {"method": "PATCH", "path": "/devices/sim:kids_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:night_light", "body": {"parts": {"main": {"estimate": {"watts": 6}}}}},
+    {"method": "PATCH", "path": "/devices/sim:desk_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:garage_lamp", "body": {"parts": {"main": {"estimate": {"watts": 18}}}}},
+    {"method": "PATCH", "path": "/devices/sim:laundry_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:terrace_lamp", "body": {"parts": {"main": {"estimate": {"watts": 9}}}}},
+    {"method": "PATCH", "path": "/devices/sim:porch_lamp", "body": {"parts": {"main": {"estimate": {"watts": 7}}}}},
+    {"method": "PATCH", "path": "/devices/sim:hood", "body": {"parts": {"main": {"estimate": {"watts": 70}}}}},
+    {"method": "PATCH", "path": "/devices/sim:router", "body": {"parts": {"main": {"estimate": {"watts": 11, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:office_ap", "body": {"parts": {"main": {"estimate": {"watts": 7, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:nas", "body": {"parts": {"main": {"estimate": {"watts": 20, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:dns_filter", "body": {"parts": {"main": {"estimate": {"watts": 3, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:doorbell", "body": {"parts": {"main": {"estimate": {"watts": 4, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:front_camera", "body": {"parts": {"main": {"estimate": {"watts": 5, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:garden_camera", "body": {"parts": {"main": {"estimate": {"watts": 5, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:living_purifier", "body": {"parts": {"main": {"estimate": {"watts": 11}}}}}
+  ] },
+  {"at": "-79d 18:10", "as": "mark", "home": "cabin", "do": [
+    {"method": "PATCH", "path": "/devices/sim:cb_lamp", "body": {"parts": {"main": {"estimate": {"watts": 12}}}}},
+    {"method": "PATCH", "path": "/devices/sim:cb_strip", "body": {"parts": {"main": {"estimate": {"watts": 8}}}}},
+    {"method": "PATCH", "path": "/devices/sim:cb_bed_lamp", "body": {"parts": {"main": {"estimate": {"watts": 7}}}}},
+    {"method": "PATCH", "path": "/devices/sim:cb_porch_lamp", "body": {"parts": {"main": {"estimate": {"watts": 7}}}}},
+    {"method": "PATCH", "path": "/devices/sim:cb_camera", "body": {"parts": {"main": {"estimate": {"watts": 5, "constant": true}}}}}
+  ] },
+  {"at": "-44d 09:20", "home": "studio", "do": [
+    {"method": "PATCH", "path": "/devices/sim:st_ceiling", "body": {"parts": {"main": {"estimate": {"watts": 38}}}}},
+    {"method": "PATCH", "path": "/devices/sim:st_meet_lamp", "body": {"parts": {"main": {"estimate": {"watts": 12}}}}},
+    {"method": "PATCH", "path": "/devices/sim:st_ap", "body": {"parts": {"main": {"estimate": {"watts": 7, "constant": true}}}}},
+    {"method": "PATCH", "path": "/devices/sim:st_printer", "body": {"parts": {"main": {"estimate": {"watts": 5, "constant": true}}}}}
+  ] },
+  {"at": "-90d 18:20", "as": "mark", "do": [
+    {"method": "POST", "path": "/energy/roles/answer", "body": {"device": "sim:home_battery", "ask": "battery", "yes": true}}
+  ] },
+  {"at": "-88d 20:05", "as": "mark", "do": [
+    {"method": "POST", "path": "/devices/helpers", "keep": "surplus", "body": {"name": "Sun to spare", "type": "surplus", "place": "{technical_room}", "battery_min": 30, "margin": 150, "delay": 120, "loads": [
+      {"device": "sim:laundry_dehumidifier", "part": "main", "watts": 260, "min_on": "PT20M", "min_off": "PT10M"},
+      {"device": "sim:water_heater", "part": "main", "watts": 2000, "min_on": "PT20M", "min_off": "PT10M"}]}}
+  ] },
+  {"at": "-61d 20:40", "do": [
+    {"method": "PUT", "path": "/energy/budget", "body": {"cost": 200}},
+    {"method": "PUT", "path": "/energy/budget/alert", "body": {"on": true}},
+    {"method": "GET", "path": "/devices/sim:cooktop", "keep": "hob"},
+    {"method": "PUT", "path": "/energy/alerts/left_on:{hob}:main", "body": {"on": true, "limits": {"minutes": 90}}},
+    {"method": "PUT", "path": "/energy/alerts/meter_silent", "body": {"on": true}},
+    {"method": "PUT", "path": "/energy/alerts/water_running", "body": {"on": true, "limits": {"minutes": 45}}},
+    {"method": "PUT", "path": "/energy/alerts/phase_overload", "body": {"on": true}},
+    {"method": "PUT", "path": "/energy/alerts/far_above_usual", "body": {"on": true, "limits": {"percent": 100}}},
+    {"method": "PUT", "path": "/energy/alerts/far_above_usual/mine", "body": {"on": true}}
+  ] },
+  {"at": "-60d 19:10", "as": "mark", "do": [
+    {"method": "PUT", "path": "/energy/alerts/solar_below_forecast", "body": {"on": true, "people": ["{mark}", "{eva}"]}},
+    {"method": "PUT", "path": "/energy/alerts/far_above_usual/mine", "body": {"on": true}}
+  ] },
+  {"at": "-1d 19:20", "as": "mark", "do": [
+    {"method": "PATCH", "path": "/devices/{surplus}/helper", "body": {"loads": [
+      {"device": "sim:laundry_dehumidifier", "part": "main", "watts": 260, "min_on": "PT20M", "min_off": "PT10M"},
+      {"device": "sim:towel_heater", "part": "main", "watts": 300, "min_on": "PT20M", "min_off": "PT10M"},
+      {"device": "sim:water_heater", "part": "main", "watts": 2000, "min_on": "PT20M", "min_off": "PT10M"}]}},
+    {"method": "PATCH", "path": "/devices/sim:towel_heater", "body": {"parts": {"main": {"energy": {"excluded": true}}}}}
+  ] }
+]

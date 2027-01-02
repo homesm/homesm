@@ -1,0 +1,43 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "cursor": { "session": "b81f2c", "seq": 0 },
+    "devices": [
+      {
+        "device": "0x000b57fffe8a1c22",
+        "identifiers": [ { "scheme": "zigbee_ieee", "value": "00:0b:57:ff:fe:8a:1c:22" } ],
+        "maker": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS opal 980lm",
+        "versions": { "software": "2.3.093" },
+        "kind": "light",
+        "description": "ikea.tradfri_bulb_e27_ws_opal_980lm",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "capabilities": [
+              { "capability": "onoff" },
+              { "capability": "level", "features": ["transition"] },
+              { "capability": "color_temperature", "limits": { "kelvin": { "min": 2200, "max": 4000 } } },
+              { "capability": "identify" },
+              { "capability": "signal" }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "0x00158d0002b4f6a1",
+        "identifiers": [ { "scheme": "zigbee_ieee", "value": "00:15:8d:00:02:b4:f6:a1" } ],
+        "maker": "LUMI",
+        "model": "lumi.sensor_wleak.aq1",
+        "kind": "leak_sensor",
+        "description": "aqara.water_leak_sensor_sjcgq11lm",
+        "availability": "online",
+        "parts": [
+          { "part": "main", "capabilities": [ { "capability": "water_leak" }, { "capability": "signal" } ] }
+        ]
+      }
+    ]
+  }
+}

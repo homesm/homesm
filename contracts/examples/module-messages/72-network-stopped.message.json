@@ -1,0 +1,24 @@
+{
+  "jsonrpc": "2.0",
+  "method": "health.changed",
+  "params": {
+    "state": "ok",
+    "networks": [
+      {
+        "id": "6f1c2b7e-4d0a-4f7b-9a51-2f3c8e1d0b42",
+        "type": "zigbee",
+        "title": "Zigbee network",
+        "state": "stopped",
+        "radios": [
+          { "id": "coordinator", "title": "SMHUB radio 1 (TI CC2652P)", "state": "stopped" }
+        ],
+        "channel": 20,
+        "devices": 23,
+        "pairing": true,
+        "backup": true,
+        "control": true,
+        "setup": ["network", "install_code"]
+      }
+    ]
+  }
+}

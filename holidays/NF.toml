@@ -1,0 +1,152 @@
+# The holidays of Norfolk Island, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Norfolk_Island
+# - https://web.archive.org/web/20250409233237/https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information
+# - https://web.archive.org/web/20220704121150/http://norfolkislander.com/images/2019_08_30_Gazette_No._38.pdf
+# - https://web.archive.org/web/20250710234146/http://www.norfolkislander.com/images/2020_07_31_Gazette_No._35.pdf
+# - https://web.archive.org/web/20250328071352/https://www.nirc.gov.au/files/assets/public/v/1/your-council/documents/nirc-gazettes/2021_07_09_gazette_no_29.pdf
+# - https://web.archive.org/web/20250328071155/https://www.nirc.gov.au/files/assets/public/v/1/your-council/documents/nirc-gazettes/2022_07_21_gazette_no_29.pdf
+# - https://web.archive.org/web/20250328070948/https://www.nirc.gov.au/files/assets/public/v/1/your-council/documents/nirc-gazettes/2023_07_13_gazette_no_40.pdf
+# - https://web.archive.org/web/20250711000525/https://www.nirc.gov.au/files/assets/public/v/1/your-council/documents/nirc-gazettes/2024_07_05_gazette_no_25.pdf
+# - https://web.archive.org/web/20250713192750/https://www.nirc.gov.au/files/assets/public/v/1/your-council/documents/nirc-gazettes/2025/2025-07-11-gazette-no-26.pdf
+
+format = 1
+country = "NF"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250409233237/https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "NF"
+name = { en = "Norfolk Island" }
+since = 2016-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "australia_day"
+rule = "01-26"
+kind = "public"
+name = { en = "Australia Day" }
+
+[[day]]
+id = "foundation_day"
+rule = "03-06"
+kind = "public"
+name = { en = "Foundation Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "anzac_day"
+rule = "04-25"
+kind = "public"
+name = { en = "ANZAC Day" }
+
+[[day]]
+id = "bounty_day"
+rule = "06-08"
+kind = "public"
+name = { en = "Bounty Day" }
+
+[[day]]
+id = "kings_birthday"
+rule = "mon >= 06-11"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2023-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "06-11; if sun,tue,thu,fri,sat then next mon"
+kind = "public"
+name = { en = "Queen's Birthday" }
+until = 2022-12-31
+
+[[day]]
+id = "show_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "Show Day" }
+
+[[day]]
+id = "thanksgiving_day"
+rule = "last wed in nov"
+kind = "public"
+name = { en = "Thanksgiving Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "australia_day_observed"
+rule = "01-28; if sun,wed,thu,fri,sat then none; if tue then -1"
+kind = "public"
+name = { en = "Australia Day (observed)" }
+
+[[day]]
+id = "bounty_day_observed"
+rule = "06-12; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { en = "Bounty Day (observed)" }
+
+[[day]]
+id = "foundation_day_observed"
+rule = "03-07; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Foundation Day (observed)" }
+
+[[day]]
+id = "national_day_of_mourning_for_queen_elizabeth"
+rule = "table"
+dates = { 2022 = "09-22" }
+kind = "public"
+name = { en = "National Day of Mourning for Queen Elizabeth II" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }

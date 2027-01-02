@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "first_home",
+  "name": "Welcome home",
+  "description": "When the first person who lives here comes home after dark, the hall lamp goes on.",
+  "enabled": true,
+  "when": [
+    { "id": "first", "kind": "presence", "who": "anyone", "which": "first", "change": "arrives", "place": "p_home" }
+  ],
+  "if": { "op": "not", "args": [ { "fn": "sun_is_up" } ] },
+  "then": [
+    { "id": "on", "do": "command", "target": { "device": "d_hall_lamp", "part": "main" }, "capability": "onoff", "command": "turn_on" }
+  ]
+}

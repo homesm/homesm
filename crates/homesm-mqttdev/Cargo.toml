@@ -1,0 +1,31 @@
+[package]
+name = "homesm-mqttdev"
+description = "HomeSM: the MQTT devices module (the devices of Zigbee2MQTT bridges, read from each bridge's own list)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit.workspace = true
+homesm-mqtt = { workspace = true, features = ["client"] }
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+bytes.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# The end-to-end test acts as the core (a WebSocket client on the module's endpoint)
+# and as a Zigbee2MQTT bridge on HomeSM's own broker.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+homesm-mqttsm.workspace = true
+
+[lints]
+workspace = true

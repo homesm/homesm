@@ -1,0 +1,181 @@
+# The holidays of St. Vincent & Grenadines, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Vincent_and_the_Grenadines
+# - https://web.archive.org/web/20240225145904/https://www.bosvg.com/wp-content/uploads/2021/10/bosvg_calendar2013-9x12_ver2-2.pdf
+# - https://web.archive.org/web/20250610053913/https://www.bosvg.com/wp-content/uploads/2021/10/BOSVG-Calendar-2014-5th-draft.pdf
+# - https://web.archive.org/web/20240225145904/https://www.bosvg.com/wp-content/uploads/2021/10/BOSVG-Bklet-Calendar-2015_21_11-3.pdf
+# - https://web.archive.org/web/20240225145903/https://www.bosvg.com/wp-content/uploads/2021/10/BOSVG-2016_pgs_sm_fin.pdf
+# - https://web.archive.org/web/20230426000952/https://www.bosvg.com/wp-content/uploads/2022/05/Tent-Calendar.pdf
+# - https://web.archive.org/web/20240225145904/https://www.bosvg.com/wp-content/uploads/2023/03/BOSVG-CALENDAR-TENT_F_REPRINT_TENT-EXCLUDED-FINAL.pdf
+# - https://web.archive.org/web/20250214232128/https://pmoffice.gov.vc/pmoffice/index.php/public-holidays
+# - https://web.archive.org/web/20250607111242/https://www.stvincenttimes.com/august-3rd-and-4th-2020-declared-public-holidays-in-svg/
+# - https://web.archive.org/web/20250513011200/https://www.gov.vc/images/pdf_documents/VINCENTIANS-PREPARE-FOR-MAY-21--SPIRITUAL-BAPTIST-LIBERATION-DAY-NATIONAL-HOLIDAY.pdf
+
+format = 1
+country = "VC"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250214232128/https://pmoffice.gov.vc/pmoffice/index.php/public-holidays"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "VC"
+name = { en = "St Vincent & the Grenadines" }
+since = 1979-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "national_heroes_day"
+rule = "03-14"
+kind = "public"
+name = { en = "National Heroes' Day" }
+
+[[day]]
+id = "national_heroes_day_observed"
+rule = "03-15; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "National Heroes' Day (observed)" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "national_workers_day"
+rule = "05-01"
+kind = "public"
+name = { en = "National Workers' Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "national_spiritual_baptist_day"
+rule = "05-21"
+kind = "public"
+name = { en = "National Spiritual Baptist Day" }
+since = 2025-01-01
+
+[[day]]
+id = "carnival_monday"
+rule = "1st mon in jul"
+dates = { 2013 = "07-08", 2018 = "07-09", 2019 = "07-08", 2020 = false, 2021 = false, 2023 = "07-10", 2024 = "07-08" }
+kind = "public"
+name = { en = "Carnival Monday" }
+
+[[day]]
+id = "carnival_tuesday"
+rule = "tue >= 07-02"
+dates = { 2013 = "07-09", 2018 = "07-10", 2019 = "07-09", 2020 = false, 2021 = false, 2023 = "07-11", 2024 = "07-09" }
+kind = "public"
+name = { en = "Carnival Tuesday" }
+
+[[day]]
+id = "emancipation_day"
+rule = "08-01"
+kind = "public"
+name = { en = "Emancipation Day" }
+
+[[day]]
+id = "emancipation_day_observed"
+rule = "08-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Emancipation Day (observed)" }
+
+[[day]]
+id = "independence_day"
+rule = "10-27"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-27; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "carnival_monday_2"
+rule = "table"
+dates = { 2020 = "08-03", 2021 = "09-06" }
+kind = "public"
+name = { en = "Carnival Monday" }
+
+[[day]]
+id = "carnival_tuesday_2"
+rule = "table"
+dates = { 2020 = "08-04", 2021 = "09-07" }
+kind = "public"
+name = { en = "Carnival Tuesday" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,mon,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "independence_day_observed"
+rule = "10-28; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Independence Day (observed)" }
+
+[[day]]
+id = "national_workers_day_observed"
+rule = "05-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "National Workers' Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "public_health_holiday"
+rule = "table"
+dates = { 2021 = "01-22" }
+kind = "public"
+name = { en = "Public Health Holiday" }
+
+[[day]]
+id = "public_health_holiday_2"
+rule = "table"
+dates = { 2021 = "01-25" }
+kind = "public"
+name = { en = "Public Health Holiday" }

@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "speaker_down_at_quiet_hours",
+  "name": "Speaker down when quiet hours begin",
+  "enabled": true,
+  "when": [
+    { "id": "quiet", "kind": "becomes_true", "expr": { "fn": "quiet_hours" } }
+  ],
+  "if": { "fn": "anyone_home" },
+  "then": [
+    {
+      "id": "down",
+      "do": "command",
+      "target": { "device": "d_speaker", "part": "main" },
+      "capability": "volume",
+      "command": "set_volume",
+      "args": { "volume": { "number": 15, "unit": "percent" } }
+    }
+  ]
+}

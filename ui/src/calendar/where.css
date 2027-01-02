@@ -1,0 +1,18 @@
+/* An event's place and time zone: the Where field's suggestions inside the
+ * sheet, a city's zone found, the zone a place lies in, and the place's small
+ * map. */
+.cal-where { position: relative; display: grid; gap: var(--s-1); }
+.cal-where .field { margin: 0; }
+.cal-where-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); overflow: hidden; }
+.cal-where-head { display: flex; align-items: center; gap: 6px; padding: 4px var(--s-3); background: var(--surface-2); color: var(--text-2); font-size: var(--fs-xs); font-weight: var(--fw-medium); }
+.cal-where-row { display: flex; align-items: center; gap: var(--s-2); inline-size: 100%; min-block-size: var(--tap); padding: 6px var(--s-3); border: 0; border-block-start: 1px solid var(--border); background: none; color: var(--text); font: inherit; text-align: start; cursor: pointer; }
+.cal-where-row:hover, .cal-where-row:focus-visible { background: var(--surface-2); }
+.cal-where-row.is-on { background: var(--accent-soft); }
+.cal-where-row .row-text { flex: 1; }
+.cal-where-icon { display: inline-grid; place-items: center; inline-size: 32px; block-size: 32px; flex: none; border-radius: var(--r-sm); background: var(--surface-3); color: var(--text-2); }
+.cal-in-zone { display: inline-flex; align-items: center; gap: 4px; padding: 0 8px; border-radius: var(--r-full); background: var(--accent-soft); color: var(--accent-text); font-size: var(--fs-sm); justify-self: start; }
+.cal-map .map-view { block-size: 200px; }
+.cal-find { display: grid; justify-items: start; }
+.cal-find .cal-where-list { justify-self: stretch; }
+.cal-zone .field { margin: 0; }
+.cal-map .map-zone { stroke: var(--text-2); stroke-width: 2; stroke-dasharray: 6 5; fill: var(--text-2); fill-opacity: 0.08; }

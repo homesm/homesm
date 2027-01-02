@@ -1,0 +1,16 @@
+{
+  "id": "evt_example_0001",
+  "object": "event",
+  "type": "invoice.paid",
+  "created": 1794009700,
+  "livemode": false,
+  "data": {
+    "object": {
+      "id": "in_example_0001",
+      "object": "invoice",
+      "customer": "cus_example_0001",
+      "subscription": "sub_example_0001",
+      "status": "paid"
+    }
+  }
+}

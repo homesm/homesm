@@ -1,0 +1,34 @@
+{
+  "jsonrpc": "2.0",
+  "method": "inventory.changed",
+  "params": {
+    "cursor": { "session": "c41d07", "seq": 88 },
+    "updated": [
+      {
+        "device": "slzb_08a6f7b81c24",
+        "identifiers": [{ "scheme": "mac", "value": "08:a6:f7:b8:1c:24" }],
+        "maker": "SMLIGHT",
+        "model": "SLZB-06M",
+        "versions": { "software": "v3.3.1" },
+        "firmware_required": {
+          "version": "v3.4.5.dev1",
+          "installed": "v3.3.1"
+        },
+        "kind": "computer",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "slzb-kitchen",
+            "capabilities": [
+              { "capability": "temperature_measurement" },
+              { "capability": "memory", "values": ["total", "usage"] },
+              { "capability": "uptime" },
+              { "capability": "restart" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

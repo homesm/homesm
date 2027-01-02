@@ -1,0 +1,45 @@
+[package]
+name = "homesm-tplink"
+description = "HomeSM: the TP-Link module (Kasa and Tapo plugs, switches, lights and power strips on the home network)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+# KLAP and Tapo's secure passthrough: HTTP/1.1 with the header names written as
+# the devices expect them (title case).
+hyper.workspace = true
+hyper-util.workspace = true
+http-body-util.workspace = true
+bytes.workspace = true
+tracing.workspace = true
+# KLAP: AES-128-CBC (CBC and PKCS#7 written here), SHA-256, SHA-1 and MD5 of the
+# account; the passthrough: AES-128-CBC, base64, SHA-1.
+aes.workspace = true
+sha2.workspace = true
+sha1.workspace = true
+md-5.workspace = true
+base64.workspace = true
+# The passthrough's RSA key, made for each handshake and used for one
+# decryption; TP-Link's discovery on port 20002 sends a public key too.
+getrandom = { workspace = true, features = ["sys_rng"] }
+rsa.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+# The end-to-end tests act as the core: a WebSocket client on the module's endpoint.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+
+[lints]
+workspace = true

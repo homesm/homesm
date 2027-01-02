@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "5e20a1", "seq": 51 },
+    "readings": [
+      { "device": "ai_m4q8zt", "part": "main", "capability": "language_model", "value": "answer", "data": "Yes, until early afternoon: it is mild and breezy, and the light rain comes in about four hours.", "at": 1794470402310, "quality": "fresh", "cause": { "by": "rule", "id": "washing_weather", "parent": "op_run_01JCF4K2" } },
+      { "device": "ai_m4q8zt", "part": "main", "capability": "language_model", "value": "requests_today", "data": 4, "at": 1794470402310, "quality": "fresh", "cause": { "by": "rule", "id": "washing_weather", "parent": "op_run_01JCF4K2" } },
+      { "device": "ai_m4q8zt", "part": "main", "capability": "language_model", "value": "input_tokens_today", "data": 512, "at": 1794470402310, "quality": "fresh", "cause": { "by": "rule", "id": "washing_weather", "parent": "op_run_01JCF4K2" } },
+      { "device": "ai_m4q8zt", "part": "main", "capability": "language_model", "value": "output_tokens_today", "data": 236, "at": 1794470402310, "quality": "fresh", "cause": { "by": "rule", "id": "washing_weather", "parent": "op_run_01JCF4K2" } }
+    ]
+  }
+}

@@ -1,0 +1,688 @@
+# The simulated devices of the public demo's story: four homes, one file.
+# The simulated module reads it (docs/development/simulated-module.md, "The
+# home file"). Every id is used by the story's other files as `sim:<id>`; a
+# label is what the device calls itself and is used once in the whole file.
+# Rooms are suggested for the first home alone: the story places the others.
+format: 1
+seed: 20260917
+place: {latitude: 51.51, longitude: -0.13}
+# The hub's own radio, and a USB radio for the garage, the cellar and the garden.
+zigbee: {radio: smhub, channel: 15}
+zigbee2: {radio: usb, channel: 25}
+bluetooth: [hub_proxy]
+
+# The four households: what a device's id begins with says whose it is, and
+# its type what it is there; plugs and sensors that could be anything say it.
+house:
+  homes:
+    family:
+      roles:
+        kitchen_kettle: kettle
+        amplifier: amplifier
+        desk_plug: desk
+        zigbee_socket: freezer
+        garden_climate: outdoor
+        irrigation: garden_water
+    flat: {prefix: gm_, roles: {gm_kettle: kettle}}
+    cabin: {prefix: cb_}
+    studio: {prefix: st_, roles: {st_desk_1: desk, st_desk_2: desk_two}}
+# What they do by the clock (`times:`) agrees with the days behind them,
+# demo/past.json: the same lamps, blinds and doors at the same moments. What a
+# rule of the story does too comes a minute after the rule, so that the change
+# is the rule's.
+#
+# The cameras' pictures are files below the module's data folder, which the
+# demo fills from demo/pictures/cameras/.
+#
+# A visitor's change to what the household leads stays for four minutes.
+command_holds_s: 240
+
+devices:
+  # ---------------------------------------------------------------- Our house
+  # Living room
+  - {id: living_ceiling, type: white_lamp, label: Living room ceiling lamp, room: Living room, network: zigbee,
+     values: {level.level: {start: 70},
+        onoff.on: {times: [{at: living_lit, to: true},
+        {at: living_unlit, to: false},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - {id: living_strip, type: led_strip, label: TV light strip, room: Living room, network: lan,
+     values: {level.level: {start: 25}, color.color: {start: {rgb: "#8b6cff"}},
+        onoff.on: {times: [{at: "10:20", to: true, on: free+up},
+        {at: tv, to: true},
+        {at: tv_end+00:03, to: false},
+        {at: good_night+00:01, to: false},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - {id: reading_lamp, type: color_lamp, label: Reading lamp, room: Living room, network: zigbee,
+     values: {level.level: {start: 55},
+        onoff.on: {times: [{at: reading_lit, to: true},
+        {at: reading_unlit, to: false},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - id: living_climate
+    type: climate_sensor
+    label: Living room climate
+    room: Living room
+    network: zigbee
+    values:
+      temperature_measurement.temperature: {daily: {min: 20.4, max: 22.3, peak_hour: 18}}
+      humidity_measurement.humidity: {walk: {min: 38, max: 48, step: 0.3}}
+  - {id: living_speaker, type: speaker, label: Living room speaker, room: Living room, network: lan,
+     songs: [{title: Paper boats, artist: The Slow Harbour, album: Low tide letters},
+        {title: Lanterns on the lake, artist: Ida Vell, album: North window},
+        {title: Second coffee, artist: Marble & Pine, album: Sunday rooms},
+        {title: The long way home, artist: The Slow Harbour, album: Low tide letters},
+        {title: Under the lindens, artist: Ida Vell, album: North window},
+        {title: Rain on the skylight, artist: Quiet Orbit, album: Attic hours}],
+     values: {media_playback.state: {times: [{at: breakfast+00:20, to: playing, on: free+up, jitter_min: 6},
+        {at: breakfast+01:15, to: stopped, on: free, jitter_min: 6},
+        {at: dinner+00:37, to: playing, on: "mon,wed,sat", jitter_min: 4},
+        {at: story-00:26, to: stopped, jitter_min: 2},
+        {at: out+00:02, to: stopped, on: empty}]}}}
+  - {id: living_tv, type: tv, label: TV, room: Living room, network: lan,
+     titles: [Family film, Evening news, The mountain railway, Garden rescue]}
+  - {id: living_shutter, type: shutter, label: Living room shutter, room: Living room, network: zigbee,
+     values: {window_covering.position: {times: [{at: wake+00:05, to: 100},
+        {at: "08:30", to: 100},
+        {at: sunset+00:24, to: 0, jitter_min: 5}]}}}
+  - {id: terrace_door, type: contact_sensor, label: Terrace door, room: Living room, network: zigbee,
+     values: {contact.open: {times: [{at: breakfast+00:45, to: true, on: summer+up, jitter_min: 10, for_s: 5700},
+        {at: dinner-01:30, to: true, on: summer+up, jitter_min: 15, for_s: 10200},
+        {at: dinner+00:56, to: true, on: up, jitter_min: 5, for_s: 300},
+        {at: empties-00:08, to: false, jitter_min: 2}]}}}
+  - {id: robot_vacuum, type: robot_vacuum, label: Robot vacuum, room: Living room, network: lan, clean_min: 55,
+     rooms: [Living room, Kitchen, Hall, Office, Guest bathroom],
+     values: {vacuum.state: {times: [{at: "08:47", to: cleaning, on: work+empty, jitter_min: 1}]}}}
+  - {id: living_radar, type: presence_radar, label: Living room presence, room: Living room, network: lan}
+  - id: living_thermostat
+    type: thermostat
+    label: Living room thermostat
+    room: Living room
+    network: zigbee
+    values:
+      thermostat.setpoint: {start: 21.5, times: [{at: wake-00:09, to: 21.5},
+        {at: good_night+00:01, to: 19.5},
+        {at: out+00:02, to: 18.5, on: empty},
+        {at: back+00:01, to: 21.5}]}
+      temperature_measurement.temperature: {start: 21.2}
+      humidity_measurement.humidity: {walk: {min: 38, max: 48, step: 0.3}}
+  - {id: living_purifier, type: air_purifier, label: Air purifier, room: Living room, network: lan, values: {onoff.on: {start: true}, pm25_measurement.pm25: {start: 6}}}
+  - {id: living_remote, type: remote, label: Living room remote, room: Living room, network: zigbee, buttons: 4}
+  # Left on by itself for months: 18 W, day and night.
+  - {id: amplifier, type: plug, label: Amplifier, room: Living room, network: zigbee, power_w: 18, standby_w: 0.3}
+
+  # Kitchen
+  - {id: kitchen_lamp, type: white_lamp, label: Kitchen lamp, room: Kitchen, network: zigbee,
+     values: {level.level: {start: 85},
+        onoff.on: {times: [{at: breakfast-00:12, to: true, on: dark, jitter_min: 3},
+        {at: "sunrise+00:20", to: false, on: work},
+        {at: breakfast+00:40, to: false, on: free, jitter_min: 6},
+        {at: kitchen_lit, to: true},
+        {at: kitchen_unlit, to: false},
+        {at: good_night+00:01, to: false},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - {id: counter_strip, type: led_strip, label: Counter light, room: Kitchen, network: lan,
+     values: {level.level: {start: 60}, color.color: {start: {rgb: "#2fc4c9"}},
+        onoff.on: {times: [{at: breakfast-00:08, to: true, on: work+dark, jitter_min: 3},
+        {at: "sunrise+00:20", to: false, on: work},
+        {at: "11:35", to: true, on: free+up},
+        {at: "14:10", to: false, on: free},
+        {at: counter_lit, to: true},
+        {at: counter_unlit, to: false},
+        {at: good_night+00:01, to: false},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - {id: kitchen_window, type: contact_sensor, label: Kitchen window, room: Kitchen, network: zigbee,
+     values: {contact.open: {times: [{at: dinner+00:12, to: true, on: "mon,tue,thu,fri,sun", jitter_min: 4, for_s: 840}]}}}
+  - {id: kitchen_shutter, type: shutter, label: Kitchen shutter, room: Kitchen, network: zigbee,
+     values: {window_covering.position: {times: [{at: wake+00:05, to: 100},
+        {at: "08:30", to: 100},
+        {at: good_night+00:01, to: 0},
+        {at: "22:50", to: 0, on: empty}]}}}
+  - {id: kitchen_kettle, type: plug, label: Kettle, room: Kitchen, network: zigbee, power_w: 2000, standby_w: 0.3}
+  - {id: coffee_maker, type: coffee_maker, label: Coffee machine, room: Kitchen, network: lan}
+  - {id: fridge, type: fridge, label: Fridge, room: Kitchen, network: lan}
+  - {id: oven, type: oven, label: Oven, room: Kitchen, network: lan}
+  - {id: cooktop, type: cooktop, label: Hob, room: Kitchen, network: lan}
+  - {id: hood, type: hood, label: Cooker hood, room: Kitchen, network: lan}
+  - {id: dishwasher, type: dishwasher, label: Dishwasher, room: Kitchen, network: lan}
+  - {id: kitchen_leak, type: leak_sensor, label: Leak sensor under the sink, room: Kitchen, network: zigbee}
+  - {id: kitchen_radio, type: radio, label: Kitchen radio, room: Kitchen, network: service}
+  - id: kitchen_climate
+    type: climate_sensor
+    label: Kitchen climate
+    room: Kitchen
+    network: bluetooth
+    values:
+      temperature_measurement.temperature: {daily: {min: 20, max: 22.8, peak_hour: 19}}
+      humidity_measurement.humidity: {walk: {min: 40, max: 56, step: 0.6}}
+
+  # Hall
+  - {id: hall_lamp, type: white_lamp, label: Hall lamp, room: Hall, network: zigbee, firmware: {version: 1.2.3, update: 1.3.0},
+     values: {level.level: {start: 70},
+        onoff.on: {times: [{at: wake+00:20, to: true, on: dark, jitter_min: 3, for_s: 240},
+        {at: out-00:01, to: true, on: dark, for_s: 270},
+        {at: back, to: true, on: dark, for_s: 210},
+        {at: dinner+00:40, to: true, on: dark, jitter_min: 5, for_s: 240},
+        {at: tv_end+00:03, to: true, jitter_min: 2, for_s: 300}]}}}
+  - {id: hall_motion, type: motion_sensor, label: Hall motion sensor, room: Hall, network: zigbee,
+     values: {illuminance_measurement.illuminance: {sun: {max: 160}},
+        occupancy.occupied: {times: [{at: wake+00:20, to: true, jitter_min: 3, for_s: 80},
+        {at: out-00:02, to: true, for_s: 135},
+        {at: back, to: true, for_s: 150},
+        {at: cleans+00:09, to: true, for_s: 100},
+        {at: cleans+00:47, to: true, for_s: 140},
+        {at: cleans+01:38, to: true, for_s: 90},
+        {at: cleans+02:41, to: true, for_s: 120},
+        {at: "15:10", to: true, on: up, jitter_min: 15, for_s: 75},
+        {at: "17:35", to: true, on: up, jitter_min: 20, for_s: 75},
+        {at: dinner+00:40, to: true, jitter_min: 5, for_s: 80},
+        {at: tv_end+00:03, to: true, jitter_min: 2, for_s: 80},
+        {at: good_night-00:04, to: true, for_s: 90}]}}}
+  - {id: hall_smoke, type: smoke_alarm, label: Hall smoke alarm, room: Hall, network: zigbee}
+  - {id: front_door, type: contact_sensor, label: Front door, room: Hall, network: zigbee,
+     values: {contact.open: {times: &door [{at: out, to: true, for_s: 24},
+        {at: back, to: true, for_s: 31}]}}}
+  - {id: front_door_lock, type: door_lock, label: Front door lock, room: Hall, network: zigbee,
+     values: {lock.state: {times: &lock [{at: out-00:01, to: unlocked, for_s: 110},
+        {at: back, to: unlocked, for_s: 60},
+        {at: cleans, to: unlocked},
+        {at: cleaned+00:01, to: locked}]}}}
+  - {id: doorbell, type: doorbell, label: Doorbell, room: Hall, network: lan,
+     pictures: {day: cameras/doorbell.jpg, night: cameras/doorbell_night.jpg, winter_day: cameras/doorbell_winter.jpg, winter_night: cameras/doorbell_winter_night.jpg},
+     occasions: {doorbell_grandma: {day: cameras/doorbell_grandma.jpg, winter_day: cameras/doorbell_grandma_winter.jpg, winter_night: cameras/doorbell_grandma_winter_night.jpg, visit: vera}},
+     values: {camera.motion: {times: &passes [{at: out-00:01, to: true, for_s: 70}, {at: back-00:01, to: true, for_s: 90}]},
+        camera.person: {times: *passes}}}
+  - {id: alarm, type: alarm_panel, label: Alarm, room: Hall, network: lan,
+     values: {alarm_panel.state: {times: [{at: empties+00:02, to: armed_away},
+        {at: back, to: disarmed},
+        {at: cleaned+00:07, to: armed_away},
+        {at: good_night+00:02, to: armed_night},
+        {at: wake-00:02, to: disarmed}]}}}
+  - {id: siren, type: siren, label: Siren, room: Hall, network: zigbee}
+  - {id: hall_switch, type: wall_switch, label: Hall switch, room: Hall, network: zigbee}
+
+  # Guest bathroom
+  - {id: guest_lamp, type: dimmable_lamp, label: Guest bathroom lamp, room: Guest bathroom, network: zigbee,
+     values: {level.level: {start: 65},
+        onoff.on: {times: [{at: breakfast+00:22, to: true, on: dark, jitter_min: 5, for_s: 240},
+        {at: dinner-00:08, to: true, on: dark, jitter_min: 3, for_s: 180}]}}}
+  - {id: guest_leak, type: leak_sensor, label: Guest bathroom leak sensor, room: Guest bathroom, network: zigbee2}
+
+  # Office
+  - {id: desk_lamp, type: color_lamp, label: Desk lamp, room: Office, network: zigbee,
+     values: {level.level: {start: 80},
+        onoff.on: {times: [{at: desk_lit, to: true},
+        {at: desk_unlit, to: false}]}}}
+  - id: office_climate
+    type: air_quality_sensor
+    label: Office air
+    room: Office
+    network: zigbee
+    values:
+      temperature_measurement.temperature: {daily: {min: 19.8, max: 21.9, peak_hour: 14}}
+  - {id: office_blind, type: blind, label: Office blind, room: Office, network: zigbee,
+     values: {window_covering.position: {times: [{at: breakfast+03:00, to: 35, on: summer, jitter_min: 12},
+        {at: home+00:30, to: 100, jitter_min: 8},
+        {at: "19:00", to: 100}]}}}
+  - {id: printer, type: printer, label: Printer, room: Office, network: lan,
+     values: {printer.state: {times: [{at: "10:40", to: printing, on: work, jitter_min: 25, for_s: 150},
+        {at: "15:15", to: printing, on: "work,sat", jitter_min: 30, for_s: 90}]}}}
+  - {id: router, type: router, label: Router, room: Office, network: lan}
+  - {id: office_ap, type: access_point, label: Wi-Fi access point, room: Office, network: lan}
+  - {id: nas, type: nas, label: NAS, room: Office, network: lan}
+  - {id: media_server, type: media_server, label: Family media, room: Office, network: lan}
+  - {id: ups, type: ups, label: UPS, room: Office, network: lan}
+  - {id: dns_filter, type: dns_filter, label: Ad and tracker filter, room: Office, network: lan, values: {onoff.on: {start: true}}}
+  - {id: speed_test, type: speed_test, label: Internet speed, room: Office, network: service}
+  - {id: desk_plug, type: plug, label: Desk and screens, room: Office, network: zigbee, power_w: 85, standby_w: 1.2}
+
+  # Garage
+  - {id: garage_lamp, type: white_lamp, label: Garage lamp, room: Garage, network: matter,
+     values: {level.level: {start: 90},
+        onoff.on: {times: [{at: car_out-00:03, to: true, on: dark, for_s: 480},
+        {at: car_back-00:01, to: true, on: dark, for_s: 420}]}}}
+  - {id: garage_door, type: garage_door, label: Garage door, room: Garage, network: zigbee2,
+     values: {window_covering.position: {times: [{at: car_out-00:01, to: 100},
+        {at: car_out+00:02, to: 0},
+        {at: car_back-00:01, to: 100},
+        {at: car_back+00:02, to: 0}]}}}
+  - {id: garage_motion, type: motion_sensor, label: Garage motion sensor, room: Garage, network: zigbee2,
+     values: {illuminance_measurement.illuminance: {sun: {max: 35}},
+        occupancy.occupied: {times: [{at: car_out-00:03, to: true, for_s: 240},
+        {at: car_back, to: true, for_s: 260}]}}}
+  - {id: ev_charger, type: ev_charger, label: Car charger, room: Garage, network: lan}
+  - {id: car, type: car, label: Family car, room: Garage, network: service}
+  - {id: garage_smoke, type: smoke_alarm, label: Garage smoke alarm, room: Garage, network: thread}
+
+  # Laundry
+  - {id: washer, type: washer, label: Washing machine, room: Laundry, network: lan}
+  - {id: dryer, type: dryer, label: Tumble dryer, room: Laundry, network: lan}
+  - {id: laundry_leak, type: leak_sensor, label: Leak sensor by the washing machine, room: Laundry, network: zigbee2}
+  - {id: washer_valve, type: water_valve, label: Washing machine valve, room: Laundry, network: zigbee2}
+  - {id: laundry_dehumidifier, type: dehumidifier, label: Dehumidifier, room: Laundry, network: lan, power_w: 260}
+  - {id: laundry_lamp, type: dimmable_lamp, label: Laundry lamp, room: Laundry, network: zigbee2,
+     values: {level.level: {start: 90},
+        onoff.on: {times: [{at: washer-00:07, to: true, on: up, jitter_min: 1, for_s: 900},
+        {at: dryer-00:05, to: true, on: up, jitter_min: 1, for_s: 660}]}}}
+  - id: laundry_climate
+    type: climate_sensor
+    label: Laundry climate
+    room: Laundry
+    network: zigbee2
+    values:
+      temperature_measurement.temperature: {daily: {min: 16.2, max: 18, peak_hour: 15}, report_s: 120}
+      humidity_measurement.humidity: {walk: {min: 52, max: 66, step: 0.4}, report_s: 120}
+
+  # Technical room
+  - {id: grid_meter, type: grid_meter, label: Grid meter, room: Technical room, network: lan}
+  - {id: solar_inverter, type: solar_inverter, label: Solar roof, room: Technical room, network: lan}
+  - {id: home_battery, type: home_battery, label: Home battery, room: Technical room, network: lan}
+  - {id: heat_pump, type: heat_pump, label: Heat pump, room: Technical room, network: lan}
+  - {id: heat_meter, type: heat_meter, label: Heat meter, room: Technical room, network: lan}
+  - {id: water_meter, type: water_meter, label: Water meter, room: Technical room, network: lan}
+  - {id: main_valve, type: water_valve, label: Main water valve, room: Technical room, network: zigbee2}
+  - {id: water_heater, type: water_heater, label: Hot water, room: Technical room, network: lan, power_w: 2000}
+  - {id: technical_lamp, type: dimmable_lamp, label: Technical room lamp, room: Technical room, network: zigbee2, values: {level.level: {start: 80}}}
+  - {id: zigbee_socket, type: plug, label: Freezer, room: Technical room, network: zigbee2, power_w: 48, standby_w: 0.3}
+
+  # Bedroom
+  - {id: left_bedside, type: color_lamp, label: Eva's bedside lamp, room: Bedroom, network: zigbee,
+     values: {level.level: {start: 45},
+        onoff.on: {times: [{at: wake-00:17, to: true, on: work},
+        {at: wake+00:12, to: false, jitter_min: 3},
+        {at: good_night-00:16, to: true, jitter_min: 3},
+        {at: good_night+00:01, to: false}]}}}
+  - {id: right_bedside, type: color_lamp, label: Mark's bedside lamp, room: Bedroom, network: zigbee,
+     values: {level.level: {start: 35},
+        onoff.on: {times: [{at: wake-00:17, to: true, on: work},
+        {at: wake+00:05, to: false, jitter_min: 2},
+        {at: good_night-00:12, to: true, jitter_min: 3},
+        {at: good_night+00:01, to: false}]}}}
+  - {id: bedroom_curtains, type: curtain, label: Bedroom curtains, room: Bedroom, network: zigbee,
+     values: {window_covering.position: {times: [{at: wake+00:01, to: 100},
+        {at: "09:00", to: 100},
+        {at: good_night-00:20, to: 0, jitter_min: 4},
+        {at: "22:50", to: 0, on: empty}]}}}
+  - {id: bedroom_radiator, type: radiator_valve, label: Bedroom radiator, room: Bedroom, network: zigbee, values: {thermostat.setpoint: {start: 19}, temperature_measurement.temperature: {start: 18.8}}}
+  - id: bedroom_air
+    senses: asleep
+    type: air_quality_sensor
+    label: Bedroom air
+    room: Bedroom
+    network: zigbee
+    values:
+      temperature_measurement.temperature: {daily: {min: 18.1, max: 19.6, peak_hour: 20}}
+  - {id: bedside_remote, type: remote, label: Bedside remote, room: Bedroom, network: zigbee}
+  - {id: bedroom_speaker, type: speaker, label: Bedroom speaker, room: Bedroom, network: lan}
+  - {id: bedroom_window, type: contact_sensor, label: Bedroom window, room: Bedroom, network: zigbee,
+     values: {contact.open: {times: [{at: wake+00:16, to: true, jitter_min: 4, for_s: 1080}]}}}
+
+  # Children's room
+  - {id: night_light, type: color_lamp, label: Night light, room: Children's room, network: zigbee,
+     values: {level.level: {start: 8},
+        onoff.on: {times: [{at: story+00:02, to: true},
+        {at: tv-00:12, to: true, on: fri},
+        {at: wake+00:05, to: false},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - {id: kids_lamp, type: color_lamp, label: Children's lamp, room: Children's room, network: zigbee,
+     values: {level.level: {start: 75}, color.color: {start: {rgb: "#ff7eb6"}},
+        onoff.on: {times: [{at: wake+00:04, to: true, on: no_school+dark, jitter_min: 2, for_s: 600},
+        {at: wake+00:10, to: true, on: school, for_s: 480},
+        {at: "10:05", to: true, on: free+up},
+        {at: "15:30", to: false, on: free},
+        {at: children_lit, to: true},
+        {at: children_unlit, to: false},
+        {at: story-00:12, to: true, jitter_min: 3},
+        {at: story+00:22, to: false, jitter_min: 3},
+        {at: tv_end+00:02, to: true, on: fri, for_s: 360},
+        {at: out+00:02, to: false, on: empty}]}}}
+  - {id: kids_shutter, type: shutter, label: Children's room shutter, room: Children's room, network: zigbee,
+     values: {window_covering.position: {times: [{at: wake+00:07, to: 100},
+        {at: "08:40", to: 100},
+        {at: story-00:01, to: 0},
+        {at: tv_end+00:04, to: 0, on: fri},
+        {at: "21:30", to: 0, on: "sun,mon,tue,wed,thu,sat"}]}}}
+  - id: kids_climate
+    type: climate_sensor
+    label: Children's room climate
+    room: Children's room
+    network: bluetooth
+    values:
+      temperature_measurement.temperature: {daily: {min: 19.6, max: 21.4, peak_hour: 18}}
+      humidity_measurement.humidity: {walk: {min: 42, max: 54, step: 0.3}}
+  - {id: kids_radiator, type: radiator_valve, label: Children's room radiator, room: Children's room, network: zigbee, values: {thermostat.setpoint: {start: 20.5}, temperature_measurement.temperature: {start: 20.3}}}
+  - {id: kids_speaker, type: speaker, label: Children's speaker, room: Children's room, network: lan,
+     songs: [{title: The dinosaur who could not sleep, artist: Aunt Clover, album: Stories for small lamps},
+        {title: A pony on the moon, artist: Aunt Clover, album: Stories for small lamps},
+        {title: The snail's night train, artist: Aunt Clover, album: Stories for small lamps}],
+     values: {media_playback.state: {times: [{at: story+00:03, to: playing},
+        {at: story+00:34, to: stopped}]}}}
+  - {id: kids_window, type: contact_sensor, label: Children's room window, room: Children's room, network: zigbee,
+     values: {contact.open: {times: [{at: wake+00:15, to: true, jitter_min: 3, for_s: 960}]}}}
+  - {id: dino_button, type: remote, label: Dinosaur button, room: Children's room, network: zigbee, buttons: 1}
+
+  # Landing
+  - {id: landing_lamp, type: white_lamp, label: Landing lamp, room: Landing, network: zigbee,
+     values: {level.level: {start: 40},
+        onoff.on: {times: [{at: wake+00:02, to: true, on: dark, for_s: 1200},
+        {at: story-00:24, to: true, on: dark, jitter_min: 2, for_s: 1620},
+        {at: good_night-00:27, to: true, for_s: 1680}]}}}
+  - {id: landing_motion, type: motion_sensor, label: Landing motion sensor, room: Landing, network: zigbee,
+     values: {illuminance_measurement.illuminance: {sun: {max: 210}},
+        occupancy.occupied: {times: [{at: wake+00:03, to: true, for_s: 90},
+        {at: wake+00:18, to: true, jitter_min: 2, for_s: 90},
+        {at: wake+00:32, to: true, jitter_min: 2, for_s: 70},
+        {at: "17:05", to: true, on: up, jitter_min: 25, for_s: 70},
+        {at: cleans+00:55, to: true, for_s: 80},
+        {at: cleans+01:52, to: true, for_s: 90},
+        {at: story-00:24, to: true, jitter_min: 2, for_s: 85},
+        {at: story-00:06, to: true, for_s: 85},
+        {at: story+00:22, to: true, jitter_min: 3, for_s: 85},
+        {at: good_night-00:27, to: true, for_s: 90},
+        {at: good_night-00:12, to: true, for_s: 90}]}}}
+  - {id: first_smoke, type: smoke_alarm, label: Upstairs smoke alarm, room: Landing, network: zigbee}
+
+  # Bathroom
+  - {id: bathroom_lamp, type: dimmable_lamp, label: Bathroom lamp, room: Bathroom, network: zigbee,
+     values: {level.level: {start: 80},
+        onoff.on: {times: [{at: wake+00:03, to: true, on: dark, jitter_min: 2, for_s: 1560},
+        {at: story-00:22, to: true, on: dark, jitter_min: 2, for_s: 1080},
+        {at: good_night-00:27, to: true, jitter_min: 2, for_s: 780}]}}}
+  - id: bathroom_climate
+    type: climate_sensor
+    label: Bathroom climate
+    room: Bathroom
+    network: zigbee
+    values:
+      temperature_measurement.temperature: {daily: {min: 21.2, max: 23.6, peak_hour: 8}}
+      humidity_measurement.humidity: {walk: {min: 48, max: 72, step: 1.2}}
+  - {id: bathroom_motion, type: motion_sensor, label: Bathroom motion sensor, room: Bathroom, network: zigbee,
+     values: {occupancy.occupied: {times: [{at: wake+00:03, to: true, jitter_min: 2, for_s: 1560},
+        {at: "10:40", to: true, on: "mon+up,wed+up,fri+up,sat+up", jitter_min: 50, for_s: 240},
+        {at: cleans+00:58, to: true, for_s: 780},
+        {at: "17:20", to: true, on: up, jitter_min: 25, for_s: 120},
+        {at: story-00:21, to: true, jitter_min: 2, for_s: 960},
+        {at: good_night-00:26, to: true, jitter_min: 2, for_s: 660}]}}}
+  - {id: bathroom_fan, type: ceiling_fan, label: Bathroom fan, room: Bathroom, network: zigbee,
+     values: {onoff.on: {times: [{at: wake+00:08, to: true, for_s: 1500},
+        {at: story-00:20, to: true, for_s: 1800}]}}}
+  - {id: skylight_blind, type: blind, label: Skylight blind, room: Bathroom, network: zigbee,
+     values: {window_covering.position: {times: [{at: wake+00:02, to: 100},
+        {at: "08:30", to: 100},
+        {at: sunset+00:20, to: 0, jitter_min: 4}]}}}
+  - {id: bathroom_radiator, type: radiator_valve, label: Bathroom radiator, room: Bathroom, network: zigbee, values: {thermostat.setpoint: {start: 22.5}, temperature_measurement.temperature: {start: 22.3}}}
+  - {id: towel_heater, type: plug, label: Towel heater, room: Bathroom, network: zigbee, power_w: 300, standby_w: 0.3}
+  - {id: bathroom_leak, type: leak_sensor, label: Bathroom leak sensor, room: Bathroom, network: zigbee}
+
+  # Terrace
+  - {id: terrace_lamp, type: color_lamp, label: Terrace lamp, room: Terrace, network: zigbee2,
+     values: {level.level: {start: 50},
+        onoff.on: {times: [{at: sunset+00:10, to: true, on: "summer+wed+up,summer+fri+up,summer+sat+up", jitter_min: 8},
+        {at: good_night-00:35, to: false, jitter_min: 8},
+        {at: good_night+00:01, to: false}]}}}
+  - {id: awning, type: curtain, label: Awning, room: Terrace, network: zigbee2, values: {window_covering.position: {start: 0, times: [{at: "12:30", to: 80, on: summer+up+dry, jitter_min: 15},
+        {at: "17:40", to: 0, jitter_min: 15}]}}}
+  - {id: terrace_speaker, type: speaker, label: Terrace speaker, room: Terrace, network: lan}
+  - {id: garden_camera, type: camera, label: Garden camera, room: Terrace, network: lan,
+     pictures: {day: cameras/garden.jpg, night: cameras/garden_night.jpg, winter_day: cameras/garden_winter.jpg, winter_night: cameras/garden_winter_night.jpg},
+     values: {camera.motion: {motion: {per_hour: 0.8}}}}
+
+  # Front garden
+  - {id: letterbox, type: contact_sensor, label: Letterbox, room: Front garden, network: zigbee2,
+     values: {contact.open: {times: [{at: "11:12", to: true, on: "work,sat", jitter_min: 25, for_s: 15},
+        {at: home+00:06, to: true, on: work, jitter_min: 3, for_s: 20}]}}}
+  - {id: porch_lamp, type: dimmable_lamp, label: Porch lamp, room: Front garden, network: zigbee2,
+     # As the rule porch_dusk has it: this says what it is when the home opens.
+     values: {level.level: {start: 35},
+        onoff.on: {times: [{at: sunset+00:10, to: true},
+        {at: good_night+00:01, to: false},
+        {at: "23:00", to: false}]}}}
+  - {id: front_camera, type: camera, label: Front camera, room: Front garden, network: lan,
+     pictures: {day: cameras/front.jpg, night: cameras/front_night.jpg, winter_day: cameras/front_winter.jpg, winter_night: cameras/front_winter_night.jpg},
+     occasions: {front_parcel: {day: cameras/front_parcel.jpg, winter_day: cameras/front_winter_parcel.jpg}},
+     values: {camera.motion: {times: *passes}, camera.person: {times: *passes}}}
+  - {id: gate, type: gate, label: Garden gate, room: Front garden, network: zigbee2,
+     values: {window_covering.position: {times: [{at: car_out-00:01, to: 100},
+        {at: car_out+00:02, to: 0},
+        {at: car_back-00:01, to: 100},
+        {at: car_back+00:02, to: 0}]}}}
+  - {id: irrigation, type: water_valve, label: Garden watering, room: Front garden, network: zigbee2}
+  - id: garden_climate
+    type: climate_sensor
+    label: Garden
+    room: Front garden
+    network: zigbee2
+
+  # The whole home, and what people carry
+  - {id: weather, type: weather, label: Weather, network: service}
+  - {id: solar_forecast, type: solar_forecast, label: Solar forecast, network: service}
+  - {id: power_grid, type: power_grid, label: Electricity grid, network: service}
+  - {id: energy_price, type: electricity_price, label: Electricity price, network: service}
+  - {id: eva_phone, type: phone, label: Eva's phone, network: lan,
+     who: eva}
+  - {id: mark_phone, type: phone, label: Mark's phone, network: lan,
+     who: mark}
+  - {id: mia_tag, type: tag, label: Mia's school bag, network: bluetooth,
+     who: mia}
+  - {id: leo_tag, type: tag, label: Leo's school bag, network: bluetooth,
+     who: leo}
+  - {id: cat_tag, type: tag, label: Miso the cat, network: bluetooth,
+     values: {presence.present: {times: [{at: "09:10", to: false, on: "mon,tue,wed,fri,sat,sun", jitter_min: 50, for_s: 9600},
+        {at: "20:40", to: false, on: "mon,wed,fri", jitter_min: 25, for_s: 4200}]}}}
+  - {id: car_tracker, type: tracker, label: Car, network: service,
+     who: car}
+  - {id: mia_watch, type: tracker, label: Mia's watch, network: service,
+     who: mia}
+  - {id: leo_watch, type: tracker, label: Leo's watch, network: service,
+     who: leo}
+  - {id: family_channel, type: message_channel, label: Messages to phones, network: service}
+  # What the rule Good morning asks for the kitchen panel, at most 30 words;
+  # what the day holds is the calendar's to say.
+  - id: assistant
+    type: ai_model
+    label: Home assistant model
+    network: service
+    replies:
+      - asked: [kitchen panel, today]
+        say:
+          - "Good morning, everyone! Today brings {weather} and about {high}. Breakfast first, everything else after."
+          - "A new day begins in this kitchen. Outside: {weather}, between {low} and {high}. Be kind to each other, and to the toaster."
+          - "Look out of the window: {weather} today. It gets to about {high}. Dress for that, and smile for the rest."
+          - "Good morning! There is time for one more slice of toast. Expect {weather}, and about {high} when it is warmest."
+          - "Today has room for something nice. We get {weather} and about {high}. Tell each other tonight what the best bit was."
+          - "Shoes by the door, bottles filled, and a hug for everyone. Outside: {weather}, from {low} to {high}."
+          - "The house is awake, and so are you. Well done! Expect {weather} today, and about {high}."
+          - "Three good things for today: eat well, laugh before noon, help someone. The sky adds {weather} and about {high}."
+          - "Good morning! The first cup is for whoever got up first. We get {weather} today, between {low} and {high}."
+          - "Somebody will make this day a little better, and it may be you. Outside: {weather}, about {high}."
+      - say:
+          - "I am the model of a demo home, and my answers are written beforehand. In your own home, the model you choose answers here."
+          - "A good question for a real model. This is a demo home, so I only have a few prepared answers."
+  - {id: voice, type: voice, label: Voice, network: service}
+
+  # ---------------------------------------------------------------- Grandma's flat
+  # Living room
+  - {id: gm_ceiling, type: white_lamp, label: Grandma's ceiling lamp, network: matter,
+     values: {level.level: {start: 70},
+        onoff.on: {times: [{at: wake+00:04, to: true, on: dark, jitter_min: 3},
+        {at: sunrise+00:30, to: false},
+        {at: breakfast+00:45, to: false, jitter_min: 6},
+        {at: living_lit, to: true},
+        {at: living_unlit, to: false},
+        {at: good_night, to: false},
+        {at: out+00:01, to: false, on: empty}]}}}
+  - {id: gm_reading, type: color_lamp, label: Grandma's reading lamp, network: matter,
+     values: {level.level: {start: 45},
+        onoff.on: {times: [{at: reading_lit, to: true},
+        {at: reading_unlit, to: false},
+        {at: out+00:01, to: false, on: empty}]}}}
+  - id: gm_climate
+    type: climate_sensor
+    label: Grandma's living room climate
+    network: thread
+    values:
+      temperature_measurement.temperature: {daily: {min: 21.6, max: 23.2, peak_hour: 17}, report_s: 120}
+      humidity_measurement.humidity: {walk: {min: 40, max: 50, step: 0.3}, report_s: 120}
+  - {id: gm_radiator, type: radiator_valve, label: Grandma's radiator, network: thread, values: {thermostat.setpoint: {start: 22.5}, temperature_measurement.temperature: {start: 22.4}}}
+  - {id: gm_radar, type: presence_radar, label: Grandma's living room presence, network: lan}
+  - {id: gm_tv, type: tv, label: Grandma's TV, network: lan,
+     titles: [Quiz at eight, Evening news, The mountain railway, Garden rescue]}
+  - {id: gm_door, type: contact_sensor, label: Balcony door, network: thread,
+     values: {contact.open: {times: [{at: breakfast+00:50, to: true, on: up, jitter_min: 8, for_s: 720},
+        {at: noon+00:55, to: true, on: summer+up, jitter_min: 8, for_s: 8100},
+        {at: empties-00:08, to: false, jitter_min: 2}]}}}
+  # Kitchen
+  - {id: gm_kettle, type: plug, label: Grandma's kettle, network: matter, power_w: 1800, standby_w: 0.3}
+  - {id: gm_cooktop, type: cooktop, label: Grandma's hob, network: lan}
+  - {id: gm_leak, type: leak_sensor, label: Grandma's sink leak sensor, network: thread}
+  - {id: gm_smoke, type: smoke_alarm, label: Grandma's smoke alarm, network: thread}
+  # Bedroom
+  - {id: gm_night_light, type: dimmable_lamp, label: Grandma's night light, network: matter, values: {onoff.on: {times: [{at: good_night-00:10, to: true, jitter_min: 3},
+        {at: wake+00:08, to: false, jitter_min: 3}]}, level.level: {start: 15}}}
+  - {id: gm_motion, type: motion_sensor, label: Grandma's bedroom motion sensor, network: thread,
+     values: {illuminance_measurement.illuminance: {sun: {max: 180}},
+        occupancy.occupied: {times: [{at: wake, to: true, for_s: 180},
+        {at: "03:20", to: true, jitter_min: 50, for_s: 70},
+        {at: "14:10", to: true, on: up, jitter_min: 20, for_s: 90},
+        {at: good_night-00:12, to: true, for_s: 420}]}}}
+  - {id: gm_blind, type: blind, label: Grandma's blind, network: matter,
+     values: {window_covering.position: {times: [{at: wake+00:09, to: 100, jitter_min: 3},
+        {at: "08:45", to: 100},
+        {at: sunset+00:25, to: 0, jitter_min: 6}]}}}
+  # Bathroom
+  - id: gm_bath_climate
+    type: climate_sensor
+    label: Grandma's bathroom climate
+    network: thread
+    values:
+      temperature_measurement.temperature: {daily: {min: 22, max: 24, peak_hour: 8}, report_s: 120}
+      humidity_measurement.humidity: {walk: {min: 45, max: 66, step: 1}, report_s: 120}
+  - {id: gm_bath_leak, type: leak_sensor, label: Grandma's bathroom leak sensor, network: thread}
+  # Hall
+  - {id: gm_front_door, type: contact_sensor, label: Grandma's front door, network: thread,
+     values: {contact.open: {times: *door}}}
+  - {id: gm_lock, type: door_lock, label: Grandma's door lock, network: thread,
+     values: {lock.state: {times: *lock}}}
+  - {id: gm_button, type: remote, label: Call Eva, network: thread, buttons: 1}
+
+  # ---------------------------------------------------------------- Cabin by the lake
+  # Main room
+  - {id: cb_lamp, type: white_lamp, label: Cabin ceiling lamp, network: zwave,
+     values: {level.level: {start: 80},
+        onoff.on: {times: [{at: breakfast-00:20, to: true, on: dark, jitter_min: 5},
+        {at: sunrise+00:30, to: false},
+        {at: breakfast+00:30, to: false, jitter_min: 6},
+        {at: living_lit, to: true},
+        {at: living_unlit, to: false},
+        {at: out, to: false, on: empty}]}}}
+  - {id: cb_strip, type: led_strip, label: Shelf light, network: lan,
+     values: {level.level: {start: 50},
+        onoff.on: {times: [{at: dinner-00:40, to: true, on: up, jitter_min: 8},
+        {at: good_night-00:05, to: false, jitter_min: 3},
+        {at: out, to: false, on: empty}]}}}
+  - id: cb_climate
+    type: climate_sensor
+    label: Cabin climate
+    network: zwave
+    values:
+      humidity_measurement.humidity: {walk: {min: 55, max: 68, step: 0.4}, report_s: 300}
+  - {id: cb_heater, type: thermostat, label: Cabin heater, network: zwave,
+     values: {thermostat.setpoint: {start: 8, times: [{at: back-05:00, to: 20.5},
+        {at: back, to: 20.5},
+        {at: out, to: 8, on: empty}]},
+        humidity_measurement.humidity: {walk: {min: 55, max: 68, step: 0.4}, report_s: 300}}}
+  - {id: cb_stove, type: smoke_alarm, label: Smoke alarm by the stove, network: zwave}
+  - {id: cb_window, type: contact_sensor, label: Cabin window, network: zwave,
+     values: {contact.open: {times: [{at: wake+00:35, to: true, on: up, jitter_min: 6, for_s: 900}]}}}
+  - {id: cb_speaker, type: speaker, label: Cabin speaker, network: lan,
+     songs: [{title: Snow on the jetty, artist: Quiet Orbit, album: Attic hours},
+        {title: Paper boats, artist: The Slow Harbour, album: Low tide letters},
+        {title: Wood smoke, artist: Marble & Pine, album: Sunday rooms}],
+     values: {media_playback.state: {times: [{at: dinner+00:35, to: playing, on: up, jitter_min: 8},
+        {at: good_night-00:30, to: stopped, jitter_min: 8},
+        {at: out, to: stopped, on: empty}]}}}
+  # Bedroom
+  - {id: cb_bed_lamp, type: dimmable_lamp, label: Cabin bedroom lamp, network: zwave,
+     values: {level.level: {start: 40},
+        onoff.on: {times: [{at: good_night-00:10, to: true, jitter_min: 4, for_s: 2100}]}}}
+  - id: cb_bed_climate
+    type: climate_sensor
+    label: Cabin bedroom climate
+    network: zwave
+    values:
+      humidity_measurement.humidity: {walk: {min: 58, max: 72, step: 0.4}, report_s: 300}
+  - {id: cb_radiator, type: radiator_valve, label: Cabin bedroom radiator, network: zwave,
+     values: {thermostat.setpoint: {start: 7, times: [{at: back-05:00, to: 18},
+        {at: back, to: 18},
+        {at: out, to: 7, on: empty}]}}}
+  # Porch
+  - {id: cb_porch_lamp, type: dimmable_lamp, label: Cabin porch lamp, network: zwave,
+     values: {level.level: {start: 60},
+        onoff.on: {times: [{at: back-00:02, to: true, on: dark, for_s: 840},
+        {at: out-00:02, to: true, on: dark, for_s: 840}]}}}
+  - {id: cb_lock, type: door_lock, label: Cabin lock, network: zwave,
+     values: {lock.state: {times: [{at: out-00:12, to: unlocked, for_s: 780},
+        {at: back, to: unlocked, for_s: 1200}]}}}
+  - {id: cb_door, type: contact_sensor, label: Cabin door, network: zwave,
+     values: {contact.open: {times: [{at: out, to: true, for_s: 45},
+        {at: back, to: true, for_s: 240},
+        {at: breakfast+01:18, to: true, on: up, jitter_min: 8, for_s: 200}]}}}
+  - {id: cb_camera, type: camera, label: Lake camera, network: lan, values: {camera.motion: {motion: {per_hour: 0.5}}},
+     pictures: {day: cameras/lake.jpg, night: cameras/lake_night.jpg, winter_day: cameras/lake_snow.jpg, winter_night: cameras/lake_snow_night.jpg}}
+  - {id: cb_motion, type: motion_sensor, label: Cabin porch motion sensor, network: zwave,
+     values: {occupancy.occupied: {times: [{at: back-00:01, to: true, for_s: 360},
+        {at: out-00:01, to: true, for_s: 360}]}}}
+  # The whole cabin
+  - {id: cb_leak, type: leak_sensor, label: Cabin leak sensor, network: zwave}
+  - {id: cb_valve, type: water_valve, label: Cabin water valve, network: zwave,
+     values: {valve.level: {start: 0, times: [{at: back, to: 100},
+        {at: out, to: 0, on: empty}]},
+        valve.state: {start: closed}}}
+  - {id: cb_weather, type: weather, label: Weather at the lake, network: service}
+  - {id: cb_meter, type: home_meter, label: Cabin electricity, network: lan}
+
+  # ---------------------------------------------------------------- Studio
+  # Work room
+  - {id: st_ceiling, type: white_lamp, label: Studio ceiling light, network: matter,
+     values: {level.level: {start: 85},
+        onoff.on: {times: [{at: wake, to: true},
+        {at: good_night, to: false}]}}}
+  - {id: st_desk_1, type: plug, label: Eva's desk, network: matter, power_w: 95, standby_w: 0.8,
+     values: {onoff.on: {times: [{at: wake+00:03, to: true}, {at: good_night+00:01, to: false}]}}}
+  - {id: st_desk_2, type: plug, label: Second desk, network: matter, power_w: 70, standby_w: 0.8,
+     values: {onoff.on: {times: [{at: wake+00:03, to: true}, {at: good_night+00:01, to: false}]}}}
+  - {id: st_air, type: air_quality_sensor, label: Studio air, network: thread}
+  - {id: st_blind, type: blind, label: Studio blind, network: matter,
+     values: {window_covering.position: {times: [{at: wake+00:02, to: 100},
+        {at: good_night, to: 0}]}}}
+  - {id: st_ac, type: air_conditioner, label: Studio air conditioner, network: lan,
+     values: {temperature_measurement.temperature: {daily: {min: 19.5, max: 22, peak_hour: 15}, report_s: 120},
+        thermostat.mode: {start: heat, times: [{at: "00:00", to: heat, on: winter}, {at: "00:00", to: cool, on: summer}]},
+        thermostat.setpoint: {start: 21.5, times: [{at: "00:00", to: 21.5, on: winter}, {at: "00:00", to: 24.5, on: summer}]}}}
+  - {id: st_window, type: contact_sensor, label: Studio window, network: thread,
+     values: {contact.open: {times: [{at: breakfast+01:22, to: true, on: up, jitter_min: 5, for_s: 720},
+        {at: noon+01:30, to: true, on: "mon+up,wed+up,fri+up", jitter_min: 15, for_s: 600}]}}}
+  - {id: st_motion, type: motion_sensor, label: Studio motion sensor, network: thread}
+  # Meeting room
+  - {id: st_meet_lamp, type: color_lamp, label: Meeting room lamp, network: matter,
+     values: {level.level: {start: 75},
+        onoff.on: {times: [{at: breakfast+00:21, to: true, on: "mon+up,tue+up,thu+up", jitter_min: 3, for_s: 3480}]}}}
+  - {id: st_meet_radar, type: presence_radar, label: Meeting room presence, network: lan}
+  - {id: st_screen, type: tv, label: Meeting room screen, network: lan}
+  - {id: st_meet_air, type: air_quality_sensor, label: Meeting room air, network: thread}
+  # Kitchenette
+  - {id: st_coffee, type: coffee_maker, label: Studio coffee machine, network: lan}
+  - {id: st_fridge, type: fridge, label: Studio fridge, network: lan}
+  - {id: st_leak, type: leak_sensor, label: Studio leak sensor, network: thread}
+  # The whole studio
+  - {id: st_door, type: contact_sensor, label: Studio door, network: thread,
+     values: {contact.open: {times: [{at: wake, to: true, for_s: 50},
+        {at: noon+00:03, to: true, on: up, jitter_min: 2, for_s: 40},
+        {at: good_night, to: true, for_s: 50}]}}}
+  - {id: st_lock, type: door_lock, label: Studio lock, network: thread,
+     values: {lock.state: {times: [{at: wake, to: unlocked},
+        {at: good_night, to: locked}]}}}
+  - {id: st_printer, type: printer, label: Studio printer, network: lan,
+     values: {printer.state: {times: [{at: "09:50", to: printing, on: work, jitter_min: 20, for_s: 240},
+        {at: "11:30", to: printing, on: work, jitter_min: 25, for_s: 120}, {at: "14:20", to: printing, on: work, jitter_min: 30, for_s: 300}]}}}
+  - {id: st_switch, type: network_switch, label: Network switch, network: lan}
+  - {id: st_ap, type: access_point, label: Studio Wi-Fi, network: lan}
+  - {id: st_meter, type: home_meter, label: Studio electricity, network: lan}

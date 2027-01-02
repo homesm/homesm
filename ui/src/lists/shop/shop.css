@@ -1,0 +1,156 @@
+/* The shopping list's parts (lists/shop/): the add field with its chips and
+   offers, a section's heading and mark, an item's quantity, the trip's
+   banner, and the sheets of sections and of "I'm going shopping". Rows are
+   the lists' own (pages.css, lists.css). */
+.shop-add { display: grid; gap: var(--s-2); }
+.shop-add-row { display: flex; gap: var(--s-2); align-items: center; }
+.shop-add-row > .input { flex: 1; min-inline-size: 0; }
+.shop-add.is-compact .shop-add-row > .input { block-size: 38px; }
+.shop-add-go { flex: none; }
+
+.shop-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.shop-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 32px;
+  padding: 0 4px 0 10px;
+  border-radius: var(--r-full);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+}
+.shop-chip-x {
+  display: grid;
+  place-items: center;
+  inline-size: 26px;
+  block-size: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-full);
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.shop-chip-x:hover, .shop-chip-x:focus-visible { background: var(--accent-soft-2); }
+.shop-chip-section { position: relative; padding-inline: 6px 10px; background: var(--surface-3); color: var(--text); cursor: pointer; }
+.shop-chip-section select {
+  appearance: none;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  padding: 0 2px;
+  cursor: pointer;
+  max-inline-size: 16em;
+}
+.shop-chip-section:focus-within { outline: 2px solid var(--focus); outline-offset: 1px; }
+.shop-chip-section select:focus { outline: none; }
+
+.shop-offers {
+  list-style: none;
+  margin: 0;
+  padding: var(--s-1);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+}
+.shop-offer {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-block-size: var(--tap);
+  padding: 0 var(--s-2);
+  border-radius: var(--r-sm);
+  cursor: pointer;
+}
+.shop-offer > svg { flex: none; color: var(--text-3); }
+.shop-offer.is-active, .shop-offer:hover { background: var(--surface-2); }
+.shop-offer.is-on-list > svg { color: var(--accent-text); }
+.shop-offer-how { flex: none; text-align: end; }
+
+.shop-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.shop-item .list-text { min-inline-size: 0; overflow-wrap: anywhere; hyphens: auto; }
+.shop-section {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin: var(--s-2) 0 0;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-2);
+}
+.shop-section .count { font-weight: 400; color: var(--text-3); }
+.shop-mark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: var(--r-sm);
+  background: var(--av);
+  color: #fff;
+}
+.shop-mark-md { inline-size: 28px; block-size: 28px; }
+.shop-mark-sm { inline-size: 20px; block-size: 20px; border-radius: 6px; }
+.shop-mark.is-other { background: var(--surface-3); }
+
+.shop-qty {
+  flex: none;
+  max-inline-size: 9em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 2px 8px;
+  border-radius: var(--r-full);
+  background: var(--surface-3);
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+.list-item.is-done .shop-qty { opacity: 0.7; }
+
+.shop-trip {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--info-soft);
+  color: var(--info-text);
+}
+.shop-trip.is-mine { background: var(--accent-soft); color: var(--accent-text); }
+.shop-trip > svg { flex: none; }
+.shop-trip .grow { display: grid; gap: 2px; }
+.shop-actions { gap: var(--s-2); }
+
+/* The item's sheet: the quantity with − and + beside it. */
+.shop-qty-field { display: flex; align-items: flex-end; gap: var(--s-2); }
+.shop-qty-field > .field { flex: 1; }
+.shop-steps { display: flex; gap: var(--s-1); padding-block-end: 0; }
+.shop-steps .btn { min-inline-size: var(--tap); }
+
+/* The sheet of sections. */
+.shop-sections { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.shop-section-line { display: flex; align-items: center; gap: var(--s-1); }
+.shop-section-line > .input { flex: 1; min-inline-size: 0; }
+.shop-section-look { flex: none; padding: 4px; border: 0; border-radius: var(--r-sm); background: none; cursor: pointer; }
+.shop-section-look:hover, .shop-section-look[aria-expanded='true'] { background: var(--surface-3); }
+.shop-look { display: grid; gap: var(--s-2); padding: var(--s-2); margin-block-start: var(--s-1); border-radius: var(--r-md); background: var(--surface-2); }
+.shop-icons { display: flex; flex-wrap: wrap; gap: 4px; }
+.shop-pick { padding: 2px; border: 2px solid transparent; border-radius: var(--r-sm); background: none; cursor: pointer; }
+.shop-pick[aria-checked='true'] { border-color: var(--text); }
+.shop-swatch { display: block; inline-size: 28px; block-size: 28px; border-radius: var(--r-sm); background: var(--av); }
+
+/* "I'm going shopping": who to tell. */
+.shop-tell { list-style: none; margin: 0; padding: 0; }
+.shop-tell-row { display: flex; align-items: center; gap: var(--s-2); min-block-size: var(--tap); cursor: pointer; }
+.shop-tell-row .list-check { margin: 0 var(--s-1); }
+
+@media (max-width: 480px) {
+  .shop-add:not(.is-compact) .shop-add-row .btn-label { display: none; }
+  .shop-qty { max-inline-size: 7.5em; }
+  /* The name keeps room for a word; what then finds none, the amount and the face, goes below it. */
+  .shop-item { flex-wrap: wrap; justify-content: flex-end; row-gap: 0; }
+  .shop-item .list-text { flex-basis: 5em; }
+}

@@ -1,0 +1,324 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/tunnel.schema.json",
+  "title": "Tunnel control messages, version 1",
+  "description": "The JSON lines on the control stream between a home and a relay, and the line that starts each forwarded connection. One message is one line of at most 64 KiB, its line feed included. A line with a field or a value this schema does not name is refused. The control stream starts with hello (home), proof (relay; once it has read a hello, a relay proves itself before anything else, and only then may send refused), token (home, only once the relay's proof verified), welcome or refused (relay). A home acts on a refused only when the relay's verified proof came before it; one without is a lost connection. After welcome both ends have agreed on version 1; hello, proof and refused are read before a version is agreed, or when none is, so these keep this shape in every version. See docs/contracts/remote-access-protocol.md.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/hello"
+    },
+    {
+      "$ref": "#/$defs/proof"
+    },
+    {
+      "$ref": "#/$defs/welcome"
+    },
+    {
+      "$ref": "#/$defs/refused"
+    },
+    {
+      "$ref": "#/$defs/token"
+    },
+    {
+      "$ref": "#/$defs/notice"
+    },
+    {
+      "$ref": "#/$defs/goaway"
+    },
+    {
+      "$ref": "#/$defs/stream"
+    }
+  ],
+  "$defs": {
+    "pair": {
+      "description": "The public form of a home's pair or a relay's: its P-384 half (ec: the 97-byte uncompressed point) and its ML-DSA-65 half (ml: the 1,952-byte public key as FIPS 204 encodes it), each in base64url without padding.",
+      "type": "object",
+      "required": [
+        "ec",
+        "ml"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ec": {
+          "type": "string",
+          "minLength": 130,
+          "maxLength": 130,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        },
+        "ml": {
+          "type": "string",
+          "minLength": 2603,
+          "maxLength": 2603,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        }
+      }
+    },
+    "proof_value": {
+      "description": "A proof: the sender's ML-DSA-65 signature (ML-DSA.Sign, empty context; 3,309 bytes) of the statement homesm-tunnel-proof-v1, its role (home or relay), the home's thumbprint, the relay's thumbprint and the 64 lower-case hexadecimal characters of this TLS connection's exporter value for the label EXPORTER-homesm-tunnel-proof-v1 with an empty context, each followed by a line feed. In base64url without padding.",
+      "type": "string",
+      "minLength": 4412,
+      "maxLength": 4412,
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "host": {
+      "description": "A relay's host name: a.eu1.relay.brand.example.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 253
+    },
+    "hello": {
+      "description": "Home to relay, the first line of the control stream: the home's pair and its proof. The ec of key must be the key of the certificate the home presented in TLS.",
+      "type": "object",
+      "required": [
+        "type",
+        "version",
+        "client",
+        "key",
+        "proof"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "hello"
+        },
+        "version": {
+          "description": "Every version of these messages the home speaks. The relay picks the highest it also speaks and names it in welcome, or refuses with reason version.",
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "minItems": 1,
+          "maxItems": 16,
+          "uniqueItems": true
+        },
+        "client": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "The program that opens the tunnel and its version, for the relay's log: homesm 0.5.0."
+        },
+        "key": {
+          "$ref": "#/$defs/pair"
+        },
+        "proof": {
+          "$ref": "#/$defs/proof_value"
+        }
+      }
+    },
+    "proof": {
+      "description": "Relay to home, the first answer to a hello it could read, before anything else and before any refused: the relay's pair and its proof. The home sends no token before this proof verified, the ec of key is the key of the relay's certificate, and the pair's thumbprint is the one its list of relays names.",
+      "type": "object",
+      "required": [
+        "type",
+        "key",
+        "proof"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "proof"
+        },
+        "key": {
+          "$ref": "#/$defs/pair"
+        },
+        "proof": {
+          "$ref": "#/$defs/proof_value"
+        }
+      }
+    },
+    "welcome": {
+      "description": "Relay to home: the tunnel is open.",
+      "type": "object",
+      "required": [
+        "type",
+        "version",
+        "relay",
+        "session",
+        "keepalive_s",
+        "max_streams"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "welcome"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "description": "The version both ends speak from here on: the highest of hello's list the relay speaks."
+        },
+        "relay": {
+          "$ref": "#/$defs/host"
+        },
+        "session": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The relay's name for this tunnel, for both ends' logs."
+        },
+        "keepalive_s": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 300,
+          "description": "The interval of yamux pings; 30 unless the relay says otherwise."
+        },
+        "max_streams": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024,
+          "description": "The most visitor streams the relay opens on this tunnel at one time; 256 unless the relay says otherwise."
+        }
+      }
+    },
+    "refused": {
+      "description": "Relay to home: the tunnel is not opened, or is closed. The relay closes the connection after it.",
+      "type": "object",
+      "required": [
+        "type",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "refused"
+        },
+        "reason": {
+          "description": "version: the relay speaks none of hello's versions. proof_invalid: the home's proof does not verify, or the ec of its key is not the key of its certificate. token_invalid: the token's signatures, issuer, shape or keys are not accepted. token_expired: its time has passed. key_mismatch: its hub_key is not the thumbprint of the pair the home proved. licence_ended: it does not hold remote_access. replaced: another tunnel for the same name opened on this relay. overloaded: the relay takes no more tunnels now.",
+          "enum": [
+            "version",
+            "proof_invalid",
+            "token_invalid",
+            "token_expired",
+            "key_mismatch",
+            "licence_ended",
+            "replaced",
+            "overloaded"
+          ]
+        },
+        "retry_after_s": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 86400,
+          "description": "Not before this many seconds."
+        },
+        "try": {
+          "description": "Other relays of the home's group to use meanwhile, by host. The home uses a host only when its list of relays from the account service has it.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/host"
+          },
+          "maxItems": 4
+        }
+      }
+    },
+    "token": {
+      "description": "Home to relay: the licence token. The first, sent once the relay's proof verified, opens the tunnel; later ones renew it before the current one expires.",
+      "type": "object",
+      "required": [
+        "type",
+        "token"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "token"
+        },
+        "token": {
+          "$ref": "licence-token.schema.json#/$defs/token"
+        }
+      }
+    },
+    "notice": {
+      "description": "Relay to home: something the people of the home should be told.",
+      "type": "object",
+      "required": [
+        "type",
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "notice"
+        },
+        "kind": {
+          "description": "fair_use_near: 80 % of the month's traffic is used. fair_use_reached: all of it; the tunnel is limited to 1 Mbit/s until the month ends. token_expires_soon: no renewed token has come and the current one ends within a day. client_outdated: the relay will stop speaking this version.",
+          "enum": [
+            "fair_use_near",
+            "fair_use_reached",
+            "token_expires_soon",
+            "client_outdated"
+          ]
+        },
+        "used_bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Traffic counted for the home this calendar month."
+        },
+        "limit_bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The token's fair_use_bytes."
+        }
+      }
+    },
+    "goaway": {
+      "description": "Relay to home: the relay is going down. The home's tunnels to the other relays of its group carry its visitors; streams open on this one may finish.",
+      "type": "object",
+      "required": [
+        "type",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "goaway"
+        },
+        "reason": {
+          "enum": [
+            "maintenance",
+            "rebalance"
+          ]
+        },
+        "reconnect_to": {
+          "$ref": "#/$defs/host",
+          "description": "The relay to open a tunnel to in this one's place, by host; this relay again, once it answers, when left out."
+        },
+        "within_s": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3600,
+          "description": "How long streams open on this tunnel have to finish."
+        }
+      }
+    },
+    "stream": {
+      "description": "Relay to home, the first line of each forwarded connection: who connected. The bytes after the line feed are the visitor's connection from its first byte, unread.",
+      "type": "object",
+      "required": [
+        "type",
+        "remote",
+        "sni"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "stream"
+        },
+        "remote": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "The visitor's address and port, for the home's sign-in limits and log: 203.0.113.45:51822, [2001:db8::7]:51822."
+        },
+        "sni": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 253,
+          "description": "The name the visitor asked for: k7f2q9.mybrand.example."
+        }
+      }
+    }
+  }
+}

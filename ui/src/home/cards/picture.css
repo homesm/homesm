@@ -1,0 +1,133 @@
+/* A picture with devices on it (cards/picture.tsx, edit/options-picture.tsx). */
+.picture-card {
+  overflow: hidden;
+}
+.picture-name {
+  padding: var(--s-2) var(--s-3);
+  font-weight: var(--fw-semibold);
+}
+.picture-stage {
+  position: relative;
+  min-block-size: 120px;
+  user-select: none;
+}
+.picture-stage > img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+.picture-gone {
+  margin: 0;
+  padding: var(--s-5) var(--s-3);
+  text-align: center;
+}
+/* By its middle; the word under it moves nothing. */
+.picture-spot {
+  position: absolute;
+  translate: -50% -50%;
+}
+.picture-word {
+  position: absolute;
+  inset-block-start: calc(100% + 2px);
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  max-inline-size: 140px;
+  padding: 0 6px;
+  overflow: hidden;
+  border-radius: var(--r-full);
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  color: var(--text);
+  font-size: var(--fs-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+:dir(rtl) .picture-word {
+  translate: 50% 0;
+}
+.picture-dot,
+.picture-spot .tile {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  min-block-size: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-full);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  color: var(--text-2);
+  box-shadow: var(--shadow-2);
+}
+button.picture-dot {
+  cursor: pointer;
+}
+.picture-dot.is-gone {
+  color: var(--warn);
+}
+/* A tile as a round button: its icon alone, in its state's colour; what it says is its button's name. */
+.picture-spot .tile > .tile-main {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border-radius: var(--r-full);
+}
+.picture-spot .tile > .tile-main > :not(.tile-icon),
+.picture-spot .tile > :is(.tile-vals, .tile-corner, .tile-extra, .tile-actions, .setpoint) {
+  display: none;
+}
+.picture-spot .tile > .tile-main > .tile-icon {
+  inline-size: 36px;
+  block-size: 36px;
+  margin: 0;
+  border-radius: var(--r-full);
+}
+.picture-spot .tile.is-on > .tile-main > .tile-icon {
+  box-shadow: 0 0 14px 2px var(--swatch, var(--on, var(--accent)));
+}
+.picture-value {
+  padding: 4px 10px;
+  border: 0;
+  border-radius: var(--r-full);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  color: var(--text);
+  box-shadow: var(--shadow-2);
+  font: inherit;
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.picture-value.is-off {
+  color: var(--text-3);
+}
+
+/* Placing things while editing */
+.picture-place {
+  touch-action: none;
+}
+.picture-stage.is-editing {
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+.picture-stage.is-editing > .picture-spot {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: grab;
+  touch-action: none;
+}
+.picture-stage.is-editing > .picture-spot > * {
+  pointer-events: none;
+}
+.picture-stage.is-editing > .picture-spot.is-picked {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--r-full);
+}
+.picture-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}

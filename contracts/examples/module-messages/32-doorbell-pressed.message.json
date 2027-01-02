@@ -1,0 +1,16 @@
+{
+  "jsonrpc": "2.0",
+  "method": "events",
+  "params": {
+    "cursor": { "session": "c4a91e", "seq": 5 },
+    "events": [
+      {
+        "device": "reolink_ec71db3a5c10",
+        "part": "doorbell",
+        "capability": "button",
+        "event": "pressed",
+        "at": 1783342815207
+      }
+    ]
+  }
+}

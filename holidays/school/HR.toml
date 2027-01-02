@@ -1,0 +1,98 @@
+# The school holidays of HR, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+# After OpenHolidays' last day (2026-08-31): The minister's decision on the
+# school year 2026/2027 (Narodne novine 58/2026). It gives the summer's first
+# day; the school year ends on 31 August.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "HR"
+updated = 2026-12-30
+languages = ["hr", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2027-08-31
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-06
+areas = ["HR"]
+kind = "school"
+name = { hr = "Zimski odmor (prvi dio)", de = "Winterferien (Teil 1)", en = "Winter holidays (part 2)" }
+
+[[period]]
+from = 2025-02-24
+until = 2025-02-28
+areas = ["HR"]
+kind = "school"
+name = { hr = "Zimski odmor (drugi dio)", de = "Winterferien (Teil 2)", en = "Winter holidays (part 2)" }
+
+[[period]]
+from = 2025-04-17
+until = 2025-04-25
+areas = ["HR"]
+kind = "school"
+name = { hr = "Proljetni odmor", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-06-19
+until = 2025-08-31
+areas = ["HR"]
+kind = "school"
+name = { hr = "Ljetni odmor", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-09
+areas = ["HR"]
+kind = "school"
+name = { hr = "Zimski odmor", de = "Winterferien", en = "Winter holidays" }
+
+[[period]]
+from = 2026-03-30
+until = 2026-04-06
+areas = ["HR"]
+kind = "school"
+name = { hr = "Proljetni odmor", de = "Frühlingsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-06-15
+until = 2026-08-31
+areas = ["HR"]
+kind = "school"
+name = { hr = "Ljetni odmor", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-05
+areas = ["HR"]
+kind = "school"
+name = { hr = "Zimski odmor (prvi dio)", de = "Winterferien (Teil 1)", en = "Winter holidays (part 1)" }
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_58_724.html"
+
+[[period]]
+from = 2027-02-22
+until = 2027-02-26
+areas = ["HR"]
+kind = "school"
+name = { hr = "Zimski odmor (drugi dio)", de = "Winterferien (Teil 2)", en = "Winter holidays (part 2)" }
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_58_724.html"
+
+[[period]]
+from = 2027-03-25
+until = 2027-04-02
+areas = ["HR"]
+kind = "school"
+name = { hr = "Proljetni odmor", de = "Frühlingsferien", en = "Spring holidays" }
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_58_724.html"
+
+[[period]]
+from = 2027-06-16
+until = 2027-08-31
+areas = ["HR"]
+kind = "school"
+name = { hr = "Ljetni odmor", de = "Sommerferien", en = "Summer holidays" }
+source = "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_58_724.html"

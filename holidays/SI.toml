@@ -1,0 +1,211 @@
+# The public holidays of Slovenia, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# 14 August 2023, the day of solidarity after the floods, a day off by the
+# amendment ZOPNN-F (Uradni list RS 88/23).
+
+format = 1
+country = "SI"
+updated = 2026-12-30
+languages = ["sl"]
+source = "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "SI"
+name = { en = "Slovenia", sl = "Slovenija" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { sl = "Novo leto", en = "New Year’s Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "01-02"
+kind = "public"
+name = { sl = "Novo leto", en = "New Year’s Day" }
+until = 2012-12-31
+
+[[day]]
+id = "new_year_3"
+rule = "01-02"
+kind = "public"
+name = { sl = "Novo leto", en = "New Year’s Day" }
+since = 2017-01-01
+
+[[day]]
+id = "preseren_day"
+rule = "02-08"
+kind = "public"
+name = { sl = "Prešernov dan, slovenski kulturni praznik", en = "Prešeren Day, the Slovenian Cultural Holiday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { sl = "Velika noč", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { sl = "Velikonočni ponedeljek", en = "Easter Monday" }
+
+[[day]]
+id = "resistance_day"
+rule = "04-27"
+kind = "public"
+name = { sl = "Dan upora proti okupatorju", en = "Day of Uprising Against Occupation" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { sl = "Praznik dela", en = "Labour Day" }
+
+[[day]]
+id = "labour_day_2"
+rule = "05-02"
+kind = "public"
+name = { sl = "Praznik dela", en = "Labour Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { sl = "Binkoštna nedelja", en = "Whit Sunday" }
+
+[[day]]
+id = "statehood_day"
+rule = "06-25"
+kind = "public"
+name = { sl = "Dan državnosti", en = "Statehood Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { sl = "Marijino vnebovzetje", en = "Assumption Day" }
+
+[[day]]
+id = "solidarity_2023"
+rule = "table"
+dates = { 2023 = "08-14" }
+kind = "public"
+name = { sl = "Dan solidarnosti", en = "Day of Solidarity" }
+source = "https://www.gov.si/novice/2023-08-11-pojasnila-z-delovnopravnega-vidika-glede-14-avgusta/"
+
+[[day]]
+id = "reformation_day"
+rule = "10-31"
+kind = "public"
+name = { sl = "Dan reformacije", en = "Reformation Day" }
+
+[[day]]
+id = "remembrance_day"
+rule = "11-01"
+kind = "public"
+name = { sl = "Dan spomina na mrtve", en = "Day of Remembrance for the Dead" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { sl = "Božič", en = "Christmas Day" }
+
+[[day]]
+id = "independence_day"
+rule = "12-26"
+kind = "public"
+name = { sl = "Dan samostojnosti in enotnosti", en = "Independence and Unity Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "03-25"
+kind = "observance"
+name = { sl = "Materinski dan", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "primoz_trubar_day"
+rule = "06-08"
+dates = { 2014 = false, 2025 = false }
+kind = "observance"
+name = { sl = "dan Primoža Trubarja", en = "Primož Trubar Day" }
+since = 2011-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "triglav_day"
+rule = "08-07"
+kind = "observance"
+name = { sl = "dan Triglava", en = "Triglav Day" }
+since = 2027-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "unification_of_prekmurje_slovenes_with_the_m"
+rule = "08-17"
+dates = { 2026 = false }
+kind = "observance"
+name = { sl = "združitev prekmurskih Slovencev z matičnim narodom", en = "Unification of Prekmurje Slovenes with the Mother Nation" }
+since = 2006-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "return_of_primorska_into_the_homeland"
+rule = "09-15"
+dates = { 2025 = false, 2026 = false }
+kind = "observance"
+name = { sl = "vrnitev Primorske k matični domovini", en = "Return of Primorska into the Homeland" }
+since = 2006-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "slovenian_sports_day"
+rule = "09-23"
+kind = "observance"
+name = { sl = "dan slovenskega športa", en = "Slovenian Sport's Day" }
+since = 2020-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "sovereignty_day"
+rule = "10-25"
+kind = "observance"
+name = { sl = "dan suverenosti", en = "Sovereignty Day" }
+since = 2015-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "science_day"
+rule = "11-10"
+kind = "observance"
+name = { sl = "dan znanosti", en = "Science Day" }
+since = 2025-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "rudolf_maister_day"
+rule = "11-23"
+kind = "observance"
+name = { sl = "dan Rudolfa Maistra", en = "Rudolf Maister Day" }
+since = 2005-01-01
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "annexation_of_prekmurje_and_unification_of_p"
+rule = "table"
+dates = { 2026 = "08-17" }
+kind = "observance"
+name = { sl = "priključitev Prekmurja in združitev prekmurskih Slovencev z matičnim narodom", en = "Annexation of Prekmurje and Unification of Prekmurje Slovenes with the Mother Nation" }
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"
+
+[[day]]
+id = "integration_of_primorska_into_the_homeland"
+rule = "table"
+dates = { 2025 = "09-15", 2026 = "09-15" }
+kind = "observance"
+name = { sl = "priključitev Primorske k matični domovini", en = "Integration of Primorska into the Homeland" }
+source = "https://web.archive.org/web/20250414154423/https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi"

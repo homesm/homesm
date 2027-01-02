@@ -1,0 +1,71 @@
+# The dependency bot. Each block opens one pull request a week with that
+# kind's updates together, and the pull request runs the same check as any
+# other. Security fixes do not wait for the week: with "Dependabot security
+# updates" turned on in the repository, they are opened as soon as an
+# advisory is published. What the bot does not watch, and what a person
+# still does: docs/development/ci.md, "The dependency bot".
+#
+# The bot is paused: every block has open-pull-requests-limit: 0, so it opens
+# no pull request of version updates; a block is turned on by raising it.
+version: 2
+updates:
+  # The actions the workflows use. The shared workflows are called at @main
+  # and need no update; this keeps any action added here current.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # Rust crates of the workspace: Cargo.toml and Cargo.lock at the root. The
+  # measuring tool, tools/ipcbench, is a workspace of its own that no package
+  # holds; it is not watched.
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      rust:
+        patterns: ["*"]
+
+  # The web UI's npm packages.
+  - package-ecosystem: npm
+    directory: /ui
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      ui:
+        patterns: ["*"]
+
+  # The contract checks' npm packages.
+  - package-ecosystem: npm
+    directory: /tools/contracts
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      contract-checks:
+        patterns: ["*"]
+
+  # Base images named in the Dockerfiles under packaging/: Alpine's, by its
+  # digest, in Dockerfile and Dockerfile.release. Rust's, in Dockerfile.build
+  # and Dockerfile.release, changes by hand, together with
+  # rust-toolchain.toml, the builder image's tag and zeesm's builder
+  # (docs/development/dependencies.md), so the bot leaves it alone.
+  # The tools the builder's Dockerfile pins as build arguments are not base
+  # images and change by hand too.
+  - package-ecosystem: docker
+    directory: /packaging
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: rust
+    groups:
+      images:
+        patterns: ["*"]

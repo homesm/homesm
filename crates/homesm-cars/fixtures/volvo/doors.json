@@ -1,0 +1,12 @@
+{
+  "data": {
+    "centralLock": {"value": "UNLOCKED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "frontLeftDoor": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "frontRightDoor": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "rearLeftDoor": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "rearRightDoor": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "hood": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "tailgate": {"value": "CLOSED", "timestamp": "2026-11-11T09:58:00.000Z"},
+    "tankLid": {"value": "UNSPECIFIED", "timestamp": "2026-11-11T09:58:00.000Z"}
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/mcp-tools.schema.json",
+  "title": "The tools of the core's MCP server",
+  "description": "contracts/mcp/tools.json: every tool an AI assistant can call, with the level a connection needs for it. The core serves these definitions as they are, without `level`. See docs/contracts/mcp.md.",
+  "type": "object",
+  "required": ["format", "tools"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": 1 },
+    "tools": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": { "$ref": "#/$defs/tool" }
+    }
+  },
+  "$defs": {
+    "tool": {
+      "type": "object",
+      "required": ["name", "title", "description", "level", "inputSchema", "annotations"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "pattern": "^[a-z][a-z_]{2,40}$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "level": {
+          "description": "The connection's level that offers the tool: `see` for every connection, `control` only for connections that may control.",
+          "enum": ["see", "control"]
+        },
+        "inputSchema": {
+          "description": "A JSON Schema (2020-12) for the arguments: always an object that admits no other properties.",
+          "type": "object",
+          "required": ["type", "properties", "additionalProperties"],
+          "properties": {
+            "type": { "const": "object" },
+            "properties": { "type": "object" },
+            "required": { "type": "array", "items": { "type": "string" } },
+            "additionalProperties": { "const": false }
+          }
+        },
+        "annotations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["readOnlyHint", "openWorldHint"],
+          "properties": {
+            "readOnlyHint": { "type": "boolean" },
+            "destructiveHint": { "type": "boolean" },
+            "idempotentHint": { "type": "boolean" },
+            "openWorldHint": { "type": "boolean" }
+          }
+        }
+      }
+    }
+  }
+}

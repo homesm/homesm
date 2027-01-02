@@ -1,0 +1,1977 @@
+[
+  { "at": "-116d 19:02", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "So, this is our family chat now. It lives at home, in the little box in the office. Nobody else reads along 🏡"],
+        ["mark", "Hello, little box.", 2],
+        ["mia", "hiii can i send cats here", 1],
+        ["eva", "You can send cats here.", 1],
+        ["leo", "LEO", 4],
+        { "as": "leo", "text": "i wrot my name", "after": 1, "react": [["eva", "❤️"], ["mark", "👏"], ["mia", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-112d 17:31", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mia", "miso is not allowed to read this. she is not in the group"],
+        ["eva", "Miso cannot read.", 3],
+        { "as": "mia", "text": "we dont know that", "after": 1, "react": [["mark", "🤔"]] }
+      ]
+    }
+  ] },
+  { "at": "-106d 19:12", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "The home reminds me of the bins now.", "link": { "document": "rules/bin_day" } },
+        ["eva", "I used to do that.", 2],
+        { "as": "mark", "text": "It is more polite.", "after": 1, "react": [["eva", "🙄"]] }
+      ]
+    }
+  ] },
+  { "at": "-102d 18:47", "do": [
+    { "chat": "{family.id}", "say": [["eva", "And it asks who hangs up the washing. The answer is not always me 😇"], ["mark", "Understood.", 6]] }
+  ] },
+  { "at": "-98d 07:04", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "HAPY BIRTHDAY MUM"],
+        ["mia", "happy birthday mum!!! do not go into the kitchen", 1],
+        ["eva", "Why not?", 1],
+        ["mia", "do NOT", 1],
+        ["mark", "Nothing is burning. Officially.", 1],
+        { "as": "eva", "text": "The best pancakes of the year. Thank you, my three ❤️", "after": 74, "react": [["mia", "🥞"], ["leo", "🦖"], ["mark", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-96d 20:06", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "Leo has pressed the dinosaur button again. From his bed.", "link": { "device": "sim:dino_button" } },
+        ["eva", "How often does it roar?", 1],
+        ["mark", "I counted through the wall. 23.", 1],
+        ["mia", "he says its his alarm clock", 2]
+      ]
+    }
+  ] },
+  { "at": "-94d 17:45", "months": "07..10", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "The whole harvest of the terrace. Dinner is ready in an hour, or right now, if nobody asks for more.",
+          "picture": "pictures/chat/tomatoes_terrace.webp",
+          "small": "pictures/chat/tomatoes_terrace.small.webp"
+        },
+        ["leo", "i ate 4 alredy", 3],
+        ["mark", "So that is why the bowl is so small.", 2],
+        ["mia", "it was 9", 1]
+      ]
+    }
+  ] },
+  { "at": "-94d 17:45", "months": "11..06", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Soup is on the stove. Everyone who is hungry may come now."],
+        ["leo", "i am hungry sins yesterday", 3],
+        ["mark", "You had three plates yesterday.", 2],
+        ["leo", "yes. befor that", 1]
+      ]
+    }
+  ] },
+  { "at": "-91d 17:34", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "The battery for the solar roof is in 🔋 It hums a little, like a fridge in a good mood.", "link": { "device": "sim:home_battery" } },
+        ["leo", "is it like the batery in my dino", 3],
+        ["mark", "Like ten thousand of them.", 1],
+        ["mia", "is leo allowed to lick it", 1],
+        { "as": "eva", "text": "Nobody licks anything.", "after": 1, "react": [["mark", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-90d 20:11", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "First evening on our own sun. The kitchen lamp runs on this afternoon ☀️"],
+        { "as": "eva", "text": "I am reading by this afternoon, too. I like that.", "after": 4, "react": [["mark", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "last sat-12w-1d 16:52", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Car is charged, bags are in. Who has the red one?"],
+        ["leo", "i have 1 shoe", 1],
+        ["eva", "Where is the other one?", 1],
+        ["leo", "it was miso", 1]
+      ]
+    }
+  ] },
+  { "at": "last sat-12w+1d 19:22", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mia", "can we stay there forever next time"],
+        ["eva", "Next time: one hour longer. Forever is difficult because of Miso.", 4],
+        ["mia", "miso says ok", 1]
+      ]
+    }
+  ] },
+  { "at": "-80d 18:02", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mia", "i can play the whole song without looking!!"],
+        ["mark", "And when do you look?", 2],
+        { "as": "mia", "text": "only at the hard parts", "after": 1, "react": [["eva", "🎹"], ["mark", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-75d 22:12", "do": [
+    {
+      "chat": "{family.id}",
+      "world": true,
+      "say": [
+        ["eva", "Watch this."],
+        ["eva", "@home good night", 0],
+        { "wait": "home", "after": 0 },
+        ["mark", "It says good night to you and not to me.", 2],
+        { "as": "eva", "text": "You have to say it first. It is a polite house.", "after": 1, "react": [["mark", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "last tue-9w 13:08", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Who put a crocodile into my handbag?"],
+        ["leo", "he wantet to see your work", 2],
+        { "as": "eva", "text": "He was very good in the meeting.", "after": 1, "react": [["mark", "🐊"], ["mia", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-58d 19:24", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "I made a list for our film nights. Everyone may write on it.", "link": { "list": "{films}" } },
+        ["mia", "the pony one", 1],
+        ["leo", "DINO", 1],
+        ["mark", "The Long Train Home. Two hours of trains.", 2],
+        { "as": "mia", "text": "no dad", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "last sat-8w+1d 20:05", "months": "09..06", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "Yesterday evening. I put it here so that we do not forget it.",
+          "after": 0,
+          "picture": "pictures/chat/lake_sunset.webp",
+          "small": "pictures/chat/lake_sunset.small.webp",
+          "react": [["mark", "😍"], ["mia", "❤️"]]
+        },
+        ["mark", "And not a word about the marshmallow on my jacket.", 3],
+        ["mia", "it was leos", 1],
+        ["leo", "it was a ACIDENT", 1]
+      ]
+    }
+  ] },
+  { "at": "last sat-8w+1d 20:05", "months": "07..08", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "Yesterday evening, by the water. I did not take a photo, so that we have to remember it ourselves.",
+          "after": 0,
+          "react": [["mark", "❤️"]]
+        },
+        ["mark", "And not a word about the ice cream on my shirt.", 3],
+        ["mia", "it was leos", 1],
+        ["leo", "it was a ACIDENT", 1]
+      ]
+    }
+  ] },
+  { "at": "-52d 18:21", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "MY TOOF IS OUT"],
+        ["eva", "Show me!", 1],
+        ["leo", "i ate it", 1],
+        ["mia", "he really did", 1],
+        { "as": "mark", "text": "Then it is back where it started.", "after": 2, "react": [["eva", "😂"], ["mia", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-47d 12:18", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Grandma's birthday cake is in the fridge. Hands off."],
+        ["leo", "what if it fals on me", 2],
+        ["mark", "It is on the top shelf. You would have to climb.", 1],
+        ["leo", "ok", 1],
+        ["eva", "Not ok!", 1]
+      ]
+    }
+  ] },
+  { "at": "-47d 20:44", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "She laughed so much at your card that she needed the other glasses.", "after": 0, "react": [["mia", "👵"], ["leo", "🦖"]] }
+      ]
+    }
+  ] },
+  { "at": "-44d 17:26", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "The robot has eaten a sock. It says where it is stuck, and it sounds offended.", "link": { "device": "sim:robot_vacuum" } },
+        ["mia", "which sock", 1],
+        ["mark", "The left one.", 1],
+        ["mia", "then i still have the right one", 1]
+      ]
+    }
+  ] },
+  { "at": "-41d 17:49", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "The home tells me now when a parcel is on its way.", "link": { "document": "rules/parcel_announced" } },
+        ["mark", "Which parcel?", 1],
+        ["eva", "The one you did not want to tell me about.", 1],
+        { "as": "mark", "text": "That is a very honest house.", "after": 2, "react": [["eva", "😇"]] }
+      ]
+    }
+  ] },
+  { "at": "-36d 16:52", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "The kettle has a new plug. The old one clicked like a cricket.",
+          "picture": "pictures/chat/new_plug.webp",
+          "small": "pictures/chat/new_plug.small.webp"
+        },
+        ["eva", "Does the home know that it is the same kettle?", 2],
+        { "as": "mark", "text": "Same name, same room, same rules. It did not even notice.", "after": 1, "react": [["eva", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "last sat-4w+1d 19:48", "months": "12..03", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "We found the shovel. It was under the snow.",
+          "picture": "pictures/chat/cabin_snow.webp",
+          "small": "pictures/chat/cabin_snow.small.webp"
+        },
+        ["mia", "we made a snow miso and she has a carot for a tail 🥕", 2],
+        { "as": "eva", "text": "The real one was at Grandma's and did not want to hear about it.", "after": 2, "react": [["mia", "😹"]] },
+        ["leo", "NEXT TIME SHE COMES", 1]
+      ]
+    }
+  ] },
+  { "at": "last sat-4w+1d 19:48", "months": "04..06", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "The boat floats again. I tested it with my whole weight.",
+          "picture": "pictures/chat/cabin_boat.webp",
+          "small": "pictures/chat/cabin_boat.small.webp"
+        },
+        { "as": "mia", "text": "he fell in", "after": 1, "react": [["leo", "😂"]] },
+        ["mark", "I tested the water, too.", 1],
+        ["eva", "Eight out of ten for the dive.", 2]
+      ]
+    }
+  ] },
+  { "at": "last sat-4w+1d 19:48", "months": "09..09", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "The boat still floats. I tested it with my whole weight.",
+          "picture": "pictures/chat/cabin_boat.webp",
+          "small": "pictures/chat/cabin_boat.small.webp"
+        },
+        { "as": "mia", "text": "he fell in", "after": 1, "react": [["leo", "😂"]] },
+        ["mark", "I tested the water, too.", 1],
+        ["eva", "Eight out of ten for the dive.", 2]
+      ]
+    }
+  ] },
+  { "at": "last sat-4w+1d 19:48", "months": "10..11", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "Twenty-four degrees at the stove. Six socks, five of them dry.",
+          "picture": "pictures/chat/cabin_stove.webp",
+          "small": "pictures/chat/cabin_stove.small.webp"
+        },
+        ["mia", "number six is leos. he walked into the lake", 1],
+        { "as": "leo", "text": "the stone was deep", "after": 1, "react": [["eva", "😂"], ["mia", "😂"]] },
+        ["eva", "Tonight everyone gets a hot bath.", 2]
+      ]
+    }
+  ] },
+  { "at": "last sat-4w+1d 19:48", "months": "07..08", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Home again. The washing machine has work until Wednesday."],
+        ["mia", "can we go back tomorow", 1],
+        { "as": "leo", "text": "TODAY", "after": 1, "react": [["mia", "👍"]] },
+        ["eva", "First we wash everything that is wet. So, everything.", 2]
+      ]
+    }
+  ] },
+  { "at": "-26d 17:18", "months": "11..03", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [["mark", "The porch lamp saw me coming. My keys did not."], ["eva", "They are in the fridge.", 3], ["mark", "I will not ask.", 1]]
+    }
+  ] },
+  { "at": "-26d 17:18", "months": "04..10", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "It is raining on the terrace, and the awning is already in. Was that you?", "link": { "device": "sim:awning" } },
+        ["mark", "No. You?", 3],
+        ["eva", "No. Then it was the house.", 1]
+      ]
+    }
+  ] },
+  { "at": "-22d 19:08", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "New from today: stars for jobs. Ten stars are an ice cream, a hundred are a riding lesson or the dinosaur museum.", "link": { "list": "{chores}" } },
+        ["mia", "how many for being nice", 2],
+        ["eva", "That one is free.", 1],
+        { "as": "leo", "text": "then i dont do it", "after": 1, "react": [["mark", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-24d 07:04", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "THE HOUSE IS SINGING"],
+        ["mark", "It is its birthday. Two years ago today the sofa came in through the window.", 2],
+        ["mia", "how old is it", 2],
+        { "as": "mark", "text": "Sixty-two. But two of them with us.", "after": 1, "react": [["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-20d 17:16", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mia",
+          "text": "miso washed herself",
+          "after": 0,
+          "picture": "pictures/chat/cat_in_laundry.webp",
+          "small": "pictures/chat/cat_in_laundry.small.webp",
+          "react": [["eva", "😹"], ["mark", "😻"], ["leo", "❤️"]]
+        },
+        ["eva", "That was the clean washing.", 2],
+        ["mia", "it still is. she is clean", 1],
+        ["mark", "So tomorrow we all wear cat.", 2]
+      ]
+    }
+  ] },
+  { "at": "-18d 20:38", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [["eva", "Whose turn is the litter box?"], { "as": "mark", "text": "The list says you.", "after": 1, "link": { "list": "{chores}" } }, ["eva", "The list is right. I hoped it was wrong.", 1]]
+    }
+  ] },
+  { "at": "-15d 19:21", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Leo, how many friends do you want at your birthday party?"],
+        ["leo", "20", 1],
+        ["eva", "Eight.", 1],
+        ["leo", "8 and a dinosaur", 1],
+        ["mark", "The dinosaur is the cake.", 1],
+        { "as": "leo", "text": "then 9", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-14d 17:54", "on": "work", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "3 : 2 for the green ones ⚽ Leo stood exactly where he should. Once.",
+          "after": 0,
+          "picture": "pictures/chat/football_team.webp",
+          "small": "pictures/chat/football_team.small.webp",
+          "react": [["eva", "👏"], ["mia", "💚"]]
+        },
+        ["leo", "I KIKT IT", 3],
+        ["eva", "I heard it from here!", 1],
+        ["mia", "he told me about it two times alredy", 12]
+      ]
+    }
+  ] },
+  { "at": "-14d 17:54", "on": ["sat,sun", "12-27..12-24", "01-02..12-31"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "3 : 2 for the green ones ⚽ Leo stood exactly where he should. Once.",
+          "after": 0,
+          "picture": "pictures/chat/football_team.webp",
+          "small": "pictures/chat/football_team.small.webp",
+          "react": [["eva", "👏"], ["mia", "💚"]]
+        },
+        ["leo", "I KIKT IT", 3],
+        ["eva", "I heard it from here!", 1],
+        ["mia", "he told me about it two times alredy", 12]
+      ]
+    }
+  ] },
+  { "at": "-13d 07:22", "do": [
+    { "chat": "{family.id}", "say": [["mia", "who has the good scissors"], ["mark", "The good scissors are in the bad drawer.", 2], ["mia", "found them", 2]] }
+  ] },
+  { "at": "-12d 18:20", "do": [
+    { "run": "rules/washer_leak", "trigger": "leak" },
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "wait": "home", "after": 0 },
+        { "answer": ["mark", "coming"], "after": 1 },
+        { "wait": "home", "after": 0 },
+        {
+          "as": "mark",
+          "text": "A small lake and a big towel. The hose has a crack.",
+          "after": 4,
+          "picture": "pictures/chat/washer_puddle.webp",
+          "small": "pictures/chat/washer_puddle.small.webp",
+          "react": [["eva", "😮"]]
+        },
+        ["mia", "can we keep the lake", 1],
+        ["eva", "The valve was closed before I was on the stairs.", 2],
+        { "as": "mark", "text": "Before the water reached the door. I will get a new hose tomorrow.", "after": 1, "react": [["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-12d 19:12", "do": [
+    { "chat": "{family.id}", "say": [{ "answer": ["mark", "leave"], "after": 0 }, ["mark", "It stays closed until the new hose is in.", 1]] }
+  ] },
+  { "at": "-11d 17:27", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "New hose, open valve. I watched it for ten minutes, like television.", "link": { "device": "sim:washer_valve" } },
+        ["leo", "was it good", 1],
+        { "as": "mark", "text": "Nothing happened. Very good.", "after": 1, "react": [["eva", "👏"]] }
+      ]
+    }
+  ] },
+  { "at": "-10d 18:03", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "From today the fridge is guarded.",
+          "after": 0,
+          "picture": "pictures/chat/dinosaur_drawing.webp",
+          "small": "pictures/chat/dinosaur_drawing.small.webp",
+          "react": [["eva", "😍"], ["mia", "🦕"]]
+        },
+        ["leo", "it is a brakiosaurus he eats only leafs and sun", 2],
+        ["eva", "And behind him is our house, with the panels!", 2],
+        ["leo", "yes he lives behint it", 1]
+      ]
+    }
+  ] },
+  { "at": "-9d 16:18", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [{ "as": "leo", "text": "I HAVE 10 STARS", "link": { "list": "{chores}" } }, ["mark", "I see it. Which ice cream?", 28], { "as": "leo", "text": "BLUE", "after": 1, "react": [["mia", "😂"]] }]
+    }
+  ] },
+  { "at": "-8d 17:36", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "can miso come to my party"],
+        { "as": "eva", "text": "If she wears a costume.", "after": 2, "link": { "event": "Leo's birthday party", "calendar": "{cal_family}" } },
+        { "as": "mia", "text": "she is alredy dressed as a cat", "after": 1, "react": [["eva", "🐱"], ["mark", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-7d 16:36", "on": "work", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Fifty metres without a break, and she did not even look tired 🏊"],
+        ["mia", "i was tired. but only in the arms", 2],
+        { "as": "mark", "text": "I am proud of your arms.", "after": 9, "react": [["mia", "💪"], ["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-7d 16:03", "on": ["sat,sun", "12-27..12-24", "01-02..12-31"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Fifty metres without a break, and she did not even look tired 🏊"],
+        ["mia", "i was tired. but only in the arms", 2],
+        { "as": "mark", "text": "I am proud of your arms.", "after": 9, "react": [["mia", "💪"], ["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-6d 17:31", "do": [
+    { "run": "rules/appliance_done", "trigger": "washer" },
+    { "chat": "{family.id}", "say": [{ "wait": "home", "after": 0 }, { "answer": ["mark", "me"], "after": 6 }, { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-6d 19:14", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [{ "as": "eva", "text": "Eight invitations. Leo writes his name himself, so this may take a while.", "link": { "list": "{party}" } }, ["mia", "can he not write only L", 1], ["leo", "no", 1]]
+    }
+  ] },
+  { "at": "-5d 18:23", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "WHY AM I RED IN THE CALENDER"],
+        ["mark", "I thought, like a fire engine.", 2],
+        ["leo", "i am GREEN", 1],
+        { "as": "eva", "text": "I took it back. One click, and you are green again 🦖", "after": 6, "react": [["leo", "💚"]] }
+      ]
+    }
+  ] },
+  { "at": "-4d 17:14", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "The home says the fridge has been open for three minutes. Who was that?", "link": { "device": "sim:fridge" } },
+        ["leo", "i was looking what there is", 1],
+        ["eva", "And what is there?", 1],
+        { "as": "leo", "text": "cold", "after": 1, "react": [["mia", "😂"], ["mark", "🥶"]] }
+      ]
+    }
+  ] },
+  { "at": "-4d 19:52", "do": [
+    { "chat": "{family.id}", "say": [{ "as": "mia", "text": "i put a new film on the list. it has a cat AND a lighthouse", "link": { "list": "{films}" } }, ["mark", "And trains?", 2], ["mia", "dad", 1]] }
+  ] },
+  { "at": "-3d 17:24", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "MY NAME IS 8 TIMES WRITEN"],
+        ["mark", "My hand would have fallen off.", 1],
+        { "as": "leo", "text": "it is still there look", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-3d 19:15", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Who is “Party machine”, and why is it in my kitchen?"],
+        ["mark", "😇", 1],
+        { "as": "eva", "text": "It is called kitchen radio again.", "after": 5, "link": { "device": "sim:kitchen_radio" } },
+        ["mark", "It was happy for eight minutes.", 1]
+      ]
+    }
+  ] },
+  { "at": "-3d 17:06", "do": [
+    { "run": "rules/appliance_done", "trigger": "dishwasher" },
+    { "chat": "{family.id}", "say": [{ "wait": "home", "after": 0 }, { "as": "leo", "text": "i do it i need stars", "after": 9, "react": [["eva", "⭐"]] }] }
+  ] },
+  { "at": "-2d 17:33", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "Detectives wanted! Something in the living room never sleeps. It takes 18 watts, day and night. Three stars for whoever finds it.", "link": { "place": "{living_room}" } },
+        ["mia", "how much is 18 watt", 2],
+        ["mark", "Like two lamps that nobody ever turns off.", 1],
+        ["mia", "ok i will find it 🔎", 1]
+      ]
+    }
+  ] },
+  { "at": "-2d 19:24", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "There is something new in the calendar. Look for the dinosaur 🦖", "link": { "event": "Dinosaur museum", "calendar": "{cal_family}" } },
+        { "as": "leo", "text": "MUSEUM!!!!", "after": 2, "react": [["mia", "🎉"], ["mark", "🦖"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 17:41", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mia",
+          "text": "FOUND IT!!! behind the plant. it has a little red eye",
+          "after": 0,
+          "picture": "pictures/chat/forgotten_amplifier.webp",
+          "small": "pictures/chat/forgotten_amplifier.small.webp",
+          "react": [["mark", "🕵️"], ["eva", "👏"], ["leo", "😮"]]
+        },
+        { "as": "mark", "text": "The old amplifier! 18 watts for a year, that is 158 kilowatt-hours. The car goes 550 miles on that.", "after": 3, "link": { "device": "sim:amplifier" } },
+        ["eva", "Three stars for the detective ⭐⭐⭐", 1],
+        { "as": "mia", "text": "so i just drove to the sea and back 😎", "after": 1, "react": [["eva", "🌊"]] },
+        ["leo", "i saw it first but i did not say", 2]
+      ]
+    }
+  ] },
+  { "at": "last fri 18:09", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "mark",
+          "text": "One half looks at you. Oven in five minutes.",
+          "after": 0,
+          "picture": "pictures/chat/pizza.webp",
+          "small": "pictures/chat/pizza.small.webp",
+          "react": [["eva", "😋"]]
+        },
+        ["leo", "MINE HAS A FACE", 1],
+        ["mia", "mine has peppers and no face pls", 1]
+      ]
+    }
+  ] },
+  { "at": "last fri 20:51", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "mark", "text": "Film in nine minutes. The living room makes itself dark.", "link": { "document": "scenes/film_night" } },
+        { "as": "mia", "text": "i choose!! i have 15 stars. the pony one", "after": 1, "react": [["eva", "🐴"], ["mark", "🫡"]] }
+      ]
+    }
+  ] },
+  { "at": "last fri 21:00", "as": "mark", "do": [
+    { "run": "scenes/film_night" }
+  ] },
+  { "at": "last fri 22:47", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [["eva", "Leo fell asleep at the second pony. Mia says it was the best film in the world."], ["mark", "It had very good hooves.", 1]]
+    }
+  ] },
+  { "at": "last sun 19:36", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Who had three pieces of cake?"],
+        ["leo", "not me", 1],
+        { "as": "mia", "text": "he has it on his ear", "after": 1, "react": [["eva", "😂"], ["mark", "😂"]] },
+        ["mark", "There is one piece left. I am not saying where.", 3]
+      ]
+    }
+  ] },
+  { "at": "-6d 22:49", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-6d 23:06", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-5d 22:52", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-5d 23:05", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-4d 22:49", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-4d 23:04", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-3d 22:55", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-3d 23:05", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-2d 22:50", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-2d 23:05", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-1d 22:53", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-1d 23:04", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-14d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-13d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-12d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-11d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-10d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-9d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-8d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-7d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-6d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-5d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-4d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-3d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-2d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 00:04", "on": "01-01", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mark", "Happy New Year, my three! 🎆"],
+        ["mia", "i am stil awake!!!", 0],
+        ["leo", "I AM TO", 1],
+        { "as": "eva", "text": "Happy New Year! And now nobody is awake any more, please 😄", "after": 4, "react": [["mark", "❤️"], ["mia", "🎉"]] }
+      ]
+    }
+  ] },
+  { "at": "-14d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-13d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-12d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-11d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-10d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-9d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-8d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-7d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-6d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-5d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-4d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-3d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-2d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-1d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-0d 00:29", "on": "01-01", "do": [
+    { "chat": "{family.id}", "world": true, "say": [["eva", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-1d 19:27", "on": "sun,mon,tue,wed,thu,fri", "do": [
+    { "chat": "{family.id}", "say": [["mark", "The recycling is out. This time I beat the lorry by twelve hours 💨"]] }
+  ] },
+  { "at": "-1d 20:33", "on": ["mon,tue,wed,thu", "12-28..12-23", "01-01..12-30"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "For the fridge door: swimming 15:45, football 16:45, dinner 18:30. Mia and Leo come with me, then Leo goes with Mark.",
+          "link": [{ "event": "Swimming", "calendar": "{cal_school}", "day": "@day:+0" }, { "event": "Football practice", "calendar": "{cal_school}", "day": "@day:+0" }],
+          "after": 0,
+          "pin": "@day:+1",
+          "react": [["mark", "👍"], ["mia", "🏊"]]
+        }
+      ]
+    }
+  ] },
+  { "at": "-1d 20:33", "on": ["sun", "12-28..12-23", "01-01..12-30", "05-07..04-29", "05-31..05-23", "08-31..08-23"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "For the fridge door: swimming 15:45, football 16:45, dinner 18:30. Mia and Leo come with me, then Leo goes with Mark.",
+          "link": [{ "event": "Swimming", "calendar": "{cal_school}", "day": "@day:+0" }, { "event": "Football practice", "calendar": "{cal_school}", "day": "@day:+0" }],
+          "after": 0,
+          "pin": "@day:+1",
+          "react": [["mark", "👍"], ["mia", "🏊"]]
+        }
+      ]
+    }
+  ] },
+  { "at": "-1d 20:33", "on": ["fri,sat", "12-28..12-23", "01-01..12-30"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "For the fridge door: swimming 14:45, football 16:30, dinner 18:30. Mia and Leo come with me, then Leo goes with Mark.",
+          "link": [{ "event": "Swimming", "calendar": "{cal_school}", "day": "@day:+0" }, { "event": "Football practice", "calendar": "{cal_school}", "day": "@day:+0" }],
+          "after": 0,
+          "pin": "@day:+1",
+          "react": [["mark", "👍"], ["mia", "🏊"]]
+        }
+      ]
+    }
+  ] },
+  { "at": "-0d 07:29", "on": "work", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "as": "eva", "text": "Swimming bag and football boots are both in the hall. Please do not mix them up.", "link": { "event": "Swimming", "calendar": "{cal_school}", "day": "@day:+0" }, "after": 0, "react": [["mark", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 08:24", "on": "free", "or": "-1d", "do": [
+    { "chat": "{family.id}", "say": [["mark", "Pancakes in five minutes 🥞"], ["leo", "I COME", 0], ["mia", "i was here first", 1]] }
+  ] },
+  { "at": "-8d 11:08", "on": "work", "do": [
+    { "method": "POST", "path": "/modules/sim/setup", "body": { "flow": "event" }, "keep": "seen_parcel_8" },
+    { "method": "POST", "path": "/setup/{seen_parcel_8.flow_id}/step", "body": { "input": { "choice": "front_camera" } } },
+    { "method": "POST", "path": "/setup/{seen_parcel_8.flow_id}/step", "body": { "input": { "choice": "show/front_parcel" } } },
+    { "run": "rules/parcel_at_door", "trigger": "seen" },
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "wait": "home", "after": 0 },
+        { "answer": ["eva", "gate"], "after": 1 },
+        { "wait": "home", "after": 0 },
+        { "as": "mark", "text": "My new running socks. Both of them.", "after": 4, "react": [["eva", "🧦"]] }
+      ]
+    }
+  ] },
+  { "at": "-6d 10:47", "on": "work", "do": [
+    { "method": "POST", "path": "/modules/sim/setup", "body": { "flow": "event" }, "keep": "seen_parcel_6" },
+    { "method": "POST", "path": "/setup/{seen_parcel_6.flow_id}/step", "body": { "input": { "choice": "front_camera" } } },
+    { "method": "POST", "path": "/setup/{seen_parcel_6.flow_id}/step", "body": { "input": { "choice": "show/front_parcel" } } },
+    { "run": "rules/parcel_at_door", "trigger": "seen" },
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "wait": "home", "after": 0 },
+        { "answer": ["mark", "gate"], "after": 1 },
+        { "wait": "home", "after": 0 },
+        { "as": "eva", "text": "Sunflower seeds for Grandma’s balcony. Frieda must have told the others.", "after": 6, "react": [["mark", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 10:24", "on": "work", "or": "-1d", "do": [
+    { "method": "POST", "path": "/modules/sim/setup", "body": { "flow": "event" }, "keep": "seen_parcel_0" },
+    { "method": "POST", "path": "/setup/{seen_parcel_0.flow_id}/step", "body": { "input": { "choice": "front_camera" } } },
+    { "method": "POST", "path": "/setup/{seen_parcel_0.flow_id}/step", "body": { "input": { "choice": "show/front_parcel" } } },
+    { "run": "rules/parcel_at_door", "trigger": "seen" },
+    {
+      "chat": "{family.id}",
+      "say": [
+        { "wait": "home", "after": 0 },
+        { "answer": ["mark", "gate"], "after": 1 },
+        { "wait": "home", "after": 0 },
+        ["eva", "That is for someone who has a birthday soon. So nobody saw it.", 3],
+        { "as": "mark", "text": "Saw what?", "after": 4, "react": [["eva", "🤫"]] }
+      ]
+    }
+  ] },
+  { "at": "last sun 16:30", "do": [
+    { "method": "POST", "path": "/modules/sim/setup", "body": { "flow": "event" }, "keep": "seen_grandma" },
+    { "method": "POST", "path": "/setup/{seen_grandma.flow_id}/step", "body": { "input": { "choice": "doorbell" } } },
+    { "method": "POST", "path": "/setup/{seen_grandma.flow_id}/step", "body": { "input": { "choice": "show/doorbell_grandma" } } },
+    { "run": "rules/doorbell_rings", "trigger": "rang" },
+    { "chat": "{family.id}", "say": [{ "wait": "home", "after": 0 }, { "as": "leo", "text": "I OPEN IT!!!", "after": 0, "react": [["eva", "👵"]] }] }
+  ] },
+  { "at": "-0d 11:24", "on": "free", "months": "04..10", "or": "-1d", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "This was at the door. It is for someone who has a birthday soon, so nobody saw it.",
+          "picture": "pictures/chat/parcel_at_door.webp",
+          "small": "pictures/chat/parcel_at_door.small.webp"
+        },
+        { "as": "mark", "text": "Saw what?", "after": 4, "react": [["eva", "🤫"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 11:24", "on": "free", "months": "11..03", "or": "-1d", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "This was at the door. It is for someone who has a birthday soon, so nobody saw it.",
+          "picture": "pictures/chat/parcel_at_door_winter.webp",
+          "small": "pictures/chat/parcel_at_door_winter.small.webp"
+        },
+        { "as": "mark", "text": "Saw what?", "after": 4, "react": [["eva", "🤫"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 17:05", "on": "school", "or": "-1d", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["mia", "we got the maths test back. 20 out of 20!!!"],
+        { "as": "mark", "text": "Full marks! I am telling everyone at work.", "after": 6, "react": [["mia", "🥳"]] },
+        ["eva", "Tonight you choose the vegetables.", 2],
+        ["mia", "none", 1]
+      ]
+    }
+  ] },
+  { "at": "-0d 13:24", "on": "no_school", "or": "-1d", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["leo", "there is nothing to do"],
+        ["eva", "There is a dishwasher.", 2],
+        { "as": "leo", "text": "i found something", "after": 1, "react": [["mia", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 16:34", "on": "work", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Back from the pool. She swims like a fish and is as hungry as a shark 🦈"],
+        ["mia", "the shark wants noodles", 1],
+        { "as": "leo", "text": "there are stil 6 lanes i countet", "after": 2, "react": [["eva", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 16:01", "on": ["sat,sun", "12-27..12-24", "01-02..12-31"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "Back from the pool. She swims like a fish and is as hungry as a shark 🦈"],
+        ["mia", "the shark wants noodles", 1],
+        { "as": "leo", "text": "there are stil 6 lanes i countet", "after": 2, "react": [["eva", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 17:53", "on": "work", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [{ "as": "mark", "text": "Leo scored! In the right goal, too ⚽", "link": { "event": "Football practice", "calendar": "{cal_school}", "day": "@day:+0" }, "after": 0, "react": [["eva", "👏"], ["mia", "💚"]] }, ["leo", "TWO", 1]]
+    }
+  ] },
+  { "at": "-0d 17:53", "on": ["sat,sun", "12-27..12-24", "01-02..12-31"], "do": [
+    {
+      "chat": "{family.id}",
+      "say": [{ "as": "mark", "text": "Leo scored! In the right goal, too ⚽", "link": { "event": "Football practice", "calendar": "{cal_school}", "day": "@day:+0" }, "after": 0, "react": [["eva", "👏"], ["mia", "💚"]] }, ["leo", "TWO", 1]]
+    }
+  ] },
+  { "at": "-0d 18:14", "or": "-1d", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [["eva", "Dinner in a quarter of an hour. Who sets the table?"], ["mia", "leo", 0], ["leo", "mia", 0], { "as": "mark", "text": "The list knows it.", "after": 1, "link": { "list": "{chores}" } }]
+    }
+  ] },
+  { "at": "-0d 21:26", "on": ["sun,mon,tue,wed,thu,sat", "01-01..12-30"], "or": "-1d", "do": [
+    {
+      "chat": "{family.id}",
+      "say": [
+        ["eva", "He wanted to know whether dinosaurs had birthdays, and then he was asleep."],
+        { "as": "mark", "text": "They had. But nobody counted.", "after": 2, "react": [["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 22:50", "on": ["mon,tue,wed,thu,sat,sun", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-0d 23:04", "on": ["fri", "01-01..12-30"], "do": [
+    { "chat": "{family.id}", "world": true, "say": [["mark", "@home good night"], { "wait": "home", "after": 0 }] }
+  ] },
+  { "at": "-115d 21:36", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "Test. A secret one."],
+        ["mark", "There is chocolate behind the rice.", 2],
+        { "as": "eva", "text": "This is the best chat of them all.", "after": 1, "react": [["mark", "🍫"]] }
+      ]
+    }
+  ] },
+  { "at": "-110d 21:52", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "Tomorrow the light wakes us, not the telephone.", "link": { "document": "rules/wake_up" } },
+        ["mark", "And if I do not notice it?", 2],
+        ["eva", "Then the radio in the kitchen. And after that the children.", 1]
+      ]
+    }
+  ] },
+  { "at": "-109d 06:48", "do": [
+    { "chat": "{eva_mark.id}", "say": [{ "as": "mark", "text": "I woke up and thought it was a holiday.", "after": 0, "react": [["eva", "🌅"]] }] }
+  ] },
+  { "at": "-88d 20:31", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "mark", "text": "I put a second set of panels on the House list.", "link": { "list": "{house}" } },
+        ["eva", "The first one has not even paid for itself in sunsets yet.", 3],
+        ["mark", "We look at a whole year first. I like looking at it.", 2],
+        { "as": "eva", "text": "I have noticed. You say good morning to the battery.", "after": 1, "react": [["mark", "😅"]] }
+      ]
+    }
+  ] },
+  { "at": "-63d 12:22", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "Did you turn my office lamp blue?", "link": { "device": "sim:desk_lamp" } },
+        ["mark", "That was Leo. He says architects like the sea.", 5],
+        ["eva", "He is right. It stays.", 1]
+      ]
+    }
+  ] },
+  { "at": "-49d 19:03", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["mark", "I am standing in front of the oven and it says it is off. Is it off?"],
+        ["eva", "If the home says it is off, it is off.", 2],
+        ["mark", "Then why is my pizza cold?", 1],
+        { "as": "eva", "text": "Mark.", "after": 1, "react": [["mark", "🍕"]] }
+      ]
+    }
+  ] },
+  { "at": "-34d 20:36", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "Paint for the children's room: Mia wants blue. Leo wants dinosaur.", "link": { "place": "{childrens_room}" } },
+        ["mark", "Is that a colour?", 2],
+        ["eva", "Green, with teeth.", 1],
+        { "as": "mark", "text": "Then half and half, and a very straight line in the middle.", "after": 3, "react": [["eva", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-21d 06:58", "months": "11..03", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "Did you see it? The cabin was cold at three o’clock and turned the heating up by itself."],
+        ["mark", "I got the message, pressed “A little warmer” and slept on.", 2],
+        ["eva", "You did that asleep.", 1],
+        { "as": "mark", "text": "Then I am better at it asleep.", "after": 1, "react": [["eva", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "-21d 06:58", "months": "04..10", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "Did you hear the storm? I looked at the cabin. Dry, all windows closed."],
+        ["mark", "When did you look?", 2],
+        ["eva", "At three o’clock.", 1],
+        { "as": "mark", "text": "I slept very well, thank you.", "after": 1, "react": [["eva", "🙃"]] }
+      ]
+    }
+  ] },
+  { "at": "-17d 21:44", "do": [
+    { "chat": "{eva_mark.id}", "say": [["mark", "Look out of the window."], ["eva", "There is only the moon.", 2], ["mark", "Only?", 1], ["eva", "❤️", 1]] }
+  ] },
+  { "at": "last thu-1w 14:58", "on": "work", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "The man for the heat pump was here. He says it is the quietest one in the street."],
+        { "as": "mark", "text": "I tell her that every day.", "after": 14, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-16d 18:44", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["mark", "A smoke alarm did not answer for ten minutes. I am standing on the ladder."],
+        ["eva", "And?", 6],
+        ["mark", "The battery was sitting the wrong way round. My work, I am afraid.", 3],
+        { "as": "eva", "text": "I will tell nobody.", "after": 1, "react": [["mark", "🙏"]] }
+      ]
+    }
+  ] },
+  { "at": "-9d 10:03", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "The home says Mum's kettle was not used this morning. I am calling her."],
+        ["mark", "Shall I drive over?", 3],
+        ["eva", "She does not pick up. I will try the neighbour.", 6]
+      ]
+    }
+  ] },
+  { "at": "-9d 10:46", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "She was in the garden. The telephone was in the kitchen."],
+        { "as": "mark", "text": "Of course it was 😅 All is well, then.", "after": 1, "react": [["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-8d 21:15", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["mark", "The present is here. It is bigger than I thought."],
+        ["eva", "How big?", 1],
+        ["mark", "It has its own door.", 1],
+        ["eva", "Into the garage, behind the tyres.", 2],
+        ["mark", "He looks there. He told me so himself.", 1]
+      ]
+    }
+  ] },
+  { "at": "-5d 12:33", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "Are you free in the evening in three weeks?"],
+        ["mark", "Which one?", 12],
+        ["eva", "There is one in your calendar that only says “busy”.", 1],
+        { "as": "mark", "text": "Then I am busy 🤐", "after": 2, "react": [["eva", "🧐"]] }
+      ]
+    }
+  ] },
+  { "at": "-2d 12:54", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "The weekend at the cabin is in the calendar.", "link": { "event": "Weekend at the cabin", "calendar": "{cal_cabin}" } },
+        ["mark", "I saw it. The home asks whether it should take a holiday, too.", 4],
+        ["eva", "It has earned one.", 1]
+      ]
+    }
+  ] },
+  { "at": "-1d 17:12", "on": "work", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "Leo has written ICE CREAM on the list.", "link": { "list": "{shopping}" } },
+        ["mark", "I am standing in front of it. In capitals it counts double.", 24],
+        ["eva", "One.", 1],
+        { "as": "mark", "text": "One box.", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 10:12", "on": "sat", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "Mia has written “ice cream pls” on the list.", "link": { "list": "{shopping}" } },
+        ["mark", "Leo is standing in front of it, with his nose on the glass.", 24],
+        ["eva", "One.", 1],
+        { "as": "mark", "text": "One box.", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-2d 10:12", "on": "sat", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        { "as": "eva", "text": "Mia has written “ice cream pls” on the list.", "link": { "list": "{shopping}" } },
+        ["mark", "Leo is standing in front of it, with his nose on the glass.", 24],
+        ["eva", "One.", 1],
+        { "as": "mark", "text": "One box.", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 08:14", "or": "-1d", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        {
+          "as": "eva",
+          "text": "I have promised to be in two places at once: the client at 15:00 and the dentist with Leo at 15:45, the same day. The calendar has noticed. Can you take one?",
+          "link": [{ "event": "Client meeting: the lake house", "calendar": "{cal_eva}" }, { "event": "Dentist with Leo", "calendar": "{cal_family}" }]
+        },
+        ["mark", "Which one hurts less?", 5],
+        ["eva", "The dentist.", 1],
+        { "as": "mark", "text": "I will talk to my boss.", "after": 2, "react": [["eva", "🙏"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 12:14", "on": "work", "or": "-1d", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["mark", "I think my lunch is still in the fridge."],
+        ["eva", "Look in your bag. Under the football boots.", 6],
+        { "as": "mark", "text": "You are a magician.", "after": 2, "react": [["eva", "🪄"]] }
+      ]
+    }
+  ] },
+  { "at": "-0d 21:12", "or": "-1d", "do": [
+    {
+      "chat": "{eva_mark.id}",
+      "say": [
+        ["eva", "The tea is ready."],
+        ["mark", "I am in the same room.", 1],
+        { "as": "eva", "text": "I know. It is about the principle.", "after": 1, "react": [["mark", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-113d 10:22", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "Dear Eva, I am writing on the telephone now. Best wishes, Mum"],
+        ["eva", "Mum, you do not have to sign. I see that it is you ❤️", 6],
+        { "as": "vera", "text": "Good. Best wishes, Mum", "after": 4, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-101d 16:05", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "How does one make this yellow face?"],
+        ["eva", "The button beside the words. There you have hundreds of them.", 5],
+        ["vera", "🚜", 9],
+        ["vera", "I like this one.", 1]
+      ]
+    }
+  ] },
+  { "at": "-84d 11:31", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["eva", "Mum, how long do the dumplings cook?"],
+        ["vera", "Until they are ready.", 3],
+        ["eva", "In minutes?", 1],
+        { "as": "vera", "text": "They come up when they are ready. Like Leo.", "after": 2, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-59d 16:48", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["eva", "Your flat is set up now. It tells me when the kettle was not on by ten. What else I may see, you decide."],
+        { "as": "vera", "text": "You may see the kettle. You may not see the biscuits.", "after": 7, "react": [["eva", "🍪"]] },
+        ["eva", "Agreed.", 1]
+      ]
+    }
+  ] },
+  { "at": "-56d 19:18", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        {
+          "as": "vera",
+          "text": "I found this one on my telephone. She does not look at the keys any more.",
+          "picture": "pictures/chat/mia_piano.webp",
+          "small": "pictures/chat/mia_piano.small.webp"
+        },
+        ["eva", "Only at the hard parts, she says. May I print it for the hall?", 8],
+        { "as": "vera", "text": "Print two.", "after": 2, "react": [["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "-47d 07:32", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["eva", "Happy birthday, Mum! 🎂 We are coming at five, with a cake. Please act surprised."],
+        { "as": "vera", "text": "I am always surprised. By the number.", "after": 11, "react": [["eva", "😘"]] }
+      ]
+    }
+  ] },
+  { "at": "-47d 21:16", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "What a lovely day. Leo has given me a stone. It has a name."],
+        ["eva", "Did he tell you the name?", 3],
+        { "as": "vera", "text": "Stone.", "after": 1, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-42d 10:40", "months": "04..10", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        {
+          "as": "vera",
+          "text": "They stand up when I come with the watering can.",
+          "picture": "pictures/chat/balcony_flowers.webp",
+          "small": "pictures/chat/balcony_flowers.small.webp"
+        },
+        ["eva", "I would, too! How beautiful. What is the red one called?", 13],
+        { "as": "vera", "text": "Frieda.", "after": 2, "react": [["eva", "🌺"]] }
+      ]
+    }
+  ] },
+  { "at": "-42d 10:40", "months": "11..03", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "The birds on the balcony have eaten everything again. I think they tell each other."],
+        ["eva", "Of course they do! What do you give them?", 13],
+        { "as": "vera", "text": "Sunflower seeds. The big one is called Frieda.", "after": 2, "react": [["eva", "🐦"]] }
+      ]
+    }
+  ] },
+  { "at": "-33d 08:12", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "The little light in the hall knows when I get up at night. It never asks why."],
+        ["eva", "Is it too bright?", 9],
+        ["vera", "No. It is just right. It is a very polite light.", 2]
+      ]
+    }
+  ] },
+  { "at": "-19d 18:41", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "Eva, the television is speaking English."],
+        ["eva", "Press the button with the speech bubble.", 2],
+        ["vera", "Now it is speaking Finnish.", 3],
+        ["eva", "Leo will look at it when he is with you.", 1],
+        ["vera", "He is six.", 1],
+        { "as": "eva", "text": "That is why.", "after": 1, "react": [["vera", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "-9d 10:34", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "You called. Four times. I was down in the garden."],
+        ["eva", "Your kettle was worried about you 😅", 2],
+        ["vera", "Tell the kettle that I am a grown woman.", 2],
+        ["eva", "I will. And next time, take the telephone with you?", 1],
+        { "as": "vera", "text": "I will. The kettle is on now. Everyone may calm down.", "after": 5, "react": [["eva", "❤️"]] }
+      ]
+    }
+  ] },
+  { "at": "last sun-1d 11:42", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [["vera", "What shall I bring tomorrow?"], ["eva", "Only yourself. And perhaps the chocolate cake.", 6], ["vera", "Perhaps!", 1]]
+    }
+  ] },
+  { "at": "last sun 14:06", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        {
+          "as": "vera",
+          "text": "One piece is missing. I had to test it.",
+          "picture": "pictures/chat/chocolate_cake.webp",
+          "small": "pictures/chat/chocolate_cake.small.webp"
+        },
+        ["eva", "Very responsible 😄 We are all here from quarter past four.", 5],
+        ["vera", "I have been ready since two.", 2]
+      ]
+    }
+  ] },
+  { "at": "last sun 20:58", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [["vera", "I am home. Leo has explained the whole Jurassic to me. I have questions."], ["eva", "So do we all. Sleep well, Mum ❤️", 4]]
+    }
+  ] },
+  { "at": "-4d 10:26", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "Is there a green that one can eat?"],
+        { "as": "eva", "text": "For the dinosaur? In the shop, beside the baking powder.", "after": 9, "link": { "list": "{party}" } },
+        { "as": "vera", "text": "Then he will be very green.", "after": 2, "react": [["eva", "🦖"]] }
+      ]
+    }
+  ] },
+  { "at": "-3d 15:16", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["eva", "You pressed the button. I am calling you!"],
+        ["vera", "I only wanted to see whether it works.", 7],
+        { "as": "vera", "text": "It works.", "after": 0, "react": [["eva", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 16:41", "on": "work", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        { "as": "vera", "text": "I have put oranges on your shopping list. Two kilos. I can do that now.", "link": { "list": "{shopping}" } },
+        { "as": "eva", "text": "I see it! Mark goes to the shop in a moment.", "after": 4, "react": [["vera", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 09:29", "on": "sat", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        { "as": "vera", "text": "I have put oranges on your shopping list. Two kilos. I can do that now.", "link": { "list": "{shopping}" } },
+        { "as": "eva", "text": "I see it! Mark goes to the shop in a moment.", "after": 4, "react": [["vera", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-2d 09:29", "on": "sat", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        { "as": "vera", "text": "I have put oranges on your shopping list. Two kilos. I can do that now.", "link": { "list": "{shopping}" } },
+        { "as": "eva", "text": "I see it! Mark goes to the shop in a moment.", "after": 4, "react": [["vera", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 19:33", "on": "mon,tue,wed,thu,fri,sat", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "How many children are coming to the party? I am counting cake."],
+        { "as": "eva", "text": "Eight. And five of us.", "after": 7, "link": { "event": "Leo's birthday party", "calendar": "{cal_family}" } },
+        { "read": ["eva", "vera"], "after": 0 },
+        ["vera", "So twenty pieces.", 1]
+      ]
+    }
+  ] },
+  { "at": "-0d 12:37", "on": ["work", "no_school", "tue,thu"], "or": "-1d", "do": [
+    {
+      "chat": "{eva_vera.id}",
+      "say": [
+        ["vera", "They have eaten and washed up. Leo has sold me two paintings."],
+        ["eva", "What did you pay?", 5],
+        { "as": "vera", "text": "One biscuit each. I think I got a good price.", "after": 2, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "last thu-15w 09:01", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        ["eva", "Good morning, Tom! Your code opens the front door on Thursdays from nine to twelve."],
+        { "as": "tom", "text": "Good morning! It works. The hall even turned the light on for me.", "after": 5, "react": [["eva", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "last thu-13w 11:49", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        ["tom", "Finished for today. The robot takes the floor, I take the rest. We are a good team."],
+        ["eva", "It says the same about you. Thank you!", 22]
+      ]
+    }
+  ] },
+  { "at": "last thu-11w 09:44", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        ["tom", "There is a dinosaur in the washing machine. Is that right?"],
+        ["eva", "He had an accident with jam. Please hang him up by the tail.", 6],
+        { "as": "tom", "text": "He hangs. He looks happy.", "after": 4, "react": [["eva", "🦖"]] }
+      ]
+    }
+  ] },
+  { "at": "last thu-9w 10:32", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        ["tom", "The lamp in the laundry goes off while I am in there."],
+        { "as": "eva", "text": "I have set it to ten minutes longer. Is that better?", "after": 9, "link": { "device": "sim:laundry_lamp" } },
+        ["tom", "Much better, thank you.", 12]
+      ]
+    }
+  ] },
+  { "at": "last thu-6w 10:18", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        {
+          "as": "tom",
+          "text": "I gave it some water. It was past the point of asking.",
+          "picture": "pictures/chat/office_plant.webp",
+          "small": "pictures/chat/office_plant.small.webp"
+        },
+        ["eva", "Oh dear. Thank you! Our plants have a very quiet voice.", 14]
+      ]
+    }
+  ] },
+  { "at": "last thu-4w 11:20", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        { "as": "tom", "text": "The cat is asleep on the shirts. I ironed around her.", "after": 0, "react": [["eva", "😹"]] },
+        ["eva", "That is how it is done here.", 8]
+      ]
+    }
+  ] },
+  { "at": "last thu-2w 11:51", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        ["tom", "All done. I found one earring and four puzzle pieces under the sofa. They are in the blue bowl."],
+        ["eva", "The sky! We have been looking for that sky for weeks 🧩", 17]
+      ]
+    }
+  ] },
+  { "at": "last thu 11:46", "on": "work", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [
+        { "as": "tom", "text": "The washing-up liquid is empty. I put it on your list.", "link": { "list": "{shopping}" } },
+        ["eva", "I see it, perfect.", 5],
+        { "as": "tom", "text": "The robot was faster than me today. Next week I win.", "after": 4, "react": [["eva", "🏁"]] }
+      ]
+    }
+  ] },
+  { "at": "-2d 18:14", "do": [
+    {
+      "chat": "{eva_tom.id}",
+      "say": [["eva", "Hello Tom, there is a big box in the garage. It is for Leo’s birthday. Please do not dust it, it might make a noise 🤫"]]
+    }
+  ] },
+  { "at": "-79d 19:04", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["eva", "A new group, for everything about the cabin."],
+        ["mark", "First question: who has the second key?", 3],
+        ["vera", "I have it. It hangs under the calendar.", 12],
+        { "as": "mark", "text": "Then that was the last question, too.", "after": 2, "react": [["vera", "🔑"], ["eva", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "-78d 10:33", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["eva", "The door has a code now, and the cabin gets ready six hours before we arrive."],
+        ["vera", "Does it make coffee?", 8],
+        ["mark", "It is working on that.", 2]
+      ]
+    }
+  ] },
+  { "at": "last sat-8w-1d 12:14", "do": [
+    { "chat": "{cabin_chat.id}", "say": [["vera", "Take an umbrella."], ["mark", "It says sun until Monday.", 6], ["vera", "Take an umbrella.", 1]] }
+  ] },
+  { "at": "last sat-8w+1d 19:12", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [["mark", "It rained for two hours."], ["vera", "🙂", 3], { "as": "eva", "text": "We had the umbrella.", "after": 1, "react": [["vera", "☂️"]] }]
+    }
+  ] },
+  { "at": "last tue-7w 13:27", "on": "work", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["mark", "The chimney sweep was there. He says we have a very well-behaved chimney."],
+        { "as": "vera", "text": "Somebody in the family has to be.", "after": 9, "react": [["eva", "😂"], ["mark", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "last sat-4w 10:16", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["vera", "Miso is lying on my newspaper. I have been reading the same page for an hour."],
+        ["eva", "Is it a good page?", 17],
+        { "as": "vera", "text": "It is the television programme.", "after": 2, "react": [["mark", "😹"]] }
+      ]
+    }
+  ] },
+  { "at": "-21d 08:04", "months": "11..03", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["mark", "It was cold at the cabin last night. The heating is up, the water is closed, and it is warmer than eight degrees again."],
+        ["vera", "And who told it to do that?", 6],
+        ["mark", "Nobody. That is the good part.", 2],
+        { "as": "vera", "text": "Then it is cleverer than the two of you at that age.", "after": 3, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-21d 08:04", "months": "04..10", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["eva", "Big storm over the lake last night. The cabin says: all windows closed, floor dry, roof still there."],
+        ["vera", "Does it really say “roof still there”?", 6],
+        ["eva", "No, that was the neighbour.", 2],
+        { "as": "vera", "text": "One should always have both.", "after": 3, "react": [["mark", "👍"]] }
+      ]
+    }
+  ] },
+  { "at": "last sat-2w+1d 19:26", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        ["mark", "Tina and Max have left. The heating went down and the water is closed, all by itself."],
+        ["eva", "Did they find the matches?", 3],
+        ["mark", "The matches, the board games and your good blanket.", 2],
+        ["vera", "And what did they say about my curtains?", 7],
+        ["eva", "That nobody makes curtains like that any more.", 2],
+        { "as": "vera", "text": "Indeed nobody does.", "after": 3, "react": [["mark", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-6d 12:58", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        { "as": "eva", "text": "Nina and Jack would like the cabin for a weekend. It is in the calendar.", "link": { "event": "Nina and Jack (guests)", "calendar": "{cal_cabin}" } },
+        ["mark", "I will make them a door code. It works from Friday afternoon to Sunday evening, and then never again.", 5],
+        ["vera", "And who makes the beds?", 8],
+        ["mark", "It is on the list.", 1],
+        { "as": "vera", "text": "A list has never made a bed.", "after": 2, "react": [["eva", "😂"]] }
+      ]
+    }
+  ] },
+  { "at": "-2d 13:04", "do": [
+    {
+      "chat": "{cabin_chat.id}",
+      "say": [
+        { "as": "eva", "text": "And the next weekend is ours!", "link": { "event": "Weekend at the cabin", "calendar": "{cal_cabin}" } },
+        { "as": "vera", "text": "I will take Miso. She knows my newspaper.", "after": 7, "react": [["mark", "❤️"], ["eva", "🐱"]] }
+      ]
+    }
+  ] },
+  { "at": "-75d 19:41", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [
+        ["eva", "Here you can ask the home something. Watch: which lights are on?"],
+        { "wait": "home", "after": 0 },
+        ["mark", "And are all the doors closed?", 2],
+        { "wait": "home", "after": 0 },
+        ["mia", "can you do the kitchen lamp off", 2],
+        { "wait": "home", "after": 0 },
+        { "answer": ["mia", "yes"], "after": 1 },
+        { "wait": "home", "after": 0 },
+        ["mia", "WOW. can you do my homework", 1],
+        { "as": "eva", "text": "That one it leaves to you 😄", "after": 2, "react": [["mia", "😭"]] }
+      ]
+    }
+  ] },
+  { "at": "-61d 22:34", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [["mark", "I am already in bed. Are the windows closed?"], { "wait": "home", "after": 0 }, ["mark", "Thank you. I am staying here.", 1]]
+    }
+  ] },
+  { "at": "-38d 17:33", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [
+        ["mia", "which lights are on"],
+        { "wait": "home", "after": 0 },
+        ["eva", "Why do you want to know?", 3],
+        { "as": "mia", "text": "i am the electricity police", "after": 1, "react": [["mark", "👮"]] }
+      ]
+    }
+  ] },
+  { "at": "-23d 21:26", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [
+        ["eva", "Turn the kitchen lamp off, please."],
+        { "wait": "home", "after": 0 },
+        { "answer": ["eva", "yes"], "after": 1 },
+        { "wait": "home", "after": 0 }
+      ]
+    }
+  ] },
+  { "at": "-16d 21:52", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [
+        ["mark", "Which lights are on?"],
+        { "wait": "home", "after": 0 },
+        { "as": "eva", "text": "You could let the home turn them off, you know.", "after": 2, "link": { "document": "routines/good_night" } },
+        { "as": "mark", "text": "I need the steps.", "after": 1, "react": [["eva", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "-12d 22:21", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [["mark", "After today I ask twice. Are the doors closed?"], { "wait": "home", "after": 0 }, ["eva", "Nobody says no to that house.", 2]]
+    }
+  ] },
+  { "at": "-5d 20:38", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [
+        ["mia", "can the kitchen lamp stay on for miso"],
+        { "wait": "home", "after": 0 },
+        { "answer": ["mia", "no"], "after": 1 },
+        { "as": "mia", "text": "miso says thank you", "link": { "device": "sim:kitchen_lamp" }, "after": 1, "react": [["eva", "🐱"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 22:28", "do": [
+    { "chat": "{ask.id}", "world": true, "say": [["eva", "Are all doors and windows closed?"], { "wait": "home", "after": 0, "react": [["eva", "👍"]] }] }
+  ] },
+  { "at": "-0d 08:03", "on": "work", "or": "-1d", "do": [
+    {
+      "chat": "{ask.id}",
+      "world": true,
+      "say": [
+        ["mark", "Did I forget any lights?"],
+        { "wait": "home", "after": 0 },
+        { "as": "eva", "text": "You could also ask me, you know.", "after": 3, "react": [["mark", "😅"]] }
+      ]
+    }
+  ] },
+  { "at": "-73d 16:32", "do": [
+    {
+      "chat": "{mia_vera.id}",
+      "say": [
+        ["vera", "Dear Mia, what are you reading at the moment?"],
+        ["mia", "a book about a pony who solves crimes", 5],
+        ["vera", "Does the pony have a telephone?", 2],
+        { "as": "mia", "text": "grandma. it has HOOVES", "after": 1, "react": [["vera", "😄"]] }
+      ]
+    }
+  ] },
+  { "at": "-39d 17:02", "do": [
+    {
+      "chat": "{mia_vera.id}",
+      "say": [
+        ["mia", "grandma can you teach me the dumplings"],
+        ["vera", "Gladly. The first lesson is eating them.", 6],
+        ["mia", "i am very good at lesson 1", 1]
+      ]
+    }
+  ] },
+  { "at": "-16d 18:09", "do": [
+    {
+      "chat": "{mia_vera.id}",
+      "say": [
+        { "as": "mia", "text": "we need a present for leo from both of us", "link": { "event": "Leo's birthday", "calendar": "{cal_birthdays}", "day": "@day:+5" } },
+        ["vera", "What does he wish for?", 4],
+        ["mia", "a real dinosaur", 1],
+        ["vera", "And if they are sold out?", 2],
+        { "as": "mia", "text": "then a torch", "after": 1, "react": [["vera", "🔦"]] }
+      ]
+    }
+  ] },
+  { "at": "-1d 18:33", "on": "mon,tue,wed,thu,fri,sat", "do": [
+    {
+      "chat": "{mia_vera.id}",
+      "say": [
+        ["mia", "grandma i found the thing that never sleeps!! i got 3 stars"],
+        ["vera", "I am proud of you. Was it Leo?", 5],
+        { "as": "mia", "text": "😂 no an amplifier", "after": 1, "link": { "device": "sim:amplifier" } }
+      ]
+    }
+  ] },
+  { "at": "-2d 18:05", "do": [
+    { "chat": "{eva_tom.id}", "say": [{ "read": ["eva", "tom"] }] }
+  ] },
+  { "at": "-1d 08:40", "do": [
+    { "chat": "{eva_vera.id}", "say": [{ "read": ["eva", "vera"] }] }
+  ] },
+  { "at": "-0d 08:46", "or": "-1d", "do": [
+    { "chat": "{eva_vera.id}", "say": [["vera", "I have put Leo's birthday into my calendar, so that my flat knows it, too."]] }
+  ] },
+  { "at": "now", "do": [
+    { "chat": "{family.id}", "say": [{ "read": ["eva", "mark", "mia", "leo"] }] }
+  ] },
+  { "at": "now", "do": [
+    { "chat": "{eva_mark.id}", "say": [{ "read": ["eva", "mark"] }] }
+  ] },
+  { "at": "now", "do": [
+    { "chat": "{cabin_chat.id}", "say": [{ "read": ["eva", "mark", "vera"] }] }
+  ] },
+  { "at": "now", "do": [
+    { "chat": "{ask.id}", "say": [{ "read": ["eva", "mark", "mia"] }] }
+  ] },
+  { "at": "now", "do": [
+    { "chat": "{eva_tom.id}", "say": [{ "read": ["eva"] }] },
+    { "chat": "{mia_vera.id}", "say": [{ "read": ["mia", "vera"] }] }
+  ] }
+]

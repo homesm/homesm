@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 218,
+  "result": {
+    "calendar": "google_amy_7k2m",
+    "total": 1,
+    "start": 0,
+    "items": [
+      {
+        "occurrence": "h5w1c0p8",
+        "event": "h5w1c0p8",
+        "starts": 1792652400000,
+        "ends": 1792656000000,
+        "title": "Dentist"
+      }
+    ],
+    "version": 42,
+    "from": 1792580400000,
+    "to": 1795564800000
+  }
+}

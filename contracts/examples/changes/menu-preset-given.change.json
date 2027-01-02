@@ -1,0 +1,27 @@
+{
+  "id": "c_731",
+  "at": "2026-11-10T18:05:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "menu_preset.changed",
+  "subject": { "kind": "menu_preset", "id": "mp_simple", "name": "Simple" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "name": "Simple",
+    "menu": ["plan", "devices"],
+    "settings": ["technical"],
+    "home_screen": [],
+    "groups": [],
+    "people": []
+  },
+  "after": {
+    "format": 1,
+    "name": "Simple",
+    "menu": ["plan", "devices"],
+    "settings": ["technical", "backup"],
+    "home_screen": ["more_options"],
+    "groups": ["g_guests"],
+    "people": ["u_paula"]
+  }
+}

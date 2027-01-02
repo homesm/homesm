@@ -1,0 +1,61 @@
+// The UI's own templates in German (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: 'packing',
+    name: 'Packliste für die Reise',
+    kind: 'todo',
+    items: [
+      { text: 'Reisepass oder Ausweis', important: true, tags: ['papiere'] },
+      { text: 'Tickets und Buchungen', important: true, tags: ['papiere'] },
+      { text: 'Handy-Ladegerät', tags: ['technik'] },
+      { text: 'Reiseadapter', tags: ['technik'] },
+      { text: 'Kopfhörer', tags: ['technik'] },
+      { text: 'Medikamente', tags: ['gesundheit'] },
+      { text: 'Zahnbürste und Zahnpasta', tags: ['bad'] },
+      { text: 'Shampoo und Seife', tags: ['bad'] },
+      { text: 'Sonnencreme', tags: ['bad'] },
+      { text: 'Unterwäsche und Socken', tags: ['kleidung'] },
+      { text: 'Schlafanzug', tags: ['kleidung'] },
+      { text: 'Jacke', tags: ['kleidung'] },
+      { text: 'Bequeme Schuhe', tags: ['kleidung'] },
+      { text: 'Sonnenbrille' },
+      { text: 'Buch oder E-Reader' },
+      { text: 'Trinkflasche' },
+      { text: 'Schlüssel', important: true },
+    ],
+  },
+  {
+    id: 'cleaning',
+    name: 'Wochenputz',
+    kind: 'chores',
+    items: [
+      { text: 'Staubsaugen', icon: '🧹', part: 'morning', stars: 2 },
+      { text: 'Bad putzen', icon: '🧽', stars: 3 },
+      { text: 'Betten frisch beziehen', icon: '🛏️', stars: 2 },
+      { text: 'Pflanzen gießen', icon: '🪴', stars: 1 },
+      { text: 'Müll rausbringen', icon: '🗑️', part: 'evening', stars: 1 },
+      { text: 'Spülmaschine ausräumen', icon: '🍽️', stars: 1 },
+      { text: 'Wäsche waschen', icon: '🧺', stars: 2 },
+      { text: 'Zimmer aufräumen', icon: '🧸', stars: 1 },
+    ],
+  },
+  {
+    id: 'party',
+    name: 'Eine Feier',
+    kind: 'shopping',
+    items: [
+      { text: 'Chips', section: 'sweets' },
+      { text: 'Nüsse', section: 'pantry' },
+      { text: 'Brot', section: 'bakery' },
+      { text: 'Käse', section: 'dairy' },
+      { text: 'Obst', section: 'produce' },
+      { text: 'Saft', section: 'drinks' },
+      { text: 'Mineralwasser', section: 'drinks' },
+      { text: 'Eiswürfel', section: 'frozen' },
+      { text: 'Servietten', section: 'household' },
+      { text: 'Kerzen', section: 'household' },
+    ],
+  },
+] satisfies Builtin[];

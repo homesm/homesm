@@ -1,0 +1,61 @@
+// The UI's own templates in Czech (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Balení na cestu",
+    kind: "todo",
+    items: [
+      { text: "Pas nebo občanský průkaz", important: true, tags: ["doklady"] },
+      { text: "Jízdenky a rezervace", important: true, tags: ["doklady"] },
+      { text: "Nabíječka na telefon", tags: ["technika"] },
+      { text: "Cestovní adaptér", tags: ["technika"] },
+      { text: "Sluchátka", tags: ["technika"] },
+      { text: "Léky", tags: ["zdraví"] },
+      { text: "Zubní kartáček a pasta", tags: ["hygiena"] },
+      { text: "Šampon a mýdlo", tags: ["hygiena"] },
+      { text: "Opalovací krém", tags: ["hygiena"] },
+      { text: "Spodní prádlo a ponožky", tags: ["oblečení"] },
+      { text: "Pyžamo", tags: ["oblečení"] },
+      { text: "Bunda", tags: ["oblečení"] },
+      { text: "Pohodlné boty", tags: ["oblečení"] },
+      { text: "Sluneční brýle" },
+      { text: "Kniha nebo čtečka" },
+      { text: "Láhev na vodu" },
+      { text: "Klíče", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Týdenní úklid",
+    kind: "chores",
+    items: [
+      { text: "Vysát podlahy", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Uklidit koupelnu", icon: "🧽", stars: 3 },
+      { text: "Převléknout postele", icon: "🛏️", stars: 2 },
+      { text: "Zalít květiny", icon: "🪴", stars: 1 },
+      { text: "Vynést odpadky", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Vyklidit myčku", icon: "🍽️", stars: 1 },
+      { text: "Vyprat prádlo", icon: "🧺", stars: 2 },
+      { text: "Uklidit si pokoj", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Oslava",
+    kind: "shopping",
+    items: [
+      { text: "Brambůrky", section: "sweets" },
+      { text: "Oříšky", section: "pantry" },
+      { text: "Chléb", section: "bakery" },
+      { text: "Sýr", section: "dairy" },
+      { text: "Ovoce", section: "produce" },
+      { text: "Džus", section: "drinks" },
+      { text: "Perlivá voda", section: "drinks" },
+      { text: "Kostky ledu", section: "frozen" },
+      { text: "Ubrousky", section: "household" },
+      { text: "Svíčky", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

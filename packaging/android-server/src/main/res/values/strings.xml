@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">HomeSM Server</string>
+    <string name="channel">HomeSM running</string>
+    <string name="running">HomeSM is running</string>
+    <string name="running_at">Phones and computers at home open %1$s</string>
+    <string name="running_no_network">Waiting for a network</string>
+    <string name="stop">Stop</string>
+    <string name="starting">Starting HomeSM…</string>
+</resources>

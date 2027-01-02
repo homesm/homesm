@@ -1,0 +1,115 @@
+# The public holidays of Lithuania, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# St John's Day a day off from 1 January 2003, by the Labour Code that came
+# into force then.
+
+format = 1
+country = "LT"
+updated = 2026-12-30
+languages = ["lt"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Lithuania"
+
+[[area]]
+id = "LT"
+name = { en = "Lithuania", lt = "Lietuva" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { lt = "Naujieji metai", en = "New Year’s Day" }
+
+[[day]]
+id = "restoration_state_day"
+rule = "02-16"
+kind = "public"
+name = { lt = "Lietuvos valstybės atkūrimo diena", en = "Day of Restoration of the State of Lithuania" }
+
+[[day]]
+id = "restoration_independence_day"
+rule = "03-11"
+kind = "public"
+name = { lt = "Lietuvos nepriklausomybės atkūrimo diena", en = "Day of Restoration of Independence of Lithuania" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { lt = "Velykos", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { lt = "Antroji Velykų diena", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { lt = "Tarptautinė darbo diena", en = "International Workers’ Day" }
+
+[[day]]
+id = "midsummer"
+rule = "06-24"
+kind = "public"
+name = { lt = "Rasos ir Joninių diena", en = "St John’s Day" }
+since = 2003-01-01
+source = "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.169334"
+
+[[day]]
+id = "statehood_day"
+rule = "07-06"
+kind = "public"
+name = { lt = "Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) diena", en = "Statehood Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { lt = "Žolinė", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { lt = "Visų šventųjų diena", en = "All Saints’ Day" }
+
+[[day]]
+id = "all_souls"
+rule = "11-02"
+kind = "public"
+name = { lt = "Mirusiųjų atminimo diena", en = "All Souls’ Day" }
+since = 2020-01-01
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { lt = "Kūčios", en = "Christmas Eve" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { lt = "Kalėdos", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { lt = "Antroji Kalėdų diena", en = "Second Day of Christmas" }
+
+[[day]]
+id = "mothers_day"
+rule = "1st sun in may"
+kind = "observance"
+name = { lt = "Motinos diena", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "1st sun in jun"
+kind = "observance"
+name = { lt = "Tėvo diena", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

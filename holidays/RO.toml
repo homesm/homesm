@@ -1,0 +1,173 @@
+# The public holidays of Romania, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# days the Labour Code (Article 139, Article 134 before its republication in
+# 2011) added, each from the day its law came into force: Whit Sunday and
+# Monday and the Dormition by Law 202/2008 (Monitorul Oficial 728 of 28
+# October 2008), Saint Andrew's Day by Law 147/2012 (Monitorul Oficial 509 of
+# 24 July 2012), the Unification Day by Law 176/2016 (Monitorul Oficial 808 of
+# 13 October 2016). A law comes into force three days after its publication.
+
+format = 1
+country = "RO"
+updated = 2026-12-30
+languages = ["ro"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Romania"
+
+[[area]]
+id = "RO"
+name = { en = "Romania", ro = "România" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { ro = "Anul Nou", en = "New Year’s Day" }
+
+[[day]]
+id = "new_year_2"
+rule = "01-02"
+kind = "public"
+name = { ro = "A doua zi după Anul Nou", en = "Day after New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { ro = "Bobotează", en = "Epiphany" }
+since = 2024-01-01
+
+[[day]]
+id = "st_john"
+rule = "01-07"
+kind = "public"
+name = { ro = "Sfântul Ioan Botezătorul", en = "Saint John the Baptist" }
+since = 2024-01-01
+
+[[day]]
+id = "unification_day"
+rule = "01-24"
+kind = "public"
+name = { ro = "Ziua Unirii Principatelor Române", en = "Unification of the Romanian Principalities Day" }
+since = 2016-10-16
+source = "https://legislatie.just.ro/Public/DetaliiDocumentAfis/128647"
+
+[[day]]
+id = "good_friday"
+rule = "orthodox -2"
+kind = "public"
+name = { ro = "Vinerea Mare", en = "Good Friday" }
+since = 2018-01-01
+
+[[day]]
+id = "easter_sunday"
+rule = "orthodox"
+kind = "public"
+name = { ro = "Paștele", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "orthodox +1"
+kind = "public"
+name = { ro = "A doua zi de Paște", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { ro = "Ziua Muncii", en = "Labour Day" }
+
+[[day]]
+id = "childrens_day"
+rule = "06-01"
+kind = "public"
+name = { ro = "Ziua Copilului", en = "Children’s Day" }
+since = 2017-01-01
+
+[[day]]
+id = "whit_sunday"
+rule = "orthodox +49"
+kind = "public"
+name = { ro = "Rusaliile", en = "Whit Sunday" }
+since = 2008-10-31
+source = "https://legislatie.just.ro/Public/DetaliiDocumentAfis/128647"
+
+[[day]]
+id = "whit_monday"
+rule = "orthodox +50"
+kind = "public"
+name = { ro = "A doua zi de Rusalii", en = "Whit Monday" }
+since = 2008-10-31
+source = "https://legislatie.just.ro/Public/DetaliiDocumentAfis/128647"
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { ro = "Adormirea Maicii Domnului", en = "Dormition of the Mother of God" }
+since = 2008-10-31
+source = "https://legislatie.just.ro/Public/DetaliiDocumentAfis/128647"
+
+[[day]]
+id = "st_andrew"
+rule = "11-30"
+kind = "public"
+name = { ro = "Sfântul Andrei", en = "Saint Andrew’s Day" }
+since = 2012-07-27
+source = "https://legislatie.just.ro/Public/DetaliiDocumentAfis/128647"
+
+[[day]]
+id = "national_day"
+rule = "12-01"
+kind = "public"
+name = { ro = "Ziua Națională a României", en = "National Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { ro = "Crăciunul", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { ro = "A doua zi de Crăciun", en = "Second Day of Christmas" }
+
+[[day]]
+id = "public_sector_bridge"
+rule = "table"
+dates = { 2027 = "01-08" }
+kind = "government"
+name = { ro = "Zi liberă pentru sectorul public", en = "Day off for the public sector" }
+note = { en = "Government Decision 1060 of 18 December 2026: public employees only, worked later." }
+source = "https://alba24.ro/zilele-libere-suplimentare-in-2027-pentru-bugetari-publicate-in-monitorul-oficial-formeaza-trei-minivacante-cum-se-recupereaza-1174013.html"
+
+[[day]]
+id = "public_sector_bridge_2"
+rule = "table"
+dates = { 2027 = "05-31" }
+kind = "government"
+name = { ro = "Zi liberă pentru sectorul public", en = "Day off for the public sector" }
+source = "https://alba24.ro/zilele-libere-suplimentare-in-2027-pentru-bugetari-publicate-in-monitorul-oficial-formeaza-trei-minivacante-cum-se-recupereaza-1174013.html"
+
+[[day]]
+id = "public_sector_bridge_3"
+rule = "table"
+dates = { 2027 = "11-29" }
+kind = "government"
+name = { ro = "Zi liberă pentru sectorul public", en = "Day off for the public sector" }
+source = "https://alba24.ro/zilele-libere-suplimentare-in-2027-pentru-bugetari-publicate-in-monitorul-oficial-formeaza-trei-minivacante-cum-se-recupereaza-1174013.html"
+
+[[day]]
+id = "mothers_day"
+rule = "1st sun in may"
+kind = "observance"
+name = { ro = "Ziua Mamei", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { ro = "Ziua Tatălui", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

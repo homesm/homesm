@@ -1,0 +1,129 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": {
+      "session": "a25n01",
+      "seq": 32
+    },
+    "readings": [
+      {
+        "device": "ups_9b2219a12345",
+        "part": "main",
+        "capability": "ups",
+        "value": "state",
+        "data": "on_battery",
+        "at": 1794402000120,
+        "quality": "fresh"
+      },
+      {
+        "device": "ups_9b2219a12345",
+        "part": "main",
+        "capability": "ups",
+        "value": "runtime",
+        "data": 1520,
+        "at": 1794402000120,
+        "quality": "fresh"
+      },
+      {
+        "device": "ups_9b2219a12345",
+        "part": "main",
+        "capability": "ups",
+        "value": "load",
+        "data": 23,
+        "at": 1794402000120,
+        "quality": "fresh"
+      },
+      {
+        "device": "nas_2040abcd1234",
+        "part": "volume_1",
+        "capability": "storage_health",
+        "value": "state",
+        "data": "degraded",
+        "at": 1794402001500,
+        "quality": "fresh"
+      },
+      {
+        "device": "fritz_box_a1b2c3d4e5f6",
+        "part": "main",
+        "capability": "internet_line",
+        "value": "state",
+        "data": "up",
+        "at": 1794402002000,
+        "quality": "fresh"
+      },
+      {
+        "device": "fritz_box_a1b2c3d4e5f6",
+        "part": "main",
+        "capability": "internet_line",
+        "value": "download_rate",
+        "data": 116800000,
+        "at": 1794402002000,
+        "quality": "fresh"
+      },
+      {
+        "device": "unifi_client_3a1b2c4d5e6f",
+        "part": "main",
+        "capability": "network_access",
+        "value": "allowed",
+        "data": false,
+        "at": 1794402003000,
+        "quality": "fresh"
+      },
+      {
+        "device": "unifi_f4e2c6a1b2c3",
+        "part": "main",
+        "capability": "network_clients",
+        "value": "count",
+        "data": 6,
+        "at": 1794402003000,
+        "quality": "fresh"
+      },
+      {
+        "device": "adguard_k3j9w2m4q8x1",
+        "part": "main",
+        "capability": "dns_queries",
+        "value": "blocked_share",
+        "data": 12.9,
+        "at": 1794402004000,
+        "quality": "fresh"
+      },
+      {
+        "device": "machine_001132abcdef",
+        "part": "main",
+        "capability": "reachability",
+        "value": "reachable",
+        "data": true,
+        "at": 1794402005000,
+        "quality": "fresh"
+      },
+      {
+        "device": "machine_001132abcdef",
+        "part": "main",
+        "capability": "reachability",
+        "value": "round_trip",
+        "data": 0.002,
+        "at": 1794402005000,
+        "quality": "fresh"
+      },
+      {
+        "device": "speed_test",
+        "part": "main",
+        "capability": "speed_test",
+        "value": "download",
+        "data": 94120000,
+        "at": 1794402060000,
+        "quality": "fresh"
+      },
+      {
+        "device": "speed_test",
+        "part": "main",
+        "capability": "speed_test",
+        "value": "latency",
+        "data": 0.014,
+        "at": 1794402060000,
+        "quality": "fresh"
+      }
+    ]
+  }
+}

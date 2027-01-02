@@ -1,0 +1,241 @@
+# The holidays of Anguilla, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20110531155208/https://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20120316123834/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20131113151001/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20141113163349/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20151113150558/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20161021015139/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20170830143632/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20181127040220/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20191021020537/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20210205021056/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20210901183726/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20221011200016/http://www.gov.ai/holiday.php
+# - https://web.archive.org/web/20241004074741/https://www.gov.ai/service/public-holidays-for-2024
+# - https://web.archive.org/web/20250425025259/https://www.gov.ai/service/public-holidays-for-2025
+# - https://web.archive.org/web/20260715065551/https://gov.ai/service/public-holidays-for-2026
+# - https://web.archive.org/web/20250611054639/https://laws.gov.ai/storage/pdfs/2000%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)
+# - https://web.archive.org/web/20250611055143/https://laws.gov.ai/storage/pdfs/2010%20AXA%20Revised%20Statutes%20and%20Regulations/PDF%20(Regulations)
+
+format = 1
+country = "AI"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20110531155208/https://www.gov.ai/holiday.php"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "AI"
+name = { en = "Anguilla" }
+since = 2001-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "james_ronald_webster_day"
+rule = "03-02"
+kind = "public"
+name = { en = "James Ronald Webster Day" }
+since = 2010-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "labour_day_observed"
+rule = "05-05; if sun,mon,tue,fri,sat then none; if wed,thu then previous mon"
+kind = "public"
+name = { en = "Labour Day (observed)" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { en = "Whit Monday" }
+
+[[day]]
+id = "anguilla_day"
+rule = "05-30"
+kind = "public"
+name = { en = "Anguilla Day" }
+
+[[day]]
+id = "anguilla_day_observed"
+rule = "05-31; if tue,wed,thu,fri,sat then none; if sun then +1"
+dates = { 2020 = "06-02" }
+kind = "public"
+name = { en = "Anguilla Day (observed)" }
+since = 2010-01-01
+until = 2083-12-31
+
+[[day]]
+id = "celebration_of_the_birthday_of_her_majesty_t"
+rule = "2nd mon in jun"
+kind = "public"
+name = { en = "Celebration of the Birthday of Her Majesty the Queen" }
+until = 2021-12-31
+
+[[day]]
+id = "celebration_of_the_birthday_of_his_majesty_t"
+rule = "3rd mon in jun"
+dates = { 2026 = "06-22" }
+kind = "public"
+name = { en = "Celebration of the Birthday of His Majesty the King" }
+since = 2023-01-01
+
+[[day]]
+id = "august_monday"
+rule = "1st mon in aug"
+kind = "public"
+name = { en = "August Monday" }
+
+[[day]]
+id = "august_thursday"
+rule = "thu >= 08-04"
+kind = "public"
+name = { en = "August Thursday" }
+
+[[day]]
+id = "constitution_day"
+rule = "fri >= 08-05"
+kind = "public"
+name = { en = "Constitution Day" }
+
+[[day]]
+id = "national_heroes_and_heroines_day_observed"
+rule = "12-17; if sun,mon,tue,wed,sat then none; if thu then +1"
+kind = "public"
+name = { en = "National Heroes and Heroines Day (observed)" }
+since = 2015-01-01
+
+[[day]]
+id = "national_heroes_and_heroines_day"
+rule = "12-19"
+kind = "public"
+name = { en = "National Heroes and Heroines Day" }
+since = 2011-01-01
+
+[[day]]
+id = "separation_day"
+rule = "12-19"
+kind = "public"
+name = { en = "Separation Day" }
+until = 2010-12-31
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "anguilla_day_observed_2"
+rule = "table"
+dates = { 2004 = "06-01", 2009 = "06-02", 2039 = "05-31", 2050 = "05-31" }
+kind = "public"
+name = { en = "Anguilla Day (observed)" }
+
+[[day]]
+id = "celebration_of_the_birthday_of_her_majesty_t_2"
+rule = "table"
+dates = { 2022 = "06-03" }
+kind = "public"
+name = { en = "Celebration of the Birthday of Her Majesty the Queen" }
+
+[[day]]
+id = "diamond_jubilee_celebration_of_her_majesty_t"
+rule = "table"
+dates = { 2012 = "06-04" }
+kind = "public"
+name = { en = "Diamond Jubilee Celebration of Her Majesty The Queen" }
+
+[[day]]
+id = "james_ronald_webster_day_observed"
+rule = "03-08; if sun,mon,tue,wed,thu then none; if fri,sat then previous mon"
+kind = "public"
+name = { en = "James Ronald Webster Day (observed)" }
+since = 2013-01-01
+
+[[day]]
+id = "mourning_the_death_of_her_majesty_the_queen"
+rule = "table"
+dates = { 2022 = "09-19" }
+kind = "public"
+name = { en = "Mourning the Death of Her Majesty The Queen Elizabeth II" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "royal_wedding_of_prince_william_kate_middlet"
+rule = "table"
+dates = { 2011 = "04-29" }
+kind = "public"
+name = { en = "Royal Wedding of Prince William & Kate Middleton" }
+
+[[day]]
+id = "separation_day_observed"
+rule = "table"
+dates = { 2004 = "12-17", 2009 = "12-18", 2010 = "12-17" }
+kind = "public"
+name = { en = "Separation Day (observed)" }
+
+[[day]]
+id = "special_public_holiday"
+rule = "table"
+dates = { 2025 = "02-28" }
+kind = "public"
+name = { en = "Special Public Holiday" }

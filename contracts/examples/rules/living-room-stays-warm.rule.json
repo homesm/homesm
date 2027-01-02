@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "living_room_stays_warm",
+  "name": "Living room stays warm",
+  "description": "Says so when the living room's middle temperature over the last two hours is above 26 °C, so that one warm reading from the sun on the sensor does not.",
+  "enabled": true,
+  "when": [
+    {
+      "id": "warm",
+      "kind": "becomes_true",
+      "expr": {
+        "op": "gt",
+        "args": [
+          { "history": "median", "of": { "device": "d_living_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }, "over": "PT2H" },
+          { "number": 26, "unit": "celsius" }
+        ]
+      }
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone_home",
+      "title": [ { "text": "The living room stays warm" } ],
+      "message": [
+        { "text": "Its middle temperature over the last two hours is " },
+        { "expr": { "history": "median", "of": { "device": "d_living_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }, "over": "PT2H" } },
+        { "text": ", and it strays by " },
+        { "expr": { "history": "spread", "of": { "device": "d_living_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }, "over": "PT2H" } },
+        { "text": "." }
+      ]
+    }
+  ]
+}

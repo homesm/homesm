@@ -1,0 +1,45 @@
+/* The sheet every blank opens (pick.tsx), loaded with it: in the editors, and in chat to choose what a
+   message links. */
+.pick-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.pick-list {
+  display: flex;
+  flex-direction: column;
+}
+.pick-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px var(--s-2);
+  min-block-size: var(--tap);
+  padding: var(--s-2) var(--s-3);
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: inherit;
+  text-align: start;
+}
+.pick-item:hover {
+  background: var(--surface-3);
+}
+.pick-item[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.pick-label {
+  font-weight: var(--fw-medium);
+}
+.pick-sub {
+  flex: 1;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+.pick-unit {
+  align-self: end;
+  padding-block-end: 10px;
+  color: var(--text-2);
+}
+.pick-more { margin-block-start: var(--s-2); display: flex; justify-content: center; }

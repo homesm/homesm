@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/capability.schema.json",
+  "title": "A capability in HomeSM's catalogue",
+  "description": "One unit of meaning a device part can have: its values, commands and events. See docs/contracts/capabilities.md.",
+  "type": "object",
+  "required": ["id", "title", "description", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "#/$defs/id" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "description": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["stable", "deprecated"] },
+    "deprecated": {
+      "type": "object",
+      "required": ["since", "use_instead"],
+      "additionalProperties": false,
+      "properties": {
+        "since": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "use_instead": { "$ref": "#/$defs/id" }
+      }
+    },
+    "matter": {
+      "type": "object",
+      "description": "The Matter cluster whose meaning this capability follows; a mapping key, not a copy of Matter's definition.",
+      "required": ["cluster", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "cluster": { "type": "integer", "minimum": 0, "maximum": 65535 },
+        "name": { "type": "string" },
+        "feature": { "type": "string" },
+        "device_type": { "type": "integer", "minimum": 0, "maximum": 65535 },
+        "note": { "type": "string" }
+      }
+    },
+    "values": { "type": "array", "items": { "$ref": "#/$defs/value" } },
+    "commands": { "type": "array", "items": { "$ref": "#/$defs/command" } },
+    "events": { "type": "array", "items": { "$ref": "#/$defs/event" } },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "additionalProperties": false,
+        "properties": { "id": { "$ref": "#/$defs/id" }, "title": { "type": "string" } }
+      }
+    },
+    "category": { "enum": ["config", "diagnostic"], "description": "Kept out of the way on screens and in speech." },
+    "suggests_kinds": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+  },
+  "allOf": [
+    { "if": { "properties": { "status": { "const": "deprecated" } } }, "then": { "required": ["deprecated"] } },
+    { "anyOf": [ { "required": ["values"] }, { "required": ["commands"] }, { "required": ["events"] } ] }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^([a-z][a-z0-9_]*|vendor\\.[a-z0-9_]+\\.[a-z][a-z0-9_]*)$" },
+    "type": { "enum": ["boolean", "integer", "number", "enum", "text", "instant", "duration", "color", "time_of_day"] },
+    "number_limits": {
+      "type": "object",
+      "properties": {
+        "unit": { "type": "string" },
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "step": { "type": "number", "exclusiveMinimum": 0 },
+        "decimals": { "type": "integer", "minimum": 0, "maximum": 6 }
+      }
+    },
+    "value": {
+      "type": "object",
+      "required": ["id", "title", "type", "changes"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "type": { "$ref": "#/$defs/type" },
+        "unit": { "type": "string" },
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "step": { "type": "number", "exclusiveMinimum": 0 },
+        "decimals": { "type": "integer", "minimum": 0, "maximum": 6 },
+        "options": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "options_from_device": { "type": "boolean" },
+        "limits_from_device": { "type": "boolean" },
+        "optional": { "type": "boolean", "description": "A part with this capability may lack this value." },
+        "changes": { "enum": ["on-change", "periodic"], "description": "How a device reports it: when it changes, or at intervals whether or not it changed." },
+        "statistics": { "enum": ["measurement", "total", "net"], "description": "Summarised every 5 minutes and every hour: mean, min, max for a measurement; sum for a total; for a net register (one that rises with what goes in and falls with what comes out) the signed change of each period, by the rules of totals except their drop rules (noise, rebased, reset, suspect): a step faster than the part's limit is dropped and flagged, so a register that starts again at 0 from a large reading counts nothing, an older reading is dropped, a gap is spread, and a reading closes the period that ends at it." },
+        "live": { "type": "boolean", "description": "Live only, such as a position that changes many times a second: sent at most 5 times a second per device, from a module to the core and from the core to screens, the latest of each; never kept in history, the activity log, the stored last values or a backup; not used by rules." }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "enum": ["number", "integer"] } } }, "then": { "required": ["unit"] } },
+        { "if": { "properties": { "type": { "const": "enum" } } }, "then": { "anyOf": [ { "required": ["options"] }, { "required": ["options_from_device"] } ] } }
+      ]
+    },
+    "argument": {
+      "type": "object",
+      "required": ["id", "type", "required"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "$ref": "#/$defs/type" },
+        "required": { "type": "boolean" },
+        "unit": { "type": "string" },
+        "min": { "type": "number" },
+        "max": { "oneOf": [ { "type": "number" }, { "type": "string", "pattern": "^P" } ] },
+        "options": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+      }
+    },
+    "command": {
+      "type": "object",
+      "required": ["id", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "feature": { "$ref": "#/$defs/id", "description": "The capability's feature a part must list to take this command; the core refuses it for a part without it (1002)." },
+        "args": { "type": "array", "items": { "$ref": "#/$defs/argument" } },
+        "result": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/argument_data" },
+          "description": "What a confirmed outcome gives back, by name, for the core's own use: a camera's picture address for a notification's channels, an AI model's answer for the rule that asked. Never in the API's answers."
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": ["id", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "data": { "type": "array", "items": { "$ref": "#/$defs/argument_data" } }
+      }
+    },
+    "argument_data": {
+      "type": "object",
+      "required": ["id", "type"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "$ref": "#/$defs/type" },
+        "unit": { "type": "string" },
+        "min": { "type": "number" },
+        "max": { "type": "number" }
+      }
+    }
+  }
+}

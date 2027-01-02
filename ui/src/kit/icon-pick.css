@@ -1,0 +1,54 @@
+/* A device's own icon: the one in use with "Change icon", then on request a
+   grid of icons, its kind's first. */
+.icon-field {
+  display: grid;
+  gap: var(--s-2);
+}
+.icon-now {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+.icon-now-pic {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  color: var(--text-2);
+}
+.icon-now-text {
+  flex: 1;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+.icon-pick {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: var(--s-1);
+}
+.icon-opt {
+  display: grid;
+  place-items: center;
+  min-block-size: 44px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--text-2);
+}
+.icon-opt:hover {
+  background: var(--surface-3);
+}
+.icon-opt.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.icon-opt-auto {
+  grid-column: span 2;
+  display: flex;
+  gap: var(--s-1);
+  justify-content: center;
+  font-size: var(--fs-sm);
+}

@@ -1,0 +1,524 @@
+# The public holidays of Hungary, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with the
+# ministers' yearly decrees that make a bridge day a day off and a Saturday a
+# workday, 1991 to 2026 (2026 checked against NGM decree 10/2025), taken from
+# python-holidays (notices below) with the decree each cites, and Christmas Eve
+# a public holiday from 2026 (Act LXXII of 2026).
+
+format = 1
+country = "HU"
+updated = 2026-12-30
+languages = ["hu"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Hungary"
+transfer_name = { hu = "Pihenőnap", en = "Day off (working day moved)" }
+notices = ["The yearly decrees' days off and the Saturdays worked for them, 1991 to 2026, are taken from python-holidays 0.109 (https://github.com/vacanza/holidays), each with the decree it cites: Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "HU"
+name = { en = "Hungary", hu = "Magyarország" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { hu = "Újév", en = "New Year’s Day" }
+
+[[day]]
+id = "national_day"
+rule = "03-15"
+kind = "public"
+name = { hu = "Nemzeti ünnep", en = "National Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { hu = "Nagypéntek", en = "Good Friday" }
+since = 2017-01-01
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { hu = "Húsvét", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { hu = "Húsvéthétfő", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { hu = "A munka ünnepe", en = "Labour Day" }
+
+[[day]]
+id = "whit_sunday"
+rule = "easter +49"
+kind = "public"
+name = { hu = "Pünkösd", en = "Whit Sunday" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { hu = "Pünkösdhétfő", en = "Whit Monday" }
+
+[[day]]
+id = "state_foundation_day"
+rule = "08-20"
+kind = "public"
+name = { hu = "Az államalapítás ünnepe", en = "State Foundation Day" }
+
+[[day]]
+id = "national_day_2"
+rule = "10-23"
+kind = "public"
+name = { hu = "Nemzeti ünnep", en = "National Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { hu = "Mindenszentek", en = "All Saints’ Day" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "public"
+name = { hu = "Szenteste", en = "Christmas Eve" }
+since = 2026-01-01
+source = "https://njt.jog.gov.hu/jogszabaly/2026-72-00-00"
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { hu = "Karácsony", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { hu = "Karácsony másnapja", en = "Second Day of Christmas" }
+
+[[day]]
+id = "mothers_day"
+rule = "1st sun in may"
+kind = "observance"
+name = { hu = "Anyák napja", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { hu = "Apák napja", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[transfer]]
+off = 1991-08-19
+work = 1991-08-17
+source = "https://archive.org/details/7-1990-xii-27-mum-rendelet"
+
+[[transfer]]
+off = 1992-08-21
+work = 1992-08-29
+source = "https://jogkodex.hu/jsz/1992_3_mum_rendelet_5937748"
+
+[[transfer]]
+off = 1992-12-24
+work = 1992-12-19
+source = "https://jogkodex.hu/jsz/1992_3_mum_rendelet_5937748"
+
+[[transfer]]
+off = 1993-12-24
+work = 1993-12-18
+source = "https://jogkodex.hu/jsz/1992_7_mum_rendelet_7815697"
+
+[[transfer]]
+off = 1994-03-14
+work = 1994-03-12
+source = "https://jogkodex.hu/jsz/1993_3_mum_rendelet_3120363"
+
+[[transfer]]
+off = 1997-05-02
+work = 1997-04-26
+source = "https://jogkodex.hu/jsz/1996_11_mum_rendelet_3554324"
+
+[[transfer]]
+off = 1997-10-24
+work = 1997-10-18
+source = "https://jogkodex.hu/jsz/1996_11_mum_rendelet_3554324"
+
+[[transfer]]
+off = 1997-12-24
+work = 1997-12-20
+source = "https://jogkodex.hu/jsz/1996_11_mum_rendelet_3554324"
+
+[[transfer]]
+off = 1998-01-02
+work = 1998-01-10
+source = "https://jogkodex.hu/jsz/1997_18_mum_rendelet_7493439"
+
+[[transfer]]
+off = 1998-08-21
+work = 1998-08-15
+source = "https://jogkodex.hu/jsz/1997_18_mum_rendelet_7493439"
+
+[[transfer]]
+off = 1998-12-24
+work = 1998-12-19
+source = "https://jogkodex.hu/jsz/1997_18_mum_rendelet_7493439"
+
+[[transfer]]
+off = 1999-12-24
+work = 1999-12-18
+source = "https://jogkodex.hu/jsz/1998_3_szcsm_rendelet_7336830"
+
+[[transfer]]
+off = 2001-03-16
+work = 2001-03-10
+source = "https://archive.org/details/43-2000-xii-18-gm-rendelet"
+
+[[transfer]]
+off = 2001-04-30
+work = 2001-04-28
+source = "https://archive.org/details/43-2000-xii-18-gm-rendelet"
+
+[[transfer]]
+off = 2001-10-22
+work = 2001-10-20
+source = "https://archive.org/details/43-2000-xii-18-gm-rendelet"
+
+[[transfer]]
+off = 2001-11-02
+work = 2001-10-27
+source = "https://archive.org/details/43-2000-xii-18-gm-rendelet"
+
+[[transfer]]
+off = 2001-12-24
+work = 2001-12-22
+source = "https://archive.org/details/43-2000-xii-18-gm-rendelet"
+
+[[transfer]]
+off = 2001-12-31
+work = 2001-12-29
+source = "https://archive.org/details/43-2000-xii-18-gm-rendelet"
+
+[[transfer]]
+off = 2002-08-19
+work = 2002-08-10
+source = "https://jogkodex.hu/jsz/2001_25_gm_rendelet_9200619"
+
+[[transfer]]
+off = 2002-12-24
+work = 2002-12-28
+source = "https://jogkodex.hu/jsz/2001_25_gm_rendelet_9200619"
+
+[[transfer]]
+off = 2003-05-02
+work = 2003-04-26
+source = "https://jogkodex.hu/jsz/2002_2_fmm_rendelet_1831209"
+
+[[transfer]]
+off = 2003-10-24
+work = 2003-10-18
+source = "https://jogkodex.hu/jsz/2002_2_fmm_rendelet_1831209"
+
+[[transfer]]
+off = 2003-12-24
+work = 2003-12-13
+source = "https://jogkodex.hu/jsz/2002_2_fmm_rendelet_1831209"
+
+[[transfer]]
+off = 2004-01-02
+work = 2004-01-10
+source = "https://jogkodex.hu/jsz/2003_9_fmm_rendelet_8666269"
+
+[[transfer]]
+off = 2004-12-24
+work = 2004-12-18
+source = "https://jogkodex.hu/jsz/2003_9_fmm_rendelet_8666269"
+
+[[transfer]]
+off = 2005-03-14
+work = 2005-03-19
+source = "https://jogkodex.hu/jsz/2004_25_fmm_rendelet_4309634"
+
+[[transfer]]
+off = 2005-10-31
+work = 2005-11-05
+source = "https://jogkodex.hu/jsz/2004_25_fmm_rendelet_4309634"
+
+[[transfer]]
+off = 2007-03-16
+work = 2007-03-10
+source = "https://jogkodex.hu/jsz/2006_4_szmm_rendelet_8628960"
+
+[[transfer]]
+off = 2007-04-30
+work = 2007-04-21
+source = "https://jogkodex.hu/jsz/2006_4_szmm_rendelet_8628960"
+
+[[transfer]]
+off = 2007-10-22
+work = 2007-10-20
+source = "https://jogkodex.hu/jsz/2006_4_szmm_rendelet_8628960"
+
+[[transfer]]
+off = 2007-11-02
+work = 2007-10-27
+source = "https://jogkodex.hu/jsz/2006_4_szmm_rendelet_8628960"
+
+[[transfer]]
+off = 2007-12-24
+work = 2007-12-22
+source = "https://jogkodex.hu/jsz/2006_4_szmm_rendelet_8628960"
+
+[[transfer]]
+off = 2007-12-31
+work = 2007-12-29
+source = "https://jogkodex.hu/jsz/2006_4_szmm_rendelet_8628960"
+
+[[transfer]]
+off = 2008-05-02
+work = 2008-04-26
+source = "https://jogkodex.hu/jsz/2007_27_szmm_rendelet_3904252"
+
+[[transfer]]
+off = 2008-10-24
+work = 2008-10-18
+source = "https://jogkodex.hu/jsz/2007_27_szmm_rendelet_3904252"
+
+[[transfer]]
+off = 2008-12-24
+work = 2008-12-20
+source = "https://jogkodex.hu/jsz/2007_27_szmm_rendelet_3904252"
+
+[[transfer]]
+off = 2009-01-02
+work = 2009-03-28
+source = "https://jogkodex.hu/jsz/2008_16_szmm_rendelet_7668376"
+
+[[transfer]]
+off = 2009-08-21
+work = 2009-08-29
+source = "https://jogkodex.hu/jsz/2008_16_szmm_rendelet_7668376"
+
+[[transfer]]
+off = 2009-12-24
+work = 2009-12-19
+source = "https://jogkodex.hu/jsz/2008_16_szmm_rendelet_7668376"
+
+[[transfer]]
+off = 2010-12-24
+work = 2010-12-11
+source = "https://njt.hu/jogszabaly/2009-20-20-1X"
+
+[[transfer]]
+off = 2011-03-14
+work = 2011-03-19
+source = "https://njt.hu/jogszabaly/2010-7-20-2X"
+
+[[transfer]]
+off = 2011-10-31
+work = 2011-11-05
+source = "https://njt.hu/jogszabaly/2010-7-20-2X"
+
+[[transfer]]
+off = 2012-03-16
+work = 2012-03-24
+source = "https://njt.hu/jogszabaly/2011-39-20-2X"
+
+[[transfer]]
+off = 2012-04-30
+work = 2012-04-21
+source = "https://njt.hu/jogszabaly/2011-39-20-2X"
+
+[[transfer]]
+off = 2012-10-22
+work = 2012-10-27
+source = "https://njt.hu/jogszabaly/2011-39-20-2X"
+
+[[transfer]]
+off = 2012-11-02
+work = 2012-11-10
+source = "https://njt.hu/jogszabaly/2011-39-20-2X"
+
+[[transfer]]
+off = 2012-12-24
+work = 2012-12-15
+source = "https://njt.hu/jogszabaly/2011-39-20-2X"
+
+[[transfer]]
+off = 2012-12-31
+work = 2012-12-01
+source = "https://njt.hu/jogszabaly/2011-39-20-2X"
+
+[[transfer]]
+off = 2013-08-19
+work = 2013-08-24
+source = "https://njt.hu/jogszabaly/2012-28-20-2X"
+
+[[transfer]]
+off = 2013-12-24
+work = 2013-12-07
+source = "https://njt.hu/jogszabaly/2012-28-20-2X"
+
+[[transfer]]
+off = 2013-12-27
+work = 2013-12-21
+source = "https://njt.hu/jogszabaly/2012-28-20-2X"
+
+[[transfer]]
+off = 2014-05-02
+work = 2014-05-10
+source = "https://njt.hu/jogszabaly/2013-33-20-2X"
+
+[[transfer]]
+off = 2014-10-24
+work = 2014-10-18
+source = "https://njt.hu/jogszabaly/2013-33-20-2X"
+
+[[transfer]]
+off = 2014-12-24
+work = 2014-12-13
+source = "https://njt.hu/jogszabaly/2013-33-20-2X"
+
+[[transfer]]
+off = 2015-01-02
+work = 2015-01-10
+source = "https://njt.hu/jogszabaly/2014-28-20-2X"
+
+[[transfer]]
+off = 2015-08-21
+work = 2015-08-08
+source = "https://njt.hu/jogszabaly/2014-28-20-2X"
+
+[[transfer]]
+off = 2015-12-24
+work = 2015-12-12
+source = "https://njt.hu/jogszabaly/2014-28-20-2X"
+
+[[transfer]]
+off = 2016-03-14
+work = 2016-03-05
+source = "https://njt.hu/jogszabaly/2015-18-20-2X"
+
+[[transfer]]
+off = 2016-10-31
+work = 2016-10-15
+source = "https://njt.hu/jogszabaly/2015-18-20-2X"
+
+[[transfer]]
+off = 2018-03-16
+work = 2018-03-10
+source = "https://njt.hu/jogszabaly/2017-61-B0-15"
+
+[[transfer]]
+off = 2018-04-30
+work = 2018-04-21
+source = "https://njt.hu/jogszabaly/2017-61-B0-15"
+
+[[transfer]]
+off = 2018-10-22
+work = 2018-10-13
+source = "https://njt.hu/jogszabaly/2017-61-B0-15"
+
+[[transfer]]
+off = 2018-11-02
+work = 2018-11-10
+source = "https://njt.hu/jogszabaly/2017-61-B0-15"
+
+[[transfer]]
+off = 2018-12-24
+work = 2018-12-01
+source = "https://njt.hu/jogszabaly/2017-61-B0-15"
+
+[[transfer]]
+off = 2018-12-31
+work = 2018-12-15
+source = "https://njt.hu/jogszabaly/2017-61-B0-15"
+
+[[transfer]]
+off = 2019-08-19
+work = 2019-08-10
+source = "https://njt.hu/jogszabaly/2018-6-20-53"
+
+[[transfer]]
+off = 2019-12-24
+work = 2019-12-07
+source = "https://njt.hu/jogszabaly/2018-6-20-53"
+
+[[transfer]]
+off = 2019-12-27
+work = 2019-12-14
+source = "https://njt.hu/jogszabaly/2018-6-20-53"
+
+[[transfer]]
+off = 2020-08-21
+work = 2020-08-29
+source = "https://njt.hu/jogszabaly/2019-7-20-53"
+
+[[transfer]]
+off = 2020-12-24
+work = 2020-12-12
+source = "https://njt.hu/jogszabaly/2019-7-20-53"
+
+[[transfer]]
+off = 2021-12-24
+work = 2021-12-11
+source = "https://njt.hu/jogszabaly/2020-14-20-7Q"
+
+[[transfer]]
+off = 2022-03-14
+work = 2022-03-26
+source = "https://njt.hu/jogszabaly/2021-23-20-7Q"
+
+[[transfer]]
+off = 2022-10-31
+work = 2022-10-15
+source = "https://njt.hu/jogszabaly/2021-23-20-7Q"
+
+[[transfer]]
+off = 2024-08-19
+work = 2024-08-03
+source = "https://njt.hu/jogszabaly/2023-15-20-8P"
+
+[[transfer]]
+off = 2024-12-24
+work = 2024-12-07
+source = "https://njt.hu/jogszabaly/2023-15-20-8P"
+
+[[transfer]]
+off = 2024-12-27
+work = 2024-12-14
+source = "https://njt.hu/jogszabaly/2023-15-20-8P"
+
+[[transfer]]
+off = 2025-05-02
+work = 2025-05-17
+source = "https://njt.hu/jogszabaly/2024-11-20-2X"
+
+[[transfer]]
+off = 2025-10-24
+work = 2025-10-18
+source = "https://njt.hu/jogszabaly/2024-11-20-2X"
+
+[[transfer]]
+off = 2025-12-24
+work = 2025-12-13
+source = "https://njt.hu/jogszabaly/2024-11-20-2X"
+
+[[transfer]]
+off = 2026-01-02
+work = 2026-01-10
+source = "https://jogkodex.hu/jsz/2025_10_ngm_rendelet_5591314"
+
+[[transfer]]
+off = 2026-08-21
+work = 2026-08-08
+source = "https://jogkodex.hu/jsz/2025_10_ngm_rendelet_5591314"

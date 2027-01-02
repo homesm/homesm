@@ -1,0 +1,294 @@
+# The holidays of Andorra, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Andorra
+# - https://web.archive.org/web/20250506145838/https://www.bopa.ad/Legislacio/Detall?doc=7586
+# - https://web.archive.org/web/20241005040546/https://seu.consellgeneral.ad/calendariPublic/show
+# - https://web.archive.org/web/20250506142149/https://www.bopa.ad/Documents/Detall?doc=GD_2024_10_24_14_36_16
+# - https://web.archive.org/web/20250506143618/https://www.bopa.ad/Documents/Detall?doc=QCH20191209_09_01_14
+# - https://web.archive.org/web/20250506143707/https://www.bopa.ad/Documents/Detall?doc=QCH20201130_11_52_35
+# - https://web.archive.org/web/20250506143404/https://www.bopa.ad/Documents/Detall?doc=QCD20211126_12_16_57
+# - https://web.archive.org/web/20250506143725/https://www.bopa.ad/Documents/Detall?doc=QCH20221010_11_26_39
+# - https://web.archive.org/web/20250506143740/https://www.bopa.ad/Documents/Detall?doc=QCH_2023_12_06_16_16_52
+# - https://web.archive.org/web/20250506144017/https://www.bopa.ad/Documents/Detall?doc=QCH_2024_10_10_11_42_15
+# - https://web.archive.org/web/20241201165207/https://www.bopa.ad/Documents/Detall?doc=QEH_2023_12_15_13_03_32
+# - https://web.archive.org/web/20241212121414/https://www.bopa.ad/Documents/Detall?doc=QEH_2024_11_27_10_29_49
+# - https://web.archive.org/web/20250506144157/https://www.bopa.ad/Documents/Detall?doc=QMH20191209_09_08_10
+# - https://web.archive.org/web/20250506144241/https://www.bopa.ad/Documents/Detall?doc=QMH20201218_11_52_59
+# - https://web.archive.org/web/20250506144526/https://www.bopa.ad/Documents/Detall?doc=QMH20211116_12_23_19
+# - https://web.archive.org/web/20250506144455/https://www.bopa.ad/Documents/Detall?doc=QMH20221216_12_41_13
+# - https://web.archive.org/web/20250506144500/https://www.bopa.ad/Documents/Detall?doc=QMH_2023_12_11_10_54_27
+# - https://web.archive.org/web/20250506144645/https://www.bopa.ad/Documents/Detall?doc=QMH_2024_11_19_09_10_48
+# - https://web.archive.org/web/20250506144555/https://www.bopa.ad/Documents/Detall?doc=QOH20191127_11_43_45
+# - https://web.archive.org/web/20250506144713/https://www.bopa.ad/Documents/Detall?doc=QOH20201229_12_24_42
+# - https://web.archive.org/web/20250506144715/https://www.bopa.ad/Documents/Detall?doc=QOH20211125_15_57_33
+# - https://web.archive.org/web/20250506144738/https://www.bopa.ad/Documents/Detall?doc=QOH20221228_10_02_52
+# - https://web.archive.org/web/20250506144729/https://www.bopa.ad/Documents/Detall?doc=QOH_2023_12_28_09_52_56
+# - https://web.archive.org/web/20250506144815/https://www.bopa.ad/Documents/Detall?doc=QOH_2024_11_28_13_42_34
+# - https://web.archive.org/web/20250506144715/https://www.bopa.ad/Documents/Detall?doc=QSH20191122_11_45_30
+
+format = 1
+country = "AD"
+updated = 2026-12-30
+languages = ["ca"]
+source = "https://web.archive.org/web/20250506145838/https://www.bopa.ad/Legislacio/Detall?doc=7586"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "AD"
+name = { ca = "Andorra", en = "Andorra" }
+
+[[area]]
+id = "AD-02"
+name = { ca = "Canillo", en = "Canillo" }
+
+[[area]]
+id = "AD-03"
+name = { ca = "Encamp", en = "Encamp" }
+
+[[area]]
+id = "AD-04"
+name = { ca = "La Massana", en = "La Massana" }
+
+[[area]]
+id = "AD-05"
+name = { ca = "Ordino", en = "Ordino" }
+
+[[area]]
+id = "AD-06"
+name = { ca = "Sant Julià de Lòria", en = "Sant Julià de Lòria" }
+
+[[area]]
+id = "AD-07"
+name = { ca = "Andorra la Vella", en = "Andorra la Vella" }
+
+[[area]]
+id = "AD-08"
+name = { ca = "Escaldes-Engordany", en = "Escaldes-Engordany" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { ca = "Cap d'Any", en = "New Year's Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { ca = "Reis", en = "Epiphany" }
+
+[[day]]
+id = "r06_saint_julians_day"
+rule = "01-07"
+kind = "public"
+areas = ["AD-06"]
+name = { ca = "Sant Julià", en = "Saint Julian's Day" }
+
+[[day]]
+id = "r04_saint_anthonys_day"
+rule = "01-17"
+kind = "public"
+areas = ["AD-04"]
+name = { ca = "Sant Antoni", en = "Saint Anthony's Day" }
+
+[[day]]
+id = "carnival"
+rule = "easter -48"
+kind = "public"
+name = { ca = "Carnaval", en = "Carnival" }
+
+[[day]]
+id = "constitution_day"
+rule = "03-14"
+kind = "public"
+name = { ca = "Dia de la Constitució", en = "Constitution Day" }
+since = 1994-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { ca = "Divendres Sant", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { ca = "Dilluns de Pasqua", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { ca = "Festa del treball", en = "Labour Day" }
+
+[[day]]
+id = "r08_saint_michael_of_engolasters_day"
+rule = "05-07"
+kind = "public"
+areas = ["AD-08"]
+name = { ca = "Sant Miquel d'Engolasters", en = "Saint Michael of Engolasters' Day" }
+since = 1979-01-01
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+kind = "public"
+name = { ca = "Dilluns de Pentecosta", en = "Pentecost Monday" }
+
+[[day]]
+id = "r06_virgin_mary_of_canolich"
+rule = "last sat in may"
+kind = "public"
+areas = ["AD-06"]
+name = { ca = "Diada de Canòlich", en = "Virgin Mary of Canòlich" }
+
+[[day]]
+id = "r08_parish_foundation_day"
+rule = "sun >= 06-14"
+kind = "public"
+areas = ["AD-08"]
+name = { ca = "Diada de la creació de la parròquia", en = "Parish foundation day" }
+since = 1997-01-01
+
+[[day]]
+id = "r05_saint_peters_day"
+rule = "06-29"
+kind = "public"
+areas = ["AD-05"]
+name = { ca = "Sant Pere", en = "Saint Peter's Day" }
+
+[[day]]
+id = "r08_escaldes_engordany_festival"
+rule = "07-25"
+kind = "public"
+areas = ["AD-08"]
+name = { ca = "Festa Major d'Escaldes-Engordany", en = "Escaldes-Engordany Festival" }
+since = 1979-01-01
+
+[[day]]
+id = "r08_escaldes_engordany_festival_2"
+rule = "07-26"
+kind = "public"
+areas = ["AD-08"]
+name = { ca = "Festa Major d'Escaldes-Engordany", en = "Escaldes-Engordany Festival" }
+since = 1979-01-01
+
+[[day]]
+id = "r06_sant_julia_de_loria_festival_2"
+rule = "mon <= 08-02"
+kind = "public"
+areas = ["AD-06"]
+name = { ca = "Festa Major de Sant Julià de Lòria", en = "Sant Julià de Lòria Festival" }
+
+[[day]]
+id = "r06_sant_julia_de_loria_festival"
+rule = "tue <= 08-03"
+kind = "public"
+areas = ["AD-06"]
+name = { ca = "Festa Major de Sant Julià de Lòria", en = "Sant Julià de Lòria Festival" }
+
+[[day]]
+id = "r07_andorra_la_vella_festival"
+rule = "1st sat in aug"
+kind = "public"
+areas = ["AD-07"]
+name = { ca = "Festa Major d'Andorra la Vella", en = "Andorra la Vella Festival" }
+
+[[day]]
+id = "r07_andorra_la_vella_festival_3"
+rule = "sun >= 08-02"
+kind = "public"
+areas = ["AD-07"]
+name = { ca = "Festa Major d'Andorra la Vella", en = "Andorra la Vella Festival" }
+
+[[day]]
+id = "r07_andorra_la_vella_festival_2"
+rule = "mon <= 08-09"
+kind = "public"
+areas = ["AD-07"]
+name = { ca = "Festa Major d'Andorra la Vella", en = "Andorra la Vella Festival" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { ca = "Assumpció", en = "Assumption Day" }
+
+[[day]]
+id = "r02_saint_rochs_day"
+rule = "08-16"
+kind = "public"
+areas = ["AD-02"]
+name = { ca = "Sant Roc", en = "Saint Roch's Day" }
+
+[[day]]
+id = "our_lady_of_meritxell"
+rule = "09-08"
+kind = "public"
+name = { ca = "Nostra Senyora de Meritxell", en = "Our Lady of Meritxell" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { ca = "Tots Sants", en = "All Saints' Day" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { ca = "Immaculada Concepció", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { ca = "Nadal", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { ca = "Sant Esteve", en = "Saint Stephen's Day" }
+
+[[day]]
+id = "epiphany_eve"
+rule = "01-05"
+kind = "government"
+part = { from = "13:00" }
+name = { ca = "Vigília de Reis", en = "Epiphany Eve" }
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { ca = "Father's Day", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "government"
+part = { from = "13:00" }
+name = { ca = "Dijous Sant", en = "Maundy Thursday" }
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "government"
+part = { from = "13:00" }
+name = { ca = "Vigília de Nadal", en = "Christmas Eve" }
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "government"
+part = { from = "13:00" }
+name = { ca = "Vigília de Cap d'Any", en = "New Year's Eve" }

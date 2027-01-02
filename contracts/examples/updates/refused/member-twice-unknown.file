@@ -1,0 +1,45 @@
+{
+  "later": 1,
+  "later": 1,
+  "kind": "channel",
+  "channel": "dev",
+  "version": "0.1.0",
+  "build": "5728ccb",
+  "made": 1794560400,
+  "released": 1794560400,
+  "issued": 1794560400,
+  "notes": "https://github.com/homesm/homesm/releases/tag/v0.1.0",
+  "changes": "A first release to try at home.\n\n- Rooms, devices, rules and energy on one page each.\n- Lights, switches, sensors and heating over Zigbee, Matter, Thread and Wi-Fi.",
+  "files": [
+    {
+      "platform": "aarch64-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-aarch64.tar.gz",
+      "sha512": "116b4c3d006f496f972cdc7151c51146c731e1d7ea77f558b1ca4ccf6965ac930f428a994770e3483d06f9156f47172253bfca0f25c277e6ace594fe022c884b",
+      "size": 13934817
+    },
+    {
+      "platform": "x86_64-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-x86_64.tar.gz",
+      "sha512": "f16c1d5c6b199b54e437a896fc793dfe562d49df8cd21d13c1d0b4d3ffe10ebd1839705c154400691cf4375686a28ebd24f3228579f1b3aecd854925f7898048",
+      "size": 34393702
+    },
+    {
+      "platform": "x86_64-windows",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-windows-x86_64.zip",
+      "sha512": "a44df02752f30e79524c3f71b716c800373d1e3eaa89f51c80c0431fd7f5d7500ef6fc203f2a6d3e813a216b87a77823c4893577e869759189fe8cfec9ff2bd8",
+      "size": 32505149
+    },
+    {
+      "platform": "riscv64-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-0.1.0-linux-riscv64.tar.gz",
+      "sha512": "63bd553245bbd411e3ae779a3c48b5ef4bd4eceb836fd8821ed13e69778b20be02bae13a6ff562e2f3cc9f7c98d49644bd2c17ff3d2ae23983e5919fc4a53a3b",
+      "size": 34356021
+    },
+    {
+      "platform": "android-app",
+      "url": "https://github.com/homesm/homesm/releases/download/v0.1.0/homesm-server-0.1.0-android.apk",
+      "sha512": "5b4af28193ff4b6bc28efcac27bc73b197e28790e4d10e3754347d78d412c7b6b4fce11ea7174d2435f606ab2e1304352568790319b942db667ddfc7709f0667",
+      "size": 31457280
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# The simulated devices of the story the tests tell.
+format: 1
+seed: 7
+time_zone: Europe/London
+devices:
+  - {id: lamp, type: white_lamp, label: Lamp, room: Living room}
+  - {id: strip, type: led_strip, label: Strip, room: Living room}
+  - {id: leak, type: leak_sensor, label: Leak sensor, room: Living room}
+  - {id: lock, type: door_lock, label: Front door, room: Hall}
+  # Ben goes out in the middle of a run that waits (days.json, "-2d 22:00").
+  - {id: ben_phone, type: phone, label: Ben's phone,
+     values: {presence.present: {times: [{at: "07:00", to: true}, {at: "21:59", to: false}]}}}
+  - {id: cabin_lamp, type: white_lamp, label: Cabin lamp}
+  - {id: cabin_leak, type: leak_sensor, label: Cabin leak sensor}
+  - {id: elsewhere, type: white_lamp, label: Lamp of the hall, room: Hall}

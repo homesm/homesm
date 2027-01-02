@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocol": 1,
+    "module": {
+      "id": "smlight",
+      "name": "SMLIGHT devices",
+      "version": "0.1.0",
+      "offers": ["setup", "remove", "firmware"],
+      "setup": [
+        { "id": "add", "title": "Add an SLZB device or an SMHUB", "purpose": "add" },
+        { "id": "reconnect", "title": "Reconnect an SMLIGHT device", "purpose": "reconnect" }
+      ],
+      "connects": ["lan"],
+      "brands": ["SMLIGHT", "SLZB", "SMHUB"]
+    }
+  }
+}

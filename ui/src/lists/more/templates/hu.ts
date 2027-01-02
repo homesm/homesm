@@ -1,0 +1,61 @@
+// The UI's own templates in Hungarian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Csomagolás utazáshoz",
+    kind: "todo",
+    items: [
+      { text: "Útlevél vagy személyi igazolvány", important: true, tags: ["iratok"] },
+      { text: "Jegyek és foglalások", important: true, tags: ["iratok"] },
+      { text: "Telefontöltő", tags: ["kütyük"] },
+      { text: "Úti adapter", tags: ["kütyük"] },
+      { text: "Fejhallgató", tags: ["kütyük"] },
+      { text: "Gyógyszerek", tags: ["egészség"] },
+      { text: "Fogkefe és fogkrém", tags: ["pipere"] },
+      { text: "Sampon és szappan", tags: ["pipere"] },
+      { text: "Naptej", tags: ["pipere"] },
+      { text: "Fehérnemű és zokni", tags: ["ruha"] },
+      { text: "Pizsama", tags: ["ruha"] },
+      { text: "Kabát", tags: ["ruha"] },
+      { text: "Kényelmes cipő", tags: ["ruha"] },
+      { text: "Napszemüveg" },
+      { text: "Könyv vagy e-könyv-olvasó" },
+      { text: "Kulacs" },
+      { text: "Kulcsok", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Heti takarítás",
+    kind: "chores",
+    items: [
+      { text: "Porszívózás", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Fürdőszoba takarítása", icon: "🧽", stars: 3 },
+      { text: "Ágyneműcsere", icon: "🛏️", stars: 2 },
+      { text: "Növények öntözése", icon: "🪴", stars: 1 },
+      { text: "Szemét kivitele", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Mosogatógép kipakolása", icon: "🍽️", stars: 1 },
+      { text: "Mosás", icon: "🧺", stars: 2 },
+      { text: "Szoba rendbe rakása", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Buli",
+    kind: "shopping",
+    items: [
+      { text: "Chips", section: "sweets" },
+      { text: "Mogyoró", section: "pantry" },
+      { text: "Kenyér", section: "bakery" },
+      { text: "Sajt", section: "dairy" },
+      { text: "Gyümölcs", section: "produce" },
+      { text: "Gyümölcslé", section: "drinks" },
+      { text: "Szénsavas ásványvíz", section: "drinks" },
+      { text: "Jégkocka", section: "frozen" },
+      { text: "Szalvéta", section: "household" },
+      { text: "Gyertyák", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

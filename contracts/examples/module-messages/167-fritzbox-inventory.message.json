@@ -1,0 +1,59 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": {
+      "session": "a25n01",
+      "seq": 0
+    },
+    "devices": [
+      {
+        "device": "fritz_box_a1b2c3d4e5f6",
+        "identifiers": [
+          {
+            "scheme": "serial",
+            "value": "A1B2C3D4E5F6"
+          }
+        ],
+        "maker": "AVM",
+        "model": "FRITZ!Box 7590",
+        "versions": {
+          "software": "7.57"
+        },
+        "kind": "router",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "FRITZ!Box 7590",
+            "capabilities": [
+              {
+                "capability": "internet_line",
+                "values": [
+                  "download_rate",
+                  "upload_rate"
+                ]
+              },
+              {
+                "capability": "uptime"
+              },
+              {
+                "capability": "restart"
+              }
+            ],
+            "kind": "router"
+          },
+          {
+            "part": "guest_wifi",
+            "label": "Guest Wi-Fi",
+            "capabilities": [
+              {
+                "capability": "onoff"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

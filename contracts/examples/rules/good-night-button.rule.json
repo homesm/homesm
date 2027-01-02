@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "good_night_button",
+  "name": "Good night button",
+  "description": "The bedside button's long press marks everyone at home as asleep; a double press marks them awake.",
+  "enabled": true,
+  "when": [
+    { "id": "night", "kind": "event", "target": { "device": "d_bedside_remote", "part": "main" }, "capability": "button", "event": "long_pressed" },
+    { "id": "morning", "kind": "event", "target": { "device": "d_bedside_remote", "part": "main" }, "capability": "button", "event": "multi_pressed", "data": { "count": { "number": 2 } } }
+  ],
+  "then": [
+    {
+      "id": "which",
+      "do": "if",
+      "branches": [
+        {
+          "when": { "op": "eq", "args": [ { "trigger": "id" }, { "text": "night" } ] },
+          "then": [ { "id": "asleep", "do": "presence", "person": "everyone_home", "set": "asleep" } ]
+        }
+      ],
+      "else": [ { "id": "awake", "do": "presence", "person": "everyone_home", "set": "awake" } ]
+    }
+  ]
+}

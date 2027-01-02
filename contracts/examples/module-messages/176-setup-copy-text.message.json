@@ -1,0 +1,16 @@
+{
+  "jsonrpc": "2.0",
+  "id": 16,
+  "result": {
+    "flow_id": "f_6a20",
+    "step": {
+      "kind": "done",
+      "title": "This machine's public key",
+      "text": "Add it to your server as this machine's peer. It is not a secret: the private key never leaves this machine.",
+      "copy": {
+        "text": "dGhpcyBpcyBhbiBleGFtcGxlIGtleSwgbm90IHJlYWw=",
+        "caption": "Public key, for the server's [Peer] section"
+      }
+    }
+  }
+}

@@ -1,0 +1,290 @@
+chat-bench never on cd575eee809c, 2026-11-25T08:53:57.872Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 23 % busy in the 5 s before
+  this script from commit c7a802b with changes; the chat build /target/chat-bench/bin/homesm-chat-p1a, the build before /target/chat-bench/bin/homesm-base-p1
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  base ready ms: 110, 110, 110, 120, 110 (median 110.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 2668, 2648, 2648, 2656, 2652 (median 2652.0)
+  base RssAnon KiB: 3496, 3484, 3480, 3488, 3488 (median 3488.0)
+  base RssAnon KiB with more connections: 4352, 4308, 4312, 4340, 4312 (median 4312.0)
+  base VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  base open files: 31, 31, 31, 31, 31 (median 31.0)
+  base chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 10, 10, 9, 10, 10 (median 10.0)
+  base processor ms in 60 s idle: 0, 0, 0, 10, 0 (median 0.0)
+  base bytes written in 60 s idle: 53248, 36864, 36864, 57344, 36864 (median 36864.0)
+  base the machine's 1-minute load average at the readings (24 processors): 11.05, 7.68, 8, 6.12, 2.08 (median 7.7)
+  base threads that woke: homesm-base-p1:9 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:8 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:9 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): [heap]:32 homesm-base-p1:36 anonymous:4132 [stack]:112
+  chat ready ms: 110, 110, 150, 110, 130 (median 110.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 2756, 2768, 2792, 2768, 2780 (median 2768.0)
+  chat RssAnon KiB: 3596, 3608, 3628, 3612, 3616 (median 3612.0)
+  chat RssAnon KiB with more connections: 4432, 4488, 4476, 4452, 4488 (median 4476.0)
+  chat VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  chat open files: 31, 31, 31, 31, 31 (median 31.0)
+  chat chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 9, 10, 9, 10, 9 (median 9.0)
+  chat processor ms in 60 s idle: 0, 0, 10, 0, 10 (median 0.0)
+  chat bytes written in 60 s idle: 36864, 53248, 36864, 36864, 53248 (median 36864.0)
+  chat the machine's 1-minute load average at the readings (24 processors): 11.67, 10.84, 4.7, 7.41, 11.95 (median 10.8)
+  chat threads that woke: homesm-chat-p1a:8 homesm-db:1 | homesm-chat-p1a:8 homesm-db:2 | homesm-chat-p1a:8 homesm-db:1 | homesm-chat-p1a:9 homesm-db:1 | homesm-chat-p1a:8 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): [heap]:32 anonymous:4344 homesm-chat-p1a:36 [stack]:108
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 116.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 124.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: RssAnon difference with 12 connections: 164.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 31 / 31 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 10 | target the same | meets
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  MISSES   never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 116.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 124.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon difference with 12 connections: 164.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  meets    never turned on: open files, chat build / before: 31 / 31 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  meets    never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 10 (target the same)
+chat-bench never on de0996e9932b, 2026-11-25T10:21:38.343Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 4 % busy in the 5 s before
+  this script from commit 76348da with changes; the chat build /target/chat-bench/bin/homesm-chat-p1d, the build before /target/chat-bench/bin/homesm-base-p1
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  base ready ms: 140, 110, 110, 120, 110 (median 110.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 2664, 2684, 2652, 2648, 2648 (median 2652.0)
+  base RssAnon KiB: 3508, 3516, 3488, 3484, 3488 (median 3488.0)
+  base RssAnon KiB with more connections: 4332, 4348, 4316, 4308, 4312 (median 4316.0)
+  base VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  base open files: 31, 31, 31, 31, 31 (median 31.0)
+  base chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 10, 10, 9, 9, 10 (median 10.0)
+  base processor ms in 60 s idle: 0, 0, 0, 0, 0 (median 0.0)
+  base bytes written in 60 s idle: 36864, 36864, 36864, 36864, 36864 (median 36864.0)
+  base the machine's 1-minute load average at the readings (24 processors): 9.12, 13.45, 6.06, 1.92, 2.87 (median 6.1)
+  base threads that woke: homesm-base-p1:9 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:8 homesm-db:1 | homesm-base-p1:8 homesm-db:1 | homesm-base-p1:9 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): [heap]:32 homesm-base-p1:36 anonymous:4132 [stack]:112
+  chat ready ms: 160, 150, 110, 110, 110 (median 110.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 2656, 2660, 2632, 2644, 2636 (median 2644.0)
+  chat RssAnon KiB: 3508, 3516, 3492, 3500, 3488 (median 3500.0)
+  chat RssAnon KiB with more connections: 4344, 4348, 4320, 4336, 4324 (median 4336.0)
+  chat VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  chat open files: 32, 32, 32, 32, 32 (median 32.0)
+  chat chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 9, 9, 9, 10, 10 (median 9.0)
+  chat processor ms in 60 s idle: 0, 0, 0, 0, 0 (median 0.0)
+  chat bytes written in 60 s idle: 36864, 36864, 36864, 36864, 36864 (median 36864.0)
+  chat the machine's 1-minute load average at the readings (24 processors): 1.28, 0.49, 1.83, 4.27, 7.06 (median 1.8)
+  chat threads that woke: homesm-chat-p1d:8 homesm-db:1 | homesm-chat-p1d:8 homesm-db:1 | homesm-chat-p1d:8 homesm-db:1 | homesm-chat-p1d:9 homesm-db:1 | homesm-chat-p1d:9 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): homesm-chat-p1d:36 [heap]:32 anonymous:4176 [stack]:104
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: -8.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 12.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon difference with 12 connections: 20.0 KiB | target within 16 KiB | MISSES
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 32 / 31 | target the same | MISSES
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 10 | target the same | meets
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  meets    never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: -8.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 12.0 KiB (target within 16 KiB)
+  MISSES   never turned on: RssAnon difference with 12 connections: 20.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  MISSES   never turned on: open files, chat build / before: 32 / 31 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  meets    never turned on: wake-ups in an idle 60 s, chat build / before (medians): 9 / 10 (target the same)
+chat-bench off on de0996e9932b, 2026-11-25T10:39:01.225Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 1 % busy in the 5 s before
+  this script from commit 76348da with changes; the chat build /target/chat-bench/bin/homesm-chat-p1d, the build before /target/chat-bench/bin/homesm-base-p1
+== turned off again: the chat build, chat turned on, used, turned off; against it never on
+  off ready ms: 110, 110, 120, 110, 120 (median 110.0)
+  off RssAnon KiB of the core alone, 2 s after its start: 2696, 2716, 2740, 2716, 2696 (median 2716.0)
+  off RssAnon KiB: 3532, 3524, 3544, 3520, 3500 (median 3524.0)
+  off RssAnon KiB with more connections: 4380, 4356, 4384, 4368, 4340 (median 4368.0)
+  off VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  off open files: 32, 32, 32, 32, 32 (median 32.0)
+  off chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  off threads: 2, 2, 2, 2, 2 (median 2.0)
+  off wake-ups in 60 s idle: 9, 10, 10, 10, 10 (median 10.0)
+  off processor ms in 60 s idle: 0, 0, 0, 0, 0 (median 0.0)
+  off bytes written in 60 s idle: 53248, 36864, 36864, 53248, 36864 (median 36864.0)
+  off the machine's 1-minute load average at the readings (24 processors): 3.73, 4.96, 3.82, 5.82, 12.47 (median 5.0)
+  off threads that woke: homesm-chat-p1d:8 homesm-db:1 | homesm-chat-p1d:9 homesm-db:1 | homesm-chat-p1d:9 homesm-db:1 | homesm-chat-p1d:9 homesm-db:1 | homesm-chat-p1d:9 homesm-db:1
+  off: the kept chat file: p_home/chat.db:118784
+  FIGURE turned off again: RssAnon less never on (medians, 6 connections): 24.0 KiB | target the same as never on (within 16 KiB) | MISSES
+  FIGURE turned off again: RssAnon less never on, 12 connections: 32.0 KiB | target within 16 KiB | MISSES
+  FIGURE turned off again: chat files open: 0 | target 0 (the file kept on the disk, closed) | meets
+  FIGURE turned off again: open files / never on: 32 / 32 | target the same | meets
+  FIGURE turned off again: threads / never on: 2 / 2 | target the same | meets
+  FIGURE turned off again: wake-ups in an idle 60 s / never on: 10 / 9 | target the same, but for chat's one timer | meets
+== figures
+  MISSES   turned off again: RssAnon less never on (medians, 6 connections): 24.0 KiB (target the same as never on (within 16 KiB))
+  MISSES   turned off again: RssAnon less never on, 12 connections: 32.0 KiB (target within 16 KiB)
+  meets    turned off again: chat files open: 0 (target 0 (the file kept on the disk, closed))
+  meets    turned off again: open files / never on: 32 / 32 (target the same)
+  meets    turned off again: threads / never on: 2 / 2 (target the same)
+  meets    turned off again: wake-ups in an idle 60 s / never on: 10 / 9 (target the same, but for chat's one timer)
+chat-bench idle on de0996e9932b, 2026-11-25T10:47:44.988Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 4 % busy in the 5 s before
+  this script from commit 76348da with changes; the chat build /target/chat-bench/bin/homesm-chat-p1d, the build before /target/chat-bench/bin/homesm-base-p1
+== on and idle: 6 people, their 6 connections, 30 conversations
+chat-bench never on 73ff525c9adb, 2026-11-25T10:51:08.073Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 0 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1e, the build before /target/chat-bench/bin/homesm-base-p1
+== never turned on: the build before chat and the chat build, the same home, chat never on
+  base ready ms: 130, 120, 110, 150, 110 (median 120.0)
+  base RssAnon KiB of the core alone, 2 s after its start: 2676, 2656, 2672, 2656, 2640 (median 2656.0)
+  base RssAnon KiB: 3504, 3496, 3508, 3492, 3472 (median 3496.0)
+  base RssAnon KiB with more connections: 4340, 4320, 4348, 4320, 4340 (median 4340.0)
+  base VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  base open files: 31, 31, 31, 31, 31 (median 31.0)
+  base chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  base threads: 2, 2, 2, 2, 2 (median 2.0)
+  base wake-ups in 60 s idle: 8, 10, 10, 10, 16 (median 10.0)
+  base processor ms in 60 s idle: 0, 0, 10, 10, 30 (median 10.0)
+  base bytes written in 60 s idle: 36864, 36864, 53248, 36864, 40960 (median 36864.0)
+  base the machine's 1-minute load average at the readings (24 processors): 4.12, 4.15, 5.55, 2.84, 0.99 (median 4.1)
+  base threads that woke: homesm-base-p1:7 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:9 homesm-db:1 | homesm-base-p1:15 homesm-db:1
+  base own memory by mapping, kB (the last start, 12 connections): [heap]:32 homesm-base-p1:36 anonymous:4168 [stack]:104
+  chat ready ms: 150, 120, 120, 110, 110 (median 120.0)
+  chat RssAnon KiB of the core alone, 2 s after its start: 2668, 2652, 2684, 2656, 2644 (median 2656.0)
+  chat RssAnon KiB: 3532, 3508, 3540, 3512, 3504 (median 3512.0)
+  chat RssAnon KiB with more connections: 4380, 4344, 4376, 4340, 4328 (median 4344.0)
+  chat VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  chat open files: 31, 31, 31, 31, 31 (median 31.0)
+  chat chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  chat threads: 2, 2, 2, 2, 2 (median 2.0)
+  chat wake-ups in 60 s idle: 10, 11, 10, 10, 9 (median 10.0)
+  chat processor ms in 60 s idle: 0, 0, 0, 10, 0 (median 0.0)
+  chat bytes written in 60 s idle: 57344, 36864, 36864, 36864, 36864 (median 36864.0)
+  chat the machine's 1-minute load average at the readings (24 processors): 0.83, 1.98, 3.93, 4.75, 5.87 (median 3.9)
+  chat threads that woke: homesm-chat-p1e:9 homesm-db:1 | homesm-chat-p1e:10 homesm-db:1 | homesm-chat-p1e:9 homesm-db:1 | homesm-chat-p1e:9 homesm-db:1 | homesm-chat-p1e:8 homesm-db:1
+  chat own memory by mapping, kB (the last start, 12 connections): [heap]:32 anonymous:4176 [stack]:108 homesm-chat-p1e:36
+  FIGURE never turned on: a chat folder in the data folder: none | target none | meets
+  FIGURE never turned on: GET /chat: {"on":false} | target {"on":false} | meets
+  FIGURE never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 0.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 16.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: RssAnon difference with 12 connections: 4.0 KiB | target within 16 KiB | meets
+  FIGURE never turned on: chat files open: 0 | target 0 | meets
+  FIGURE never turned on: open files, chat build / before: 31 / 31 | target the same | meets
+  FIGURE never turned on: threads, chat build / before: 2 / 2 | target the same | meets
+  FIGURE never turned on: wake-ups in an idle 60 s, chat build / before (medians): 10 / 10 | target the same | meets
+== figures
+  meets    never turned on: a chat folder in the data folder: none (target none)
+  meets    never turned on: GET /chat: {"on":false} (target {"on":false})
+  meets    never turned on: RssAnon of the core alone 2 s after its start, chat build less the build before: 0.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon, chat build less the build before (median of starts, 6 connections): 16.0 KiB (target within 16 KiB)
+  meets    never turned on: RssAnon difference with 12 connections: 4.0 KiB (target within 16 KiB)
+  meets    never turned on: chat files open: 0 (target 0)
+  meets    never turned on: open files, chat build / before: 31 / 31 (target the same)
+  meets    never turned on: threads, chat build / before: 2 / 2 (target the same)
+  meets    never turned on: wake-ups in an idle 60 s, chat build / before (medians): 10 / 10 (target the same)
+chat-bench off on 73ff525c9adb, 2026-11-25T11:08:31.115Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 16 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1e, the build before /target/chat-bench/bin/homesm-base-p1
+== turned off again: the chat build, chat turned on, used, turned off; against it never on
+  off ready ms: 110, 110, 120, 110, 120 (median 110.0)
+  off RssAnon KiB of the core alone, 2 s after its start: 2720, 2692, 2712, 2692, 2700 (median 2700.0)
+  off RssAnon KiB: 3556, 3528, 3548, 3532, 3536 (median 3536.0)
+  off RssAnon KiB with more connections: 4404, 4372, 4384, 4364, 4380 (median 4380.0)
+  off VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  off open files: 31, 31, 31, 31, 31 (median 31.0)
+  off chat files open: 0, 0, 0, 0, 0 (median 0.0)
+  off threads: 2, 2, 2, 2, 2 (median 2.0)
+  off wake-ups in 60 s idle: 9, 9, 10, 10, 10 (median 10.0)
+  off processor ms in 60 s idle: 0, 0, 0, 10, 0 (median 0.0)
+  off bytes written in 60 s idle: 36864, 36864, 36864, 36864, 36864 (median 36864.0)
+  off the machine's 1-minute load average at the readings (24 processors): 4.46, 5.05, 5.17, 2.14, 7.57 (median 5.0)
+  off threads that woke: homesm-chat-p1e:8 homesm-db:1 | homesm-chat-p1e:8 homesm-db:1 | homesm-chat-p1e:9 homesm-db:1 | homesm-chat-p1e:9 homesm-db:1 | homesm-chat-p1e:9 homesm-db:1
+  off: the kept chat file: p_home/chat.db:118784
+  FIGURE turned off again: RssAnon less never on (medians, 6 connections): 24.0 KiB | target the same as never on (within 16 KiB) | MISSES
+  FIGURE turned off again: RssAnon less never on, 12 connections: 36.0 KiB | target within 16 KiB | MISSES
+  FIGURE turned off again: chat files open: 0 | target 0 (the file kept on the disk, closed) | meets
+  FIGURE turned off again: open files / never on: 31 / 31 | target the same | meets
+  FIGURE turned off again: threads / never on: 2 / 2 | target the same | meets
+  FIGURE turned off again: wake-ups in an idle 60 s / never on: 10 / 10 | target the same, but for chat's one timer | meets
+== figures
+  MISSES   turned off again: RssAnon less never on (medians, 6 connections): 24.0 KiB (target the same as never on (within 16 KiB))
+  MISSES   turned off again: RssAnon less never on, 12 connections: 36.0 KiB (target within 16 KiB)
+  meets    turned off again: chat files open: 0 (target 0 (the file kept on the disk, closed))
+  meets    turned off again: open files / never on: 31 / 31 (target the same)
+  meets    turned off again: threads / never on: 2 / 2 (target the same)
+  meets    turned off again: wake-ups in an idle 60 s / never on: 10 / 10 (target the same, but for chat's one timer)
+chat-bench idle on 73ff525c9adb, 2026-11-25T11:17:15.019Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 5 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1e, the build before /target/chat-bench/bin/homesm-base-p1
+== on and idle: 6 people, their 6 connections, 30 conversations
+  idle ready ms: 110, 130, 120, 150, 120 (median 120.0)
+  idle RssAnon KiB of the core alone, 2 s after its start: 2868, 2852, 2880, 2872, 2860 (median 2868.0)
+  idle RssAnon KiB: 3916, 3896, 3924, 3920, 3904 (median 3916.0)
+  idle VmSwap KiB (own memory in swap): 0, 0, 0, 0, 0 (median 0.0)
+  idle open files: 35, 35, 35, 35, 35 (median 35.0)
+  idle chat files open: 1, 1, 1, 1, 1 (median 1.0)
+  idle threads: 2, 2, 2, 2, 2 (median 2.0)
+  idle wake-ups in 60 s idle: 12, 14, 13, 13, 12 (median 13.0)
+  idle processor ms in 60 s idle: 0, 0, 0, 0, 0 (median 0.0)
+  idle bytes written in 60 s idle: 36864, 36864, 36864, 36864, 36864 (median 36864.0)
+  idle the machine's 1-minute load average at the readings (24 processors): 5.74, 10.07, 5.22, 1.85, 6.79 (median 5.7)
+  idle threads that woke: homesm-chat-p1e:10 homesm-db:2 | homesm-chat-p1e:12 homesm-db:2 | homesm-chat-p1e:11 homesm-db:2 | homesm-chat-p1e:11 homesm-db:2 | homesm-chat-p1e:10 homesm-db:2
+  idle: after the file closed: RssAnon 3744 KiB, chat files open 0; the connections closed too: 2892 KiB (never on, the core alone: 2656 KiB)
+  idle: the file open, 180.0 s: wake-ups 32 (homesm-chat-p1e:26 homesm-db:6); the file closed, 120.0 s: wake-ups 61 (homesm-chat-p1e:56 homesm-db:5)
+  FIGURE on and idle: the chat file closed, seconds after its last use: 357.8 | target at the first minute's tick after 300 s (300 to 360 s) | meets
+  FIGURE on and idle: RssAnon held, file open, less never on (medians, 6 connections): 404.0 KiB | target at most 32 KiB held and 96 KiB for the open file (128 KiB) | MISSES
+  FIGURE on and idle: RssAnon held after the file closed, less never on: 232.0 KiB | target at most 32 KiB | MISSES
+  FIGURE on and idle: wake-ups in an idle 60 s, the file open, / never on (medians): 13 / 10 | target no wake-up of its own: the minute's tick's call to the writer while a file is open rides the tick (1 of the writer and its answer) | meets
+  FIGURE on and idle: wake-ups a minute, the file open (180 s) / never on: 10.7 / 10 | target the same, but for the tick's call to the writer (up to 3 a minute) | meets
+  FIGURE on and idle: wake-ups a minute, the file closed (120 s) / never on: 30.5 / 10 | target the same as never on | MISSES
+  FIGURE on and idle: threads / never on: 2 / 2 | target no task of its own | meets
+== figures
+  meets    on and idle: the chat file closed, seconds after its last use: 357.8 (target at the first minute's tick after 300 s (300 to 360 s))
+  MISSES   on and idle: RssAnon held, file open, less never on (medians, 6 connections): 404.0 KiB (target at most 32 KiB held and 96 KiB for the open file (128 KiB))
+  MISSES   on and idle: RssAnon held after the file closed, less never on: 232.0 KiB (target at most 32 KiB)
+  meets    on and idle: wake-ups in an idle 60 s, the file open, / never on (medians): 13 / 10 (target no wake-up of its own: the minute's tick's call to the writer while a file is open rides the tick (1 of the writer and its answer))
+  meets    on and idle: wake-ups a minute, the file open (180 s) / never on: 10.7 / 10 (target the same, but for the tick's call to the writer (up to 3 a minute))
+  MISSES   on and idle: wake-ups a minute, the file closed (120 s) / never on: 30.5 / 10 (target the same as never on)
+  meets    on and idle: threads / never on: 2 / 2 (target no task of its own)
+chat-bench load on 77832b007519, 2026-11-25T11:32:12.831Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 1 % busy in the 5 s before
+  this script from commit cfae284 with changes; the chat build /target/chat-bench/bin/homesm-chat-p1e, the build before /target/chat-bench/bin/homesm-base-p1
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone)
+  load: before, 12 connections: RssAnon 4820 KiB, chat files 1; load 2.64 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=61 threads_ended=0 cpu_ms=20 write_bytes=188416 cancelled_write_bytes=0 syscw=41 syscr=601 rchar=508408 threads=2 load1=7.44 load5=6.67 load15=5.65 cpus=24
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8068 threads_ended=0 cpu_ms=3990 write_bytes=36003840 cancelled_write_bytes=0 syscw=30916 syscr=170775 rchar=697498977 threads=2 load1=7.07 load5=4.85 load15=4.94 cpus=24
+  load: processor ms a message, minute by minute: 3.9, 5.2, 3.8, 2.6, 2.7, 2.6, 3.4, 2.6, 3.5, 2.6
+  load: per message 6.6 wake-ups, 25.8 writes (syscw), 141.8 reads (syscr) of 582343 B (rchar; minute by minute 71807, 440310, 525678, 551926, 595685, 641697, 685627, 731763, 775670, 819720); frames to a page: changed chat:<cv> 1196, changed chats 1196, changed chat_count 1; to a phone: changed chats 1196, chat_alert 996, changed chat_count 1
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 3.303 ms | target at most 2 ms | MISSES | load 7.44 of 24 processors
+  FIGURE written for one message (1196 messages, less an idle run), no read marks: 29788 B | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median / 95 in 100: 6.1 / 18.5 ms | load 7.44 of 24 processors
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 548.0 KiB | target at most 0.5 MiB (512 KiB) more | MISSES
+  load: RssAnon at the end 4888 KiB, at its highest 4892 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=6311 threads_ended=0 cpu_ms=3470 write_bytes=20385792 cancelled_write_bytes=0 syscw=22859 syscr=88615 rchar=361904217 threads=2 load1=1.82 load5=4.56 load15=4.94 cpus=24; load 1.82 of 24 processors
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 33888 B
+  FIGURE processor time for one message with its readers' marks: 5.789 ms | load 1.82 of 24 processors
+  FIGURE from the writer's POST to another person's page: median of 21: 5.7 ms | target at most 50 ms | meets | load 4.19 of 24 processors
+  FIGURE the same, 95 of 100 within: 9.0 ms (max 18.2) | target 200 ms | meets | load 4.19 of 24 processors
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 5.7 ms (95 in 100: 9.8) | load 4.19 of 24 processors
+  FIGURE the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 4.2 / 9.9 ms | load 4.36 of 24 processors
+  FIGURE the same while 6 people write: median / 95 in 100: 3.4 / 8.3 ms (61 messages meanwhile) | target held up by at most one stored step (5.7 ms) | meets | load 4.36 of 24 processors
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 1.8 ms (9.4, 1.8, 1.9, 1.7, 1.6) | target at most 100 ms | meets | load 2.96 of 24 processors
+  FIGURE the same, asked again: median of 21: 1.4 ms | target at most 100 ms | meets | load 2.96 of 24 processors
+== figures
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 3.303 ms (target at most 2 ms) [load 7.44 of 24 processors]
+           written for one message (1196 messages, less an idle run), no read marks: 29788 B (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median / 95 in 100: 6.1 / 18.5 ms [load 7.44 of 24 processors]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 548.0 KiB (target at most 0.5 MiB (512 KiB) more)
+           written for one message with its readers' marks (6 pages moving them, 596 messages, less idle): 33888 B
+           processor time for one message with its readers' marks: 5.789 ms [load 1.82 of 24 processors]
+  meets    from the writer's POST to another person's page: median of 21: 5.7 ms (target at most 50 ms) [load 4.19 of 24 processors]
+  meets    the same, 95 of 100 within: 9.0 ms (max 18.2) (target 200 ms) [load 4.19 of 24 processors]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 5.7 ms (95 in 100: 9.8) [load 4.19 of 24 processors]
+           the home's other writes (a person's colour) with nobody writing: median / 95 in 100: 4.2 / 9.9 ms [load 4.36 of 24 processors]
+  meets    the same while 6 people write: median / 95 in 100: 3.4 / 8.3 ms (61 messages meanwhile) (target held up by at most one stored step (5.7 ms)) [load 4.36 of 24 processors]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 1.8 ms (9.4, 1.8, 1.9, 1.7, 1.6) (target at most 100 ms) [load 2.96 of 24 processors]
+  meets    the same, asked again: median of 21: 1.4 ms (target at most 100 ms) [load 2.96 of 24 processors]

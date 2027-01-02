@@ -1,0 +1,194 @@
+# The holidays of Bermuda, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250527163956/https://www.bermudalaws.bm/Laws/Consolidated%20Law/1947/Public%20Holidays%20Act%201947
+# - https://web.archive.org/web/20250527163749/https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/1999/Public%20Holidays%20Amendment%20Act%201999
+# - https://web.archive.org/web/20250527163810/https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/2008/Public%20Holidays%20Amendment%20Act%202008
+# - https://web.archive.org/web/20250527163816/https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/2009/Public%20Holidays%20Amendment%20(No.%202)
+# - https://web.archive.org/web/20250527163819/https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/2017/Public%20Holidays%20Amendment%20Act%202017
+# - https://web.archive.org/web/20250527163836/https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/2020/Public%20Holidays%20Amendment%20Act%202020
+# - https://web.archive.org/web/20250530055854/https://www.gov.bm/public-holidays
+# - https://web.archive.org/web/20250530114331/https://www.bermudalaws.bm/Laws/Annual%20Law/Statutory%20Instruments/2018/Proclamation%20-%20Bermuda%20Day%20Public%20Holiday
+
+format = 1
+country = "BM"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20250527163956/https://www.bermudalaws.bm/Laws/Consolidated%20Law/1947/Public%20Holidays%20Act%201947"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "BM"
+name = { en = "Bermuda" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "bermuda_day_2"
+rule = "05-24"
+kind = "public"
+name = { en = "Bermuda Day" }
+until = 2017-12-31
+
+[[day]]
+id = "bermuda_day"
+rule = "4th fri in may"
+dates = { 2020 = "05-29" }
+kind = "public"
+name = { en = "Bermuda Day" }
+since = 2018-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "06-10; if sun,tue,thu,fri,sat then next mon"
+kind = "public"
+name = { en = "Queen's Birthday" }
+since = 2000-01-01
+until = 2008-12-31
+
+[[day]]
+id = "national_heroes_day"
+rule = "3rd mon in jun"
+kind = "public"
+name = { en = "National Heroes Day" }
+since = 2009-01-01
+
+[[day]]
+id = "emancipation_day"
+rule = "thu <= 08-03"
+kind = "public"
+name = { en = "Emancipation Day" }
+since = 2000-01-01
+
+[[day]]
+id = "mary_prince_day"
+rule = "fri >= 07-29"
+kind = "public"
+name = { en = "Mary Prince Day" }
+since = 2020-01-01
+
+[[day]]
+id = "somers_day"
+rule = "fri >= 07-29"
+kind = "public"
+name = { en = "Somers Day" }
+until = 2019-12-31
+
+[[day]]
+id = "labour_day"
+rule = "1st mon in sep"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "remembrance_day"
+rule = "11-11"
+kind = "public"
+name = { en = "Remembrance Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "bermuda_day_observed"
+rule = "05-31; if mon,tue,wed,thu,fri then none; if sun,sat then previous mon"
+kind = "public"
+name = { en = "Bermuda Day (observed)" }
+until = 2015-12-31
+
+[[day]]
+id = "flora_duffy_day"
+rule = "table"
+dates = { 2021 = "10-18" }
+kind = "public"
+name = { en = "Flora Duffy Day" }
+
+[[day]]
+id = "national_heroes_day_2"
+rule = "table"
+dates = { 2008 = "10-13" }
+kind = "public"
+name = { en = "National Heroes Day" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "portuguese_welcome_170th_anniversary"
+rule = "table"
+dates = { 2019 = "11-04" }
+kind = "public"
+name = { en = "Portuguese Welcome 170th Anniversary" }
+
+[[day]]
+id = "public_holiday"
+rule = "table"
+dates = { 2007 = "06-05" }
+kind = "public"
+name = { en = "Public Holiday" }
+
+[[day]]
+id = "remembrance_day_observed"
+rule = "11-07; if sun,mon,thu,fri,sat then none; if tue,wed then next mon"
+kind = "public"
+name = { en = "Remembrance Day (observed)" }
+
+[[day]]
+id = "the_coronation_of_his_majesty_king_charles_i"
+rule = "table"
+dates = { 2023 = "05-08" }
+kind = "public"
+name = { en = "The Coronation of His Majesty King Charles III" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

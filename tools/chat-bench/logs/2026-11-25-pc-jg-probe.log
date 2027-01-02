@@ -1,0 +1,89 @@
+chat-bench probe on da7d35d43056, 2026-11-25T23:36:05.363Z; core at http://127.0.0.1:18390; starts 3, settle 10 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 56 % busy in the 5 s before
+  this script from commit 19d793a with changes; the chat build /target/chat-bench/bin/probe-chat-jg, the build before /target/chat-bench/bin/probe-base
+== what is held, by probes of both builds (Rust's allocations and SQLite's), 3 starts each
+  base, never on, alone: Rust 1076218 B in 9175 blocks, SQLite 967720 B (RssAnon 2716 KiB) | Rust 1075788 B in 9178 blocks, SQLite 967712 B (RssAnon 2688 KiB) | Rust 1075631 B in 9177 blocks, SQLite 967712 B (RssAnon 2724 KiB)
+  base, never on, six: Rust 1895083 B in 9312 blocks, SQLite 967720 B (RssAnon 3544 KiB) | Rust 1894653 B in 9315 blocks, SQLite 967712 B (RssAnon 3520 KiB) | Rust 1894496 B in 9314 blocks, SQLite 967712 B (RssAnon 3556 KiB)
+  base, never on, twelve: Rust 2713715 B in 9444 blocks, SQLite 967720 B (RssAnon 4376 KiB) | Rust 2713285 B in 9447 blocks, SQLite 967712 B (RssAnon 4348 KiB) | Rust 2713128 B in 9446 blocks, SQLite 967712 B (RssAnon 4388 KiB)
+  base, never on, transport: 
+  chat, never on, alone: Rust 1079718 B in 9231 blocks, SQLite 977528 B (RssAnon 5212 KiB, the probe's own bookkeeping 2059088 B apart) | Rust 1082239 B in 9234 blocks, SQLite 977520 B (RssAnon 5124 KiB, the probe's own bookkeeping 2002384 B apart) | Rust 1081368 B in 9234 blocks, SQLite 977520 B (RssAnon 5176 KiB, the probe's own bookkeeping 1998800 B apart)
+  chat, never on, six: Rust 1902883 B in 9425 blocks, SQLite 977528 B (RssAnon 6104 KiB, the probe's own bookkeeping 2137936 B apart) | Rust 1905404 B in 9428 blocks, SQLite 977520 B (RssAnon 6080 KiB, the probe's own bookkeeping 2147792 B apart) | Rust 1904533 B in 9428 blocks, SQLite 977520 B (RssAnon 6132 KiB, the probe's own bookkeeping 2144208 B apart)
+  chat, never on, twelve: Rust 2726103 B in 9615 blocks, SQLite 977528 B (RssAnon 370136 KiB, the probe's own bookkeeping 325069249 B apart) | Rust 2728624 B in 9618 blocks, SQLite 977520 B (RssAnon 369560 KiB, the probe's own bookkeeping 325042465 B apart) | Rust 2728265 B in 9619 blocks, SQLite 977520 B (RssAnon 369840 KiB, the probe's own bookkeeping 325042465 B apart)
+  chat, never on, transport: Rust undefined B in undefined blocks, SQLite undefined B (RssAnon undefined KiB) | Rust undefined B in undefined blocks, SQLite undefined B (RssAnon undefined KiB) | Rust undefined B in undefined blocks, SQLite undefined B (RssAnon undefined KiB)
+  never on, alone: chat build less the build before: Rust 5580 B, SQLite 9808 B, RssAnon 2460 KiB (medians); by size, the first starts: 16:+145 32:+472 64:+283 128:+384 256:+688 1K:-464 2K:+128 4K:+608 8K:+704 16K:+552
+  FIGURE probe: never on, alone: chat's own (what Rust holds, chat build less the build before; home.db's pages not counted): 5580 B (RssAnon 2460 KiB beside) | target within 16 KiB (16,384 B) | meets
+  never on, six: chat build less the build before: Rust 9880 B, SQLite 9808 B, RssAnon 2560 KiB (medians); by size, the first starts: 16:+509 32:+472 64:+283 128:+960 256:+1744 1K:-464 2K:+128 4K:+2912 8K:+704 16K:+552
+  FIGURE probe: never on, six: chat's own (what Rust holds, chat build less the build before; home.db's pages not counted): 9880 B (RssAnon 2560 KiB beside) | target within 16 KiB (16,384 B) | meets
+  never on, twelve: chat build less the build before: Rust 14980 B, SQLite 9808 B, RssAnon 365464 KiB (medians); by size, the first starts: 16:+873 32:+472 64:+283 128:+1536 256:+2800 512:+288 1K:-464 2K:+128 4K:+5216 8K:+704 16K:+552
+  FIGURE probe: never on, twelve: chat's own (what Rust holds, chat build less the build before; home.db's pages not counted): 14980 B (RssAnon 365464 KiB beside) | target within 16 KiB (16,384 B) | meets
+  chat build: 6 connections more, Rust 823732 B; the build before 818632 B
+  on and idle, the file closed: what was taken since the start and is still held, by where (blocks of 256 B or more):
+    alloc_site bytes=786432 blocks=6 at=bytes-1.12.1/src/bytes_mut.rs:157 | 
+    alloc_site bytes=184064 blocks=231 at=serde_core-1.0.229/src/de/impls.rs:1165 | 
+    alloc_site bytes=138576 blocks=18 at=/rust/deps/hashbrown-0.17.1/src/raw.rs:1576 | 
+    alloc_site bytes=98464 blocks=166 at=matchit-0.8.4/src/tree.rs:322 | 
+    alloc_site bytes=94752 blocks=212 at=rustls-pki-types-1.15.1/src/lib.rs:527 | 
+    alloc_site bytes=48512 blocks=22 at=tokio-1.54.1/src/runtime/task/core.rs:261 | 
+    alloc_site bytes=48128 blocks=1 at=./crates/homesm-base/src/catalogue.rs:747 | 
+    alloc_site bytes=36864 blocks=2 at=rustls-0.23.46/src/webpki/anchors.rs:43 | 
+    alloc_site bytes=33456 blocks=6 at=./crates/homesm-core/src/host.rs:772 | 
+    alloc_site bytes=32768 blocks=1 at=sharded-slab-0.1.7/src/shard.rs:273 | 
+    alloc_site bytes=32768 blocks=1 at=tokio-1.54.1/src/sync/broadcast.rs:593 | 
+    alloc_site bytes=27412 blocks=6 at=tungstenite-0.29.0/src/protocol/frame/mod.rs:259 | 
+    alloc_site bytes=25272 blocks=72 at=tokio-1.54.1/src/sync/watch.rs:555 | 
+    alloc_site bytes=24268 blocks=45 at=serde-saphyr-2.1.1/src/de/deserializer.rs:746 | 
+    alloc_site bytes=12288 blocks=1 at=mio-1.2.4/src/event/events.rs:94 | 
+    alloc_site bytes=9960 blocks=1 at=./crates/homesm-core/src/core.rs:1852 | 
+    alloc_site bytes=9496 blocks=1 at=./crates/homesm-core/src/core.rs:393 | 
+    alloc_site bytes=9472 blocks=8 at=tokio-1.54.1/src/sync/mpsc/block.rs:99 | 
+    alloc_site bytes=6240 blocks=1 at=tokio-1.54.1/src/runtime/time/wheel/mod.rs:55 | 
+    alloc_site bytes=5736 blocks=1 at=./crates/homesm-core/src/core.rs:1764 | 
+    alloc_site bytes=3584 blocks=7 at=tokio-1.54.1/src/sync/mpsc/chan.rs:134 | 
+    alloc_site bytes=3536 blocks=1 at=./crates/homesm-core/src/presence.rs:568 | 
+    alloc_site bytes=3536 blocks=1 at=./crates/homesm-core/src/groups.rs:570 | 
+    alloc_site bytes=2488 blocks=7 at=./crates/homesm-core/src/groups.rs:615 | 
+    alloc_site bytes=2392 blocks=1 at=./crates/homesm-core/src/presence.rs:788 | 
+    alloc_site bytes=2048 blocks=2 at=rustls-0.23.46/src/limited_cache.rs:69 | 
+    alloc_site bytes=2048 blocks=1 at=tokio-1.54.1/src/signal/unix.rs:44 | 
+    alloc_site bytes=2040 blocks=1 at=./crates/homesm-core/src/hunches.rs:514 | 
+    alloc_site bytes=1952 blocks=1 at=./crates/homesm-core/src/core.rs:1722 | 
+    alloc_site bytes=1792 blocks=7 at=tokio-1.54.1/src/runtime/io/registration_set.rs:63 | 
+    alloc_site bytes=1680 blocks=6 at=./crates/homesm-core/src/ws.rs:227 | 
+    alloc_site bytes=1160 blocks=1 at=./crates/homesm-core/src/chat/rules.rs:242 | 
+    alloc_site bytes=1040 blocks=1 at=tokio-1.54.1/src/runtime/blocking/pool.rs:294 | 
+    alloc_site bytes=928 blocks=1 at=axum-0.8.9/src/serve/mod.rs:346 | 
+    alloc_site bytes=768 blocks=1 at=signal-hook-registry-1.4.8/src/vec_map.rs:54 | 
+    alloc_site bytes=768 blocks=1 at=tokio-1.54.1/src/runtime/scheduler/current_thread/mod.rs:158 | 
+    alloc_site bytes=720 blocks=1 at=./crates/homesm-core/src/presence.rs:758 | 
+    alloc_site bytes=720 blocks=2 at=./crates/homesm-modkit/src/https.rs:469 | 
+    alloc_site bytes=624 blocks=1 at=./crates/homesm-core/src/db.rs:200 | 
+    alloc_site bytes=592 blocks=1 at=tracing-core-0.1.36/src/dispatcher.rs:477 | 
+    alloc_site bytes=544 blocks=1 at=./crates/homesm-core/src/chat/live.rs:346 | 
+    alloc_site bytes=544 blocks=1 at= | 
+    alloc_site bytes=512 blocks=1 at=tokio-1.54.1/src/runtime/scheduler/current_thread/mod.rs:184 | 
+    alloc_site bytes=424 blocks=1 at=rusqlite-0.41.1/src/raw_statement.rs:49 | 
+    alloc_site bytes=368 blocks=1 at=./crates/homesm-core/src/chat/state.rs:87 | 
+    alloc_site bytes=368 blocks=1 at=./crates/homesm-core/src/chat/conn.rs:289 | 
+    alloc_site bytes=368 blocks=1 at=./crates/homesm-core/src/chat/conn.rs:288 | 
+    alloc_site bytes=336 blocks=1 at=./crates/homesm-core/src/host.rs:792 | 
+    alloc_site bytes=328 blocks=1 at=./crates/homesm-core/src/chat/state.rs:88 | 
+    alloc_site bytes=312 blocks=1 at=indexmap-2.14.2/src/inner.rs:489 | 
+    alloc_site bytes=288 blocks=1 at=./crates/homesm-core/src/presence.rs:581 | 
+    alloc_site bytes=288 blocks=1 at=./crates/homesm-core/src/groups.rs:498 | 
+    alloc_site bytes=256 blocks=1 at=tracing-subscriber-0.3.23/src/fmt/format/escape.rs:40 | 
+  on and idle, the core alone after its start: Rust 1092798 B in 9318 blocks, SQLite 1116128 B (RssAnon 5412 KiB, the probe's own bookkeeping 2097616 B apart)
+  on and idle, 6 connections, the file open: Rust 1959445 B in 9685 blocks, SQLite 1147312 B (RssAnon 6536 KiB, the probe's own bookkeeping 2213200 B apart); less never on with 6: Rust 54912 B, SQLite 169792 B
+  on and idle, the file closed (328 s after the readings began): Rust 1935397 B in 9482 blocks, SQLite 987160 B (RssAnon 6500 KiB, the probe's own bookkeeping 2163024 B apart); less never on with 6: Rust 30864 B, SQLite 9640 B; by size against never on: 16:+251 32:+76 64:+15 128:+190 256:+760 512:+2656 1K:-1658 2K:+2812 4K:+7026 8K:+20386
+  on and idle, the connections closed too: Rust 1087555 B in 9264 blocks, SQLite 987160 B (RssAnon 368948 KiB, the probe's own bookkeeping 325621833 B apart); less never on alone: Rust 6187 B, SQLite 9640 B
+  FIGURE probe: on and idle, everything held after the file closed, less never on (Rust and SQLite, 6 connections): 40504 B (RssAnon 396 KiB beside)
+  the transport's buffers: 27412 B with the file closed, 5466 B never on with 6 connections (the median of 5466, 5466, 5466)
+  FIGURE probe: on and idle, chat's own state held after the file closed, less never on (what Rust holds less the transport's buffers; SQLite's, home.db's pages, not counted; 6 connections): 8918 B (Rust 30864 B less the transport's 21946 B; SQLite 9640 B of home.db's; RssAnon 396 KiB beside) | target at most 32 KiB (32,768 B) | meets
+  FIGURE probe: on and idle, the chat file's writing connection: what SQLite holds with the file open less after it closed (its cache, schema and statements, lookaside off): 160152 B (with the file open SQLite holds 169792 B more than never on, home.db's pages among it; RssAnon 36 KiB more than closed) | target at most 96 KiB a file (98,304 B) | MISSES
+== figures
+  meets    probe: never on, alone: chat's own (what Rust holds, chat build less the build before; home.db's pages not counted): 5580 B (RssAnon 2460 KiB beside) (target within 16 KiB (16,384 B))
+  meets    probe: never on, six: chat's own (what Rust holds, chat build less the build before; home.db's pages not counted): 9880 B (RssAnon 2560 KiB beside) (target within 16 KiB (16,384 B))
+  meets    probe: never on, twelve: chat's own (what Rust holds, chat build less the build before; home.db's pages not counted): 14980 B (RssAnon 365464 KiB beside) (target within 16 KiB (16,384 B))
+           probe: on and idle, everything held after the file closed, less never on (Rust and SQLite, 6 connections): 40504 B (RssAnon 396 KiB beside)
+  meets    probe: on and idle, chat's own state held after the file closed, less never on (what Rust holds less the transport's buffers; SQLite's, home.db's pages, not counted; 6 connections): 8918 B (Rust 30864 B less the transport's 21946 B; SQLite 9640 B of home.db's; RssAnon 396 KiB beside) (target at most 32 KiB (32,768 B))
+  MISSES   probe: on and idle, the chat file's writing connection: what SQLite holds with the file open less after it closed (its cache, schema and statements, lookaside off): 160152 B (with the file open SQLite holds 169792 B more than never on, home.db's pages among it; RssAnon 36 KiB more than closed) (target at most 96 KiB a file (98,304 B))
+Note (JG, written after the run): the RssAnon given beside these figures, and in the lines of the chat build's probe, is no reading. That probe recorded where blocks were taken (--probe-sites yes), and the record, and the symbols it reads once it says where, hold memory of their own (2 MB while recording, 325 MB once it said where; counted apart from what is held, as book_bytes), while the build before's probe recorded nothing. bench.mjs now gives no RssAnon beside a recording probe; RssAnon is that of the bench's own never and idle (2026-11-25-pc-jg.log). The line "chat, never on, transport" printed the transport's buffers as readings: they were 5466, 5466 and 5466 B, as the line "the transport's buffers" says; bench.mjs now prints them as bytes.

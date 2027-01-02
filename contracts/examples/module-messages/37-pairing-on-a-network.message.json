@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 31,
+  "method": "operation.start",
+  "params": {
+    "op": "op_pair_7",
+    "kind": "pairing_window",
+    "duration_s": 180,
+    "options": { "network": "6f1c2b7e-4d0a-4f7b-9a51-2f3c8e1d0b42" }
+  }
+}

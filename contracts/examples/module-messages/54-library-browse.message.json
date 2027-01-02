@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 81,
+  "method": "library.browse",
+  "params": {
+    "device": "upnp_4d696e69444c4e41000c29a1b2c3",
+    "part": "main",
+    "container": "1$4",
+    "start": 0,
+    "count": 50
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "format": 1,
+  "tools": [
+    {
+      "name": "list_places",
+      "title": "List places",
+      "level": "see",
+      "description": "Lists the home's places: the home, its floors, its rooms and the zones outside, each with its id, its type, the place it is in and how many devices are in it. Use the ids with list_devices.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "list_devices",
+      "title": "List devices and their values",
+      "level": "see",
+      "description": "Lists devices with their parts, the current value of everything they measure or report, and the commands each part takes. Filter by place (the places inside it are included), by kind, by capability or by a part of the name. At most 100 devices at a time: pass next_cursor for more. Values are in the units given; times are UTC (RFC 3339). describe_device gives the arguments of the commands.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "place": { "type": "string", "maxLength": 64, "description": "A place's id (p_...): devices in it and in the places inside it." },
+          "kind": { "type": "string", "maxLength": 64, "description": "A kind of device, such as lamp, plug, thermostat, lock, blind, motion_sensor." },
+          "capability": { "type": "string", "maxLength": 64, "description": "Only devices with a part that has this capability, such as onoff, level, temperature_measurement." },
+          "name": { "type": "string", "maxLength": 60, "description": "A part of the device's name, in any case." },
+          "cursor": { "type": "string", "maxLength": 20, "description": "next_cursor of the answer before." }
+        },
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "describe_device",
+      "title": "Describe a device",
+      "level": "see",
+      "description": "Describes one device in full: each part with its kind, every value with its current reading, type, unit and range, every command with its arguments (types, units, ranges, options), and whether commands to the part need the person's confirmation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "device": { "type": "string", "maxLength": 64, "description": "The device's id (d_...)." }
+        },
+        "required": ["device"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_history",
+      "title": "Read a value's history",
+      "level": "see",
+      "description": "Reads the recorded history of one value. For a number: readings, or statistics per 5 minutes or per hour, and the minimum, maximum, mean, first and last over the range (and the sum for a meter). For a state (on or off, one of several options): when it changed and how long it was in each state. Give from and to, or last (default the last 24 hours). Raw readings cover at most 1 day, 5-minute statistics 14 days (5-minute rows are kept 10 days: further back the hourly rows stand for them, from hourly_before on 5-minute rows), hourly statistics 366 days, the changes of a state 14 days; left out, the resolution is chosen from the range. A statistics point ends with the words of its flags when it has any (spread: a share of a gap without readings; reset: the meter started again; noise, suspect, too_fast, older: a reading not counted; replaced: a meter replaced; gap, no_power, rebased, restarted). At most 300 points are returned; the statistics cover the whole range.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "device": { "type": "string", "maxLength": 64, "description": "The device's id (d_...)." },
+          "part": { "type": "string", "maxLength": 64, "description": "The part's id; may be left out when the device has one part." },
+          "capability": { "type": "string", "maxLength": 64, "description": "The capability, such as temperature_measurement or energy_meter." },
+          "value": { "type": "string", "maxLength": 64, "description": "The value of the capability, such as temperature or imported." },
+          "from": { "type": "string", "format": "date-time", "description": "The start, RFC 3339." },
+          "to": { "type": "string", "format": "date-time", "description": "The end, RFC 3339; now when left out." },
+          "last": { "type": "string", "maxLength": 20, "description": "Instead of from: this long before the end, as an ISO 8601 duration such as PT6H or P7D." },
+          "resolution": { "enum": ["raw", "5m", "1h"], "description": "raw readings, or statistics per 5 minutes or per hour." }
+        },
+        "required": ["device", "capability", "value"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_activity",
+      "title": "Read the activity log",
+      "level": "see",
+      "description": "Reads the activity log, newest first: commands with their outcomes, changes of state, button presses, people arriving and leaving, and runs of rules, routines and scenes, each with its cause (a person, an AI assistant, a rule, a device). Filter by device, place or rule. At most 100 entries at a time: pass next_cursor as before for older ones.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "device": { "type": "string", "maxLength": 64, "description": "Only this device (d_...)." },
+          "place": { "type": "string", "maxLength": 64, "description": "Only devices in this place and the places inside it (p_...)." },
+          "rule": { "type": "string", "maxLength": 64, "description": "Only what this rule, routine or scene did (its id)." },
+          "before": { "type": "string", "maxLength": 40, "description": "next_cursor of the answer before." },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 100, "default": 30 }
+        },
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_presence",
+      "title": "Read who is home",
+      "level": "see",
+      "description": "Reads who is home as the connection's person may see it: whether someone who lives here is home, everyone at home is asleep, or nobody is home (with how many are home and whether the home is being confirmed empty), a holiday, and each person shown with whether they are home, away or not known, asleep, and since when. A person who hides from the household is counted but not named. It never sets presence.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_list",
+      "title": "Read a list",
+      "level": "see",
+      "description": "Reads one of the home's lists (shopping, to-do or chores) as the connection's person may see it: its name, whether it is the home's main list of its kind, and its items to do in the order people see them (a shopping list by its sections), each with its quantity, section, due date or time, who it is for, whether it repeats and whether it is important; with done, also the items ticked off and not yet folded away. Name the list by its id, or give a kind for the home's main list of that kind (when the person may not see it, the first of that kind they may). With neither, it lists the lists. Always tell the person which list you read or changed, by its name. To add an item or tick one off, send_command to the list's id with capability list (add with text and quantity, mark_done, reopen, remove).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "list": { "type": "string", "maxLength": 64, "description": "The list's id (d_...)." },
+          "kind": { "type": "string", "enum": ["shopping", "todo", "chores"], "description": "The home's main list of this kind, when no list is named." },
+          "done": { "type": "boolean", "default": false, "description": "Also the items ticked off." }
+        },
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_calendar",
+      "title": "Read the calendars",
+      "level": "see",
+      "description": "Reads what happens in the home's calendars between two instants, at most 92 days apart, as the connection's person may see it: HomeSM's own calendars, synced ones and the holiday layers, repeating events expanded, the same event in two calendars once. Each item has its calendar, its time, and as much as the person sees of it: its title and place at titles, also who it is for and its tags at full, its time alone at busy (an event others may not see in detail, or a private one). A personal calendar whose owner did not turn on AI is not there at all. At most 200 items, the earliest first; more is true when the range held more, and a shorter range gives the rest. Name calendars or people to narrow it; list_devices with kind calendar lists the calendars. Always say which calendar an event is in.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "from": { "type": "string", "format": "date-time", "description": "The start, RFC 3339." },
+          "to": { "type": "string", "format": "date-time", "description": "The end, RFC 3339; at most 92 days after from." },
+          "calendars": { "type": "array", "maxItems": 60, "uniqueItems": true, "items": { "type": "string", "maxLength": 80 }, "description": "Calendar ids (d_... or holidays:<area>); every calendar the person sees when left out." },
+          "people": { "type": "array", "maxItems": 20, "uniqueItems": true, "items": { "type": "string", "maxLength": 64 }, "description": "Person ids (u_...): only items for one of them." }
+        },
+        "required": ["from", "to"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "list_automations",
+      "title": "List rules, routines and scenes",
+      "level": "see",
+      "description": "Lists the home's rules, routines and scenes: id, name, whether it is on, when it last ran and how that run ended, whether it has problems, and whether it commands a lock, an alarm, a garage door or a gate. At most 100 at a time: pass next_cursor for more.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "enum": ["rule", "routine", "scene"], "description": "Only this type; all three when left out." },
+          "cursor": { "type": "string", "maxLength": 20, "description": "next_cursor of the answer before." }
+        },
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_automation",
+      "title": "Read a rule, routine or scene",
+      "level": "see",
+      "description": "Reads one rule, routine or scene: its document (a rule's triggers, condition and steps; a routine's steps; a scene's settings) and its state.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "enum": ["rule", "routine", "scene"] },
+          "id": { "type": "string", "maxLength": 64 }
+        },
+        "required": ["type", "id"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "read_traces",
+      "title": "Read recent runs",
+      "level": "see",
+      "description": "Reads the recent runs of a rule, routine or scene, newest first: when each started and ended, what triggered it, the condition's result and every step with its outcome. Triggers whose condition did not hold are kept too, as runs without steps.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "enum": ["rule", "routine", "scene"] },
+          "id": { "type": "string", "maxLength": 64 },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 20, "default": 5 }
+        },
+        "required": ["type", "id"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "send_command",
+      "title": "Command a device",
+      "level": "control",
+      "description": "Sends a command to a part of a device, with the person's rights, and waits up to 10 seconds for its outcome: confirmed by the device, sent without confirmation, failed, or unknown. A command to a lock, an alarm, a garage door or a gate needs the person's confirmation, which is asked through this client. describe_device lists the commands and their arguments.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "device": { "type": "string", "maxLength": 64, "description": "The device's id (d_...)." },
+          "part": { "type": "string", "maxLength": 64, "description": "The part's id; may be left out when the device has one part." },
+          "capability": { "type": "string", "maxLength": 64, "description": "The capability, such as onoff or level." },
+          "command": { "type": "string", "maxLength": 64, "description": "The command, such as turn_on or set_level." },
+          "args": { "type": "object", "maxProperties": 16, "description": "The command's arguments, such as {\"level\": 60}." }
+        },
+        "required": ["device", "capability", "command"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": false, "idempotentHint": false, "openWorldHint": true }
+    },
+    {
+      "name": "add_event",
+      "title": "Add a calendar event",
+      "level": "control",
+      "description": "Adds an event to a calendar the connection's person may add to: a HomeSM calendar, or a synced Google, Microsoft or CalDAV calendar whose account allows saving. Give starts, and ends or duration (an hour when neither), or all_day for whole days in the calendar's time zone. A synced calendar's event is saved in its account when it can be (the outcome is stored); a calendar whose account has not allowed saving answers account_write_needed, which the person fixes in HomeSM. At most 20 events an hour from one connection. Always say which calendar you added it to.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "calendar": { "type": "string", "maxLength": 64, "description": "The calendar's id (d_...)." },
+          "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "starts": { "type": "string", "format": "date-time", "description": "RFC 3339." },
+          "ends": { "type": "string", "format": "date-time", "description": "RFC 3339; or give duration." },
+          "duration": { "type": "string", "maxLength": 20, "description": "An ISO 8601 duration, such as PT1H30M; at most P30D." },
+          "all_day": { "type": "boolean", "description": "Whole days, from the date of starts to the date of ends." },
+          "people": { "type": "array", "maxItems": 10, "uniqueItems": true, "items": { "type": "string", "maxLength": 64 }, "description": "Person ids (u_...) the event is for." },
+          "place": { "type": "string", "maxLength": 200 },
+          "notes": { "type": "string", "maxLength": 500 }
+        },
+        "required": ["calendar", "title", "starts"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": false, "idempotentHint": false, "openWorldHint": true }
+    },
+    {
+      "name": "run_automation",
+      "title": "Run a routine or a scene",
+      "level": "control",
+      "description": "Runs a routine or applies a scene. A routine's parameters (read_automation lists them) go in args. With dry true it only works out what it would do and sends nothing. One that commands a lock, an alarm, a garage door or a gate needs the person's confirmation, which is asked through this client. read_traces shows how the run went.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "enum": ["routine", "scene"] },
+          "id": { "type": "string", "maxLength": 64 },
+          "args": { "type": "object", "maxProperties": 16, "description": "A routine's parameters by name, such as {\"brightness\": 40}." },
+          "dry": { "type": "boolean", "default": false, "description": "Work out what it would do without sending anything." }
+        },
+        "required": ["type", "id"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": false, "idempotentHint": false, "openWorldHint": true }
+    },
+    {
+      "name": "read_rule_format",
+      "title": "Read how rules are written",
+      "level": "see",
+      "description": "Describes, briefly and exactly, the documents that rules, routines and scenes are: their fields, the triggers, conditions and steps, expressions with their types and units, and the limits. Then this home's own names: its places, people, devices with their parts and capabilities, routines and scenes, and for each capability in the home its values, commands with their arguments, and events. Read it before draft_automation; read_automation answers documents in the same format.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "draft_automation",
+      "title": "Draft a rule, routine or scene",
+      "level": "control",
+      "description": "Drafts a rule, a routine or a scene for the person to approve. Send the document in the format read_rule_format describes, and in why one line on what it does. The home checks it as its rule editor does: when something is wrong nothing is stored, and the answer lists each problem with its place in the document, so you can correct it and call again. A document that passes is stored as a draft, switched off and marked as drafted by this connection. Only a person switches it on, in HomeSM's rule editor; until then it does nothing, and a drafted routine or scene runs only dry. At most 20 drafts per connection.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": { "type": "object", "description": "A rule, routine or scene of format 1, as read_rule_format describes: type, id, name and the rest. A rule's enabled may be left out: a draft is stored switched off whatever it says." },
+          "why": { "type": "string", "minLength": 1, "maxLength": 200, "description": "One line on what it does and why, in the person's words where possible, such as \"Turns the hall light on at sunset, as you asked\"." }
+        },
+        "required": ["document", "why"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": false, "idempotentHint": false, "openWorldHint": false }
+    },
+    {
+      "name": "read_page_format",
+      "title": "Read how pages are written",
+      "level": "see",
+      "description": "Describes, briefly and exactly, the document a page of the home screen is: its cards with their types, sizes and options, when a card shows and what a tap on it does. Then this home's own names: its places, devices with their parts and capabilities, routines and scenes, and for each capability in the home its values. Read it before draft_page.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "draft_page",
+      "title": "Draft a page of the home screen",
+      "level": "control",
+      "description": "Drafts a new page (a dashboard) for the person's own home screen, such as a page for the garden, for the person to approve. Send the document in the format read_page_format describes, and in why one line on what it shows. The home checks it: when something is wrong nothing is stored, and the answer lists each problem with its place in the document, so you can correct it and call again. A page that passes waits as a draft: the person's home screen in HomeSM says so, and there they look at it with its live cards and add it or delete it. Until then nothing on their screen changes. It makes new pages only: a page the person has already is theirs to change. At most 10 pages wait for a person at once.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": { "type": "object", "description": "A page of format 1, as read_page_format describes: format, type, id, name, icon and cards." },
+          "why": { "type": "string", "minLength": 1, "maxLength": 200, "description": "One line on what it shows and why, in the person's words where possible, such as \"The garden's lights, its watering and the weather, as you asked\"." }
+        },
+        "required": ["document", "why"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": false, "idempotentHint": false, "openWorldHint": false }
+    },
+    {
+      "name": "list_drafts",
+      "title": "List this connection's drafts",
+      "level": "control",
+      "description": "Lists the drafts this connection made that a person has not yet approved or deleted, rules, routines, scenes and pages: type, id, name, why, when each was drafted and last changed, and whether it has problems now (a device it names was removed); a page with its document. A draft a person has saved in the editor, or a page they have added to their home screen, is the person's and is no longer listed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "change_draft",
+      "title": "Change a draft",
+      "level": "control",
+      "description": "Replaces one of this connection's drafts with a new document of the same type and id, checked as draft_automation (a page: draft_page) checks it: when something is wrong the draft stays as it was and the answer lists the problems. Give why only to change it. A draft a person has saved, or a page they have added, can no longer be changed here.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "enum": ["rule", "routine", "scene", "page"] },
+          "id": { "type": "string", "maxLength": 64 },
+          "document": { "type": "object", "description": "The whole new document, of the same type and id." },
+          "why": { "type": "string", "minLength": 1, "maxLength": 200, "description": "A new line on what it does and why; the old one is kept when left out." }
+        },
+        "required": ["type", "id", "document"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": false, "idempotentHint": true, "openWorldHint": false }
+    },
+    {
+      "name": "withdraw_draft",
+      "title": "Withdraw a draft",
+      "level": "control",
+      "description": "Deletes one of this connection's drafts. A drafted routine or scene that another draft uses is withdrawn after the draft that uses it. A draft a person has saved, or a page they have added, can no longer be withdrawn here.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "enum": ["rule", "routine", "scene", "page"] },
+          "id": { "type": "string", "maxLength": 64 }
+        },
+        "required": ["type", "id"],
+        "additionalProperties": false
+      },
+      "annotations": { "readOnlyHint": false, "destructiveHint": true, "idempotentHint": true, "openWorldHint": false }
+    }
+  ]
+}

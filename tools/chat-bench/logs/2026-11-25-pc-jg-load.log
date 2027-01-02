@@ -1,0 +1,64 @@
+chat-bench load on d751cd120efd, 2026-11-25T22:15:35.261Z; core at http://127.0.0.1:18390; starts 5, settle 20 s, idle 60 s
+  the machine: Intel(R) Core(TM) Ultra 7 270K Plus, 24 processors, 40109 MiB, Linux 6.18.58.1-microsoft-standard-WSL2; 20 % busy in the 5 s before
+  this script from commit b85c564; the chat build /target/chat-bench/bin/homesm-chat-jg, the build before /target/chat-bench/bin/homesm-base-p1
+== on and in use: a family of 6, 12 connections (each person's page with Family open, and their phone); 3 rounds, each on a home of its own
+  load: round 1 of 3
+  load: before, 12 connections: RssAnon 4780 KiB, chat files 1; load 6.66 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=57 threads_ended=0 cpu_ms=0 write_bytes=184320 cancelled_write_bytes=0 syscw=37 syscr=245 rchar=58787 threads=2 load1=3.82 load5=5.02 load15=6.31 cpus=24
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8825 threads_ended=0 cpu_ms=3080 write_bytes=32120832 cancelled_write_bytes=0 syscw=29748 syscr=3986 rchar=13849126 threads=2 load1=2.26 load5=7.47 load15=7.82 cpus=24
+  load: processor ms a message, minute by minute: 2.1, 1.8, 1.9, 2.0, 2.8, 1.9, 4.3, 2.4, 2.7, 4.0
+  load: per message 7.3 wake-ups, 24.8 writes (syscw), 2.9 reads (syscr) of 11481 B (rchar; minute by minute 3097, 8990, 10504, 11426, 16496, 12130, 13837, 13188, 12369, 13903); frames to a page: changed chat:<cv> 1196, changed chats 1188, chat_alert 996, changed chat_count 1; to a phone: changed chats 1188, chat_alert 996, changed chat_count 1
+  load: processor time a message 2.575 ms (load 3.82 of 24 processors); written 26549 B a message; the writer's answer median 6.1 / 95 in 100 18.8 ms
+  load: RssAnon at the end 4848 KiB, at its highest 4856 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=5947 threads_ended=0 cpu_ms=2080 write_bytes=17211392 cancelled_write_bytes=0 syscw=21884 syscr=2549 rchar=9496010 threads=2 load1=2.44 load5=4.18 load15=6.15 cpus=24; load 2.44 of 24 processors
+  load: from the POST to another page, load 3.26 of 24 processors: median of 21 4.5 ms, 95 of 100 7.8 ms (max 23.3); the writer's answer alone median 4.9 ms
+  load: a person's overview, the first after a start 2.9 ms (7.3, 3.2, 2.9, 2.9, 2.4; load 3.26 of 24 processors), asked again 1.1 ms (load 3.26 of 24 processors)
+  load: round 2 of 3
+  load: before, 12 connections: RssAnon 4804 KiB, chat files 1; load 3.00 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=64 threads_ended=0 cpu_ms=50 write_bytes=188416 cancelled_write_bytes=0 syscw=42 syscr=601 rchar=509046 threads=2 load1=4.49 load5=6.12 load15=6.32 cpus=24
+  a message of 200 characters to 12 connections: taken while the machine was busy (load 15.40 of 24 processors): taken again
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8372 threads_ended=0 cpu_ms=4750 write_bytes=33734656 cancelled_write_bytes=0 syscw=30481 syscr=3895 rchar=13959733 threads=2 load1=15.40 load5=8.29 load15=6.66 cpus=24
+  load: processor ms a message, minute by minute: 2.1, 2.6, 4.7, 5.9, 5.1, 6.2, 5.8, 1.9, 2.6, 1.9
+  load: per message 6.9 wake-ups, 25.4 writes (syscw), 2.3 reads (syscr) of 10821 B (rchar; minute by minute 2415, 8593, 11140, 12416, 13099, 12416, 14669, 13747, 14157, 14221); frames to a page: changed chat:<cv> 1196, changed chats 1184, chat_alert 996; to a phone: changed chats 1184, chat_alert 996
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=7963 threads_ended=0 cpu_ms=3630 write_bytes=35762176 cancelled_write_bytes=0 syscw=31077 syscr=6364 rchar=24177729 threads=2 load1=8.42 load5=6.28 load15=5.95 cpus=24
+  load: processor ms a message, minute by minute: 2.5, 4.6, 1.5, 2.7, 1.9, 1.6, 4.9, 4.5, 2.8, 2.4
+  load: per message 6.6 wake-ups, 25.9 writes (syscw), 4.3 reads (syscr) of 19364 B (rchar; minute by minute 15646, 15522, 14089, 19366, 24431, 21564, 21769, 23066, 24636, 22166); frames to a page: changed chat:<cv> 1196, changed chats 1184, chat_alert 996; to a phone: changed chats 1184, chat_alert 996
+  load: processor time a message 2.952 ms (second of two runs kept: 3.9 at load 15.40 of 24 processors; again 3.0 at load 15.40 of 24 processors); written 29586 B a message; the writer's answer median 4.9 / 95 in 100 23.7 ms
+  load: RssAnon at the end 4888 KiB, at its highest 4964 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=6117 threads_ended=0 cpu_ms=1820 write_bytes=18202624 cancelled_write_bytes=0 syscw=22016 syscr=3499 rchar=13387299 threads=2 load1=7.39 load5=7.92 load15=6.67 cpus=24; load 6.88 of 24 processors
+  load: from the POST to another page, load 4.81 of 24 processors: median of 21 3.6 ms, 95 of 100 20.5 ms (max 33.4); the writer's answer alone median 4.0 ms
+  load: a person's overview, the first after a start 17.2 ms (8.3, 17.2, 20.0, 5.7, 18.4; load 4.81 of 24 processors), asked again 2.0 ms (load 4.81 of 24 processors)
+  load: round 3 of 3
+  load: before, 12 connections: RssAnon 4804 KiB, chat files 1; load 3.29 of 24 processors
+  load: idle 300 s: seconds=300.0 wakeups=56 threads_ended=0 cpu_ms=30 write_bytes=184320 cancelled_write_bytes=0 syscw=38 syscr=271 rchar=60420 threads=2 load1=1.00 load5=2.67 load15=4.64 cpus=24
+  load: 1196 messages of 200 characters in 600.0 s: seconds=600.0 wakeups=8528 threads_ended=0 cpu_ms=3130 write_bytes=31653888 cancelled_write_bytes=0 syscw=29266 syscr=4042 rchar=13763786 threads=2 load1=1.10 load5=3.14 load15=4.49 cpus=24
+  load: processor ms a message, minute by minute: 2.5, 3.0, 3.0, 1.9, 2.4, 3.0, 3.0, 2.0, 1.7, 3.1
+  load: per message 7.0 wake-ups, 24.4 writes (syscw), 2.9 reads (syscr) of 11407 B (rchar; minute by minute 2313, 14209, 10628, 9993, 12416, 13372, 11277, 14703, 12553, 13762); frames to a page: changed chats 1196, changed chat:<cv> 1196, chat_alert 996, changed chat_count 1; to a phone: changed chats 1196, chat_alert 996, changed chat_count 1
+  load: processor time a message 2.567 ms (load 1.10 of 24 processors); written 26158 B a message; the writer's answer median 5.5 / 95 in 100 20.0 ms
+  load: RssAnon at the end 4056 KiB, at its highest 4872 KiB; chat files open 1
+  load with marks: 596 messages in 300.0 s: seconds=300.0 wakeups=6122 threads_ended=0 cpu_ms=2950 write_bytes=16519168 cancelled_write_bytes=0 syscw=21473 syscr=2475 rchar=9088056 threads=2 load1=8.41 load5=6.19 load15=5.16 cpus=24; load 8.41 of 24 processors
+  load: from the POST to another page, load 3.18 of 24 processors: median of 21 6.0 ms, 95 of 100 22.2 ms (max 29.4); the writer's answer alone median 9.7 ms
+  load: a person's overview, the first after a start 3.1 ms (7.6, 3.3, 3.1, 2.8, 3.0; load 3.53 of 24 processors), asked again 2.6 ms (load 1.66 of 24 processors)
+  FIGURE a message of 200 characters to 12 connections: processor time of the core (less idle): 2.575 ms, the median of 2.575, 2.952, 2.567 | target at most 2 ms | MISSES | loads 3.82, 15.40, 1.10 of 24 processors
+  FIGURE written for one message (1196, 1196, 1196 messages, less an idle run), no read marks: 26549 B, the median of 26549, 29586, 26158 | target about 25 KB with the checkpoint (3 pages of the log)
+  FIGURE the writer's answer to a message under that load: median: 5.5 ms, the median of 6.1, 4.9, 5.5 | loads 3.82, 15.40, 1.10 of 24 processors
+  FIGURE on and in use, a family: RssAnon at its highest, less never on with 12 connections: 528.0 KiB (4856, 4964, 4872 KiB at the highest; never on 4344 KiB) | target at most 0.5 MiB (512 KiB) more | MISSES | loads 3.82, 15.40, 1.10 of 24 processors
+  FIGURE written for one message with its readers' marks (6 pages moving them, 596, 596, 596 messages, less idle): 28569 B, the median of 28569, 30225, 27407
+  FIGURE processor time for one message with its readers' marks: 3.490 ms, the median of 3.490, 2.970, 4.899 | loads 2.44, 6.88, 8.41 of 24 processors
+  FIGURE from the writer's POST to another person's page: median of 21: 4.5 ms, the median of 4.5, 3.6, 6.0 | target at most 50 ms | meets | loads 3.26, 4.81, 3.18 of 24 processors
+  FIGURE the same, 95 of 100 within: 20.5 ms, the median of 7.8, 20.5, 22.2 | target 200 ms | meets | loads 3.26, 4.81, 3.18 of 24 processors
+  FIGURE a message stored and answered alone (the writer's answer: one stored step and the request): median: 4.9 ms, the median of 4.9, 4.0, 9.7 | loads 3.26, 4.81, 3.18 of 24 processors
+  FIGURE working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 3.1 ms, the median of 2.9, 17.2, 3.1 | target at most 100 ms | meets | loads 3.26, 4.81, 3.53 of 24 processors
+  FIGURE the same, asked again: median of 21: 2.0 ms, the median of 1.1, 2.0, 2.6 | target at most 100 ms | meets | loads 3.26, 4.81, 1.66 of 24 processors
+== figures
+  MISSES   a message of 200 characters to 12 connections: processor time of the core (less idle): 2.575 ms, the median of 2.575, 2.952, 2.567 (target at most 2 ms) [loads 3.82, 15.40, 1.10 of 24 processors]
+           written for one message (1196, 1196, 1196 messages, less an idle run), no read marks: 26549 B, the median of 26549, 29586, 26158 (target about 25 KB with the checkpoint (3 pages of the log))
+           the writer's answer to a message under that load: median: 5.5 ms, the median of 6.1, 4.9, 5.5 [loads 3.82, 15.40, 1.10 of 24 processors]
+  MISSES   on and in use, a family: RssAnon at its highest, less never on with 12 connections: 528.0 KiB (4856, 4964, 4872 KiB at the highest; never on 4344 KiB) (target at most 0.5 MiB (512 KiB) more) [loads 3.82, 15.40, 1.10 of 24 processors]
+           written for one message with its readers' marks (6 pages moving them, 596, 596, 596 messages, less idle): 28569 B, the median of 28569, 30225, 27407
+           processor time for one message with its readers' marks: 3.490 ms, the median of 3.490, 2.970, 4.899 [loads 2.44, 6.88, 8.41 of 24 processors]
+  meets    from the writer's POST to another person's page: median of 21: 4.5 ms, the median of 4.5, 3.6, 6.0 (target at most 50 ms) [loads 3.26, 4.81, 3.18 of 24 processors]
+  meets    the same, 95 of 100 within: 20.5 ms, the median of 7.8, 20.5, 22.2 (target 200 ms) [loads 3.26, 4.81, 3.18 of 24 processors]
+           a message stored and answered alone (the writer's answer: one stored step and the request): median: 4.9 ms, the median of 4.9, 4.0, 9.7 [loads 3.26, 4.81, 3.18 of 24 processors]
+  meets    working out a person's overview (GET /chat/conversations, 30 conversations): the first after a start, median of 5: 3.1 ms, the median of 2.9, 17.2, 3.1 (target at most 100 ms) [loads 3.26, 4.81, 3.53 of 24 processors]
+  meets    the same, asked again: median of 21: 2.0 ms, the median of 1.1, 2.0, 2.6 (target at most 100 ms) [loads 3.26, 4.81, 1.66 of 24 processors]

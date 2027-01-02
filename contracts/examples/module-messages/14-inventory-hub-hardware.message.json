@@ -1,0 +1,66 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "9e04c1", "seq": 0 },
+    "devices": [
+      {
+        "device": "light_ring",
+        "identifiers": [ { "scheme": "vendor", "value": "hub:light_ring" } ],
+        "maker": "SMLIGHT",
+        "model": "SMHUB light ring",
+        "kind": "light",
+        "suggested_name": "Hub light ring",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "ring",
+            "label": "Light ring",
+            "capabilities": [
+              { "capability": "onoff" },
+              { "capability": "level", "features": ["transition"] },
+              { "capability": "color" },
+              { "capability": "light_effect", "limits": { "effect": { "options": ["Pulse", "Strobe", "Random", "Rainbow", "Color Wipe", "Scan", "Fireworks"] } } }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "buzzer",
+        "identifiers": [ { "scheme": "vendor", "value": "hub:buzzer" } ],
+        "maker": "SMLIGHT",
+        "model": "SMHUB buzzer",
+        "kind": "siren",
+        "suggested_name": "Hub buzzer",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "buzzer",
+            "label": "Buzzer",
+            "capabilities": [
+              {
+                "capability": "siren",
+                "features": ["tones"],
+                "values": ["tone"],
+                "limits": { "tone": { "options": ["chime", "doorbell", "beep", "double_beep", "success", "failure", "alarm"] } }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "buttons",
+        "identifiers": [ { "scheme": "vendor", "value": "hub:buttons" } ],
+        "maker": "SMLIGHT",
+        "model": "SMHUB buttons",
+        "kind": "remote",
+        "suggested_name": "Hub buttons",
+        "availability": "online",
+        "parts": [
+          { "part": "user", "label": "User button", "capabilities": [ { "capability": "button", "features": ["long_press"] } ] },
+          { "part": "reset", "label": "Factory reset button", "capabilities": [ { "capability": "button", "features": ["long_press"] } ] }
+        ]
+      }
+    ]
+  }
+}

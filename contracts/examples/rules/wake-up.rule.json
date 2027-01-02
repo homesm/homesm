@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "wake_up",
+  "name": "Wake up at the alarm time",
+  "enabled": true,
+  "quiet_hours": "ignore",
+  "when": [
+    {
+      "id": "alarm",
+      "kind": "time",
+      "at": { "device": "d_alarm_time", "part": "main", "capability": "date_time", "value": "time" },
+      "days": ["mon", "tue", "wed", "thu", "fri"]
+    },
+    { "id": "button", "kind": "event", "target": { "device": "d_doorbell_button", "part": "main" }, "capability": "push_button", "event": "pressed" }
+  ],
+  "if": { "fn": "anyone_home" },
+  "then": [
+    {
+      "id": "light",
+      "do": "command",
+      "target": { "device": "d_bedside_lamp", "part": "main" },
+      "capability": "level",
+      "command": "set_level",
+      "args": { "level": { "number": 30, "unit": "percent" }, "transition": { "duration": "PT5M" } }
+    },
+    { "id": "count", "do": "command", "target": { "device": "d_coffees", "part": "main" }, "capability": "counter", "command": "increment" },
+    { "id": "note", "do": "command", "target": { "device": "d_note", "part": "main" }, "capability": "text", "command": "set_text", "args": { "text": { "text": "Good morning" } } }
+  ]
+}

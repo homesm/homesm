@@ -1,0 +1,61 @@
+// The UI's own templates in Korean (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "여행 짐 싸기",
+    kind: "todo",
+    items: [
+      { text: "여권 또는 신분증", important: true, tags: ["서류"] },
+      { text: "승차권과 예약 내역", important: true, tags: ["서류"] },
+      { text: "휴대폰 충전기", tags: ["전자기기"] },
+      { text: "여행용 멀티 어댑터", tags: ["전자기기"] },
+      { text: "이어폰 또는 헤드폰", tags: ["전자기기"] },
+      { text: "상비약", tags: ["건강"] },
+      { text: "칫솔과 치약", tags: ["세면"] },
+      { text: "샴푸와 비누", tags: ["세면"] },
+      { text: "선크림", tags: ["세면"] },
+      { text: "속옷과 양말", tags: ["옷"] },
+      { text: "잠옷", tags: ["옷"] },
+      { text: "겉옷", tags: ["옷"] },
+      { text: "편한 신발", tags: ["옷"] },
+      { text: "선글라스" },
+      { text: "책 또는 전자책 리더기" },
+      { text: "물병" },
+      { text: "열쇠", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "주간 청소",
+    kind: "chores",
+    items: [
+      { text: "청소기 돌리기", icon: "🧹", part: "morning", stars: 2 },
+      { text: "욕실 청소하기", icon: "🧽", stars: 3 },
+      { text: "침대 시트 갈기", icon: "🛏️", stars: 2 },
+      { text: "화분에 물 주기", icon: "🪴", stars: 1 },
+      { text: "쓰레기 내놓기", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "식기세척기 비우기", icon: "🍽️", stars: 1 },
+      { text: "빨래하기", icon: "🧺", stars: 2 },
+      { text: "방 정리하기", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "파티",
+    kind: "shopping",
+    items: [
+      { text: "감자칩", section: "sweets" },
+      { text: "견과류", section: "pantry" },
+      { text: "빵", section: "bakery" },
+      { text: "치즈", section: "dairy" },
+      { text: "과일", section: "produce" },
+      { text: "주스", section: "drinks" },
+      { text: "탄산수", section: "drinks" },
+      { text: "얼음", section: "frozen" },
+      { text: "냅킨", section: "household" },
+      { text: "양초", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

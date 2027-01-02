@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "type": "page",
+  "id": "quiet_evening",
+  "name": "Quiet evening",
+  "summary": "One dial, the music and a clock, for the wall after dinner.",
+  "icon": "moon",
+  "blanks": [
+    { "id": "room", "type": "device", "name": "The living room's temperature", "kind": "thermostat" },
+    { "id": "music", "type": "device", "name": "A speaker", "kind": "speaker" },
+    { "id": "evening", "type": "scene", "name": "The scene for the evening" }
+  ],
+  "cards": [
+    { "type": "clock", "size": "wide", "options": { "date": true } },
+    { "type": "button", "options": { "scene": { "blank": "evening" } } },
+    {
+      "type": "marketplace",
+      "size": "large",
+      "options": { "item": "ann-example.big_dial", "devices": { "value": [{ "blank": "room" }] }, "settings": { "colour": "#8a4fd0" } }
+    },
+    { "type": "media", "size": "large", "device": { "blank": "music" }, "when": { "any": [{ "mode": "home" }, { "time": { "from": "18:00", "to": "23:00" } }] } },
+    { "type": "device", "device": { "blank": "music" }, "options": { "show": [{ "capability": "media_playback", "value": "state" }] }, "tap": { "action": "run", "scene": { "blank": "evening" } } }
+  ]
+}

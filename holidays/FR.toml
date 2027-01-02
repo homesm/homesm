@@ -1,0 +1,150 @@
+# The public holidays of France, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# Alsace as ISO 3166-2 names it since the European Collectivity of Alsace of
+# 1 January 2021 (FR-6AE, holding Bas-Rhin and Haut-Rhin), whose local law
+# keeps Good Friday and St Stephen's Day as Moselle does. Whit Monday of 2005
+# to 2007 was by default the worked day of solidarity (law 2004-626, until law
+# 2008-351 of 16 April 2008 took the default away).
+
+format = 1
+country = "FR"
+updated = 2026-12-30
+languages = ["fr"]
+source = "https://www.service-public.fr/particuliers/vosdroits/F2405"
+
+[[area]]
+id = "FR"
+name = { en = "France" }
+
+[[area]]
+id = "FR-57"
+aliases = ["57"]
+name = { en = "Moselle", fr = "Moselle" }
+
+[[area]]
+id = "FR-6AE"
+name = { en = "Alsace", fr = "Alsace" }
+source = "https://www.insee.fr/fr/information/7929497"
+
+[[area]]
+id = "FR-67"
+aliases = ["67"]
+name = { en = "Bas-Rhin", fr = "Bas-Rhin" }
+
+[[area]]
+id = "FR-68"
+aliases = ["68"]
+name = { en = "Haut-Rhin", fr = "Haut-Rhin" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Jour de l’an", en = "New Year’s Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+areas = ["FR-57", "FR-6AE", "FR-67", "FR-68"]
+kind = "public"
+name = { fr = "Vendredi saint", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { fr = "Lundi de Pâques", en = "Easter Monday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Fête du Travail", en = "Labour Day" }
+
+[[day]]
+id = "victory_day"
+rule = "05-08"
+kind = "public"
+name = { fr = "Victoire 1945", en = "Victory in Europe Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { fr = "Ascension", en = "Ascension Day" }
+
+[[day]]
+id = "whit_monday"
+rule = "easter +50"
+dates = { 2005 = false, 2006 = false, 2007 = false }
+kind = "public"
+name = { fr = "Lundi de Pentecôte", en = "Whit Monday" }
+
+[[day]]
+id = "whit_monday_solidarity"
+rule = "easter +50"
+kind = "optional"
+name = { fr = "Lundi de Pentecôte (journée de solidarité)", en = "Whit Monday (day of solidarity)" }
+note = { fr = "Travaillé, sauf si un accord a fixé un autre jour", en = "Worked, unless an agreement chose another day" }
+since = 2005-01-01
+until = 2007-12-31
+source = "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE26509.pdf"
+
+[[day]]
+id = "national_day"
+rule = "07-14"
+kind = "public"
+name = { fr = "Fête nationale", en = "National Day" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { fr = "Assomption", en = "Assumption Day" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { fr = "Toussaint", en = "All Saints’ Day" }
+
+[[day]]
+id = "armistice_day"
+rule = "11-11"
+kind = "public"
+name = { fr = "Armistice 1918", en = "Armistice Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Noël", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+areas = ["FR-57", "FR-6AE", "FR-67", "FR-68"]
+kind = "public"
+name = { fr = "Saint-Étienne", en = "St Stephen’s Day" }
+
+# Test vector: the days of Alsace-Moselle of 2026 as service-public.gouv.fr lists them.
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may; if easter +49 then +7"
+kind = "observance"
+name = { fr = "Fête des mères", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { fr = "Fête des pères", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[test]]
+area = "FR-6AE"
+year = 2026
+off = ["01-01", "04-03", "04-06", "05-01", "05-08", "05-14", "05-25", "07-14", "08-15", "11-01", "11-11", "12-25", "12-26"]
+source = "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405"

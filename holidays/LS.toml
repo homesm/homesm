@@ -1,0 +1,119 @@
+# The holidays of Lesotho, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Lesotho
+# - https://web.archive.org/web/20220508094900/https://www.ilo.org/dyn/travail/docs/2093/Public%20Holidays%20Act%201995.pdf
+# - https://web.archive.org/web/20250317192347/https://www.timeanddate.com/holidays/lesotho/
+
+format = 1
+country = "LS"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_Lesotho"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "LS"
+name = { en = "Lesotho" }
+since = 1996-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "moshoeshoes_day"
+rule = "03-11"
+kind = "public"
+name = { en = "Moshoeshoe's Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "heroes_day"
+rule = "04-04"
+kind = "public"
+name = { en = "Heroes Day" }
+until = 2002-12-31
+
+[[day]]
+id = "workers_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Workers' Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { en = "Ascension Day" }
+
+[[day]]
+id = "africa_heroes_day"
+rule = "05-25"
+kind = "public"
+name = { en = "Africa/Heroes Day" }
+since = 2003-01-01
+
+[[day]]
+id = "kings_birthday"
+rule = "07-17"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 1998-01-01
+
+[[day]]
+id = "independence_day"
+rule = "10-04"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "africa_day"
+rule = "table"
+dates = { 2002 = "05-25" }
+kind = "public"
+name = { en = "Africa Day" }
+
+[[day]]
+id = "general_election_day"
+rule = "table"
+dates = { 2022 = "10-07" }
+kind = "public"
+name = { en = "General Election Day" }
+
+[[day]]
+id = "local_government_election_day"
+rule = "table"
+dates = { 2023 = "09-29" }
+kind = "public"
+name = { en = "Local Government Election Day" }

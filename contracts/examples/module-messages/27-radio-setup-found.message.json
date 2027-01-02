@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 41,
+  "result": {
+    "flow_id": "f_q81mx0c2ta",
+    "step": {
+      "kind": "choice",
+      "title": "3 stations found",
+      "text": "The ones listened to most come first. Choose one to keep it among the home's stations.",
+      "choices": [
+        { "id": "abcdef01-2345-4678-89ab-cdef01234567", "title": "Radio Café", "text": "Ireland · english · MP3, 256 kbit/s · community, culture, news" },
+        { "id": "66666666-7777-4888-8999-aaaaaaaaaaaa", "title": "Radio Café", "text": "Ireland · english · MP3, 96 kbit/s · community, culture, low bandwidth, news" },
+        { "id": "bbbbbbbb-cccc-4ddd-8eee-ffffffffffff", "title": "Radio Cafe", "text": "Ireland · MP3, 320 kbit/s · talk" },
+        { "id": "search", "title": "Search again" }
+      ]
+    }
+  }
+}

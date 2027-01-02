@@ -1,0 +1,61 @@
+// The UI's own templates in Swedish (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Packning inför resan",
+    kind: "todo",
+    items: [
+      { text: "Pass eller ID-kort", important: true, tags: ["papper"] },
+      { text: "Biljetter och bokningar", important: true, tags: ["papper"] },
+      { text: "Mobilladdare", tags: ["teknik"] },
+      { text: "Reseadapter", tags: ["teknik"] },
+      { text: "Hörlurar", tags: ["teknik"] },
+      { text: "Mediciner", tags: ["hälsa"] },
+      { text: "Tandborste och tandkräm", tags: ["hygien"] },
+      { text: "Schampo och tvål", tags: ["hygien"] },
+      { text: "Solkräm", tags: ["hygien"] },
+      { text: "Underkläder och strumpor", tags: ["kläder"] },
+      { text: "Pyjamas", tags: ["kläder"] },
+      { text: "Jacka", tags: ["kläder"] },
+      { text: "Sköna skor", tags: ["kläder"] },
+      { text: "Solglasögon" },
+      { text: "Bok eller läsplatta" },
+      { text: "Vattenflaska" },
+      { text: "Nycklar", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Veckostädning",
+    kind: "chores",
+    items: [
+      { text: "Dammsug golven", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Städa badrummet", icon: "🧽", stars: 3 },
+      { text: "Byt lakan", icon: "🛏️", stars: 2 },
+      { text: "Vattna blommorna", icon: "🪴", stars: 1 },
+      { text: "Gå ut med soporna", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Töm diskmaskinen", icon: "🍽️", stars: 1 },
+      { text: "Tvätta kläder", icon: "🧺", stars: 2 },
+      { text: "Städa ditt rum", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Fest",
+    kind: "shopping",
+    items: [
+      { text: "Chips", section: "sweets" },
+      { text: "Nötter", section: "pantry" },
+      { text: "Bröd", section: "bakery" },
+      { text: "Ost", section: "dairy" },
+      { text: "Frukt", section: "produce" },
+      { text: "Juice", section: "drinks" },
+      { text: "Kolsyrat vatten", section: "drinks" },
+      { text: "Is", section: "frozen" },
+      { text: "Servetter", section: "household" },
+      { text: "Ljus", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

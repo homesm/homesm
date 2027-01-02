@@ -1,0 +1,18 @@
+{
+  "id": "c_811",
+  "at": "2026-11-10T19:12:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "adaptive_lighting.changed",
+  "subject": { "kind": "adaptive_lighting", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "places": [], "lights": [], "except": [],
+    "warmest": 2200, "coolest": 5000, "brightness": false, "lowest_level": 30
+  },
+  "after": {
+    "format": 1, "places": ["p_living_room"], "lights": [{ "device": "d_desk_lamp", "part": "main" }],
+    "except": [{ "device": "d_led_strip", "part": "main" }],
+    "warmest": 2400, "coolest": 5000, "brightness": true, "lowest_level": 25
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c_611",
+  "at": "2026-11-10T09:02:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "person.changed",
+  "subject": { "kind": "person", "id": "u_luke", "name": "Luke" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "name": "Luke",
+    "rights": { "home": "control", "protected_kinds": false },
+    "groups": []
+  },
+  "after": {
+    "format": 1,
+    "name": "Luke",
+    "rights": { "home": "none", "devices": { "d_garage_door": "control" }, "protected_kinds": true },
+    "groups": ["g_young_ones"]
+  }
+}

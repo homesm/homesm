@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "subsystems": {
+    "zeesm": {
+      "repository": "homesm/zeesm",
+      "version": "0.9.0-beta.3",
+      "commit": "c239d14885abe613dcc5b83880d24ce00c1ca6ec",
+      "profile": "module",
+      "programs": {
+        "zeesm.aarch64": { "sha256": "2799b846c5f1740ad12aea81512a28028f012d6f93079b93757f4123911e0fa6" },
+        "zeesm.android_aarch64": { "sha256": "8a297323a938e9f0bd6036dc7ce3540e164aeb93e3c780233b9d4193079d2295" },
+        "zeesm.android_armv7": { "sha256": "006d592b8e6bbebc75232676e548df520c240773d67f6c69220061896cae6dba" },
+        "zeesm.armv7": { "sha256": "40419880cecd2fb7fa317a2c6f10718230899818e08cb3833ef74ea36b87d807" },
+        "zeesm.exe": { "sha256": "fe9689c682f23a0b9bec2e690a7e6c65940cb0ff824b54ad5c9c94efbcec685f" },
+        "zeesm.licences": { "sha256": "92f3a5dd8f856b8e55a6cb2e95f58eeb6898f81ccb5ec09d4215c6487d34d193" },
+        "zeesm.riscv64": { "sha256": "6df0fb68ef118af6dacdfb80d20e49ec8bcd8d1ca7c5ad8f91cb80f6f894fe98" },
+        "zeesm.x86_64": { "sha256": "e8313237c6f3810eadd52890bc171b329dc4129a2a0db9092b496bde2f715dbe" }
+      }
+    },
+    "zwsm": {
+      "repository": "homesm/zwsm",
+      "version": "0.9.0-beta.3",
+      "commit": "f2f8415626705e6c190c1ff99245b603e9c1b909",
+      "profile": "module",
+      "programs": {
+        "zwsm.aarch64": { "sha256": "ee4b7f11525ceebf3d6a34d4118765aaadaaa405b58548cd69e4f351d56747bb" },
+        "zwsm.android_aarch64": { "sha256": "605ee725a7a3b1156ffdfd2af91d1385884e4dcb5d81ecf1e749bbf431041e89" },
+        "zwsm.android_armv7": { "sha256": "e94ebcd3d841ef51f9f38411e9689e230c7ce2a17bbd8947a6cde644601acd01" },
+        "zwsm.armv7": { "sha256": "50d4971dc4f1e2df6f80be0ac6d644c3c8d4aa329246a6029762b05ed98f0073" },
+        "zwsm.exe": { "sha256": "4bd1567ff839fd5e49289a65b5d1b790f84eeb43c97303cda19e01781e362f59" },
+        "zwsm.licences": { "sha256": "94cc53a5c048eaf6f97d6b737e79f4b899d079af76c49e3f7adafc26fd02ccb6" },
+        "zwsm.riscv64": { "sha256": "bcbc43fcb15020feaed698dd2da7ab7f4823c898ff13d4930438186a87861f1e" },
+        "zwsm.x86_64": { "sha256": "6143f7ec0ce6a2c7bfb52406d2af4cb92bf2e259b8b463e2a4eff31cda69ac57" }
+      }
+    },
+    "mtsm": {
+      "repository": "homesm/mtsm",
+      "dev_until_beta": true,
+      "version": "0.1.0-dev.2",
+      "commit": "537798df3dbfd8c3daf8ebcffb0388461932a538",
+      "profile": "module",
+      "programs": {
+        "mtsm.aarch64": { "sha256": "516fbc818c6eb4a596ea26adc04b4b1db8ee3400dcd1fe8e8cf5abe5f35365bb" },
+        "mtsm.android_aarch64": { "sha256": "3ceb69f690a7eaf8b9ea6a95218f1c9b39d83fcb5d09f525b2f778b2e1061be8" },
+        "mtsm.android_armv7": { "sha256": "5367cae419a8a9ca1311881704ba202157dd455a56d75f19a169ad1b46ec678d" },
+        "mtsm.armv7": { "sha256": "bb9dc539254bf6cd8e4c1a83ca3ac5bdd3205a3f8aea0a71c535b141720e0b8e" },
+        "mtsm.exe": { "sha256": "a7450247b2fe14789b2b96c006682f9db692918d075159ff493652d4e8ae5054" },
+        "mtsm.licences": { "sha256": "d6019e3b6f9aa03d1033ea5955358a8affd460f997c4d91adc3ba8c860fd11d3" },
+        "mtsm.riscv64": { "sha256": "186f0a21ca5d5cd007696faf3e106f00247978b0ea2e8181df80d26a2d1fa51d" },
+        "mtsm.x86_64": { "sha256": "a4c63904b060976148ead58b552052506155c4218775bdf0cb2a79386ecc4de1" }
+      }
+    },
+    "thsm": {
+      "repository": "homesm/thsm",
+      "dev_until_beta": true,
+      "version": "0.1.0-dev.2",
+      "commit": "95b1c782eb021c9b62d9b984f418bfa725e7093b",
+      "profile": "module",
+      "programs": {
+        "thsm.aarch64": { "sha256": "c6bfef88951523f2d00fdde0a14e9fe94307c61b6a2a99f642fa5a7a3868de05" },
+        "thsm.android_aarch64": { "sha256": "6f63550b5c13381e71511914b2f234046c0360f5d691af296f2a874c19080030" },
+        "thsm.android_armv7": { "sha256": "a2a35df919168656a554819fe0c8af02331b1bbf6b49b66a74430c6ebccc91b0" },
+        "thsm.armv7": { "sha256": "8b7b5334234b34f032d0e0f3201d7bb612c64b5941813a8b3740bdbcea6fb38b" },
+        "thsm.exe": { "sha256": "e63cf93c03d01782aae416cee69e2a2678b629e472cb6b73b0cfb3baa5fefbca" },
+        "thsm.licences": { "sha256": "ce180ccfa0e096dd5f9d08b357bb7b9bf0a74a7c9177f0b462bc27d80ecbfc63" },
+        "thsm.riscv64": { "sha256": "ee6270fcc131f382362c39e86d9fff1134e379d55d3dd4bf747cc2edd538b957" },
+        "thsm.x86_64": { "sha256": "18830ed3688f3c892cad9c6e51c38f8a3fb6b31c098f41c893ce09f8b61e686e" }
+      }
+    },
+    "tssm": {
+      "repository": "homesm/tssm",
+      "dev_until_beta": true,
+      "version": "0.1.0-dev.2",
+      "commit": "a7868ff9ca05267b82a5835c9b21b22bd17f214b",
+      "profile": "module",
+      "programs": {
+        "tssm.aarch64": { "sha256": "9cc92b88ecb6e08727a201143f38e89c0d480801c9ce88e5e0b115620b44e8ef" },
+        "tssm.android_aarch64": { "sha256": "cc7b274fe57dfea89ba2423925691bc27b9643455ddc68de444d1761887d47df" },
+        "tssm.android_armv7": { "sha256": "fd94ead088637ae04d1b2096728f33a4912f60a0468fc190382d2b798c13f138" },
+        "tssm.armv7": { "sha256": "4bd53ee66a8a2391fd6280b273dd27b75780648681b011db85c05c0b83de9226" },
+        "tssm.exe": { "sha256": "01d6a3142f925e9a117d8e5ed25ca83fd74af2f9e72d8636f2b32a95a8e0f80c" },
+        "tssm.licences": { "sha256": "850a9798eeaa4743bb93b6ce961739c0601c62467c9c1701ca324a813483d484" },
+        "tssm.riscv64": { "sha256": "53e3af98b71376035d6007afe50e2a171b5a82ecd16cb31a11860479e5de1faf" },
+        "tssm.x86_64": { "sha256": "2c8152fbf137d443851d203e8cc63514acc0cb8b225f3f0d7c43284094974c8c" }
+      }
+    }
+  }
+}

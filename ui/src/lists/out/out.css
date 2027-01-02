@@ -1,0 +1,8 @@
+/* Import and export of a list (lists/out/): the export's buttons and the
+   field items are pasted into, in the list's settings or a sheet of their own. */
+.list-out { display: grid; gap: var(--s-3); }
+.list-out .field { margin: 0; }
+.list-out-paste { display: grid; gap: var(--s-2); }
+.list-out-paste textarea { inline-size: 100%; resize: vertical; min-block-size: 7rem; font: inherit; }
+.list-out-by-hand { display: grid; gap: var(--s-2); margin-block-start: var(--s-2); }
+.list-out-by-hand textarea { inline-size: 100%; resize: vertical; min-block-size: 7rem; font: inherit; }

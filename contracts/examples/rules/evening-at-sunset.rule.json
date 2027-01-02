@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "evening_at_sunset",
+  "name": "Evening lights",
+  "enabled": true,
+  "when": [
+    { "id": "sunset", "kind": "sun", "event": "sunset", "offset": "-PT20M" },
+    { "id": "home", "kind": "presence", "who": "anyone", "change": "arrives", "place": "p_home" }
+  ],
+  "if": {
+    "op": "and",
+    "args": [
+      { "fn": "anyone_home" },
+      {
+        "op": "or",
+        "args": [
+          { "op": "eq", "args": [ { "trigger": "id" }, { "text": "sunset" } ] },
+          { "op": "not", "args": [ { "fn": "sun_is_up" } ] }
+        ]
+      },
+      { "fn": "in_time_range", "args": [ { "time_of_day": "15:00" }, { "time_of_day": "23:30" } ] }
+    ]
+  },
+  "then": [
+    { "id": "scene", "do": "apply_scene", "scene": "evening", "transition": "PT10S" }
+  ]
+}

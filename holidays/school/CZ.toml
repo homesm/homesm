@@ -1,0 +1,679 @@
+# The school holidays of CZ, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "CZ"
+updated = 2026-12-30
+languages = ["cs", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2028-09-03
+
+[[area]]
+id = "CZ-10"
+name = { cs = "Praha", en = "Prague", de = "Prag" }
+
+[[area]]
+id = "CZ-201"
+name = { cs = "Benešov", de = "Beneschau", en = "Benešov" }
+
+[[area]]
+id = "CZ-202"
+name = { cs = "Beroun", de = "Beroun", en = "Beroun" }
+
+[[area]]
+id = "CZ-203"
+name = { cs = "Kladno", de = "Kladen", en = "Kladno" }
+
+[[area]]
+id = "CZ-204"
+name = { cs = "Kolín", de = "Kolin", en = "Kolín" }
+
+[[area]]
+id = "CZ-205"
+name = { cs = "Kutná Hora", de = "Kuttenberg", en = "Kutná Hora" }
+
+[[area]]
+id = "CZ-206"
+name = { cs = "Mělník", de = "Melnik", en = "Mělník" }
+
+[[area]]
+id = "CZ-207"
+name = { cs = "Mladá Boleslav", de = "Jungbunzlau", en = "Mladá Boleslav" }
+
+[[area]]
+id = "CZ-208"
+name = { cs = "Nymburk", de = "Nimburg", en = "Nymburk" }
+
+[[area]]
+id = "CZ-209"
+name = { cs = "Praha-východ", en = "Prague-East", de = "Prag-Ost" }
+
+[[area]]
+id = "CZ-20A"
+name = { cs = "Praha-západ", en = "Prague-West", de = "Prag-West" }
+
+[[area]]
+id = "CZ-20B"
+name = { cs = "Příbram", de = "Pribram", en = "Příbram" }
+
+[[area]]
+id = "CZ-20C"
+name = { cs = "Rakovník", de = "Rakonitz", en = "Rakovník" }
+
+[[area]]
+id = "CZ-311"
+name = { cs = "České Budějovice", de = "Budweis", en = "České Budějovice" }
+
+[[area]]
+id = "CZ-312"
+name = { cs = "Český Krumlov", de = "Krumau", en = "Český Krumlov" }
+
+[[area]]
+id = "CZ-313"
+name = { cs = "Jindřichův Hradec", de = "Neuhaus", en = "Jindřichův Hradec" }
+
+[[area]]
+id = "CZ-314"
+name = { cs = "Písek", de = "Pisek", en = "Písek" }
+
+[[area]]
+id = "CZ-315"
+name = { cs = "Prachatice", de = "Prachatitz", en = "Prachatice" }
+
+[[area]]
+id = "CZ-316"
+name = { cs = "Strakonice", de = "Strakonitz", en = "Strakonice" }
+
+[[area]]
+id = "CZ-317"
+name = { cs = "Tábor", de = "Tabor", en = "Tábor" }
+
+[[area]]
+id = "CZ-321"
+name = { cs = "Domažlice", de = "Taus", en = "Domažlice" }
+
+[[area]]
+id = "CZ-322"
+name = { cs = "Klatovy", de = "Klattau", en = "Klatovy" }
+
+[[area]]
+id = "CZ-323"
+name = { cs = "Plzeň-město", en = "Plzeň-City", de = "Pilsen-Stadt" }
+
+[[area]]
+id = "CZ-324"
+name = { cs = "Plzeň-jih", en = "Plzeň-South", de = "Pilsen-Süd" }
+
+[[area]]
+id = "CZ-325"
+name = { cs = "Plzeň-sever", en = "Plzeň-North", de = "Pilsen-Nord" }
+
+[[area]]
+id = "CZ-326"
+name = { cs = "Rokycany", de = "Rokitzan", en = "Rokycany" }
+
+[[area]]
+id = "CZ-327"
+name = { cs = "Tachov", de = "Tachau", en = "Tachov" }
+
+[[area]]
+id = "CZ-411"
+name = { cs = "Cheb", de = "Eger", en = "Cheb" }
+
+[[area]]
+id = "CZ-412"
+name = { cs = "Karlovy Vary", de = "Karlsbad", en = "Karlovy Vary" }
+
+[[area]]
+id = "CZ-413"
+name = { cs = "Sokolov", de = "Falkenau", en = "Sokolov" }
+
+[[area]]
+id = "CZ-421"
+name = { cs = "Děčín", de = "Tetschen", en = "Děčín" }
+
+[[area]]
+id = "CZ-422"
+name = { cs = "Chomutov", de = "Komotau", en = "Chomutov" }
+
+[[area]]
+id = "CZ-423"
+name = { cs = "Litoměřice", de = "Leitmeritz", en = "Litoměřice" }
+
+[[area]]
+id = "CZ-424"
+name = { cs = "Louny", de = "Laun", en = "Louny" }
+
+[[area]]
+id = "CZ-425"
+name = { cs = "Most", de = "Brüx", en = "Most" }
+
+[[area]]
+id = "CZ-426"
+name = { cs = "Teplice", de = "Teplitz-Schönau", en = "Teplice" }
+
+[[area]]
+id = "CZ-427"
+name = { cs = "Ústí nad Labem", de = "Aussig", en = "Ústí nad Labem" }
+
+[[area]]
+id = "CZ-511"
+name = { cs = "Česká Lípa", de = "Böhmisch Leipa", en = "Česká Lípa" }
+
+[[area]]
+id = "CZ-512"
+name = { cs = "Jablonec nad Nisou", de = "Gablonz", en = "Jablonec nad Nisou" }
+
+[[area]]
+id = "CZ-513"
+name = { cs = "Liberec", de = "Reichenberg", en = "Liberec" }
+
+[[area]]
+id = "CZ-514"
+name = { cs = "Semily", de = "Semil", en = "Semily" }
+
+[[area]]
+id = "CZ-521"
+name = { cs = "Hradec Králov", de = "Königgrätz", en = "Hradec Králov" }
+
+[[area]]
+id = "CZ-522"
+name = { cs = "Jičín", de = "Jitschin", en = "Jičín" }
+
+[[area]]
+id = "CZ-523"
+name = { cs = "Náchod", de = "Nachod", en = "Náchod" }
+
+[[area]]
+id = "CZ-524"
+name = { cs = "Rychnov nad Kněžnou", de = "Reichenau an der Knieschna", en = "Rychnov nad Kněžnou" }
+
+[[area]]
+id = "CZ-525"
+name = { cs = "Trutnov", de = "Trautenau", en = "Trutnov" }
+
+[[area]]
+id = "CZ-531"
+name = { cs = "Chrudim", de = "Chrudim", en = "Chrudim" }
+
+[[area]]
+id = "CZ-532"
+name = { cs = "Pardubice", de = "Pardubitz", en = "Pardubice" }
+
+[[area]]
+id = "CZ-533"
+name = { cs = "Svitavy", de = "Zwittau", en = "Svitavy" }
+
+[[area]]
+id = "CZ-534"
+name = { cs = "Ústí nad Orlicí", de = "Wildenschwert", en = "Ústí nad Orlicí" }
+
+[[area]]
+id = "CZ-631"
+name = { cs = "Havlíčkův Brod", de = "Deutschbrod", en = "Havlíčkův Brod" }
+
+[[area]]
+id = "CZ-632"
+name = { cs = "Jihlava", de = "Iglau", en = "Jihlava" }
+
+[[area]]
+id = "CZ-633"
+name = { cs = "Pelhřimov", de = "Pilgrams", en = "Pelhřimov" }
+
+[[area]]
+id = "CZ-634"
+name = { cs = "Třebíč", de = "Trebitsch", en = "Třebíč" }
+
+[[area]]
+id = "CZ-635"
+name = { cs = "Žďár nad Sázavou", de = "Saar", en = "Žďár nad Sázavou" }
+
+[[area]]
+id = "CZ-641"
+name = { cs = "Blansko", de = "Blanz", en = "Blansko" }
+
+[[area]]
+id = "CZ-642"
+name = { cs = "Brno-město", en = "Brno-City", de = "Brünn-Stadt" }
+
+[[area]]
+id = "CZ-643"
+name = { cs = "Brno-venkov", en = "Brno-Country", de = "Brünn-Land" }
+
+[[area]]
+id = "CZ-644"
+name = { cs = "Břeclav", de = "Lundenburg", en = "Břeclav" }
+
+[[area]]
+id = "CZ-645"
+name = { cs = "Hodonín", de = "Göding", en = "Hodonín" }
+
+[[area]]
+id = "CZ-646"
+name = { cs = "Vyškov", en = "Vyškov" }
+
+[[area]]
+id = "CZ-647"
+name = { cs = "Znojmom", de = "Znaim", en = "Znojmom" }
+
+[[area]]
+id = "CZ-711"
+name = { cs = "Jeseník", de = "Freiwaldau", en = "Jeseník" }
+
+[[area]]
+id = "CZ-712"
+name = { cs = "Olomouc", de = "Olmütz", en = "Olomouc" }
+
+[[area]]
+id = "CZ-713"
+name = { cs = "Prostějov", de = "Proßnitz", en = "Prostějov" }
+
+[[area]]
+id = "CZ-714"
+name = { cs = "Přerov", de = "Prerau", en = "Přerov" }
+
+[[area]]
+id = "CZ-715"
+name = { cs = "Šumperk", de = "Mährisch Schönberg", en = "Šumperk" }
+
+[[area]]
+id = "CZ-721"
+name = { cs = "Kroměříž", de = "Kremsier", en = "Kroměříž" }
+
+[[area]]
+id = "CZ-722"
+name = { cs = "Uherské Hradiště", de = "Ungarisch Hradisch", en = "Uherské Hradiště" }
+
+[[area]]
+id = "CZ-723"
+name = { cs = "Vsetín", de = "Wischau", en = "Vsetín" }
+
+[[area]]
+id = "CZ-724"
+name = { cs = "Zlín", de = "Zlin", en = "Zlín" }
+
+[[area]]
+id = "CZ-801"
+name = { cs = "Bruntál", de = "Freudenthal", en = "Bruntál" }
+
+[[area]]
+id = "CZ-802"
+name = { cs = "Frýdek-Místek", de = "Friedeck-Mistek", en = "Frýdek-Místek" }
+
+[[area]]
+id = "CZ-803"
+name = { cs = "Karviná", de = "Karwin", en = "Karviná" }
+
+[[area]]
+id = "CZ-804"
+name = { cs = "Nový Jičín", de = "Neu Titschein", en = "Nový Jičín" }
+
+[[area]]
+id = "CZ-805"
+name = { cs = "Opava", de = "Troppau", en = "Opava" }
+
+[[area]]
+id = "CZ-806"
+name = { cs = "Ostrava-město", en = "Ostrava-City", de = "Ostrau-Stadt" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-03
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Vánoční prázdniny", de = "Weihnachtsferien", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-01-31
+until = 2025-01-31
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Pololetní prázdniny", de = "Semesterferien", en = "Half-term holidays" }
+
+[[period]]
+from = 2025-02-03
+until = 2025-02-09
+areas = ["CZ-534", "CZ-806", "CZ-322", "CZ-202", "CZ-531", "CZ-201", "CZ-525", "CZ-312", "CZ-533", "CZ-713", "CZ-532", "CZ-311", "CZ-326"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-02-10
+until = 2025-02-16
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-02-10
+until = 2025-02-16
+areas = ["CZ-321", "CZ-327", "CZ-646", "CZ-643", "CZ-642", "CZ-644", "CZ-424", "CZ-641", "CZ-803", "CZ-645", "CZ-647"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-02-17
+until = 2025-02-23
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-02-17
+until = 2025-02-23
+areas = ["CZ-411", "CZ-421", "CZ-412", "CZ-413", "CZ-208", "CZ-802", "CZ-313", "CZ-423", "CZ-714"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-02-24
+until = 2025-03-02
+areas = ["CZ-521", "CZ-724", "CZ-723", "CZ-20C", "CZ-721", "CZ-20A", "CZ-722", "CZ-426", "CZ-206", "CZ-324", "CZ-804", "CZ-323", "CZ-209", "CZ-325"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-03-03
+until = 2025-03-09
+areas = ["CZ-203", "CZ-512", "CZ-635", "CZ-631", "CZ-205", "CZ-513", "CZ-511", "CZ-632", "CZ-514", "CZ-523", "CZ-633", "CZ-204", "CZ-634", "CZ-801", "CZ-314"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-03-10
+until = 2025-03-16
+areas = ["CZ-315", "CZ-711", "CZ-522", "CZ-425", "CZ-715", "CZ-317", "CZ-20B", "CZ-422", "CZ-524", "CZ-805", "CZ-427", "CZ-207", "CZ-316", "CZ-712"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-17
+until = 2025-04-17
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Velikonoční prázdniny", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2025-07-01
+until = 2025-08-31
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Hlavní prázdniny", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2025-10-27
+until = 2025-10-29
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Podzimní prázdniny", de = "Herbstferien", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Vánoční prázdniny", de = "Weihnachtsferien", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-01-30
+until = 2026-01-30
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Pololetní prázdniny", de = "Semesterferien", en = "Half-term holidays" }
+
+[[period]]
+from = 2026-02-02
+until = 2026-02-08
+areas = ["CZ-315", "CZ-711", "CZ-522", "CZ-425", "CZ-715", "CZ-317", "CZ-20B", "CZ-422", "CZ-524", "CZ-805", "CZ-427", "CZ-207", "CZ-316", "CZ-712"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-02-09
+until = 2026-02-15
+areas = ["CZ-534", "CZ-806", "CZ-322", "CZ-202", "CZ-531", "CZ-201", "CZ-525", "CZ-312", "CZ-533", "CZ-713", "CZ-532", "CZ-311", "CZ-326"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-02-22
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-02-22
+areas = ["CZ-321", "CZ-327", "CZ-646", "CZ-643", "CZ-642", "CZ-644", "CZ-424", "CZ-641", "CZ-803", "CZ-645", "CZ-647"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-02-23
+until = 2026-03-01
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-02-23
+until = 2026-03-01
+areas = ["CZ-411", "CZ-421", "CZ-412", "CZ-413", "CZ-208", "CZ-802", "CZ-313", "CZ-423", "CZ-714"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-03-02
+until = 2026-03-08
+areas = ["CZ-521", "CZ-724", "CZ-723", "CZ-20C", "CZ-721", "CZ-20A", "CZ-722", "CZ-426", "CZ-206", "CZ-324", "CZ-804", "CZ-323", "CZ-209", "CZ-325"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-03-09
+until = 2026-03-15
+areas = ["CZ-203", "CZ-512", "CZ-635", "CZ-631", "CZ-205", "CZ-513", "CZ-511", "CZ-632", "CZ-514", "CZ-523", "CZ-633", "CZ-204", "CZ-634", "CZ-801", "CZ-314"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-02
+until = 2026-04-02
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Velikonoční prázdniny", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2026-07-01
+until = 2026-08-31
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Hlavní prázdniny", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2026-10-29
+until = 2026-10-30
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Podzimní prázdniny", de = "Herbstferien", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-12-23
+until = 2027-01-03
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Vánoční prázdniny", de = "Weihnachtsferien", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-01-29
+until = 2027-01-29
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Pololetní prázdniny", de = "Semesterferien", en = "Half-term holidays" }
+
+[[period]]
+from = 2027-02-01
+until = 2027-02-07
+areas = ["CZ-203", "CZ-512", "CZ-635", "CZ-631", "CZ-205", "CZ-513", "CZ-511", "CZ-632", "CZ-514", "CZ-523", "CZ-633", "CZ-204", "CZ-634", "CZ-801", "CZ-314"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-02-08
+until = 2027-02-14
+areas = ["CZ-315", "CZ-711", "CZ-522", "CZ-425", "CZ-715", "CZ-317", "CZ-20B", "CZ-422", "CZ-524", "CZ-805", "CZ-427", "CZ-207", "CZ-316", "CZ-712"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-02-15
+until = 2027-02-21
+areas = ["CZ-534", "CZ-806", "CZ-322", "CZ-202", "CZ-531", "CZ-201", "CZ-525", "CZ-312", "CZ-533", "CZ-713", "CZ-532", "CZ-311", "CZ-326"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-02-22
+until = 2027-02-28
+areas = ["CZ-321", "CZ-327", "CZ-646", "CZ-643", "CZ-642", "CZ-644", "CZ-424", "CZ-641", "CZ-803", "CZ-645", "CZ-647"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-02-22
+until = 2027-02-28
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-01
+until = 2027-03-07
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-01
+until = 2027-03-07
+areas = ["CZ-411", "CZ-421", "CZ-412", "CZ-413", "CZ-208", "CZ-802", "CZ-313", "CZ-423", "CZ-714"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-08
+until = 2027-03-14
+areas = ["CZ-521", "CZ-724", "CZ-723", "CZ-20C", "CZ-721", "CZ-20A", "CZ-722", "CZ-426", "CZ-206", "CZ-324", "CZ-804", "CZ-323", "CZ-209", "CZ-325"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-25
+until = 2027-03-25
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Velikonoční prázdniny", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2027-07-01
+until = 2027-08-31
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Hlavní prázdniny", de = "Sommerferien", en = "Summer holidays" }
+
+[[period]]
+from = 2027-10-27
+until = 2027-10-29
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Podzimní prázdniny", de = "Herbstferien", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-12-23
+until = 2028-01-02
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Vánoční prázdniny", de = "Weihnachtsferien", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-02-04
+until = 2028-02-04
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Pololetní prázdniny", de = "Semesterferien", en = "Half-term holidays" }
+
+[[period]]
+from = 2028-02-07
+until = 2028-02-13
+areas = ["CZ-521", "CZ-724", "CZ-723", "CZ-20C", "CZ-721", "CZ-20A", "CZ-722", "CZ-426", "CZ-206", "CZ-324", "CZ-804", "CZ-323", "CZ-209", "CZ-325"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-02-14
+until = 2028-02-20
+areas = ["CZ-203", "CZ-512", "CZ-635", "CZ-631", "CZ-205", "CZ-513", "CZ-511", "CZ-632", "CZ-514", "CZ-523", "CZ-633", "CZ-204", "CZ-634", "CZ-801", "CZ-314"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-02-21
+until = 2028-02-27
+areas = ["CZ-315", "CZ-711", "CZ-522", "CZ-425", "CZ-715", "CZ-317", "CZ-20B", "CZ-422", "CZ-524", "CZ-805", "CZ-427", "CZ-207", "CZ-316", "CZ-712"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-02-28
+until = 2028-03-05
+areas = ["CZ-534", "CZ-806", "CZ-322", "CZ-202", "CZ-531", "CZ-201", "CZ-525", "CZ-312", "CZ-533", "CZ-713", "CZ-532", "CZ-311", "CZ-326"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-03-06
+until = 2028-03-12
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-03-06
+until = 2028-03-12
+areas = ["CZ-321", "CZ-327", "CZ-646", "CZ-643", "CZ-642", "CZ-644", "CZ-424", "CZ-641", "CZ-803", "CZ-645", "CZ-647"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-03-13
+until = 2028-03-19
+areas = ["CZ-411", "CZ-421", "CZ-412", "CZ-413", "CZ-208", "CZ-802", "CZ-313", "CZ-423", "CZ-714"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-03-13
+until = 2028-03-19
+areas = ["CZ-10"]
+kind = "school"
+name = { cs = "Jarní prázdniny", de = "Frühjahrsferien", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-13
+until = 2028-04-13
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Velikonoční prázdniny", de = "Osterferien", en = "Easter holidays" }
+
+[[period]]
+from = 2028-07-01
+until = 2028-09-03
+areas = ["CZ"]
+kind = "school"
+name = { cs = "Hlavní prázdniny", de = "Sommerferien", en = "Summer holidays" }

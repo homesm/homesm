@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "washing_weather",
+  "name": "Washing weather",
+  "description": "On weekend mornings, asks the AI model whether the weather is good for hanging the washing outside, and passes its answer on.",
+  "enabled": true,
+  "when": [
+    { "id": "morning", "kind": "time", "at": "08:00", "days": ["sat", "sun"] }
+  ],
+  "then": [
+    {
+      "id": "ask",
+      "do": "ask_ai",
+      "ai": { "device": "d_claude", "part": "main" },
+      "prompt": [
+        { "text": "Outside it is " },
+        { "expr": { "value": { "device": "d_weather", "part": "now", "capability": "weather", "value": "temperature" } } },
+        { "text": ", with " },
+        { "expr": { "value": { "device": "d_weather", "part": "now", "capability": "weather", "value": "humidity" } } },
+        { "text": " humidity and a wind of " },
+        { "expr": { "value": { "device": "d_weather", "part": "now", "capability": "weather", "value": "wind_speed" } } },
+        { "text": "; today's rain is expected to be " },
+        { "expr": { "value": { "device": "d_weather", "part": "today", "capability": "weather", "value": "precipitation" } } },
+        { "text": ". Is it a good day to hang the washing outside? Say yes or no first." }
+      ],
+      "max_words": 25,
+      "into": "advice",
+      "timeout": "PT30S",
+      "on_failure": "stop",
+      "failed": [
+        {
+          "id": "no_advice",
+          "do": "notify",
+          "to": "everyone",
+          "title": [ { "text": "Washing weather" } ],
+          "message": [
+            { "text": "No advice from the AI model today. Rain expected: " },
+            { "expr": { "value": { "device": "d_weather", "part": "today", "capability": "weather", "value": "precipitation" } } },
+            { "text": "." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone",
+      "importance": "low",
+      "title": [ { "text": "Washing weather" } ],
+      "message": [ { "expr": { "var": "advice" } } ]
+    }
+  ]
+}

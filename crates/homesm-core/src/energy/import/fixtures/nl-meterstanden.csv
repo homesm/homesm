@@ -1,0 +1,5 @@
+Datum;Tijd;Meterstand afname normaal (kWh);Meterstand afname dal (kWh);Meterstand teruglevering normaal (kWh);Meterstand teruglevering dal (kWh)
+01-03-2026;00:00;1000,000;2000,000;500,000;300,000
+01-03-2026;01:00;1000,000;2000,350;500,000;300,000
+01-03-2026;02:00;1000,000;2000,650;500,000;300,000
+01-03-2026;03:00;1000,000;2000,900;500,000;300,000

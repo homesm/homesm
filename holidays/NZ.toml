@@ -1,0 +1,321 @@
+# The holidays of New Zealand, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+
+format = 1
+country = "NZ"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_New_Zealand"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "NZ"
+name = { en = "New Zealand" }
+
+[[area]]
+id = "NZ-AUK"
+name = { en = "Auckland" }
+
+[[area]]
+id = "NZ-BOP"
+name = { en = "Bay of Plenty" }
+
+[[area]]
+id = "NZ-CAN"
+name = { en = "Canterbury" }
+
+[[area]]
+id = "NZ-CAN:south-canterbury"
+name = { en = "South Canterbury" }
+
+[[area]]
+id = "NZ-CIT"
+name = { en = "Chatham Islands" }
+
+[[area]]
+id = "NZ-GIS"
+name = { en = "Gisborne" }
+
+[[area]]
+id = "NZ-HKB"
+name = { en = "Hawke’s Bay" }
+
+[[area]]
+id = "NZ-MBH"
+name = { en = "Marl" }
+
+[[area]]
+id = "NZ-MWT"
+name = { en = "Manawatu-Wanganui" }
+
+[[area]]
+id = "NZ-NSN"
+name = { en = "Nelson" }
+
+[[area]]
+id = "NZ-NTL"
+name = { en = "Northland" }
+
+[[area]]
+id = "NZ-OTA"
+name = { en = "Otago" }
+
+[[area]]
+id = "NZ-STL"
+name = { en = "Southland" }
+
+[[area]]
+id = "NZ-TAS"
+name = { en = "Tasman" }
+
+[[area]]
+id = "NZ-TKI"
+name = { en = "Taranaki" }
+
+[[area]]
+id = "NZ-WGN"
+name = { en = "Wellington" }
+
+[[area]]
+id = "NZ-WKO"
+name = { en = "Waikato" }
+
+[[area]]
+id = "NZ-WTC"
+name = { en = "West Coast" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "day_after_new_years_day"
+rule = "01-02"
+kind = "public"
+name = { en = "Day after New Year's Day" }
+
+[[day]]
+id = "day_after_new_years_day_observed"
+rule = "01-04; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Day after New Year's Day (observed)" }
+
+[[day]]
+id = "stl_southland_anniversary_day_2"
+rule = "mon >= 01-14"
+kind = "public"
+areas = ["NZ-STL"]
+name = { en = "Southland Anniversary Day" }
+until = 2011-12-31
+
+[[day]]
+id = "wgn_wellington_anniversary_day"
+rule = "mon >= 01-19"
+kind = "public"
+areas = ["NZ-WGN"]
+name = { en = "Wellington Anniversary Day" }
+
+[[day]]
+id = "auckland_anniversary_day"
+rule = "mon <= 02-01"
+kind = "public"
+areas = ["NZ-AUK", "NZ-NTL"]
+name = { en = "Auckland Anniversary Day" }
+since = 1974-01-01
+
+[[day]]
+id = "nsn_nelson_anniversary_day"
+rule = "mon <= 02-04"
+kind = "public"
+areas = ["NZ-NSN"]
+name = { en = "Nelson Anniversary Day" }
+
+[[day]]
+id = "waitangi_day"
+rule = "02-06"
+kind = "public"
+name = { en = "Waitangi Day" }
+since = 1977-01-01
+
+[[day]]
+id = "waitangi_day_observed"
+rule = "02-04; if sun,mon,tue,wed,sat then none; if thu,fri then next mon"
+kind = "public"
+name = { en = "Waitangi Day (observed)" }
+since = 2016-01-01
+
+[[day]]
+id = "tki_taranaki_anniversary_day"
+rule = "2nd mon in mar"
+kind = "public"
+areas = ["NZ-TKI"]
+name = { en = "Taranaki Anniversary Day" }
+
+[[day]]
+id = "ota_otago_anniversary_day"
+rule = "mon >= 03-20"
+dates = { 2008 = "03-25", 2035 = "03-27", 2046 = "03-27" }
+kind = "public"
+areas = ["NZ-OTA"]
+name = { en = "Otago Anniversary Day" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { en = "Easter Monday" }
+
+[[day]]
+id = "stl_southland_anniversary_day"
+rule = "easter +2"
+kind = "public"
+areas = ["NZ-STL"]
+name = { en = "Southland Anniversary Day" }
+since = 2012-01-01
+
+[[day]]
+id = "anzac_day"
+rule = "04-25"
+kind = "public"
+name = { en = "Anzac Day" }
+
+[[day]]
+id = "anzac_day_observed"
+rule = "04-26; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { en = "Anzac Day (observed)" }
+since = 2015-01-01
+
+[[day]]
+id = "kings_birthday"
+rule = "1st mon in jun"
+kind = "public"
+name = { en = "King's Birthday" }
+since = 2023-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "1st mon in jun"
+kind = "public"
+name = { en = "Queen's Birthday" }
+until = 2022-12-31
+
+[[day]]
+id = "matariki"
+rule = "table"
+dates = { 2022 = "06-24", 2023 = "07-14", 2024 = "06-28", 2025 = "06-20", 2026 = "07-10", 2027 = "06-25", 2028 = "07-14", 2029 = "07-06", 2030 = "06-21", 2031 = "07-11", 2032 = "07-02", 2033 = "06-24", 2034 = "07-07", 2035 = "06-29", 2036 = "07-18", 2037 = "07-10", 2038 = "06-25", 2039 = "07-15", 2040 = "07-06", 2041 = "07-19", 2042 = "07-11", 2043 = "07-03", 2044 = "06-24", 2045 = "07-07", 2046 = "06-29", 2047 = "07-19", 2048 = "07-03", 2049 = "06-25", 2050 = "07-15" }
+kind = "public"
+name = { en = "Matariki" }
+
+[[day]]
+id = "can_south_canterbury_anniversary_day"
+rule = "4th mon in sep"
+kind = "public"
+areas = ["NZ-CAN:south-canterbury"]
+name = { en = "South Canterbury Anniversary Day" }
+
+[[day]]
+id = "hkb_hawkes_bay_anniversary_day"
+rule = "fri >= 10-19"
+kind = "public"
+areas = ["NZ-HKB"]
+name = { en = "Hawke's Bay Anniversary Day" }
+
+[[day]]
+id = "labour_day"
+rule = "4th mon in oct"
+kind = "public"
+name = { en = "Labour Day" }
+
+[[day]]
+id = "mbh_marlborough_anniversary_day"
+rule = "mon <= 11-04"
+kind = "public"
+areas = ["NZ-MBH"]
+name = { en = "Marlborough Anniversary Day" }
+
+[[day]]
+id = "can_canterbury_anniversary_day"
+rule = "fri >= 11-11"
+kind = "public"
+areas = ["NZ-CAN"]
+except = ["NZ-CAN:south-canterbury"]
+name = { en = "Canterbury Anniversary Day" }
+
+[[day]]
+id = "cit_chatham_islands_anniversary_day"
+rule = "mon <= 12-03"
+kind = "public"
+areas = ["NZ-CIT"]
+name = { en = "Chatham Islands Anniversary Day" }
+
+[[day]]
+id = "wtc_west_coast_anniversary_day"
+rule = "mon <= 12-04"
+dates = { 2005 = "12-05" }
+kind = "public"
+areas = ["NZ-WTC"]
+name = { en = "West Coast Anniversary Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "Boxing Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-03; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { en = "New Year's Day (observed)" }
+
+[[day]]
+id = "queen_elizabeth_ii_memorial_day"
+rule = "table"
+dates = { 2022 = "09-26" }
+kind = "public"
+name = { en = "Queen Elizabeth II Memorial Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "1st sun in sep"
+kind = "observance"
+name = { en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"

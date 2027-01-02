@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://home-sm.com/contracts/mdns-services.schema.json",
+  "title": "Service types of mDNS for device descriptions",
+  "description": "docs/contracts/device-descriptions.md, \"Finding a device on the network\": the generic service types a description's mDNS entry must narrow, the service types of HomeSM's own modules, which a description from the marketplace names none of, and the devices a module of HomeSM finds by a generic type and the start of a name.",
+  "type": "object",
+  "required": ["format", "generic", "modules"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": 1 },
+    "about": { "type": "string" },
+    "generic": {
+      "type": "array",
+      "maxItems": 200,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/service" }
+    },
+    "modules": {
+      "type": "object",
+      "maxProperties": 100,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_-]{0,63}$" },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 16,
+        "uniqueItems": true,
+        "items": { "$ref": "#/$defs/service" }
+      }
+    },
+    "named": {
+      "description": "By module: a generic service type and the start of the instance names the module takes as its devices', compared without case (_http._tcp and tasmota). A description from the marketplace looks for none of them.",
+      "type": "object",
+      "maxProperties": 100,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_-]{0,63}$" },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 16,
+        "items": {
+          "type": "object",
+          "required": ["service", "prefix"],
+          "additionalProperties": false,
+          "properties": {
+            "service": { "$ref": "#/$defs/service" },
+            "prefix": { "type": "string", "minLength": 1, "maxLength": 63, "pattern": "^[a-z0-9][a-z0-9_. -]*$" }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "service": {
+      "type": "string",
+      "maxLength": 70,
+      "pattern": "^_[a-z0-9-]+\\._(tcp|udp)$"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+// The UI's own templates in Lithuanian (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Daiktai kelionei",
+    kind: "todo",
+    items: [
+      { text: "Pasas arba asmens tapatybės kortelė", important: true, tags: ["dokumentai"] },
+      { text: "Bilietai ir rezervacijos", important: true, tags: ["dokumentai"] },
+      { text: "Telefono įkroviklis", tags: ["technika"] },
+      { text: "Kelioninis lizdo adapteris", tags: ["technika"] },
+      { text: "Ausinės", tags: ["technika"] },
+      { text: "Vaistai", tags: ["sveikata"] },
+      { text: "Dantų šepetėlis ir pasta", tags: ["higiena"] },
+      { text: "Šampūnas ir muilas", tags: ["higiena"] },
+      { text: "Kremas nuo saulės", tags: ["higiena"] },
+      { text: "Apatiniai ir kojinės", tags: ["drabužiai"] },
+      { text: "Pižama", tags: ["drabužiai"] },
+      { text: "Striukė", tags: ["drabužiai"] },
+      { text: "Patogūs batai", tags: ["drabužiai"] },
+      { text: "Akiniai nuo saulės" },
+      { text: "Knyga arba skaityklė" },
+      { text: "Gertuvė" },
+      { text: "Raktai", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Savaitės tvarkymasis",
+    kind: "chores",
+    items: [
+      { text: "Išsiurbti grindis", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Išvalyti vonios kambarį", icon: "🧽", stars: 3 },
+      { text: "Pakeisti patalynę", icon: "🛏️", stars: 2 },
+      { text: "Palaistyti gėles", icon: "🪴", stars: 1 },
+      { text: "Išnešti šiukšles", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Iškrauti indaplovę", icon: "🍽️", stars: 1 },
+      { text: "Išskalbti skalbinius", icon: "🧺", stars: 2 },
+      { text: "Susitvarkyti kambarį", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Vakarėlis",
+    kind: "shopping",
+    items: [
+      { text: "Traškučiai", section: "sweets" },
+      { text: "Riešutai", section: "pantry" },
+      { text: "Duona", section: "bakery" },
+      { text: "Sūris", section: "dairy" },
+      { text: "Vaisiai", section: "produce" },
+      { text: "Sultys", section: "drinks" },
+      { text: "Gazuotas vanduo", section: "drinks" },
+      { text: "Ledukai", section: "frozen" },
+      { text: "Servetėlės", section: "household" },
+      { text: "Žvakės", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

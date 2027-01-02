@@ -1,0 +1,61 @@
+// The UI's own templates in Norwegian Bokmål (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Pakkeliste for reisen",
+    kind: "todo",
+    items: [
+      { text: "Pass eller ID-kort", important: true, tags: ["papirer"] },
+      { text: "Billetter og bestillinger", important: true, tags: ["papirer"] },
+      { text: "Mobillader", tags: ["teknikk"] },
+      { text: "Reiseadapter", tags: ["teknikk"] },
+      { text: "Hodetelefoner", tags: ["teknikk"] },
+      { text: "Medisiner", tags: ["helse"] },
+      { text: "Tannbørste og tannkrem", tags: ["bad"] },
+      { text: "Sjampo og såpe", tags: ["bad"] },
+      { text: "Solkrem", tags: ["bad"] },
+      { text: "Undertøy og sokker", tags: ["klær"] },
+      { text: "Pysjamas", tags: ["klær"] },
+      { text: "Jakke", tags: ["klær"] },
+      { text: "Behagelige sko", tags: ["klær"] },
+      { text: "Solbriller" },
+      { text: "Bok eller lesebrett" },
+      { text: "Vannflaske" },
+      { text: "Nøkler", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Ukentlig rengjøring",
+    kind: "chores",
+    items: [
+      { text: "Støvsug gulvene", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Vask badet", icon: "🧽", stars: 3 },
+      { text: "Skift på sengene", icon: "🛏️", stars: 2 },
+      { text: "Vann plantene", icon: "🪴", stars: 1 },
+      { text: "Gå ut med søppelet", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Tøm oppvaskmaskinen", icon: "🍽️", stars: 1 },
+      { text: "Vask klær", icon: "🧺", stars: 2 },
+      { text: "Rydd rommet ditt", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "En fest",
+    kind: "shopping",
+    items: [
+      { text: "Potetgull", section: "sweets" },
+      { text: "Nøtter", section: "pantry" },
+      { text: "Brød", section: "bakery" },
+      { text: "Ost", section: "dairy" },
+      { text: "Frukt", section: "produce" },
+      { text: "Juice", section: "drinks" },
+      { text: "Mineralvann", section: "drinks" },
+      { text: "Isbiter", section: "frozen" },
+      { text: "Servietter", section: "household" },
+      { text: "Stearinlys", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

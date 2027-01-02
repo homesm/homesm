@@ -1,0 +1,119 @@
+# The holidays of Aruba, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250212184919/https://cuatro.sim-cdn.nl/arubaoverheid2858bd/uploads/ab2013no.14_0.pdf?cb=WDbZKYCl
+# - https://web.archive.org/web/20230808172049/https://www.government.aw/information-public-services/hiring-people_47940/item/holidays_43823.html
+# - https://web.archive.org/web/20231208145916/https://www.overheid.aw/informatie-dienstverlening/ondernemen-en-werken-subthemas_46970/item/feestdagen_37375.html
+# - https://web.archive.org/web/20231202011228/https://www.gobierno.aw/informacion-tocante-servicio/haci-negoshi-y-traha-sub-topics_47789/item/dia-di-fiesta_41242.html
+# - https://web.archive.org/web/20250210000132/https://www.visitaruba.com/about-aruba/national-holidays-and-celebrations/
+# - https://web.archive.org/web/20240619235841/https://www.arubatoday.com/we-celebrate-our-national-hero-betico-croes/
+# - https://web.archive.org/web/20240721173750/https://caribbeannewsglobal.com/carnival-monday-remains-a-festive-day-in-aruba/
+# - https://web.archive.org/web/20250426210119/https://www.aruba.com/us/calendar/national-anthem-and-flag-day
+
+format = 1
+country = "AW"
+updated = 2026-12-30
+languages = ["pap", "nl"]
+source = "https://web.archive.org/web/20230808172049/https://www.government.aw/information-public-services/hiring-people_47940/item/holidays_43823.html"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "AW"
+name = { nl = "Aruba", en = "Aruba" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { pap = "Aña Nobo", nl = "Nieuwjaarsdag", en = "New Year's Day" }
+
+[[day]]
+id = "betico_day"
+rule = "01-25"
+kind = "public"
+name = { pap = "Dia di Betico", nl = "Beticodag", en = "Betico Day" }
+since = 1989-01-01
+
+[[day]]
+id = "carnival_monday"
+rule = "easter -48"
+kind = "public"
+name = { pap = "Dialuna despues di Carnaval Grandi", nl = "Carnavalsmaandag", en = "Carnival Monday" }
+until = 2022-12-31
+
+[[day]]
+id = "monday_before_ash_wednesday"
+rule = "easter -48"
+kind = "public"
+name = { pap = "Dialuna prome cu diaranson di shinish", nl = "Maandag voor Aswoensdag", en = "Monday before Ash Wednesday" }
+since = 2023-01-01
+
+[[day]]
+id = "national_anthem_and_flag_day"
+rule = "03-18"
+kind = "public"
+name = { pap = "Dia di Himno y Bandera", nl = "Nationale vlag en volkslied", en = "National Anthem and Flag Day" }
+since = 1976-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { pap = "Bierna Santo", nl = "Goede vrijdag", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { pap = "Di dos dia di Pasco di Resureccion", nl = "Tweede paasdag", en = "Easter Monday" }
+
+[[day]]
+id = "kings_day"
+rule = "04-26; if sun,tue,wed,thu,fri then +1"
+kind = "public"
+name = { pap = "Aña di Rey", nl = "Koningsdag", en = "King's Day" }
+since = 2014-01-01
+until = 2020-12-31
+
+[[day]]
+id = "kings_day_2"
+rule = "04-26; if sun,mon,tue,wed,thu,fri then +1"
+kind = "public"
+name = { pap = "Dia di Rey", nl = "Koningsdag", en = "King's Day" }
+since = 2021-01-01
+
+[[day]]
+id = "queens_day"
+rule = "04-29; if sun,mon,tue,wed,thu,fri then +1"
+kind = "public"
+name = { pap = "Aña di La Reina", nl = "Koninginnedag", en = "Queen's Day" }
+until = 2013-12-31
+
+[[day]]
+id = "labour_day"
+rule = "05-01; if sun then +1"
+kind = "public"
+name = { pap = "Dia di Obrero", nl = "Dag van de Arbeid", en = "Labour Day" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "public"
+name = { pap = "Dia di Asuncion", nl = "Hemelvaartsdag", en = "Ascension Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { pap = "Pasco di Nacemento", nl = "Eerste kerstdag", en = "Christmas Day" }
+
+[[day]]
+id = "christmas_2"
+rule = "12-26"
+kind = "public"
+name = { pap = "Di dos dia di Pasco di Nacemento", nl = "Tweede kerstdag", en = "Second Day of Christmas" }

@@ -1,0 +1,393 @@
+# The school holidays of NL, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "NL"
+updated = 2026-12-30
+languages = ["nl", "de", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2030-09-01
+
+[[area]]
+id = "NL-MI"
+name = { nl = "Regio Midden", en = "Central Region", de = "Region Mitte" }
+group = true
+
+[[area]]
+id = "NL-NO"
+name = { nl = "Regio Noord", en = "North Region", de = "Region Nord" }
+group = true
+
+[[area]]
+id = "NL-ZU"
+name = { nl = "Regio Zuid", en = "South Region", de = "Region Süd" }
+group = true
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Kerstvakantie", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2025-02-15
+until = 2025-02-23
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-02
+areas = ["NL-MI", "NL-ZU"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2025-04-26
+until = 2025-05-04
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Meivakantie", de = "Maiferien", en = "May Holidays" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-12
+until = 2025-08-24
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-07-19
+until = 2025-08-31
+areas = ["NL-MI"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2025-10-11
+until = 2025-10-19
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2025-10-18
+until = 2025-10-26
+areas = ["NL-MI", "NL-NO"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Kerstvakantie", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-02-22
+areas = ["NL-MI", "NL-ZU"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2026-02-21
+until = 2026-03-01
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2026-04-25
+until = 2026-05-03
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Meivakantie", de = "Maiferien", en = "May Holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-07-11
+until = 2026-08-23
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-07-18
+until = 2026-08-30
+areas = ["NL-MI"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2026-10-10
+until = 2026-10-18
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2026-10-17
+until = 2026-10-25
+areas = ["NL-MI", "NL-ZU"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Kerstvakantie", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2027-02-13
+until = 2027-03-21
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2027-02-20
+until = 2027-02-28
+areas = ["NL-MI", "NL-NO"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2027-04-24
+until = 2027-05-02
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Meivakantie", de = "Maiferien", en = "May Holidays" }
+
+[[period]]
+from = 2027-07-10
+until = 2027-08-22
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2027-07-17
+until = 2027-08-29
+areas = ["NL-MI"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2027-07-24
+until = 2027-09-05
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2027-10-16
+until = 2027-10-24
+areas = ["NL-MI", "NL-NO"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2027-10-23
+until = 2027-10-31
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2027-12-25
+until = 2028-01-09
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Kerstvakantie", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2028-02-19
+until = 2028-02-27
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2028-02-26
+until = 2028-03-05
+areas = ["NL-MI", "NL-ZU"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2028-04-29
+until = 2028-05-07
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Meivakantie", de = "Maiferien", en = "May Holidays" }
+
+[[period]]
+from = 2028-07-08
+until = 2028-08-20
+areas = ["NL-MI"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2028-07-15
+until = 2028-08-27
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2028-07-22
+until = 2028-09-03
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2028-10-14
+until = 2028-10-22
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2028-10-21
+until = 2028-10-29
+areas = ["NL-MI", "NL-ZU"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2028-12-23
+until = 2029-01-07
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Kerstvakantie", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2029-02-10
+until = 2029-03-18
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2029-02-17
+until = 2029-02-25
+areas = ["NL-MI", "NL-NO"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2029-04-28
+until = 2029-05-06
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Meivakantie", de = "Maiferien", en = "May Holidays" }
+
+[[period]]
+from = 2029-07-07
+until = 2029-08-19
+areas = ["NL-MI"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2029-07-14
+until = 2029-08-26
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2029-07-21
+until = 2029-09-02
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2029-10-13
+until = 2029-10-21
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2029-10-20
+until = 2029-10-28
+areas = ["NL-MI", "NL-NO"]
+kind = "school"
+name = { nl = "Herfstvakantie", de = "Herbstferien", en = "Autumn Holidays" }
+
+[[period]]
+from = 2029-12-22
+until = 2030-01-06
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Kerstvakantie", de = "Weihnachtsferien", en = "Christmas Holidays" }
+
+[[period]]
+from = 2030-02-16
+until = 2030-02-24
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2030-02-23
+until = 2030-03-03
+areas = ["NL-MI", "NL-ZU"]
+kind = "school"
+name = { nl = "Voorjaarsvakantie", de = "Frühjahrsferien", en = "Spring Holidays" }
+
+[[period]]
+from = 2030-04-27
+until = 2030-05-05
+areas = ["NL-MI", "NL-NO", "NL-ZU"]
+kind = "school"
+name = { nl = "Meivakantie", de = "Maiferien", en = "May Holidays" }
+
+[[period]]
+from = 2030-07-06
+until = 2030-08-18
+areas = ["NL-ZU"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2030-07-13
+until = 2030-08-25
+areas = ["NL-MI"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }
+
+[[period]]
+from = 2030-07-20
+until = 2030-09-01
+areas = ["NL-NO"]
+kind = "school"
+name = { nl = "Zomervakantie", de = "Sommerferien", en = "Summer Holidays" }

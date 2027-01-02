@@ -1,0 +1,61 @@
+// The UI's own templates in Spanish (lists/more/parts.tsx).
+import type { Builtin } from '../parts';
+
+export default [
+  {
+    id: "packing",
+    name: "Equipaje para un viaje",
+    kind: "todo",
+    items: [
+      { text: "Pasaporte o documento de identidad", important: true, tags: ["documentos"] },
+      { text: "Billetes y reservas", important: true, tags: ["documentos"] },
+      { text: "Cargador del teléfono", tags: ["tecnología"] },
+      { text: "Adaptador de enchufe", tags: ["tecnología"] },
+      { text: "Auriculares", tags: ["tecnología"] },
+      { text: "Medicamentos", tags: ["salud"] },
+      { text: "Cepillo y pasta de dientes", tags: ["aseo"] },
+      { text: "Champú y jabón", tags: ["aseo"] },
+      { text: "Crema solar", tags: ["aseo"] },
+      { text: "Ropa interior y calcetines", tags: ["ropa"] },
+      { text: "Pijama", tags: ["ropa"] },
+      { text: "Chaqueta", tags: ["ropa"] },
+      { text: "Zapatos cómodos", tags: ["ropa"] },
+      { text: "Gafas de sol" },
+      { text: "Libro o lector electrónico" },
+      { text: "Botella de agua" },
+      { text: "Llaves", important: true },
+    ],
+  },
+  {
+    id: "cleaning",
+    name: "Limpieza semanal",
+    kind: "chores",
+    items: [
+      { text: "Pasar la aspiradora", icon: "🧹", part: "morning", stars: 2 },
+      { text: "Limpiar el baño", icon: "🧽", stars: 3 },
+      { text: "Cambiar las sábanas", icon: "🛏️", stars: 2 },
+      { text: "Regar las plantas", icon: "🪴", stars: 1 },
+      { text: "Sacar la basura", icon: "🗑️", part: "evening", stars: 1 },
+      { text: "Vaciar el lavavajillas", icon: "🍽️", stars: 1 },
+      { text: "Hacer la colada", icon: "🧺", stars: 2 },
+      { text: "Ordenar tu habitación", icon: "🧸", stars: 1 },
+    ],
+  },
+  {
+    id: "party",
+    name: "Una fiesta",
+    kind: "shopping",
+    items: [
+      { text: "Patatas fritas", section: "sweets" },
+      { text: "Frutos secos", section: "pantry" },
+      { text: "Pan", section: "bakery" },
+      { text: "Queso", section: "dairy" },
+      { text: "Fruta", section: "produce" },
+      { text: "Zumo", section: "drinks" },
+      { text: "Agua con gas", section: "drinks" },
+      { text: "Hielo", section: "frozen" },
+      { text: "Servilletas", section: "household" },
+      { text: "Velas", section: "household" },
+    ],
+  },
+] satisfies Builtin[];

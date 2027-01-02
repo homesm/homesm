@@ -1,0 +1,689 @@
+# The holidays of Ukraine, for HomeSM (docs/contracts/holidays.md).
+#
+# The days of Article 73 of the Labour Code, with the dates the laws moved:
+# Statehood Day on 28 July from 9 June 2022 (law 2295-IX), Remembrance and
+# Victory Day on 8 May instead of 9 May after the law 3107-IX of 29 May 2023,
+# and from 30 July 2023 (law 3258-IX) Statehood Day on 15 July, Defenders Day
+# on 1 October and no more 7 January. Under martial law Articles 71 to 73 and
+# the move of a holiday off a weekend (Article 67, parts 3 to 5) do not apply:
+# from 24 March 2022, the day after the law 2136-IX of 15 March 2022 was
+# published (23 March 2022), every holiday is a working day. Martial law
+# itself began on 24 February 2022; holidays before 24 March 2022 (8 March
+# 2022) were still days off.
+#
+# The Cabinet's yearly transfers of 1991 to 2022 are taken from python-holidays
+# (notices below), each with the decree it cites.
+
+format = 1
+country = "UA"
+updated = 2026-12-30
+languages = ["uk"]
+source = "https://zakon.rada.gov.ua/laws/show/322-08#n454"
+observed = "next_workday"
+observed_name = { uk = "{name} (вихідний)", en = "{name} (day off)" }
+transfer_name = { uk = "Вихідний (перенесений робочий день)", en = "Day off (working day moved)" }
+notices = ["The transfers of days off of 1991 to 2022 are taken from python-holidays 0.109 (https://github.com/vacanza/holidays): Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "UA"
+name = { en = "Ukraine", uk = "Україна" }
+
+[[suspended]]
+from = 2022-03-24
+note = { en = "Holidays are working days while martial law lasts (law 2136-IX, Article 6 part 6).", uk = "Під час дії воєнного стану святкові дні є робочими (Закон № 2136-IX, частина 6 статті 6)." }
+source = "https://www.me.gov.ua/Documents/Detail/7ca63edc-a033-4a4e-a29b-9157cb5a69a2"
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { uk = "Новий рік", en = "New Year’s Day" }
+
+[[day]]
+id = "orthodox_christmas"
+rule = "01-07"
+kind = "public"
+name = { uk = "Різдво Христове", en = "Christmas Day (Julian calendar)" }
+until = 2023-07-29
+source = "https://zakon.rada.gov.ua/laws/show/3258-20"
+
+[[day]]
+id = "womens_day"
+rule = "03-08"
+kind = "public"
+name = { uk = "Міжнародний жіночий день", en = "International Women’s Day" }
+
+[[day]]
+id = "easter"
+rule = "orthodox"
+kind = "public"
+name = { uk = "Великдень", en = "Easter Sunday" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { uk = "День праці", en = "Labour Day" }
+
+[[day]]
+id = "labour_day_2"
+rule = "05-02"
+kind = "public"
+name = { uk = "День праці", en = "Labour Day" }
+until = 2017-12-31
+
+[[day]]
+id = "victory_day"
+rule = "05-09"
+kind = "public"
+name = { uk = "День перемоги над нацизмом у Другій світовій війні", en = "Day of Victory over Nazism in World War II" }
+until = 2023-12-31
+source = "https://zakon.rada.gov.ua/laws/show/3107-20"
+
+[[day]]
+id = "remembrance_victory_day"
+rule = "05-08"
+kind = "public"
+name = { uk = "День пам’яті та перемоги над нацизмом у Другій світовій війні", en = "Day of Remembrance and Victory over Nazism in World War II" }
+since = 2024-01-01
+source = "https://zakon.rada.gov.ua/laws/show/3107-20"
+
+[[day]]
+id = "trinity"
+rule = "orthodox +49"
+kind = "public"
+name = { uk = "Трійця", en = "Holy Trinity Day" }
+
+[[day]]
+id = "constitution_day"
+rule = "06-28"
+kind = "public"
+name = { uk = "День Конституції України", en = "Constitution Day" }
+
+[[day]]
+id = "statehood_day_july_28"
+rule = "07-28"
+kind = "public"
+name = { uk = "День Української Державності", en = "Ukrainian Statehood Day" }
+since = 2022-06-09
+until = 2023-07-29
+source = "https://zakon.rada.gov.ua/laws/show/2295-20"
+
+[[day]]
+id = "statehood_day"
+rule = "07-15"
+kind = "public"
+name = { uk = "День Української Державності", en = "Ukrainian Statehood Day" }
+since = 2023-07-30
+source = "https://zakon.rada.gov.ua/laws/show/3258-20"
+
+[[day]]
+id = "independence_day"
+rule = "08-24"
+kind = "public"
+name = { uk = "День Незалежності України", en = "Independence Day" }
+
+[[day]]
+id = "defenders_day_october_14"
+rule = "10-14"
+kind = "public"
+name = { uk = "День захисників і захисниць України", en = "Defenders Day" }
+since = 2015-01-01
+until = 2023-07-29
+
+[[day]]
+id = "defenders_day"
+rule = "10-01"
+kind = "public"
+name = { uk = "День захисників і захисниць України", en = "Defenders Day" }
+since = 2023-07-30
+source = "https://zakon.rada.gov.ua/laws/show/3258-20"
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { uk = "Різдво Христове", en = "Christmas Day" }
+since = 2017-01-01
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { uk = "День матері", en = "Mother's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { uk = "День батька", en = "Father's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+# Test vectors: from the law's list of 2026 (all named, none off under martial
+# law) and the Cabinet's list of 2021 (the last year before martial law).
+[[test]]
+area = "UA"
+year = 2026
+off = []
+named = ["01-01", "03-08", "04-12", "05-01", "05-08", "05-10", "05-31", "06-21", "06-28", "07-15", "08-24", "10-01", "12-25"]
+source = "https://zakon.rada.gov.ua/laws/show/322-08#n454"
+
+[[test]]
+area = "UA"
+year = 2022
+off = ["01-03", "01-07", "03-07", "03-08"]
+source = "https://www.me.gov.ua/Documents/Detail/7ca63edc-a033-4a4e-a29b-9157cb5a69a2"
+
+[[test]]
+area = "UA"
+year = 2023
+off = []
+named = ["01-01", "01-07", "03-08", "04-16", "05-01", "05-09", "05-14", "06-04", "06-18", "06-28", "07-28", "08-24", "10-01", "12-25"]
+source = "https://zakon.rada.gov.ua/laws/show/3258-20"
+
+[[transfer]]
+off = 1991-05-03
+work = 1991-05-05
+source = "https://zakon.rada.gov.ua/laws/show/60-91-п"
+
+[[transfer]]
+off = 1991-05-10
+work = 1991-05-12
+source = "https://zakon.rada.gov.ua/laws/show/60-91-п"
+
+[[transfer]]
+off = 1991-07-15
+work = 1991-07-13
+source = "https://zakon.rada.gov.ua/laws/show/60-91-п"
+
+[[transfer]]
+off = 1992-01-06
+work = 1992-01-04
+source = "https://zakon.rada.gov.ua/laws/show/202-92-п"
+
+[[transfer]]
+off = 1992-04-27
+work = 1992-05-16
+source = "https://zakon.rada.gov.ua/laws/show/202-92-п"
+
+[[transfer]]
+off = 1993-01-08
+work = 1993-01-10
+source = "https://zakon.rada.gov.ua/laws/show/563-93-п/"
+
+[[transfer]]
+off = 1993-08-23
+work = 1993-08-21
+source = "https://zakon.rada.gov.ua/laws/show/563-93-п/"
+
+[[transfer]]
+off = 1994-03-07
+work = 1994-03-05
+source = "https://zakon.rada.gov.ua/laws/show/98-94-п"
+
+[[transfer]]
+off = 1995-01-09
+source = "https://zakon.rada.gov.ua/laws/show/13/95"
+
+[[transfer]]
+off = 1995-05-08
+work = 1995-05-06
+source = "https://zakon.rada.gov.ua/laws/show/13/95"
+
+[[transfer]]
+off = 1995-08-25
+work = 1995-08-27
+source = "https://zakon.rada.gov.ua/laws/show/13/95"
+
+[[transfer]]
+off = 1995-11-06
+work = 1995-11-04
+source = "https://zakon.rada.gov.ua/laws/show/13/95"
+
+[[transfer]]
+off = 1996-05-03
+work = 1996-05-05
+source = "https://zakon.rada.gov.ua/laws/show/424-96-п"
+
+[[transfer]]
+off = 1996-05-10
+work = 1996-05-12
+source = "https://zakon.rada.gov.ua/laws/show/424-96-п"
+
+[[transfer]]
+off = 1997-01-02
+work = 1996-12-28
+source = "https://zakon.rada.gov.ua/laws/show/326-97-п"
+
+[[transfer]]
+off = 1997-01-06
+work = 1997-01-04
+source = "https://zakon.rada.gov.ua/laws/show/326-97-п"
+
+[[transfer]]
+off = 1997-01-08
+work = 1997-01-11
+source = "https://zakon.rada.gov.ua/laws/show/326-97-п"
+
+[[transfer]]
+off = 1997-04-29
+work = 1997-04-19
+source = "https://zakon.rada.gov.ua/laws/show/326-97-п"
+
+[[transfer]]
+off = 1997-04-30
+work = 1997-05-17
+source = "https://zakon.rada.gov.ua/laws/show/326-97-п"
+
+[[transfer]]
+off = 1998-01-02
+work = 1998-01-04
+source = "https://zakon.rada.gov.ua/laws/show/1404-97-п"
+
+[[transfer]]
+off = 1999-01-08
+work = 1999-01-10
+source = "https://zakon.rada.gov.ua/laws/show/1433-99-п"
+
+[[transfer]]
+off = 1999-04-12
+work = 1999-04-24
+source = "https://zakon.rada.gov.ua/laws/show/1433-99-п"
+
+[[transfer]]
+off = 1999-08-23
+work = 1999-08-21
+source = "https://zakon.rada.gov.ua/laws/show/1433-99-п"
+
+[[transfer]]
+off = 2000-05-08
+work = 2000-05-06
+source = "https://zakon.rada.gov.ua/laws/show/1251-2000-п/"
+
+[[transfer]]
+off = 2000-08-25
+work = 2000-08-27
+source = "https://zakon.rada.gov.ua/laws/show/1251-2000-п/"
+
+[[transfer]]
+off = 2001-03-09
+work = 2001-03-11
+source = "https://zakon.rada.gov.ua/laws/show/138-2001-р/"
+
+[[transfer]]
+off = 2001-04-30
+work = 2001-04-28
+source = "https://zakon.rada.gov.ua/laws/show/138-2001-р/"
+
+[[transfer]]
+off = 2001-05-10
+work = 2001-05-05
+source = "https://zakon.rada.gov.ua/laws/show/138-2001-р/"
+
+[[transfer]]
+off = 2001-05-11
+work = 2001-05-06
+source = "https://zakon.rada.gov.ua/laws/show/138-2001-р/"
+
+[[transfer]]
+off = 2001-06-29
+work = 2001-06-23
+source = "https://zakon.rada.gov.ua/laws/show/138-2001-р/"
+
+[[transfer]]
+off = 2001-12-31
+work = 2001-12-29
+source = "https://zakon.rada.gov.ua/laws/show/138-2001-р/"
+
+[[transfer]]
+off = 2002-05-03
+work = 2002-05-11
+source = "https://zakon.rada.gov.ua/laws/show/202-2002-р"
+
+[[transfer]]
+off = 2002-12-30
+work = 2002-12-28
+source = "https://zakon.rada.gov.ua/laws/show/202-2002-р"
+
+[[transfer]]
+off = 2002-12-31
+work = 2002-12-29
+source = "https://zakon.rada.gov.ua/laws/show/202-2002-р"
+
+[[transfer]]
+off = 2003-01-06
+work = 2003-01-04
+source = "https://zakon.rada.gov.ua/laws/show/705-2002-р"
+
+[[transfer]]
+off = 2004-01-02
+work = 2004-01-10
+source = "https://zakon.rada.gov.ua/laws/show/773-2003-р"
+
+[[transfer]]
+off = 2004-01-05
+work = 2004-01-17
+source = "https://zakon.rada.gov.ua/laws/show/773-2003-р"
+
+[[transfer]]
+off = 2004-01-06
+work = 2004-01-31
+source = "https://zakon.rada.gov.ua/laws/show/773-2003-р"
+
+[[transfer]]
+off = 2004-08-23
+work = 2004-08-21
+source = "https://zakon.rada.gov.ua/laws/show/773-2003-р"
+
+[[transfer]]
+off = 2005-03-07
+work = 2005-03-05
+source = "https://zakon.rada.gov.ua/laws/show/936-2004-р"
+
+[[transfer]]
+off = 2005-05-10
+work = 2005-05-14
+source = "https://zakon.rada.gov.ua/laws/show/936-2004-р"
+
+[[transfer]]
+off = 2005-06-27
+work = 2005-06-25
+source = "https://zakon.rada.gov.ua/laws/show/936-2004-р"
+
+[[transfer]]
+off = 2006-01-03
+work = 2006-01-21
+source = "https://zakon.rada.gov.ua/laws/show/490-2005-р"
+
+[[transfer]]
+off = 2006-01-04
+work = 2006-02-04
+source = "https://zakon.rada.gov.ua/laws/show/490-2005-р"
+
+[[transfer]]
+off = 2006-01-05
+work = 2006-02-18
+source = "https://zakon.rada.gov.ua/laws/show/490-2005-р"
+
+[[transfer]]
+off = 2006-01-06
+work = 2006-03-11
+source = "https://zakon.rada.gov.ua/laws/show/490-2005-р"
+
+[[transfer]]
+off = 2006-05-08
+work = 2006-05-06
+source = "https://zakon.rada.gov.ua/laws/show/490-2005-р"
+
+[[transfer]]
+off = 2006-08-25
+work = 2006-09-09
+source = "https://zakon.rada.gov.ua/laws/show/490-2005-р"
+
+[[transfer]]
+off = 2007-01-02
+work = 2007-01-20
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-01-03
+work = 2007-01-27
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-01-04
+work = 2007-02-10
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-01-05
+work = 2007-02-24
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-03-09
+work = 2007-03-03
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-04-30
+work = 2007-04-28
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-06-29
+work = 2007-06-16
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2007-12-31
+work = 2007-12-29
+source = "https://zakon.rada.gov.ua/laws/show/612-2006-р"
+
+[[transfer]]
+off = 2008-01-02
+work = 2008-01-12
+source = "https://zakon.rada.gov.ua/laws/show/1059-2007-р"
+
+[[transfer]]
+off = 2008-01-03
+work = 2008-01-26
+source = "https://zakon.rada.gov.ua/laws/show/1059-2007-р"
+
+[[transfer]]
+off = 2008-01-04
+work = 2008-02-09
+source = "https://zakon.rada.gov.ua/laws/show/1059-2007-р"
+
+[[transfer]]
+off = 2008-04-29
+work = 2008-05-17
+source = "https://zakon.rada.gov.ua/laws/show/1059-2007-р"
+
+[[transfer]]
+off = 2008-04-30
+work = 2008-05-31
+source = "https://zakon.rada.gov.ua/laws/show/1059-2007-р"
+
+[[transfer]]
+off = 2009-01-02
+work = 2009-01-10
+source = "https://zakon.rada.gov.ua/laws/show/1458-2008-р/"
+
+[[transfer]]
+off = 2009-01-05
+work = 2009-01-24
+source = "https://zakon.rada.gov.ua/laws/show/1458-2008-р/"
+
+[[transfer]]
+off = 2009-01-06
+work = 2009-02-07
+source = "https://zakon.rada.gov.ua/laws/show/1458-2008-р/"
+
+[[transfer]]
+off = 2010-01-04
+work = 2010-01-30
+source = "https://zakon.rada.gov.ua/laws/show/1412-2009-р"
+
+[[transfer]]
+off = 2010-01-05
+work = 2010-02-13
+source = "https://zakon.rada.gov.ua/laws/show/1412-2009-р"
+
+[[transfer]]
+off = 2010-01-06
+work = 2010-02-27
+source = "https://zakon.rada.gov.ua/laws/show/1412-2009-р"
+
+[[transfer]]
+off = 2010-01-08
+work = 2010-03-13
+source = "https://zakon.rada.gov.ua/laws/show/1412-2009-р"
+
+[[transfer]]
+off = 2010-08-23
+work = 2010-08-21
+source = "https://zakon.rada.gov.ua/laws/show/1412-2009-р"
+
+[[transfer]]
+off = 2011-03-07
+work = 2011-03-12
+source = "https://zakon.rada.gov.ua/laws/show/2130-2010-р/"
+
+[[transfer]]
+off = 2011-06-27
+work = 2011-06-25
+source = "https://zakon.rada.gov.ua/laws/show/2130-2010-р/"
+
+[[transfer]]
+off = 2012-03-09
+work = 2012-03-03
+source = "https://zakon.rada.gov.ua/laws/show/1210-2011-р"
+
+[[transfer]]
+off = 2012-04-30
+work = 2012-04-28
+source = "https://zakon.rada.gov.ua/laws/show/1210-2011-р"
+
+[[transfer]]
+off = 2012-06-29
+work = 2012-07-07
+source = "https://zakon.rada.gov.ua/laws/show/1210-2011-р"
+
+[[transfer]]
+off = 2012-12-31
+work = 2012-12-29
+source = "https://zakon.rada.gov.ua/laws/show/1210-2011-р"
+
+[[transfer]]
+off = 2013-05-03
+work = 2013-05-18
+source = "https://zakon.rada.gov.ua/laws/show/1043-2012-р"
+
+[[transfer]]
+off = 2013-05-10
+work = 2013-06-01
+source = "https://zakon.rada.gov.ua/laws/show/1043-2012-р"
+
+[[transfer]]
+off = 2014-01-02
+work = 2014-01-11
+source = "https://zakon.rada.gov.ua/laws/show/920-2013-р"
+
+[[transfer]]
+off = 2014-01-03
+work = 2014-01-25
+source = "https://zakon.rada.gov.ua/laws/show/920-2013-р"
+
+[[transfer]]
+off = 2014-01-06
+work = 2014-02-08
+source = "https://zakon.rada.gov.ua/laws/show/920-2013-р"
+
+[[transfer]]
+off = 2015-01-02
+work = 2015-01-17
+source = "https://zakon.rada.gov.ua/laws/show/1084-2014-р"
+
+[[transfer]]
+off = 2015-01-08
+work = 2015-01-31
+source = "https://zakon.rada.gov.ua/laws/show/1084-2014-р"
+
+[[transfer]]
+off = 2015-01-09
+work = 2015-02-14
+source = "https://zakon.rada.gov.ua/laws/show/1084-2014-р"
+
+[[transfer]]
+off = 2016-01-08
+work = 2016-01-16
+source = "https://zakon.rada.gov.ua/laws/show/1155-2015-р"
+
+[[transfer]]
+off = 2016-03-07
+work = 2016-03-12
+source = "https://zakon.rada.gov.ua/laws/show/1155-2015-р"
+
+[[transfer]]
+off = 2016-06-27
+work = 2016-07-02
+source = "https://zakon.rada.gov.ua/laws/show/1155-2015-р"
+
+[[transfer]]
+off = 2017-05-08
+work = 2017-05-13
+source = "https://zakon.rada.gov.ua/laws/show/850-2016-р"
+
+[[transfer]]
+off = 2017-08-25
+work = 2017-08-19
+source = "https://zakon.rada.gov.ua/laws/show/850-2016-р"
+
+[[transfer]]
+off = 2018-03-09
+work = 2018-03-03
+source = "https://zakon.rada.gov.ua/laws/show/1-2018-р"
+
+[[transfer]]
+off = 2018-04-30
+work = 2018-05-05
+source = "https://zakon.rada.gov.ua/laws/show/1-2018-р"
+
+[[transfer]]
+off = 2018-06-29
+work = 2018-06-23
+source = "https://zakon.rada.gov.ua/laws/show/1-2018-р"
+
+[[transfer]]
+off = 2018-12-24
+work = 2018-12-22
+source = "https://zakon.rada.gov.ua/laws/show/1-2018-р"
+
+[[transfer]]
+off = 2018-12-31
+work = 2018-12-29
+source = "https://zakon.rada.gov.ua/laws/show/1-2018-р"
+
+[[transfer]]
+off = 2019-04-30
+work = 2019-05-11
+source = "https://zakon.rada.gov.ua/laws/show/7-2019-р"
+
+[[transfer]]
+off = 2019-12-30
+work = 2019-12-21
+source = "https://zakon.rada.gov.ua/laws/show/7-2019-р"
+
+[[transfer]]
+off = 2019-12-31
+work = 2019-12-28
+source = "https://zakon.rada.gov.ua/laws/show/7-2019-р"
+
+[[transfer]]
+off = 2020-01-06
+work = 2020-01-11
+source = "https://zakon.rada.gov.ua/laws/show/995-2019-р"
+
+[[transfer]]
+off = 2021-01-08
+work = 2021-01-16
+source = "https://zakon.rada.gov.ua/laws/show/1191-2020-р"
+
+[[transfer]]
+off = 2021-08-23
+work = 2021-08-28
+source = "https://zakon.rada.gov.ua/laws/show/1191-2020-р"
+
+[[transfer]]
+off = 2021-10-15
+work = 2021-10-23
+source = "https://zakon.rada.gov.ua/laws/show/1191-2020-р"
+
+[[transfer]]
+off = 2022-03-07
+work = 2022-03-12
+source = "https://zakon.rada.gov.ua/laws/show/1004-2021-р"

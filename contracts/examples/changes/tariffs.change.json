@@ -1,0 +1,25 @@
+{
+  "id": "c_431",
+  "at": "2026-11-07T18:28:20.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "tariffs.changed",
+  "subject": { "kind": "tariffs", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "currency": "EUR",
+    "media": { "electricity": { "tariffs": [{ "valid_from": null, "price": { "kind": "fixed", "per_unit": 0.19 }, "standing_charge": { "amount": 0.45, "per": "day" } }] } }
+  },
+  "after": {
+    "format": 1, "currency": "EUR",
+    "media": {
+      "electricity": {
+        "billing_day": 1,
+        "tariffs": [
+          { "valid_from": null, "price": { "kind": "fixed", "per_unit": 0.19 }, "standing_charge": { "amount": 0.45, "per": "day" } },
+          { "valid_from": "2026-12-01", "price": { "kind": "fixed", "per_unit": 0.21 }, "standing_charge": { "amount": 14, "per": "month" } }
+        ]
+      }
+    }
+  }
+}

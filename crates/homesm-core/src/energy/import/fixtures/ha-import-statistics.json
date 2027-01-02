@@ -1,0 +1,26 @@
+{
+ "timezone_identifier": "Europe/Vienna",
+ "entities": [
+  {
+   "id": "sensor.grid_energy",
+   "unit": "kWh",
+   "values": [
+    {
+     "datetime": "01.03.2026 00:00",
+     "state": 18402.61,
+     "sum": 2310.42
+    },
+    {
+     "datetime": "01.03.2026 01:00",
+     "state": 18402.95,
+     "sum": 2310.76
+    },
+    {
+     "datetime": "01.03.2026 02:00",
+     "state": 18403.27,
+     "sum": 2311.08
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "Body": {
+    "Data": {}
+  },
+  "Head": {
+    "RequestArguments": {
+      "DeviceClass": "Storage",
+      "Scope": "System"
+    },
+    "Status": {
+      "Code": 255,
+      "Reason": "GetStorageRealtimeData request is not supported by this device.",
+      "UserMessage": ""
+    },
+    "Timestamp": "2019-06-21T15:28:57+02:00"
+  }
+}

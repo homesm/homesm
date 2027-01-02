@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "leak_alert",
+  "name": "Water under the sink",
+  "enabled": true,
+  "when": [
+    {
+      "id": "leak",
+      "kind": "value_changes",
+      "value": { "device": "d_kitchen_leak", "part": "main", "capability": "water_leak", "value": "leak" },
+      "to": { "bool": true }
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone",
+      "importance": "high",
+      "title": [ { "text": "Water detected" } ],
+      "message": [
+        { "text": "The sensor under the kitchen sink found water at " },
+        { "expr": { "trigger": "at" } },
+        { "text": "." }
+      ]
+    },
+    {
+      "id": "flash",
+      "do": "repeat",
+      "count": { "number": 3 },
+      "max": 3,
+      "steps": [
+        { "id": "flash_on", "do": "command", "target": { "place": "p_kitchen", "kind": "light" }, "capability": "onoff", "command": "turn_on" },
+        { "id": "flash_wait", "do": "delay", "for": { "duration": "PT1S" } },
+        { "id": "flash_off", "do": "command", "target": { "place": "p_kitchen", "kind": "light" }, "capability": "onoff", "command": "turn_off" },
+        { "id": "flash_pause", "do": "delay", "for": { "duration": "PT1S" } }
+      ]
+    }
+  ]
+}

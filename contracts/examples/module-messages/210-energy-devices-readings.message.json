@@ -1,0 +1,31 @@
+{
+  "jsonrpc": "2.0",
+  "method": "values.changed",
+  "params": {
+    "cursor": { "session": "e36a10", "seq": 14 },
+    "readings": [
+      { "device": "garage_battery", "part": "main", "capability": "energy_storage", "value": "level", "data": 60, "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "energy_storage", "value": "state", "data": "idle", "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "energy_storage", "value": "capacity", "data": 10000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "energy_storage", "value": "reserve", "data": 20, "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "energy_storage", "value": "mode", "data": "Self-consumption", "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "power_measurement", "value": "power", "data": 0, "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "energy_meter", "value": "imported", "data": 2150000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "garage_battery", "part": "main", "capability": "energy_meter", "value": "exported", "data": 1930000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "roof_inverter", "part": "main", "capability": "power_measurement", "value": "power", "data": -1500, "at": 1795777200000, "quality": "fresh" },
+      { "device": "roof_inverter", "part": "main", "capability": "energy_meter", "value": "imported", "data": 12000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "roof_inverter", "part": "main", "capability": "energy_meter", "value": "exported", "data": 4812345, "at": 1795777200000, "quality": "fresh" },
+      { "device": "gas_meter", "part": "main", "capability": "gas_meter", "value": "volume", "data": 4105210, "at": 1795777200000, "quality": "fresh" },
+      { "device": "gas_meter", "part": "main", "capability": "gas_meter", "value": "flow", "data": 20, "at": 1795777200000, "quality": "fresh" },
+      { "device": "water_meter", "part": "main", "capability": "water_meter", "value": "volume", "data": 351820.5, "at": 1795777200000, "quality": "fresh" },
+      { "device": "water_meter", "part": "main", "capability": "water_meter", "value": "flow", "data": 6, "at": 1795777200000, "quality": "fresh" },
+      { "device": "water_meter", "part": "main", "capability": "water_meter", "value": "temperature", "data": 11.2, "at": 1795777200000, "quality": "fresh" },
+      { "device": "district_heat", "part": "main", "capability": "heat_meter", "value": "energy", "data": 18400000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "district_heat", "part": "main", "capability": "heat_meter", "value": "power", "data": 3000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "district_heat", "part": "main", "capability": "heat_meter", "value": "volume", "data": 1250000, "at": 1795777200000, "quality": "fresh" },
+      { "device": "district_heat", "part": "main", "capability": "heat_meter", "value": "supply_temperature", "data": 62.1, "at": 1795777200000, "quality": "fresh" },
+      { "device": "district_heat", "part": "main", "capability": "heat_meter", "value": "return_temperature", "data": 40.3, "at": 1795777200000, "quality": "fresh" },
+      { "device": "district_heat", "part": "main", "capability": "heat_meter", "value": "flow", "data": 9, "at": 1795777200000, "quality": "fresh" }
+    ]
+  }
+}

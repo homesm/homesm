@@ -1,0 +1,17 @@
+{
+  "id": "c_702",
+  "at": "2026-11-10T18:05:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "quiet_hours.changed",
+  "subject": { "kind": "quiet_hours", "id": "p_home", "name": "Our home" },
+  "undo": "possible",
+  "before": {
+    "format": 1, "on": false, "from": "22:00", "until": "07:00", "days": [], "places": [],
+    "light_level": 20, "warm_light": true, "volume": 20, "silent_notifications": true, "dim_at_start": false
+  },
+  "after": {
+    "format": 1, "on": true, "from": "21:30", "until": "06:30", "days": [], "places": ["p_bedroom", "p_kids_room"],
+    "light_level": 15, "warm_light": true, "volume": 20, "silent_notifications": true, "dim_at_start": true
+  }
+}

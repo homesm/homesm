@@ -1,0 +1,66 @@
+/* "Correct an hour" (energy/fixes/FixSheet.tsx), loaded with it: the three actions with their sentences, the hours before and after, the day's corrections. */
+.efix-actions {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.efix-action {
+  display: flex;
+  gap: var(--s-2);
+  align-items: baseline;
+  min-block-size: var(--tap);
+}
+.efix-action > span,
+.efix-what {
+  display: flex;
+  flex-direction: column;
+}
+.efix-action-name {
+  font-weight: var(--fw-medium);
+}
+.efix-head {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  margin: 0;
+}
+.efix-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.efix-table :is(th, td) {
+  padding: var(--s-1) var(--s-2);
+  text-align: start;
+  font-weight: normal;
+}
+.efix-table thead th {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  border-block-end: 1px solid var(--border);
+}
+.efix-table .num {
+  text-align: end;
+}
+.efix-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.efix-list > li {
+  display: flex;
+  gap: var(--s-2);
+  align-items: center;
+  justify-content: space-between;
+  padding-block: var(--s-1);
+}
+.efix-list > li + li {
+  border-block-start: 1px solid var(--border);
+}
+@media (pointer: coarse) {
+  .efix-list .btn {
+    min-block-size: var(--tap);
+  }
+}

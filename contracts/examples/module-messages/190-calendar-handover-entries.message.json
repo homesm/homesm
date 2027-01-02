@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 30,
+  "result": {
+    "entries": [
+      { "id": "calendar_7hd2ma", "kind": "link", "time_zone": "Europe/London", "every": 15, "soon": 30, "url": "https://outlook.example/owa/calendar/secret/calendar.ics" },
+      { "id": "gcal_k3m9q2", "kind": "google", "time_zone": "Europe/London", "every": 15, "calendar": "family@group.calendar.google.com", "refresh_token": "1//made-up-test-token", "client_id": "made-up-device-client.apps.googleusercontent.com", "write": true, "soon": 60 }
+    ]
+  }
+}

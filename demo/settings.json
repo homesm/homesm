@@ -1,0 +1,557 @@
+[
+  {
+    "at": "setup",
+    "do": [
+      { "method": "PUT", "path": "/holidays/settings/home", "body": { "areas": ["GB-ENG"], "school": true } },
+      { "method": "PATCH", "path": "/devices/sim:weather", "body": { "place": "p_home", "name": "Weather" } },
+      { "method": "PATCH", "path": "/devices/sim:solar_forecast", "body": { "place": "p_home", "name": "Solar forecast" } },
+      { "method": "PATCH", "path": "/devices/sim:power_grid", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:eva_phone", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:mark_phone", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:mia_tag", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:leo_tag", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:cat_tag", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:car_tracker", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:family_channel", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:assistant", "body": { "place": "p_home", "name": "Language model" } },
+      { "method": "PATCH", "path": "/devices/sim:voice", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:mia_watch", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:leo_watch", "body": { "place": "p_home" } },
+      { "method": "PATCH", "path": "/devices/sim:energy_price", "body": { "place": "p_home", "name": "Electricity price" } },
+      { "method": "PATCH", "path": "/devices/machine:this", "body": { "place": "{office}", "name": "Home hub" } },
+      {
+        "method": "PATCH",
+        "path": "/presence",
+        "body": { "home_mode_settings": { "away_when_empty": true, "night_with_quiet_hours": false, "night_when_asleep": true } }
+      },
+      {
+        "method": "PUT",
+        "path": "/quiet-hours",
+        "body": {
+          "on": true,
+          "from": "20:00",
+          "until": "06:30",
+          "days": [],
+          "places": ["{childrens_room}", "{landing}", "{bedroom}"],
+          "light_level": 20,
+          "warm_light": true,
+          "volume": 15,
+          "silent_notifications": true,
+          "dim_at_start": true
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/adaptive-lighting",
+        "body": {
+          "places": ["{living_room}", "{kitchen}", "{hall}", "{office}"],
+          "lights": [],
+          "except": [
+            { "device": "sim:living_strip", "part": "main" },
+            { "device": "sim:counter_strip", "part": "main" },
+            { "device": "sim:reading_lamp", "part": "main" }
+          ],
+          "warmest": 2200,
+          "coolest": 4600,
+          "brightness": true,
+          "lowest_level": 30
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/room-lighting/{hall}",
+        "body": {
+          "lights": [{ "device": "sim:hall_lamp", "part": "main" }],
+          "sensors": [{ "device": "sim:hall_motion", "part": "main" }],
+          "periods": [
+            { "name": "morning", "from": "06:00", "level": 60 },
+            { "name": "day", "from": "08:00", "level": 100 },
+            { "name": "evening", "from": "19:00", "level": 60 },
+            { "name": "night", "from": "23:00", "level": 10 }
+          ],
+          "off_after": "PT5M",
+          "dark": { "device": "sim:hall_motion", "part": "main", "below": 60 },
+          "hold": "PT30M"
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/room-lighting/{living_room}",
+        "body": {
+          "lights": [{ "device": "sim:living_ceiling", "part": "main" }, { "device": "sim:reading_lamp", "part": "main" }],
+          "sensors": [{ "device": "sim:living_radar", "part": "main" }],
+          "periods": [
+            { "name": "morning", "from": "06:15", "level": 70 },
+            { "name": "day", "from": "09:00", "stay_off": true },
+            { "name": "evening", "from": "17:00", "level": 60 },
+            { "name": "night", "from": "23:00", "level": 15 }
+          ],
+          "off_after": "PT15M",
+          "hold": "PT2H"
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/room-lighting/{bathroom}",
+        "body": {
+          "lights": [{ "device": "sim:bathroom_lamp", "part": "main" }],
+          "sensors": [{ "device": "sim:bathroom_motion", "part": "main" }],
+          "periods": [
+            { "name": "morning", "from": "05:30", "level": 70 },
+            { "name": "day", "from": "09:00", "level": 100 },
+            { "name": "evening", "from": "19:00", "level": 50 },
+            { "name": "night", "from": "22:30", "level": 8 }
+          ],
+          "off_after": "PT10M",
+          "hold": "PT30M"
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/room-lighting/{landing}",
+        "body": {
+          "lights": [{ "device": "sim:landing_lamp", "part": "main" }],
+          "sensors": [{ "device": "sim:landing_motion", "part": "main" }],
+          "periods": [
+            { "name": "day", "from": "07:00", "level": 80 },
+            { "name": "evening", "from": "19:00", "level": 40 },
+            { "name": "night", "from": "21:00", "level": 5 }
+          ],
+          "off_after": "PT3M",
+          "dark": { "device": "sim:landing_motion", "part": "main", "below": 60 },
+          "hold": "PT15M"
+        }
+      }
+    ]
+  },
+  {
+    "at": "setup",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Eva's alarm",
+          "place": "{bedroom}",
+          "type": "alarm",
+          "person": "{eva.id}",
+          "times": { "mon": "06:30", "tue": "06:30", "wed": "06:30", "thu": "06:30", "fri": "06:30", "sat": "08:30", "sun": null },
+          "skip": ["vacation", "public_holiday"],
+          "early": { "lead": 75, "earliest": "05:30" },
+          "ahead": 45,
+          "snooze": 9,
+          "ring_for": 15,
+          "notify": true
+        },
+        "keep": "wake_alarm"
+      },
+      { "method": "POST", "path": "/devices/helpers", "body": { "name": "Guest mode", "place": "p_home", "type": "toggle" }, "keep": "guest_mode" },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Watering times",
+          "place": "{front_garden}",
+          "type": "schedule",
+          "weekly": [{ "days": ["mon", "wed", "fri"], "from": "05:30", "to": "05:50" }],
+          "variants": [{ "day_type": "vacation", "weekly": [{ "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "from": "05:30", "to": "05:45" }] }]
+        },
+        "keep": "watering"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Laundry timer", "place": "{laundry}", "type": "timer", "duration": "PT1H30M" },
+        "keep": "laundry_timer"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Average temperature",
+          "place": "p_home",
+          "type": "average",
+          "inputs": [
+            { "device": "sim:living_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+            { "device": "sim:kitchen_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+            { "device": "sim:kids_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+            { "device": "sim:bathroom_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+            { "device": "sim:bedroom_air", "part": "main", "capability": "temperature_measurement", "value": "temperature" },
+            { "device": "sim:office_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }
+          ]
+        },
+        "keep": "average_temperature"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Electricity tariff", "place": "{technical_room}", "type": "choice", "options": ["day", "night"] },
+        "keep": "tariff"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Doors and windows open",
+          "place": "p_home",
+          "type": "formula",
+          "formula": { "count": { "place": "p_home", "kind": "contact_sensor", "include_inner_places": true }, "capability": "contact", "value": "open" }
+        },
+        "keep": "open_doors"
+      },
+      { "method": "PATCH", "path": "/devices/{open_doors}", "body": { "icon": "door" } },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Dinner is ready", "place": "{kitchen}", "type": "button" },
+        "keep": "dinner_button"
+      },
+      { "method": "PATCH", "path": "/devices/{dinner_button}", "body": { "icon": "bell" } },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Lights downstairs",
+          "place": "p_home",
+          "type": "group",
+          "of": "light",
+          "members": [
+            { "device": "sim:living_ceiling", "part": "main" },
+            { "device": "sim:reading_lamp", "part": "main" },
+            { "device": "sim:living_strip", "part": "main" },
+            { "device": "sim:kitchen_lamp", "part": "main" },
+            { "device": "sim:counter_strip", "part": "main" },
+            { "device": "sim:hall_lamp", "part": "main" },
+            { "device": "sim:desk_lamp", "part": "main" }
+          ]
+        },
+        "keep": "downstairs_lights"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "All shutters",
+          "place": "p_home",
+          "type": "group",
+          "of": "cover",
+          "members": [
+            { "device": "sim:living_shutter", "part": "main" },
+            { "device": "sim:kitchen_shutter", "part": "main" },
+            { "device": "sim:kids_shutter", "part": "main" },
+            { "device": "sim:office_blind", "part": "main" }
+          ]
+        },
+        "keep": "all_shutters"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Post in the letterbox", "place": "p_home", "type": "toggle" },
+        "keep": "mail_waiting"
+      },
+      { "method": "PATCH", "path": "/devices/{mail_waiting}", "body": { "icon": "page" } },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Dishwasher tablets left", "place": "{kitchen}", "type": "number", "min": 0, "max": 100, "step": 1, "initial": 41 },
+        "keep": "dishwasher_tabs"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Parcel on its way", "place": "p_home", "type": "toggle" },
+        "keep": "parcel_expected"
+      },
+      { "method": "PATCH", "path": "/devices/{parcel_expected}", "body": { "icon": "archive" } },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Today's note", "place": "{kitchen}", "type": "text", "max_length": 240 },
+        "keep": "day_note"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Workday", "place": "p_home", "type": "workday", "country": "GB", "region": "ENG" },
+        "keep": "workday"
+      }
+    ]
+  },
+  {
+    "at": "-97d 20:45",
+    "as": "mark",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "TV time today",
+          "place": "{living_room}",
+          "type": "state_time",
+          "inputs": [{ "device": "sim:living_tv", "part": "main", "capability": "onoff", "value": "on" }],
+          "states": ["true"],
+          "period": "day"
+        },
+        "keep": "tv_time"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Dinosaur roars", "place": "{childrens_room}", "type": "counter", "min": 0, "max": 9999, "step": 1, "initial": 0 },
+        "keep": "dino_roars"
+      },
+      { "method": "PATCH", "path": "/devices/{dino_roars}", "body": { "icon": "star" } }
+    ]
+  },
+  {
+    "at": "-83d 20:10",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Tom's hours",
+          "place": "{hall}",
+          "type": "schedule",
+          "weekly": [{ "days": ["thu"], "from": "08:45", "to": "12:30" }],
+          "variants": [{ "day_type": "public_holiday", "weekly": [] }]
+        },
+        "keep": "tom_hours"
+      },
+      { "method": "PATCH", "path": "/devices/{tom_hours}", "body": { "icon": "clock" } },
+      { "method": "POST", "path": "/devices/helpers", "body": { "name": "Tom is here", "place": "{hall}", "type": "toggle" }, "keep": "tom_here" },
+      { "method": "PATCH", "path": "/devices/{tom_here}", "body": { "icon": "people" } }
+    ]
+  },
+  {
+    "at": "-88d 21:10",
+    "as": "mark",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Heating pump", "place": "{technical_room}", "type": "load", "watts": 45 },
+        "keep": "boiler_pump"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Plugs in use",
+          "place": "{office}",
+          "type": "sum",
+          "inputs": [
+            { "device": "sim:kitchen_kettle", "part": "main", "capability": "power_measurement", "value": "power" },
+            { "device": "sim:amplifier", "part": "main", "capability": "power_measurement", "value": "power" },
+            { "device": "sim:desk_plug", "part": "main", "capability": "power_measurement", "value": "power" },
+            { "device": "sim:zigbee_socket", "part": "main", "capability": "power_measurement", "value": "power" }
+          ]
+        },
+        "keep": "plugs_power"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Water this month",
+          "place": "{technical_room}",
+          "type": "meter",
+          "inputs": [{ "device": "sim:water_meter", "part": "main", "capability": "water_meter", "value": "volume" }],
+          "period": "month"
+        },
+        "keep": "water_month"
+      }
+    ]
+  },
+  {
+    "at": "-80d 10:40",
+    "do": [
+      { "method": "PATCH", "path": "/modules/sim/networks/zigbee", "body": { "homes": ["p_home"] } },
+      { "method": "PATCH", "path": "/modules/sim/networks/zigbee2", "body": { "homes": ["p_home"] } },
+      { "method": "PATCH", "path": "/modules/sim/networks/bluetooth", "body": { "homes": ["p_home"] } },
+      { "method": "PATCH", "path": "/modules/sim/networks/zwave", "body": { "homes": ["{cabin}"] } },
+      { "method": "PATCH", "path": "/modules/sim/networks/zigbee/radios/smhub", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/modules/sim/networks/zigbee2/radios/usb", "body": { "place": "{office}" } },
+      { "method": "PATCH", "path": "/modules/sim/networks/bluetooth/radios/hub_proxy", "body": { "place": "{office}" } },
+      { "method": "PUT", "path": "/people/{eva.id}/multihome", "body": { "on": true } }
+    ]
+  },
+  {
+    "at": "-79d 17:30",
+    "home": "cabin",
+    "do": [
+      { "method": "PUT", "path": "/holidays/settings/home", "body": { "areas": ["GB-ENG"], "school": true } },
+      {
+        "method": "PATCH",
+        "path": "/presence",
+        "body": { "home_mode_settings": { "away_when_empty": true, "night_with_quiet_hours": false, "night_when_asleep": false } }
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Heating by the calendar",
+          "place": "{cabin_main_room}",
+          "type": "calendar_schedule",
+          "calendars": ["{cal_cabin_stays.id}"],
+          "values": { "unit": "celsius", "on": 20, "off": 8 }
+        },
+        "keep": "cabin_heating"
+      },
+      { "method": "PATCH", "path": "/devices/{cabin_heating}", "body": { "icon": "thermo" } },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Coldest in the last day",
+          "place": "{cabin_main_room}",
+          "type": "statistics",
+          "inputs": [{ "device": "sim:cb_climate", "part": "main", "capability": "temperature_measurement", "value": "temperature" }],
+          "statistic": "min",
+          "duration": "PT24H"
+        },
+        "keep": "cabin_coldest"
+      }
+    ]
+  },
+  {
+    "at": "-59d 15:30",
+    "home": "grandma",
+    "do": [
+      { "method": "PUT", "path": "/holidays/settings/home", "body": { "areas": ["GB-ENG"], "school": true } },
+      {
+        "method": "PUT",
+        "path": "/quiet-hours",
+        "body": {
+          "on": true,
+          "from": "22:00",
+          "until": "07:00",
+          "days": [],
+          "places": [],
+          "light_level": 15,
+          "warm_light": true,
+          "volume": 15,
+          "silent_notifications": false,
+          "dim_at_start": false
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "In the living room today",
+          "place": "{grandma_living_room}",
+          "type": "state_time",
+          "inputs": [{ "device": "sim:gm_radar", "part": "main", "capability": "occupancy", "value": "occupied" }],
+          "states": ["true"],
+          "period": "day"
+        },
+        "keep": "grandma_home_now"
+      },
+      { "method": "PATCH", "path": "/devices/{grandma_home_now}", "body": { "icon": "clock" } }
+    ]
+  },
+  {
+    "at": "-45d 09:40",
+    "do": [
+      { "method": "PATCH", "path": "/modules/sim/networks/thread", "body": { "homes": ["p_home", "{grandma}", "{studio}"] } },
+      { "method": "PATCH", "path": "/modules/sim/networks/matter", "body": { "homes": ["p_home", "{grandma}", "{studio}"] } }
+    ]
+  },
+  {
+    "at": "-44d 11:20",
+    "home": "studio",
+    "do": [
+      { "method": "PUT", "path": "/holidays/settings/home", "body": { "areas": ["GB-ENG"], "school": true } },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Opening hours",
+          "place": "{studio}",
+          "type": "schedule",
+          "weekly": [{ "days": ["mon", "tue", "wed", "thu", "fri"], "from": "08:00", "to": "18:00" }],
+          "variants": [{ "day_type": "public_holiday", "weekly": [] }]
+        },
+        "keep": "studio_hours"
+      },
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Meeting in progress", "place": "{studio_meeting_room}", "type": "toggle" },
+        "keep": "studio_adaptive"
+      },
+      {
+        "method": "PUT",
+        "path": "/adaptive-lighting",
+        "body": {
+          "places": ["{studio_work_room}", "{studio_meeting_room}"],
+          "lights": [],
+          "except": [],
+          "warmest": 2700,
+          "coolest": 5000,
+          "brightness": false,
+          "lowest_level": 40
+        }
+      }
+    ]
+  },
+  {
+    "at": "-52d 18:05",
+    "as": "mark",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": {
+          "name": "Bathroom is humid",
+          "place": "{bathroom}",
+          "type": "threshold",
+          "inputs": [{ "device": "sim:bathroom_climate", "part": "main", "capability": "humidity_measurement", "value": "humidity" }],
+          "above": 68,
+          "hysteresis": 8
+        },
+        "keep": "bathroom_humid"
+      },
+      { "method": "PATCH", "path": "/devices/{bathroom_humid}", "body": { "icon": "droplet" } }
+    ]
+  },
+  {
+    "at": "-35d 18:20",
+    "as": "mark",
+    "do": [
+      { "method": "POST", "path": "/modules/sim/setup", "body": { "flow": "faults" }, "keep": "kettle_fault" },
+      { "method": "POST", "path": "/setup/{kettle_fault.flow_id}/step", "body": { "input": { "choice": "replace" } } },
+      { "method": "POST", "path": "/setup/{kettle_fault.flow_id}/step", "body": { "input": { "choice": "kitchen_kettle" } } },
+      { "method": "POST", "path": "/devices/sim:kitchen_kettle/replace", "body": { "with": "sim:kitchen_kettle_new" } }
+    ]
+  },
+  {
+    "at": "-20d 20:15",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/helpers",
+        "body": { "name": "Next weekend at the cabin", "place": "p_home", "type": "date_time", "holds": "date_time" },
+        "keep": "cabin_weekend"
+      },
+      { "method": "PATCH", "path": "/devices/{cabin_weekend}", "body": { "icon": "sun" } }
+    ]
+  },
+  {
+    "at": "-2d 20:40",
+    "do": [
+      {
+        "method": "POST",
+        "path": "/devices/{cabin_weekend}/command",
+        "body": { "part": "main", "capability": "date_time", "command": "set", "args": { "at": "@at:next sat 09:00" } }
+      }
+    ]
+  },
+  { "at": "-1d 03:10", "do": [{ "method": "POST", "path": "/firmware/check" }] },
+  {
+    "at": "-1d 20:35",
+    "do": [{ "method": "POST", "path": "/modules/sim/networks/zigbee/map" }, { "method": "POST", "path": "/modules/sim/networks/zigbee2/map" }]
+  }
+]

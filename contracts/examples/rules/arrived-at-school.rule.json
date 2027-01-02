@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "arrived_at_school",
+  "name": "Mia is at school",
+  "description": "When Mia's tracker comes into the circle of her school on a school day, while Amy is at work, Amy is told.",
+  "enabled": true,
+  "when": [
+    { "id": "school", "kind": "presence", "who": ["u_mia"], "change": "arrives", "place": "z_school" }
+  ],
+  "if": {
+    "op": "and",
+    "args": [
+      { "fn": "is_weekday" },
+      { "fn": "person_at", "args": [ { "person": "u_amy" }, { "place": "z_work" } ] }
+    ]
+  },
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": ["u_amy"],
+      "message": [ { "expr": { "trigger": "person" } }, { "text": " is at school." } ]
+    }
+  ]
+}

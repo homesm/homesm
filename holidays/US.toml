@@ -1,0 +1,1743 @@
+# The holidays of the United States, for HomeSM (docs/contracts/holidays.md).
+#
+# The federal holidays (5 U.S.C. 6103), which count as days off by default.
+# Florida: the legal holidays of section 683.01 that are no federal day are
+# observances; the nine paid holidays of the state's offices (section
+# 110.117) are an area of their own, US-FL:state-offices, whose days off by
+# default are those nine. Shrove Tuesday is a legal holiday of section 683.01
+# only in counties where carnival associations are organized to celebrate
+# it; such a county is an area by its FIPS code (US-FL:12033, Escambia, where
+# Pensacola's carnival associations hold Mardi Gras), and another county is
+# added the same way. The other states' and
+# the District of Columbia's own days are seeded from python-holidays
+# (notices below) as days of the state's government, which count when a home
+# or a person names that kind. Checked against each state's own rules:
+# - Kansas: Christmas Eve is a holiday only in the years the Governor names
+#   it (K.A.R. 1-9-2): 2018, 2020 and 2026 in the Department of
+#   Administration's lists of 2017 to 2027;
+# - Michigan: Christmas Eve and New Year's Eve on a Friday are kept on the
+#   Thursday before, on a Saturday or a Sunday on the Friday before (Civil
+#   Service Commission Regulation 5.08);
+# - North Carolina: three days for Christmas every year since Session Law
+#   2013-382 (G.S. 126-4(5)), which the State Human Resources Commission sets
+#   each year; the dates of its schedules of 2016, 2017 and 2021 to 2028 are
+#   here, and the rule gives the other years;
+# - Texas: a state holiday on a Saturday or a Sunday is no day off and does
+#   not move (Government Code section 662.005);
+# - Wisconsin: a holiday on a Saturday does not move (the employee takes it
+#   later), and only 1 January, 4 July and 25 December move from a Sunday to
+#   the Monday (Statutes section 230.35(4)(a));
+# - Georgia: the spring state holiday is on Good Friday in the Governor's
+#   lists of 2025 to 2027.
+
+format = 1
+country = "US"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+observed = "sat_fri_sun_mon"
+observed_name = { en = "{name} (observed)" }
+notices = ["The days of the states other than Florida, and of the District of Columbia, are taken from python-holidays 0.109 (https://github.com/vacanza/holidays): names and the years they hold. Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "US"
+name = { en = "United States" }
+
+[[area]]
+id = "US-AL"
+name = { en = "Alabama" }
+
+[[area]]
+id = "US-AK"
+name = { en = "Alaska" }
+
+[[area]]
+id = "US-AZ"
+name = { en = "Arizona" }
+
+[[area]]
+id = "US-AR"
+name = { en = "Arkansas" }
+
+[[area]]
+id = "US-CA"
+name = { en = "California" }
+
+[[area]]
+id = "US-CO"
+name = { en = "Colorado" }
+
+[[area]]
+id = "US-CT"
+name = { en = "Connecticut" }
+
+[[area]]
+id = "US-DE"
+name = { en = "Delaware" }
+
+[[area]]
+id = "US-DC"
+name = { en = "District of Columbia" }
+
+[[area]]
+id = "US-FL"
+name = { en = "Florida" }
+
+[[area]]
+id = "US-GA"
+name = { en = "Georgia" }
+
+[[area]]
+id = "US-HI"
+name = { en = "Hawaii" }
+
+[[area]]
+id = "US-ID"
+name = { en = "Idaho" }
+
+[[area]]
+id = "US-IL"
+name = { en = "Illinois" }
+
+[[area]]
+id = "US-IN"
+name = { en = "Indiana" }
+
+[[area]]
+id = "US-IA"
+name = { en = "Iowa" }
+
+[[area]]
+id = "US-KS"
+name = { en = "Kansas" }
+
+[[area]]
+id = "US-KY"
+name = { en = "Kentucky" }
+
+[[area]]
+id = "US-LA"
+name = { en = "Louisiana" }
+
+[[area]]
+id = "US-ME"
+name = { en = "Maine" }
+
+[[area]]
+id = "US-MD"
+name = { en = "Maryland" }
+
+[[area]]
+id = "US-MA"
+name = { en = "Massachusetts" }
+
+[[area]]
+id = "US-MI"
+name = { en = "Michigan" }
+
+[[area]]
+id = "US-MN"
+name = { en = "Minnesota" }
+
+[[area]]
+id = "US-MS"
+name = { en = "Mississippi" }
+
+[[area]]
+id = "US-MO"
+name = { en = "Missouri" }
+
+[[area]]
+id = "US-MT"
+name = { en = "Montana" }
+
+[[area]]
+id = "US-NE"
+name = { en = "Nebraska" }
+
+[[area]]
+id = "US-NV"
+name = { en = "Nevada" }
+
+[[area]]
+id = "US-NH"
+name = { en = "New Hampshire" }
+
+[[area]]
+id = "US-NJ"
+name = { en = "New Jersey" }
+
+[[area]]
+id = "US-NM"
+name = { en = "New Mexico" }
+
+[[area]]
+id = "US-NY"
+name = { en = "New York" }
+
+[[area]]
+id = "US-NC"
+name = { en = "North Carolina" }
+
+[[area]]
+id = "US-ND"
+name = { en = "North Dakota" }
+
+[[area]]
+id = "US-OH"
+name = { en = "Ohio" }
+
+[[area]]
+id = "US-OK"
+name = { en = "Oklahoma" }
+
+[[area]]
+id = "US-OR"
+name = { en = "Oregon" }
+
+[[area]]
+id = "US-PA"
+name = { en = "Pennsylvania" }
+
+[[area]]
+id = "US-RI"
+name = { en = "Rhode Island" }
+
+[[area]]
+id = "US-SC"
+name = { en = "South Carolina" }
+
+[[area]]
+id = "US-SD"
+name = { en = "South Dakota" }
+
+[[area]]
+id = "US-TN"
+name = { en = "Tennessee" }
+
+[[area]]
+id = "US-TX"
+name = { en = "Texas" }
+
+[[area]]
+id = "US-UT"
+name = { en = "Utah" }
+
+[[area]]
+id = "US-VT"
+name = { en = "Vermont" }
+
+[[area]]
+id = "US-VA"
+name = { en = "Virginia" }
+
+[[area]]
+id = "US-WA"
+name = { en = "Washington" }
+
+[[area]]
+id = "US-WV"
+name = { en = "West Virginia" }
+
+[[area]]
+id = "US-WI"
+name = { en = "Wisconsin" }
+
+[[area]]
+id = "US-WY"
+name = { en = "Wyoming" }
+
+[[area]]
+id = "US-FL:state-offices"
+group = true
+days_off = ["government"]
+name = { en = "Florida state offices" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[area]]
+id = "US-FL:12033"
+name = { en = "Escambia County" }
+source = "https://www.visitpensacola.com/mardigras"
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year’s Day" }
+
+[[day]]
+id = "mlk_day"
+rule = "3rd mon in jan"
+kind = "public"
+name = { en = "Martin Luther King Jr. Day" }
+
+[[day]]
+id = "washington"
+rule = "3rd mon in feb"
+kind = "public"
+name = { en = "Washington’s Birthday" }
+
+[[day]]
+id = "memorial_day"
+rule = "last mon in may"
+kind = "public"
+name = { en = "Memorial Day" }
+
+[[day]]
+id = "juneteenth"
+rule = "06-19"
+kind = "public"
+name = { en = "Juneteenth National Independence Day" }
+since = 2021-01-01
+
+[[day]]
+id = "independence_day"
+rule = "07-04"
+kind = "public"
+name = { en = "Independence Day" }
+
+[[day]]
+id = "labor_day"
+rule = "1st mon in sep"
+kind = "public"
+name = { en = "Labor Day" }
+
+[[day]]
+id = "columbus_day"
+rule = "2nd mon in oct"
+kind = "public"
+name = { en = "Columbus Day" }
+
+[[day]]
+id = "veterans_day"
+rule = "11-11"
+kind = "public"
+name = { en = "Veterans Day" }
+
+[[day]]
+id = "thanksgiving"
+rule = "4th thu in nov"
+kind = "public"
+name = { en = "Thanksgiving Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+# Florida, section 683.01: the legal holidays that are no federal day.
+[[day]]
+id = "fl_shrove_tuesday"
+rule = "easter -47"
+kind = "observance"
+areas = ["US-FL:12033"]
+name = { en = "Shrove Tuesday (Mardi Gras)" }
+observed = "none"
+source = "https://www.flsenate.gov/Laws/Statutes/2025/683.01"
+
+[[day]]
+id = "fl_mlk_birthday"
+rule = "01-15"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Birthday of Martin Luther King, Jr." }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_robert_e_lee"
+rule = "01-19"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Birthday of Robert E. Lee" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_lincoln"
+rule = "02-12"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Lincoln’s Birthday" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_susan_b_anthony"
+rule = "02-15"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Susan B. Anthony’s Birthday" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_tuskegee_airmen"
+rule = "4th thu in mar"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Tuskegee Airmen Commemoration Day" }
+since = 2024-07-01
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_good_friday"
+rule = "easter -2"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Good Friday" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_pascua_florida"
+rule = "04-02"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Pascua Florida Day" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_confederate_memorial"
+rule = "04-26"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Confederate Memorial Day" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_jefferson_davis"
+rule = "06-03"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Birthday of Jefferson Davis" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_flag_day"
+rule = "06-14"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "Flag Day" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+[[day]]
+id = "fl_general_election"
+rule = "tue >= 11-02; every 2 years since 1990"
+kind = "observance"
+areas = ["US-FL"]
+name = { en = "General Election Day" }
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0683/Sections/0683.01.html"
+
+# Florida, section 110.117: the paid holidays of the state's offices.
+[[day]]
+id = "fl_state_new_year"
+rule = "01-01"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "New Year’s Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_mlk"
+rule = "3rd mon in jan"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Birthday of Martin Luther King, Jr." }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_memorial"
+rule = "last mon in may"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Memorial Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_independence"
+rule = "07-04"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Independence Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_labor"
+rule = "1st mon in sep"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Labor Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_veterans"
+rule = "11-11"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Veterans’ Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_thanksgiving"
+rule = "4th thu in nov"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Thanksgiving Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_friday_after"
+rule = "fl_state_thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Friday after Thanksgiving" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+[[day]]
+id = "fl_state_christmas"
+rule = "12-25"
+kind = "government"
+who = "state"
+areas = ["US-FL:state-offices"]
+name = { en = "Christmas Day" }
+observed = "sat_fri_sun_mon"
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"
+
+# The other states and the District of Columbia, seeded from python-holidays.
+[[day]]
+id = "ak_seward_s_day"
+rule = "last mon in mar"
+kind = "government"
+who = "state"
+areas = ["US-AK"]
+name = { en = "Seward's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ak_alaska_day"
+rule = "10-18"
+kind = "government"
+who = "state"
+areas = ["US-AK"]
+name = { en = "Alaska Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "al_confederate_memorial_day"
+rule = "4th mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-AL"]
+name = { en = "Confederate Memorial Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "al_jefferson_davis_birthday"
+rule = "1st mon in jun"
+kind = "government"
+who = "state"
+areas = ["US-AL"]
+name = { en = "Jefferson Davis Birthday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ca_lincoln_s_birthday"
+rule = "02-12"
+kind = "government"
+who = "state"
+areas = ["US-CA"]
+name = { en = "Lincoln's Birthday" }
+until = 2009-12-31
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ca_cesar_chavez_day"
+rule = "03-31"
+kind = "government"
+who = "state"
+areas = ["US-CA"]
+name = { en = "Cesar Chavez Day" }
+observed = "sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ca_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-CA"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ca_susan_b_anthony_day"
+rule = "02-15"
+kind = "government"
+who = "state"
+areas = ["US-CA"]
+name = { en = "Susan B. Anthony Day" }
+since = 2014-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ca_diwali"
+rule = "table"
+dates = { 2026 = "11-08", 2027 = "10-29", 2028 = "10-17", 2029 = "11-05", 2030 = "10-26", 2031 = "11-14", 2032 = "11-02", 2033 = "10-22", 2034 = "11-10", 2035 = "10-30" }
+kind = "government"
+who = "state"
+areas = ["US-CA"]
+name = { en = "Diwali" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "co_cesar_chavez_day"
+rule = "03-31"
+kind = "government"
+who = "state"
+areas = ["US-CO"]
+name = { en = "Cesar Chavez Day" }
+since = 2001-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "co_frances_xavier_cabrini_day"
+rule = "1st mon in oct"
+kind = "government"
+who = "state"
+areas = ["US-CO"]
+name = { en = "Frances Xavier Cabrini Day" }
+since = 2020-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ct_lincoln_s_birthday"
+rule = "02-12"
+kind = "government"
+who = "state"
+areas = ["US-CT"]
+name = { en = "Lincoln's Birthday" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ct_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-CT"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "dc_inauguration_day"
+rule = "01-20; every 4 years since 1997"
+kind = "government"
+who = "state"
+areas = ["US-DC"]
+name = { en = "Inauguration Day" }
+since = 1997-01-01
+observed = "sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "dc_emancipation_day"
+rule = "04-16"
+kind = "government"
+who = "state"
+areas = ["US-DC"]
+name = { en = "Emancipation Day" }
+since = 2005-01-01
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "de_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-DE"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "de_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-DE"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "de_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-DE"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ga_robert_e_lee_s_birthday"
+rule = "table"
+dates = { 1995 = "11-24", 1996 = "11-29", 1997 = "11-28", 1998 = "11-27", 1999 = "11-26", 2000 = "11-24", 2001 = "11-23", 2002 = "11-29", 2003 = "11-28", 2004 = "11-26", 2005 = "11-25", 2006 = "11-24", 2007 = "11-23", 2008 = "11-28", 2009 = "11-27", 2010 = "11-26", 2011 = "11-25", 2012 = "11-23", 2013 = "11-29", 2014 = "11-28", 2015 = "11-27" }
+kind = "government"
+who = "state"
+areas = ["US-GA"]
+name = { en = "Robert E. Lee's Birthday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ga_confederate_memorial_day"
+rule = "4th mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-GA"]
+name = { en = "Confederate Memorial Day" }
+until = 2015-12-31
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ga_washington_s_birthday"
+rule = "table"
+dates = { 1995 = "12-26", 1996 = "12-24", 1997 = "12-26", 1998 = "12-24", 1999 = "12-23", 2000 = "12-26", 2001 = "12-24", 2002 = "12-24", 2003 = "12-26", 2004 = "12-23", 2005 = "12-23", 2006 = "12-26", 2007 = "12-24", 2008 = "12-26", 2009 = "12-24", 2010 = "12-23", 2011 = "12-23", 2012 = "12-24", 2013 = "12-24", 2014 = "12-26", 2015 = "12-24", 2016 = "12-23", 2017 = "12-26", 2018 = "12-24", 2019 = "12-24", 2020 = "12-24", 2021 = "12-23", 2022 = "12-23", 2023 = "12-26", 2024 = "12-24", 2025 = "12-26", 2026 = "12-24", 2027 = "12-23", 2028 = "12-26", 2029 = "12-24", 2030 = "12-24", 2031 = "12-26", 2032 = "12-23", 2033 = "12-23", 2034 = "12-26", 2035 = "12-24", 2036 = "12-26", 2037 = "12-24", 2038 = "12-23", 2039 = "12-23", 2040 = "12-24", 2041 = "12-24", 2042 = "12-26", 2043 = "12-24", 2044 = "12-23", 2045 = "12-26" }
+kind = "government"
+who = "state"
+areas = ["US-GA"]
+name = { en = "Washington's Birthday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ga_state_holiday_april"
+rule = "4th mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-GA"]
+name = { en = "State Holiday" }
+since = 2016-01-01
+until = 2019-12-31
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ga_state_holiday_spring"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-GA"]
+name = { en = "State Holiday" }
+since = 2020-01-01
+observed = "none"
+source = "https://team.georgia.gov/all-articles/state-georgia-holiday-schedule"
+
+[[day]]
+id = "ga_state_holiday"
+rule = "table"
+dates = { 2016 = "11-25", 2017 = "11-24", 2018 = "11-23", 2019 = "11-29", 2020 = "11-27", 2021 = "11-26", 2022 = "11-25", 2023 = "11-24", 2024 = "11-29", 2025 = "11-28", 2026 = "11-27", 2027 = "11-26", 2028 = "11-24", 2029 = "11-23", 2030 = "11-29", 2031 = "11-28", 2032 = "11-26", 2033 = "11-25", 2034 = "11-24", 2035 = "11-23", 2036 = "11-28", 2037 = "11-27", 2038 = "11-26", 2039 = "11-25", 2040 = "11-23", 2041 = "11-29", 2042 = "11-28", 2043 = "11-27", 2044 = "11-25", 2045 = "11-24" }
+kind = "government"
+who = "state"
+areas = ["US-GA"]
+name = { en = "State Holiday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "hi_prince_jonah_kuhio_kalanianaole_day"
+rule = "03-26"
+kind = "government"
+who = "state"
+areas = ["US-HI"]
+name = { en = "Prince Jonah Kuhio Kalanianaole Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "hi_kamehameha_day"
+rule = "06-11"
+kind = "government"
+who = "state"
+areas = ["US-HI"]
+name = { en = "Kamehameha Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "hi_statehood_day"
+rule = "3rd fri in aug"
+kind = "government"
+who = "state"
+areas = ["US-HI"]
+name = { en = "Statehood Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "hi_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-HI"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ia_lincoln_s_birthday"
+rule = "02-12"
+kind = "government"
+who = "state"
+areas = ["US-IA"]
+name = { en = "Lincoln's Birthday" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "il_lincoln_s_birthday"
+rule = "02-12"
+kind = "government"
+who = "state"
+areas = ["US-IL"]
+name = { en = "Lincoln's Birthday" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "il_casimir_pulaski_day"
+rule = "1st mon in mar"
+kind = "government"
+who = "state"
+areas = ["US-IL"]
+name = { en = "Casimir Pulaski Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "il_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-IL"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "in_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-IN"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "in_washington_s_birthday"
+rule = "table"
+dates = { 1995 = "12-26", 1996 = "12-24", 1997 = "12-26", 1998 = "12-24", 1999 = "12-23", 2000 = "12-26", 2001 = "12-24", 2002 = "12-24", 2003 = "12-26", 2004 = "12-23", 2005 = "12-23", 2006 = "12-26", 2007 = "12-24", 2008 = "12-26", 2009 = "12-24", 2010 = "12-23", 2011 = "12-23", 2012 = "12-24", 2013 = "12-24", 2014 = "12-26", 2015 = "12-24", 2016 = "12-23", 2017 = "12-26", 2018 = "12-24", 2019 = "12-24", 2020 = "12-24", 2021 = "12-23", 2022 = "12-23", 2023 = "12-26", 2024 = "12-24", 2025 = "12-26", 2026 = "12-24", 2027 = "12-23", 2028 = "12-26", 2029 = "12-24", 2030 = "12-24", 2031 = "12-26", 2032 = "12-23", 2033 = "12-23", 2034 = "12-26", 2035 = "12-24", 2036 = "12-26", 2037 = "12-24", 2038 = "12-23", 2039 = "12-23", 2040 = "12-24", 2041 = "12-24", 2042 = "12-26", 2043 = "12-24", 2044 = "12-23", 2045 = "12-26" }
+kind = "government"
+who = "state"
+areas = ["US-IN"]
+name = { en = "Washington's Birthday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "in_primary_election_day"
+rule = "table"
+dates = { 2006 = "05-02", 2008 = "05-06", 2010 = "05-04", 2012 = "05-08", 2014 = "05-06", 2015 = "05-05", 2016 = "05-03", 2017 = "05-02", 2018 = "05-08", 2019 = "05-07", 2020 = "05-05", 2021 = "05-04", 2022 = "05-03", 2023 = "05-02", 2024 = "05-07", 2025 = "05-06", 2026 = "05-05", 2027 = "05-04", 2028 = "05-02", 2029 = "05-08", 2030 = "05-07", 2031 = "05-06", 2032 = "05-04", 2033 = "05-03", 2034 = "05-02", 2035 = "05-08", 2036 = "05-06", 2037 = "05-05", 2038 = "05-04", 2039 = "05-03", 2040 = "05-08", 2041 = "05-07", 2042 = "05-06", 2043 = "05-05", 2044 = "05-03", 2045 = "05-02" }
+kind = "government"
+who = "state"
+areas = ["US-IN"]
+name = { en = "Primary Election Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "in_election_day"
+rule = "table"
+dates = { 2008 = "11-04", 2010 = "11-02", 2012 = "11-06", 2014 = "11-04", 2015 = "11-03", 2016 = "11-08", 2017 = "11-07", 2018 = "11-06", 2019 = "11-05", 2020 = "11-03", 2021 = "11-02", 2022 = "11-08", 2023 = "11-07", 2024 = "11-05", 2025 = "11-04", 2026 = "11-03", 2027 = "11-02", 2028 = "11-07", 2029 = "11-06", 2030 = "11-05", 2031 = "11-04", 2032 = "11-02", 2033 = "11-08", 2034 = "11-07", 2035 = "11-06", 2036 = "11-04", 2037 = "11-03", 2038 = "11-02", 2039 = "11-08", 2040 = "11-06", 2041 = "11-05", 2042 = "11-04", 2043 = "11-03", 2044 = "11-08", 2045 = "11-07" }
+kind = "government"
+who = "state"
+areas = ["US-IN"]
+name = { en = "Election Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "in_lincoln_s_birthday"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-IN"]
+name = { en = "Lincoln's Birthday" }
+since = 2010-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ks_christmas_eve"
+rule = "table"
+dates = { 2018 = "12-24", 2020 = "12-24", 2026 = "12-24" }
+kind = "government"
+who = "state"
+areas = ["US-KS"]
+name = { en = "Christmas Eve" }
+observed = "none"
+source = "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees"
+
+[[day]]
+id = "ky_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-KY"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ky_new_year_s_eve"
+rule = "12-31"
+kind = "government"
+who = "state"
+areas = ["US-KY"]
+name = { en = "New Year's Eve" }
+since = 2013-01-01
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "la_mardi_gras"
+rule = "easter -47"
+kind = "government"
+who = "state"
+areas = ["US-LA"]
+name = { en = "Mardi Gras" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "la_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-LA"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "la_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-LA"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ma_patriots_day"
+rule = "3rd mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-MA"]
+name = { en = "Patriots' Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "md_inauguration_day"
+rule = "01-20; every 4 years since 1997"
+kind = "government"
+who = "state"
+areas = ["US-MD"]
+name = { en = "Inauguration Day" }
+since = 1997-01-01
+observed = "sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "md_american_indian_heritage_day"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-MD"]
+name = { en = "American Indian Heritage Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "me_patriots_day"
+rule = "3rd mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-ME"]
+name = { en = "Patriots' Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "mi_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-MI"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "mi_christmas_eve"
+rule = "12-24; if fri,sat then -1; if sun then -2"
+kind = "government"
+who = "state"
+areas = ["US-MI"]
+name = { en = "Christmas Eve" }
+since = 2013-01-01
+observed = "none"
+source = "https://www.michigan.gov/-/media/Project/Websites/mdcs/REGS/Reg508.pdf"
+
+[[day]]
+id = "mi_new_year_s_eve"
+rule = "12-31; if fri,sat then -1; if sun then -2"
+kind = "government"
+who = "state"
+areas = ["US-MI"]
+name = { en = "New Year's Eve" }
+since = 2013-01-01
+observed = "none"
+source = "https://www.michigan.gov/-/media/Project/Websites/mdcs/REGS/Reg508.pdf"
+
+[[day]]
+id = "mi_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-MI"]
+name = { en = "Day After Thanksgiving" }
+since = 2017-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "mo_truman_day"
+rule = "05-08"
+kind = "government"
+who = "state"
+areas = ["US-MO"]
+name = { en = "Truman Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ms_confederate_memorial_day"
+rule = "last mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-MS"]
+name = { en = "Confederate Memorial Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "mt_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-MT"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nc_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-NC"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nc_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-NC"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nc_christmas_eve"
+rule = "12-24; if fri,sat then -1; if sun then -2"
+dates = { 2017 = "12-27", 2023 = "12-27" }
+kind = "government"
+who = "state"
+areas = ["US-NC"]
+name = { en = "Christmas holiday" }
+since = 2013-01-01
+observed = "none"
+source = "https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays"
+
+[[day]]
+id = "nc_day_after_christmas"
+rule = "12-26; if sun,mon then +1; if sat then +2"
+kind = "government"
+who = "state"
+areas = ["US-NC"]
+name = { en = "Christmas holiday" }
+since = 2013-01-01
+observed = "none"
+source = "https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays"
+
+[[day]]
+id = "ne_arbor_day"
+rule = "last fri in apr"
+kind = "government"
+who = "state"
+areas = ["US-NE"]
+name = { en = "Arbor Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nh_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-NH"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nh_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-NH"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nj_lincoln_s_birthday"
+rule = "02-12"
+kind = "government"
+who = "state"
+areas = ["US-NJ"]
+name = { en = "Lincoln's Birthday" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nj_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-NJ"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nj_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-NJ"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nm_presidents_day"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-NM"]
+name = { en = "Presidents' Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nv_nevada_day"
+rule = "table"
+dates = { 1995 = "10-31", 1996 = "10-31", 1997 = "10-31", 1998 = "10-31", 1999 = "10-31", 2000 = "10-27", 2001 = "10-26", 2002 = "10-25", 2003 = "10-31", 2004 = "10-29", 2005 = "10-28", 2006 = "10-27", 2007 = "10-26", 2008 = "10-31", 2009 = "10-30", 2010 = "10-29", 2011 = "10-28", 2012 = "10-26", 2013 = "10-25", 2014 = "10-31", 2015 = "10-30", 2016 = "10-28", 2017 = "10-27", 2018 = "10-26", 2019 = "10-25", 2020 = "10-30", 2021 = "10-29", 2022 = "10-28", 2023 = "10-27", 2024 = "10-25", 2025 = "10-31", 2026 = "10-30", 2027 = "10-29", 2028 = "10-27", 2029 = "10-26", 2030 = "10-25", 2031 = "10-31", 2032 = "10-29", 2033 = "10-28", 2034 = "10-27", 2035 = "10-26", 2036 = "10-31", 2037 = "10-30", 2038 = "10-29", 2039 = "10-28", 2040 = "10-26", 2041 = "10-25", 2042 = "10-31", 2043 = "10-30", 2044 = "10-28", 2045 = "10-27" }
+kind = "government"
+who = "state"
+areas = ["US-NV"]
+name = { en = "Nevada Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "nv_family_day"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-NV"]
+name = { en = "Family Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ny_lincoln_s_birthday"
+rule = "02-12"
+kind = "government"
+who = "state"
+areas = ["US-NY"]
+name = { en = "Lincoln's Birthday" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ny_susan_b_anthony_day"
+rule = "02-15"
+kind = "government"
+who = "state"
+areas = ["US-NY"]
+name = { en = "Susan B. Anthony Day" }
+since = 2004-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ny_election_day"
+rule = "table"
+dates = { 2008 = "11-04", 2010 = "11-02", 2012 = "11-06", 2014 = "11-04", 2015 = "11-03", 2016 = "11-08", 2017 = "11-07", 2018 = "11-06", 2019 = "11-05", 2020 = "11-03", 2021 = "11-02", 2022 = "11-08", 2023 = "11-07", 2024 = "11-05", 2025 = "11-04", 2026 = "11-03", 2027 = "11-02", 2028 = "11-07", 2029 = "11-06", 2030 = "11-05", 2031 = "11-04", 2032 = "11-02", 2033 = "11-08", 2034 = "11-07", 2035 = "11-06", 2036 = "11-04", 2037 = "11-03", 2038 = "11-02", 2039 = "11-08", 2040 = "11-06", 2041 = "11-05", 2042 = "11-04", 2043 = "11-03", 2044 = "11-08", 2045 = "11-07" }
+kind = "government"
+who = "state"
+areas = ["US-NY"]
+name = { en = "Election Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ok_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-OK"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "pa_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-PA"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ri_victory_day"
+rule = "2nd mon in aug"
+kind = "government"
+who = "state"
+areas = ["US-RI"]
+name = { en = "Victory Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "sc_confederate_memorial_day"
+rule = "4th mon in apr"
+kind = "government"
+who = "state"
+areas = ["US-SC"]
+name = { en = "Confederate Memorial Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tn_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-TN"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_confederate_memorial_day"
+rule = "01-19"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Confederate Memorial Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_texas_independence_day"
+rule = "03-02"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Texas Independence Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_good_friday"
+rule = "easter -2"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_san_jacinto_day"
+rule = "04-21"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "San Jacinto Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_emancipation_day_in_texas"
+rule = "06-19"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Emancipation Day In Texas" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_lyndon_baines_johnson_day"
+rule = "08-27"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Lyndon Baines Johnson Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_friday_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Friday After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_christmas_eve"
+rule = "12-24"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Christmas Eve" }
+observed = "none"
+source = "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.662.htm#662.005"
+
+[[day]]
+id = "tx_day_after_christmas"
+rule = "12-26"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Day After Christmas" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "tx_cesar_chavez_day"
+rule = "03-31"
+kind = "government"
+who = "state"
+areas = ["US-TX"]
+name = { en = "Cesar Chavez Day" }
+since = 2000-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "ut_pioneer_day"
+rule = "07-24"
+kind = "government"
+who = "state"
+areas = ["US-UT"]
+name = { en = "Pioneer Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "va_lee_jackson_day"
+rule = "table"
+dates = { 1995 = "01-16", 1996 = "01-15", 1997 = "01-20", 1998 = "01-19", 1999 = "01-18", 2000 = "01-14", 2001 = "01-12", 2002 = "01-18", 2003 = "01-17", 2004 = "01-16", 2005 = "01-14", 2006 = "01-13", 2007 = "01-12", 2008 = "01-18", 2009 = "01-16", 2010 = "01-15", 2011 = "01-14", 2012 = "01-13", 2013 = "01-18", 2014 = "01-17", 2015 = "01-16", 2016 = "01-15", 2017 = "01-13", 2018 = "01-12", 2019 = "01-18", 2020 = "01-17" }
+kind = "government"
+who = "state"
+areas = ["US-VA"]
+name = { en = "Lee Jackson Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "va_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-VA"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "va_inauguration_day"
+rule = "01-20; every 4 years since 1997"
+kind = "government"
+who = "state"
+areas = ["US-VA"]
+name = { en = "Inauguration Day" }
+since = 1997-01-01
+observed = "sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "va_election_day"
+rule = "tue >= 11-02"
+kind = "government"
+who = "state"
+areas = ["US-VA"]
+name = { en = "Election Day" }
+since = 2020-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "vt_town_meeting_day"
+rule = "1st tue in mar"
+kind = "government"
+who = "state"
+areas = ["US-VT"]
+name = { en = "Town Meeting Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "vt_bennington_battle_day"
+rule = "08-16"
+kind = "government"
+who = "state"
+areas = ["US-VT"]
+name = { en = "Bennington Battle Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "wa_native_american_heritage_day"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-WA"]
+name = { en = "Native American Heritage Day" }
+since = 2014-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "wi_susan_b_anthony_day"
+rule = "02-15"
+kind = "government"
+who = "state"
+areas = ["US-WI"]
+name = { en = "Susan B. Anthony Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "wi_christmas_eve"
+rule = "12-24"
+kind = "government"
+who = "state"
+areas = ["US-WI"]
+name = { en = "Christmas Eve" }
+since = 2012-01-01
+observed = "none"
+source = "https://docs.legis.wisconsin.gov/statutes/statutes/230/ii/35/4"
+
+[[day]]
+id = "wi_new_year_s_eve"
+rule = "12-31"
+kind = "government"
+who = "state"
+areas = ["US-WI"]
+name = { en = "New Year's Eve" }
+since = 2012-01-01
+observed = "none"
+source = "https://docs.legis.wisconsin.gov/statutes/statutes/230/ii/35/4"
+
+[[day]]
+id = "wv_west_virginia_day"
+rule = "06-20"
+kind = "government"
+who = "state"
+areas = ["US-WV"]
+name = { en = "West Virginia Day" }
+observed = "sat_fri_sun_mon"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "wv_day_after_thanksgiving"
+rule = "thanksgiving +1"
+kind = "government"
+who = "state"
+areas = ["US-WV"]
+name = { en = "Day After Thanksgiving" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "wv_election_day"
+rule = "tue >= 11-02; every 2 years since 2008"
+kind = "government"
+who = "state"
+areas = ["US-WV"]
+name = { en = "Election Day" }
+since = 2008-01-01
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "groundhog_day"
+rule = "02-02"
+kind = "observance"
+name = { en = "Groundhog Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "valentines_day"
+rule = "02-14"
+kind = "observance"
+name = { en = "Valentine's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "st_patricks_day"
+rule = "03-17"
+kind = "observance"
+name = { en = "Saint Patrick's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "observance"
+except = ["US-CT", "US-DE", "US-FL", "US-IN", "US-KY", "US-LA", "US-NC", "US-NJ", "US-TN", "US-TX"]
+name = { en = "Good Friday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "observance"
+name = { en = "Easter Sunday" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { en = "Mother's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "fathers_day"
+rule = "3rd sun in jun"
+kind = "observance"
+name = { en = "Father's Day" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "halloween"
+rule = "10-31"
+kind = "observance"
+name = { en = "Halloween" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "election_day"
+rule = "tue >= 11-02; every 4 years since 2000"
+kind = "observance"
+name = { en = "Election Day (president)" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "christmas_eve"
+rule = "12-24"
+kind = "observance"
+name = { en = "Christmas Eve" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "new_years_eve"
+rule = "12-31"
+kind = "observance"
+name = { en = "New Year's Eve" }
+observed = "none"
+source = "https://en.wikipedia.org/wiki/Public_holidays_in_the_United_States"
+
+[[day]]
+id = "federal_christmas_eve"
+rule = "table"
+dates = { 2001 = "12-24", 2007 = "12-24", 2012 = "12-24", 2018 = "12-24", 2019 = "12-24", 2020 = "12-24", 2024 = "12-24", 2025 = "12-24", 2026 = "12-24" }
+kind = "government"
+who = "federal"
+except = ["US-FL:state-offices"]
+name = { en = "Christmas Eve (federal offices closed)" }
+observed = "none"
+source = "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+
+[[day]]
+id = "federal_christmas_eve_half"
+rule = "table"
+dates = { 2002 = "12-24", 2009 = "12-24", 2015 = "12-24" }
+kind = "government"
+who = "federal"
+part = { from = "12:00" }
+except = ["US-FL:state-offices"]
+name = { en = "Christmas Eve (federal offices close early)" }
+observed = "none"
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[day]]
+id = "federal_day_after_christmas"
+rule = "table"
+dates = { 2003 = "12-26", 2008 = "12-26", 2014 = "12-26", 2025 = "12-26" }
+kind = "government"
+who = "federal"
+except = ["US-FL:state-offices"]
+name = { en = "Day After Christmas (federal offices closed)" }
+observed = "none"
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[day]]
+id = "mourning_reagan"
+rule = "table"
+dates = { 2004 = "06-11" }
+kind = "government"
+who = "federal"
+except = ["US-FL:state-offices"]
+name = { en = "National Day of Mourning for former President Ronald Reagan" }
+observed = "none"
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[day]]
+id = "mourning_ford"
+rule = "table"
+dates = { 2007 = "01-02" }
+kind = "government"
+who = "federal"
+except = ["US-FL:state-offices"]
+name = { en = "National Day of Mourning for former President Gerald R. Ford" }
+observed = "none"
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[day]]
+id = "mourning_bush"
+rule = "table"
+dates = { 2018 = "12-05" }
+kind = "government"
+who = "federal"
+except = ["US-FL:state-offices"]
+name = { en = "National Day of Mourning for former President George H. W. Bush" }
+observed = "none"
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[day]]
+id = "mourning_carter"
+rule = "table"
+dates = { 2025 = "01-09" }
+kind = "government"
+who = "federal"
+except = ["US-FL:state-offices"]
+name = { en = "National Day of Mourning for former President Jimmy Carter" }
+observed = "none"
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+# Test vectors: OPM's federal holidays of 2026 and 2027 (Independence Day 2026,
+# Christmas 2027 and New Year's Day 2028 observed on the Friday before), and
+# the Florida state offices' days of 2026 (section 110.117).
+[[test]]
+area = "US"
+year = 2026
+off = ["01-01", "01-19", "02-16", "05-25", "06-19", "07-03", "09-07", "10-12", "11-11", "11-26", "12-25"]
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[test]]
+area = "US"
+year = 2027
+off = ["01-01", "01-18", "02-15", "05-31", "06-18", "07-05", "09-06", "10-11", "11-11", "11-25", "12-24", "12-31"]
+source = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+
+[[test]]
+area = "US-FL:state-offices"
+year = 2026
+off = ["01-01", "01-19", "05-25", "07-03", "09-07", "11-11", "11-26", "11-27", "12-25"]
+source = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html"

@@ -1,0 +1,50 @@
+/* The lines of a row's "More" (menu.tsx). */
+.menu {
+  display: grid;
+  max-block-size: 60dvh;
+  overflow-y: auto;
+  padding: var(--s-1);
+}
+.menu-line {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-block-size: var(--tap);
+  padding: var(--s-1) var(--s-3);
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-md);
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+.menu-line > svg {
+  flex: none;
+  color: var(--text-3);
+}
+.menu-text {
+  flex: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.menu-line:hover,
+.menu-line:focus-visible {
+  background: var(--accent-soft);
+}
+.menu-line:focus-visible {
+  outline-offset: -2px;
+}
+.menu-line.is-on,
+.menu-line.is-on > svg {
+  color: var(--accent-text);
+}
+.menu-line[aria-disabled='true'] {
+  color: var(--text-3);
+  cursor: default;
+}
+.menu-line[aria-disabled='true']:hover {
+  background: none;
+}

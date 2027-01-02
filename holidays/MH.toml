@@ -1,0 +1,145 @@
+# The holidays of Marshall Islands, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20240722022301/http://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/PublicHolidaysAct1988_1.pdf
+# - https://web.archive.org/web/20250826051106/http://rmiparliament.org/cms/library/public-laws-by-years/22-2003.html?download=219:p-l-2003-99-public-holidays-march-1st-amendment-act-2003&start=20
+# - https://web.archive.org/web/20250826045904/https://www.rmiparliament.org/cms/images/LEGISLATION/PHOCA/P.L._2015/P.L.%202015-38%20Public%20Holiday%20Amendment%20Act%202015.pdf
+# - https://web.archive.org/web/20250826051925/http://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_2.pdf
+# - https://web.archive.org/web/20240613114250/https://rmiparliament.org/cms/component/content/article/14-pressrelease/49-important-public-holidays.html?Itemid=101
+# - https://web.archive.org/web/20230528174331/http://www.rmiembassyus.org/country-profile
+# - https://en.wikipedia.org/wiki/Elections_in_the_Marshall_Islands
+# - https://web.archive.org/web/20240421213436/https://www.pscrmi.net/_files/ugd/8c401f_ac2373f837334b19b6033c93867fb467.pdf
+# - http://archive.today/2026.03.18-032824/https://www.pomoculture.org/2020/06/25/how-natives-drink-bravo-shots-for-example-mourning-and-nuclear-kitsch/
+# - https://web.archive.org/web/20241114230942/https://www.pscrmi.net/_files/ugd/8c401f_048d743d0fd742df980a09fce125c8fa.pdf
+# - https://web.archive.org/web/20241115013042/https://www.pscrmi.net/_files/ugd/8c401f_c1448f1df14a4244bb6391179aa85e5c.pdf
+# - https://web.archive.org/web/20241115012706/https://www.pscrmi.net/_files/ugd/8c401f_39a1a9974cf54827b2017acc73a5018d.pdf
+# - https://web.archive.org/web/20260208042153/https://www.pscrmi.net/rmi-holiday-memos
+
+format = 1
+country = "MH"
+updated = 2026-12-30
+languages = ["en"]
+source = "https://web.archive.org/web/20240722022301/http://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/PublicHolidaysAct1988_1.pdf"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "MH"
+name = { en = "Marshall Islands" }
+since = 1989-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { en = "New Year's Day" }
+
+[[day]]
+id = "nuclear_victims_remembrance_day"
+rule = "03-01"
+dates = { 2004 = false, 2005 = false }
+kind = "public"
+name = { en = "Nuclear Victims Remembrance Day" }
+since = 1996-01-01
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { en = "Good Friday" }
+
+[[day]]
+id = "constitution_day_holiday"
+rule = "04-30; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "Constitution Day Holiday" }
+since = 2010-01-01
+
+[[day]]
+id = "constitution_day"
+rule = "05-01"
+kind = "public"
+name = { en = "Constitution Day" }
+since = 2006-01-01
+
+[[day]]
+id = "fishermans_day"
+rule = "1st fri in jul"
+kind = "public"
+name = { en = "Fisherman's Day" }
+since = 1996-01-01
+
+[[day]]
+id = "dri_jerbal_day"
+rule = "1st fri in sep"
+kind = "public"
+name = { en = "Dri-jerbal Day" }
+since = 1996-01-01
+
+[[day]]
+id = "manit_day"
+rule = "last fri in sep"
+kind = "public"
+name = { en = "Manit Day" }
+since = 1996-01-01
+
+[[day]]
+id = "general_election_day"
+rule = "mon >= 11-15; every 4 years since 2015"
+kind = "public"
+name = { en = "General Election Day" }
+
+[[day]]
+id = "presidents_day"
+rule = "11-17"
+kind = "public"
+name = { en = "President's Day" }
+
+[[day]]
+id = "gospel_day"
+rule = "1st fri in dec"
+kind = "public"
+name = { en = "Gospel Day" }
+
+[[day]]
+id = "christmas_day_holiday"
+rule = "12-26; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { en = "Christmas Day Holiday" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { en = "Christmas Day" }
+
+[[day]]
+id = "new_years_day_holiday"
+rule = "12-31; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "New Year's Day Holiday" }
+since = 1993-01-01
+
+[[day]]
+id = "memorial_day_and_nuclear_survivors_remembran"
+rule = "table"
+dates = { 2004 = "03-01", 2005 = "03-01" }
+kind = "public"
+name = { en = "Memorial Day and Nuclear Survivors Remembrance Day" }
+
+[[day]]
+id = "nuclear_victims_remembrance_day_holiday"
+rule = "03-02; if tue,wed,thu,fri,sat then none; if sun then -2"
+kind = "public"
+name = { en = "Nuclear Victims Remembrance Day Holiday" }
+since = 1997-01-01
+
+[[day]]
+id = "presidents_day_holiday"
+rule = "11-16; if sun,mon,tue,wed,thu then none; if sat then +2"
+kind = "public"
+name = { en = "President's Day Holiday" }

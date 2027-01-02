@@ -1,0 +1,319 @@
+[
+  { "at": "setup", "do": [
+    { "method": "PATCH", "path": "/people/{eva}", "body": { "colour": "pink", "kids_name": "Mum" } },
+    { "method": "PUT", "path": "/people/{eva}/picture", "file": "pictures/people/eva.webp" },
+    {
+      "method": "PATCH",
+      "path": "/people/groups/g_young_ones",
+      "body": { "rights": { "home": "none", "places": { "p_home": "control", "{cabin}": "see" }, "devices": { "sim:cb_camera": "control" }, "protected_kinds": false } }
+    },
+    {
+      "method": "PATCH",
+      "path": "/people/groups/g_inner_circle",
+      "body": {
+        "rights": {
+          "home": "none",
+          "places": { "{living_room}": "control", "{kitchen}": "control", "{childrens_room}": "control" },
+          "devices": { "sim:front_door_lock": "control", "sim:hall_lamp": "control" },
+          "protected_kinds": true
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/people/groups",
+      "body": {
+        "name": "Cleaners",
+        "parent": "g_guests",
+        "role": "visitor",
+        "rights": {
+          "home": "none",
+          "places": { "{kitchen}": "control" },
+          "devices": {
+            "sim:robot_vacuum": "control",
+            "sim:living_ceiling": "control",
+            "sim:guest_lamp": "control",
+            "sim:landing_lamp": "control",
+            "sim:bathroom_lamp": "control",
+            "sim:laundry_lamp": "control",
+            "sim:hall_lamp": "control",
+            "sim:front_door_lock": "see",
+            "sim:front_door": "see",
+            "sim:alarm": "see",
+            "sim:hall_motion": "see",
+            "sim:hall_smoke": "see"
+          },
+          "protected_kinds": false,
+          "valid": { "weekly": [{ "days": ["thu"], "from": "09:00", "to": "12:00" }] }
+        }
+      },
+      "keep": "cleaners"
+    },
+    {
+      "method": "POST",
+      "path": "/people",
+      "body": { "name": "Mark", "user": "mark", "password": "@secret", "groups": ["g_hosts"], "colour": "blue" },
+      "keep": "mark"
+    },
+    {
+      "method": "POST",
+      "path": "/people",
+      "body": { "name": "Mia", "user": "mia", "password": "@secret", "groups": ["g_young_ones"], "colour": "amber" },
+      "keep": "mia"
+    },
+    {
+      "method": "POST",
+      "path": "/people",
+      "body": { "name": "Leo", "user": "leo", "password": "@secret", "groups": ["g_young_ones"], "colour": "green" },
+      "keep": "leo"
+    },
+    {
+      "method": "POST",
+      "path": "/people",
+      "body": {
+        "name": "Vera",
+        "user": "vera",
+        "password": "@secret",
+        "groups": ["g_inner_circle"],
+        "colour": "violet",
+        "rights": { "home": "none", "places": { "{grandma}": "configure", "{cabin}": "see" }, "devices": { "sim:cb_camera": "control" }, "protected_kinds": true }
+      },
+      "keep": "vera"
+    },
+    {
+      "method": "POST",
+      "path": "/people",
+      "body": { "name": "Tom", "user": "tom", "password": "@secret", "groups": ["{cleaners}"], "colour": "slate" },
+      "keep": "tom"
+    },
+    { "method": "PATCH", "path": "/people/{mark}", "body": { "kids_name": "Dad" } },
+    { "method": "PATCH", "path": "/people/{vera}", "body": { "kids_name": "Grandma" } },
+    { "method": "PUT", "path": "/people/{mark}/picture", "file": "pictures/people/mark.webp" },
+    { "method": "PUT", "path": "/people/{mia}/picture", "file": "pictures/people/mia.webp" },
+    { "method": "PUT", "path": "/people/{leo}/picture", "file": "pictures/people/leo.webp" },
+    { "method": "PUT", "path": "/people/{vera}/picture", "file": "pictures/people/vera.webp" },
+    { "method": "PUT", "path": "/people/{tom}/picture", "file": "pictures/people/tom.webp" }
+  ] },
+  { "at": "setup", "do": [
+    {
+      "method": "PUT",
+      "path": "/zones",
+      "body": {
+        "home_radius": 80,
+        "zones": [
+          { "name": "School", "icon": "school", "latitude": 51.5153, "longitude": -0.1322, "radius": 150 },
+          { "name": "Work", "icon": "work", "latitude": 51.5152, "longitude": -0.1738, "radius": 200 },
+          { "name": "Pool", "icon": "star", "latitude": 51.504, "longitude": -0.143, "radius": 120 },
+          { "name": "Football pitch", "icon": "users", "latitude": 51.5245, "longitude": -0.1475, "radius": 150 },
+          { "name": "Grandma's flat", "icon": "heart", "latitude": 51.5163, "longitude": -0.1167, "radius": 100 },
+          { "name": "Studio", "icon": "work", "latitude": 51.5118, "longitude": -0.1373, "radius": 100 }
+        ]
+      },
+      "keep": "zones"
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{eva}/presence",
+      "body": { "role": "resident", "tracking": true, "share": "household", "sources": [{ "device": "sim:eva_phone", "part": "main" }], "leave_delay": "PT2M" }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{mark}/presence",
+      "body": {
+        "role": "resident",
+        "tracking": true,
+        "share": "household",
+        "sources": [{ "device": "sim:mark_phone", "part": "main" }],
+        "leave_delay": "PT2M"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{mia}/presence",
+      "body": {
+        "role": "resident",
+        "tracking": true,
+        "share": "household",
+        "sources": [{ "device": "sim:mia_watch", "part": "main" }, { "device": "sim:mia_tag", "part": "main" }],
+        "leave_delay": "PT2M"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{leo}/presence",
+      "body": {
+        "role": "resident",
+        "tracking": true,
+        "share": "household",
+        "sources": [{ "device": "sim:leo_watch", "part": "main" }, { "device": "sim:leo_tag", "part": "main" }],
+        "leave_delay": "PT2M"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{vera}/presence",
+      "body": { "role": "visitor", "tracking": true, "share": "administrators", "sources": [], "leave_delay": "PT2M" }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{tom}/presence",
+      "body": { "role": "visitor", "tracking": false, "share": "administrators", "sources": [], "leave_delay": "PT2M" }
+    }
+  ] },
+  { "at": "setup", "home": "grandma", "do": [
+    {
+      "method": "PUT",
+      "path": "/people/{vera}/presence",
+      "body": { "role": "resident", "tracking": true, "share": "household", "sources": [], "leave_delay": "PT2M" }
+    },
+    { "method": "PATCH", "path": "/people/{vera}", "body": { "home": true } }
+  ] },
+  { "at": "setup", "do": [
+    {
+      "method": "PUT",
+      "path": "/people/{mia}/wishes",
+      "body": {
+        "wishes": [
+          { "icon": "🐴", "text": "Riding lesson" },
+          { "icon": "🍕", "text": "Pizza night" },
+          { "icon": "🏊", "text": "Swimming with Dad" },
+          { "icon": "📚", "text": "Library trip" }
+        ]
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/people/{leo}/wishes",
+      "body": {
+        "wishes": [
+          { "icon": "🦖", "text": "Dinosaur museum" },
+          { "icon": "⚽", "text": "Football with Dad" },
+          { "icon": "🎬", "text": "Film night" },
+          { "icon": "🛝", "text": "Playground" }
+        ]
+      }
+    }
+  ] },
+  { "at": "setup", "do": [
+    { "method": "POST", "path": "/calendars", "body": { "name": "Family", "place": "{living_room}", "colour": "teal" }, "keep": "cal_family" },
+    {
+      "method": "POST",
+      "path": "/calendars",
+      "body": { "name": "School and clubs", "place": "{childrens_room}", "colour": "indigo", "people": ["{mia}", "{leo}"] },
+      "keep": "cal_school"
+    },
+    { "method": "POST", "path": "/calendars", "body": { "name": "Bins", "place": "{garage}", "colour": "olive" }, "keep": "cal_bins" },
+    { "method": "POST", "path": "/calendars", "body": { "name": "Birthdays", "place": "{living_room}", "colour": "red" }, "keep": "cal_birthdays" },
+    { "method": "POST", "path": "/calendars", "body": { "name": "Cabin", "place": "{living_room}", "colour": "brown" }, "keep": "cal_cabin" },
+    { "method": "POST", "path": "/calendars", "body": { "name": "Eva", "place": "{office}", "colour": "pink", "owner": "{eva}" }, "keep": "cal_eva" },
+    {
+      "method": "PATCH",
+      "path": "/calendars/{cal_eva}",
+      "body": { "levels": { "others": "hidden", "groups": { "g_hosts": "full", "g_young_ones": "busy", "g_inner_circle": "busy" } } }
+    },
+    { "method": "POST", "path": "/lists", "body": { "name": "Shopping", "kind": "shopping", "place": "{kitchen}" }, "keep": "shopping" },
+    { "method": "POST", "path": "/lists", "body": { "name": "To do", "kind": "todo", "place": "{office}" }, "keep": "todo" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Chores", "kind": "chores", "place": "{landing}" }, "keep": "chores" },
+    { "method": "POST", "path": "/lists", "body": { "name": "House", "kind": "todo", "place": "{office}" }, "keep": "house" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Packing for the cabin", "kind": "todo", "place": "{bedroom}" }, "keep": "packing" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Films to watch", "kind": "todo", "place": "{living_room}" }, "keep": "films" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Leo's birthday", "kind": "todo", "place": "{living_room}" }, "keep": "party" },
+    { "method": "POST", "path": "/lists", "body": { "name": "With Grandma", "kind": "todo", "place": "{living_room}" }, "keep": "with_grandma" },
+    { "method": "PATCH", "path": "/lists/{todo}", "body": { "default": true } }
+  ] },
+  { "at": "setup", "as": "mark", "do": [
+    { "method": "POST", "path": "/calendars", "body": { "name": "Mark", "place": "{office}", "colour": "blue", "owner": "{mark}" }, "keep": "cal_mark" },
+    {
+      "method": "PATCH",
+      "path": "/calendars/{cal_mark}",
+      "body": { "levels": { "others": "hidden", "groups": { "g_hosts": "full", "g_young_ones": "busy", "g_inner_circle": "busy" } } }
+    }
+  ] },
+  { "at": "setup", "home": "grandma", "do": [
+    { "method": "POST", "path": "/calendars", "body": { "name": "Vera", "place": "{grandma}", "colour": "violet" }, "keep": "cal_grandma" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Shopping", "kind": "shopping", "place": "{grandma}" }, "keep": "grandma_shopping" }
+  ] },
+  { "at": "setup", "home": "cabin", "do": [
+    { "method": "POST", "path": "/calendars", "body": { "name": "Stays", "place": "{cabin}", "colour": "brown" }, "keep": "cal_cabin_stays" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Jobs at the cabin", "kind": "todo", "place": "{cabin}" }, "keep": "cabin_jobs" }
+  ] },
+  { "at": "setup", "home": "studio", "do": [
+    { "method": "POST", "path": "/calendars", "body": { "name": "Meeting room", "place": "{studio}", "colour": "blue" }, "keep": "cal_studio" },
+    { "method": "POST", "path": "/lists", "body": { "name": "Supplies", "kind": "shopping", "place": "{studio}" }, "keep": "studio_supplies" }
+  ] },
+  { "at": "setup", "do": [
+    { "method": "PUT", "path": "/chat", "body": { "on": true, "keep": { "messages": 365, "people_pictures": 365, "home_pictures": 120 } } },
+    { "method": "GET", "path": "/chat/conversations", "keep": "family", "pick": { "kind": "home" } },
+    {
+      "method": "POST",
+      "path": "/chat/conversations",
+      "body": { "kind": "direct", "client_id": "@key", "members": [{ "kind": "person", "id": "{mark}" }] },
+      "keep": "eva_mark"
+    },
+    {
+      "method": "POST",
+      "path": "/chat/conversations",
+      "body": { "kind": "direct", "client_id": "@key", "members": [{ "kind": "person", "id": "{vera}" }] },
+      "keep": "eva_vera"
+    },
+    {
+      "method": "POST",
+      "path": "/chat/conversations",
+      "body": { "kind": "direct", "client_id": "@key", "members": [{ "kind": "person", "id": "{tom}" }] },
+      "keep": "eva_tom"
+    },
+    {
+      "method": "POST",
+      "path": "/chat/conversations",
+      "body": {
+        "kind": "group",
+        "client_id": "@key",
+        "name": "Ask the home",
+        "members": [{ "kind": "person", "id": "{mark}" }, { "kind": "person", "id": "{mia}" }]
+      },
+      "keep": "ask"
+    },
+    { "method": "POST", "path": "/chat/conversations/{ask}/members", "body": { "members": [{ "kind": "home" }] } },
+    { "method": "PATCH", "path": "/chat/conversations/{ask}", "body": { "home_hears": "everything" } },
+    {
+      "method": "POST",
+      "path": "/chat/conversations",
+      "body": {
+        "kind": "group",
+        "client_id": "@key",
+        "name": "Cabin",
+        "members": [{ "kind": "person", "id": "{mark}" }, { "kind": "person", "id": "{vera}" }]
+      },
+      "keep": "cabin_chat"
+    }
+  ] },
+  { "at": "setup", "as": "mia", "do": [
+    {
+      "method": "POST",
+      "path": "/chat/conversations",
+      "body": { "kind": "direct", "client_id": "@key", "members": [{ "kind": "person", "id": "{vera}" }] },
+      "keep": "mia_vera"
+    }
+  ] },
+  { "at": "setup", "do": [
+    {
+      "method": "PUT",
+      "path": "/calendar/view",
+      "body": {
+        "format": 1,
+        "sets": [
+          { "id": "family", "name": "Family", "calendars": [] },
+          { "id": "kids", "name": "Children", "calendars": ["{cal_school}"], "people": ["{mia}", "{leo}"] },
+          { "id": "me", "name": "Me", "calendars": ["{cal_eva}"], "people": ["{eva}"] },
+          { "id": "cabin", "name": "Cabin", "calendars": ["{cal_cabin}"] }
+        ],
+        "settings": {
+          "default_view": { "desktop": "week", "tablet": "week", "phone": "upcoming" },
+          "working_hours": { "from": "08:30", "to": "16:30", "days": ["mon", "tue", "wed", "thu", "fri"] },
+          "event_minutes": 60,
+          "calendar": "{cal_family}"
+        }
+      }
+    }
+  ] }
+]

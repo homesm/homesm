@@ -1,0 +1,6 @@
+{
+  "type": "goaway",
+  "reason": "rebalance",
+  "reconnect_to": "b.eu1.relay.brand.example",
+  "within_s": 60
+}

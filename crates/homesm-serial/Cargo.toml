@@ -1,0 +1,26 @@
+[package]
+name = "homesm-serial"
+description = "HomeSM: serial ports, opened raw at a speed and framing of the caller's, read through Tokio's reactor, alone where the caller asks; the ports this machine has, and those its processes hold"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio.workspace = true
+
+# Raw mode, the speed and the framing (termios), opened without becoming the
+# controlling terminal; a port held alone with an exclusive lock (flock).
+[target.'cfg(unix)'.dependencies]
+nix = { workspace = true, features = ["term", "fs"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "io-util"] }
+
+# The tests open a pseudo-terminal as the port.
+[target.'cfg(unix)'.dev-dependencies]
+nix = { workspace = true, features = ["term", "fs"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "to_do_due",
+  "name": "Say when a to-do is due",
+  "enabled": true,
+  "mode": { "kind": "queue", "max": 10 },
+  "when": [
+    {
+      "id": "due",
+      "kind": "event",
+      "target": { "device": "d_to_do", "part": "main" },
+      "capability": "list",
+      "event": "item_due"
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": "everyone_home",
+      "title": [ { "text": "To do" } ],
+      "message": [
+        { "expr": { "trigger": "item" } },
+        { "text": " is due now." }
+      ]
+    }
+  ]
+}

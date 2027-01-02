@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 65,
+  "method": "command",
+  "params": {
+    "op": "op_51c0ab",
+    "device": "lg_a8237f123456",
+    "part": "main",
+    "capability": "tv_remote",
+    "command": "launch",
+    "args": { "app": "Netflix" },
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "movie_night" }
+  }
+}

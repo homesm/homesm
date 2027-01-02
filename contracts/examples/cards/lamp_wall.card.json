@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "interface": 1,
+  "id": "lamp_wall",
+  "name": "Wall of lamps",
+  "sizes": ["full"],
+  "devices": [
+    { "id": "lamps", "name": "Lamps", "capability": "onoff", "many": true },
+    { "id": "light", "name": "Daylight sensor", "capability": "illuminance_measurement", "optional": true }
+  ],
+  "controls": true
+}

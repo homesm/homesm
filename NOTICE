@@ -1,0 +1,140 @@
+HomeSM
+Copyright 2026 The HomeSM authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+All other libraries and projects included in it are under their own licences.
+Those whose code, data or device knowledge is in this repository are named
+below; the libraries built into the programs are named in
+THIRD-PARTY-LICENCES.txt, with their versions, copyright notices and licence
+texts, which every package of HomeSM holds beside this file.
+
+The packages and the image also hold five programs that run beside HomeSM and
+are projects of their own: zeesm, zwsm, mtsm, thsm and tssm. They are under the
+Apache License, Version 2.0 too (see LICENSE). The source of each is at
+https://github.com/homesm/<name>, at the commit that the file subsystems.lock
+of this version of HomeSM names.
+
+Names and marks of other products in the documents belong to their owners.
+
+Recorded answers of real devices in crates/*/tests/fixtures come from Home
+Assistant Core (https://github.com/home-assistant/core), licensed under the
+Apache License, Version 2.0; the README in each such folder names its files,
+their source and the commit they were copied at.
+
+The modules for makers' clouds (SmartThings, Home Connect, LG ThinQ, Ring,
+Roborock, Alexa Devices) take device knowledge (which values and commands a
+device has, the makers' codes for states, programs, errors and alerts, and
+limits that are not published elsewhere) from Home Assistant Core's
+integrations of the same makers (https://github.com/home-assistant/core,
+Apache License, Version 2.0, Copyright the Home Assistant authors), and from
+these libraries, each under the Apache License, Version 2.0: pysmartthings,
+aiohomeconnect, python-roborock, and LG Electronics' thinqconnect (Copyright
+2024 LG Electronics Inc.), including the API key thinqconnect publishes. The
+code is HomeSM's own. Ring's library, which is LGPL, was not used.
+
+Device knowledge from other projects, used with their licences; no code of
+theirs is copied:
+
+- Home Assistant Core (github.com/home-assistant/core, Apache License 2.0;
+  Copyright the Home Assistant authors): device answers recorded in its
+  tests, used in the tests of the Bluetooth module (SwitchBot), the TP-Link
+  module (crates/homesm-tplink/tests/fixtures), the Broadlink and printer
+  (Brother) modules, and the Fronius answers the solar module's tests read
+  (crates/homesm-solar/tests/fixtures/fronius); models and quirks of its
+  integrations for these devices.
+- The powerwall2 notes (github.com/vloschiavo/powerwall2, Apache License
+  2.0): the recorded answers of a Powerwall's gateway, firmware 21.44, that
+  the solar module's tests read (crates/homesm-solar/tests/fixtures/tesla),
+  their serial numbers replaced.
+- The `brother` library (github.com/bieniu/brother, Apache License 2.0):
+  the object identifiers and record codes of Brother printers' SNMP
+  counters and maintenance values, and the recorded printer answers the
+  printer module's tests use.
+- python-broadlink (github.com/mjg59/python-broadlink, MIT licence): the
+  layout of Broadlink's local protocol, the remotes' type codes and quirks.
+- The `tapo` crate (github.com/mihai-dinculescu/tapo, MIT licence) and
+  `kasa-rs` (MIT licence): TP-Link's KLAP, Tapo's secure passthrough, and
+  TP-Link's discovery on port 20002.
+- SwitchBot's BLE documentation (github.com/OpenWonderLabs/SwitchBotAPI-BLE):
+  the advertisements and commands of SwitchBot's devices.
+- dsmr_parser (github.com/ndokter/dsmr_parser, MIT licence) and arduino-dsmr
+  (github.com/matthijskooijman/arduino-dsmr, MIT licence): the example
+  telegrams of DSMR 2.2, 3, 4.0, 4.2 and 5 and of Fluvius's e-MUCS that the
+  P1 reader's tests read (crates/homesm-p1/src/dsmr_tests.rs).
+
+The pictures in demo/ (the people, the rooms, what the cameras show, the
+things on lists and in chats) are made with AI for the home that `--demo`
+shows. The people, their names and that home are invented.
+
+Data from other projects, used with their licences:
+
+- python-holidays (github.com/vacanza/holidays, MIT licence): most of the
+  holidays of the countries whose files name it, their names and the years
+  they hold, in holidays and crates/homesm-holidays/data; and Unicode CLDR 48
+  (Unicode License v3): the names of their regions. The notice of each is in
+  the field `notices` of every country's file it is used in, which the
+  program holds.
+- The OpenHolidays API (https://www.openholidaysapi.org): the school
+  holidays, in holidays/school and crates/homesm-holidays/data/school, made
+  by tools/holidays/school.mjs. They contain data from the OpenHolidays API,
+  which is made available under the Open Database License (ODbL) 1.0,
+  https://opendatacommons.org/licenses/odbl/1-0/. Those files are a database
+  derived from it and are under the same licence, not under HomeSM's; any rights in their contents are those of their makers. The
+  program holds them as they are in crates/homesm-holidays/data/school, and
+  anyone may take them from HomeSM's repository,
+  https://github.com/homesm/homesm, in that form.
+- The IANA Time Zone Database (public domain): the country of each time
+  zone, in crates/homesm-core/src/holidays/zones.rs, made by
+  tools/tzdata/countries.py.
+- GeoNames (geonames.org), its list of places with 15,000 people or more,
+  licensed under the Creative Commons Attribution 4.0 International License
+  (https://creativecommons.org/licenses/by/4.0/): the cities a visitor of a
+  public demo can choose, in demo/cities.tsv, made by tools/demo-cities.mjs,
+  which leaves out parts of cities and most of a place's other names.
+- Unicode CLDR, versions 42 to 49 (github.com/unicode-org/cldr-json; Unicode
+  License v3): the cities of time zones in the languages of the UI (CLDR's
+  exemplar cities), in ui/src/home/cards/cities/, made by
+  tools/cities/gen.mjs. Its notice:
+
+  UNICODE LICENSE V3
+
+  COPYRIGHT AND PERMISSION NOTICE
+
+  Copyright © 2015-2024 Unicode, Inc.
+
+  NOTICE TO USER: Carefully read the following legal agreement. BY
+  DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+  SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+  TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+  DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+  Permission is hereby granted, free of charge, to any person obtaining a
+  copy of data files and any associated documentation (the "Data Files") or
+  software and any associated documentation (the "Software") to deal in the
+  Data Files or Software without restriction, including without limitation
+  the rights to use, copy, modify, merge, publish, distribute, and/or sell
+  copies of the Data Files or Software, and to permit persons to whom the
+  Data Files or Software are furnished to do so, provided that either (a)
+  this copyright and permission notice appear with all copies of the Data
+  Files or Software, or (b) this copyright and permission notice appear in
+  associated Documentation.
+
+  THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+  KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+  THIRD PARTY RIGHTS.
+
+  IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+  BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+  OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+  WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+  ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+  FILES OR SOFTWARE.
+
+  Except as contained in this notice, the name of a copyright holder shall
+  not be used in advertising or otherwise to promote the sale, use or other
+  dealings in these Data Files or Software without prior written
+  authorization of the copyright holder.
+
+  SPDX-License-Identifier: Unicode-3.0

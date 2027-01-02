@@ -1,0 +1,25 @@
+{
+  "id": "c_604",
+  "at": "2026-11-08T18:02:40.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "person.presence",
+  "subject": { "kind": "presence", "id": "u_mia", "name": "Mia" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "role": "resident",
+    "tracking": true,
+    "share": "household",
+    "sources": [],
+    "leave_delay": "PT2M"
+  },
+  "after": {
+    "format": 1,
+    "role": "resident",
+    "tracking": true,
+    "share": "household",
+    "sources": [{ "device": "d_school_bag_tag", "part": "main" }],
+    "leave_delay": "PT5M"
+  }
+}

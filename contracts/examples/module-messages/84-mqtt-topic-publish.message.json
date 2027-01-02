@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 77,
+  "method": "command",
+  "params": {
+    "op": "op_g5d2k8w1qa",
+    "device": "dev_k3w8q0z2mf",
+    "part": "main",
+    "capability": "message_topic",
+    "command": "publish",
+    "args": { "text": "close", "retain": false },
+    "deadline_ms": 10000,
+    "cause": { "by": "rule", "id": "close_the_garage_at_night", "parent": "op_run_8w3m1c" }
+  }
+}

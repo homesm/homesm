@@ -1,0 +1,6 @@
+/* Where the messages are kept (kept.tsx), also on Settings › Chat, which does not load chat.css. */
+.chat-kept {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}

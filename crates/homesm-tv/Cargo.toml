@@ -1,0 +1,45 @@
+[package]
+name = "homesm-tv"
+description = "HomeSM: the TV module (LG webOS, Samsung Tizen, Android TV and Google TV)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+# The WebSocket client of LG's and Samsung's protocols, over TCP or TLS.
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+# Samsung's device information (HTTP on port 8001).
+hyper.workspace = true
+hyper-util.workspace = true
+http-body-util.workspace = true
+bytes.workspace = true
+tracing.workspace = true
+sha2.workspace = true
+base64.workspace = true
+homesm-tls.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+# TCP keep-alive on the TVs' connections, which say nothing while nothing changes.
+socket2.workspace = true
+prost.workspace = true
+# The RSA key of the certificate for Android TVs; ring signs with it.
+getrandom = { workspace = true, features = ["sys_rng"] }
+rsa.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+tokio-tungstenite.workspace = true
+
+[lints]
+workspace = true

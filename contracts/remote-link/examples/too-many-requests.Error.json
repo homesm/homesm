@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "too_many_requests",
+    "message": "5 link codes an hour",
+    "retry_after_s": 1800
+  }
+}

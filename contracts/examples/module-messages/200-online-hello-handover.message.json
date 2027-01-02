@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocol": 1,
+    "module": {
+      "id": "online",
+      "name": "Online services",
+      "version": "0.9.0",
+      "offers": ["setup", "remove", "calendar_handover"]
+    }
+  }
+}

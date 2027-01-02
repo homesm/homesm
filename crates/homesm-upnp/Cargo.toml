@@ -1,0 +1,35 @@
+[package]
+name = "homesm-upnp"
+description = "HomeSM: the UPnP module (Sonos speakers, UPnP and DLNA media renderers, routers with UPnP IGD)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit = { workspace = true, features = ["xml"] }
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+futures-util.workspace = true
+# The client for descriptions, actions and subscriptions; the server for the devices' changes
+# (already in the program through axum).
+hyper = { workspace = true, features = ["server"] }
+hyper-util.workspace = true
+http-body-util.workspace = true
+bytes.workspace = true
+tracing.workspace = true
+# TCP keepalive on a Denon or Marantz receiver's control connection.
+socket2.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+tokio-tungstenite.workspace = true
+
+[lints]
+workspace = true

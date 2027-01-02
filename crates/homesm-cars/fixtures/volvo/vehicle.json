@@ -1,0 +1,12 @@
+{
+  "data": {
+    "vin": "YV1XZK7V0P2000001",
+    "modelYear": 2023,
+    "gearbox": "AUTOMATIC",
+    "fuelType": "ELECTRIC",
+    "externalColour": "Crystal White Pearl",
+    "batteryCapacityKWH": 78.0,
+    "images": {"exteriorImageUrl": "https://cas.volvocars.com/image/x.png", "internalImageUrl": "https://cas.volvocars.com/image/y.png"},
+    "descriptions": {"model": "XC40", "upholstery": "Charcoal", "steering": "LEFT"}
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "e5a91c", "seq": 0 },
+    "devices": [
+      {
+        "device": "esphome_a842e3c3a1b2",
+        "identifiers": [ { "scheme": "mac", "value": "a8:42:e3:c3:a1:b2" } ],
+        "maker": "Espressif",
+        "model": "esp32dev",
+        "kind": "motion_sensor",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "presence",
+            "label": "Living room presence",
+            "kind": "motion_sensor",
+            "capabilities": [ { "capability": "occupancy" } ]
+          },
+          {
+            "part": "target_1",
+            "label": "Target 1",
+            "capabilities": [ { "capability": "target_position", "values": ["speed", "field", "range"] } ]
+          },
+          {
+            "part": "target_2",
+            "label": "Target 2",
+            "capabilities": [ { "capability": "target_position", "values": ["speed", "field", "range"] } ]
+          },
+          {
+            "part": "target_3",
+            "label": "Target 3",
+            "capabilities": [ { "capability": "target_position", "values": ["speed", "field", "range"] } ]
+          }
+        ]
+      }
+    ]
+  }
+}

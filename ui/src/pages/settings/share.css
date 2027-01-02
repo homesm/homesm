@@ -1,0 +1,100 @@
+/* Share (Share.tsx): the file with its line numbers and marked lines, the
+   way to GitHub, and the refusals with their place. */
+.share-part {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.share-file {
+  max-block-size: min(40dvh, 22rem);
+  overflow: auto;
+  padding: var(--s-1) 0;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+.share-line {
+  display: flex;
+  gap: var(--s-2);
+  padding-inline-end: var(--s-2);
+}
+.share-line.is-marked {
+  background: color-mix(in srgb, var(--warn, #c80) 18%, transparent);
+}
+.share-n {
+  flex: none;
+  inline-size: 3.5em;
+  text-align: end;
+  color: var(--text-3);
+  user-select: none;
+}
+.share-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: none;
+  padding: 0;
+}
+.share-says {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  margin: 0 0 var(--s-1) calc(3.5em + var(--s-2));
+  font-family: var(--font);
+  color: var(--text-2);
+}
+.share-tick {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  min-block-size: 44px;
+  align-items: center;
+}
+.share-refusals {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  padding: 0;
+  list-style: none;
+}
+.share-refusal {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.share-snippet {
+  display: block;
+  padding: var(--s-1) var(--s-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--surface-2);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-xs);
+}
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+.share-text mark,
+.share-snippet mark {
+  background: color-mix(in srgb, var(--warn, #c80) 45%, transparent);
+  color: inherit;
+  border-radius: 2px;
+}
+.share-says {
+  user-select: none;
+}
+.share-by-hand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.share-by-hand textarea {
+  inline-size: 100%;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  white-space: pre;
+}

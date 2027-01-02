@@ -1,0 +1,180 @@
+# The holidays of Haiti, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://web.archive.org/web/20250214180331/https://www.wipo.int/wipolex/en/legislation/details/7837
+# - https://web.archive.org/web/20241206114430/https://haitiwonderland.com/haiti/histoire/jours-feries-en-haiti/27
+# - https://web.archive.org/web/20241226203305/https://www.haiti-reference.info/pages/plan/generalites/calendrier-dhaiti/
+
+format = 1
+country = "HT"
+updated = 2026-12-30
+languages = ["fr", "ht"]
+source = "https://web.archive.org/web/20250214180331/https://www.wipo.int/wipolex/en/legislation/details/7837"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)"]
+
+[[area]]
+id = "HT"
+name = { fr = "Haïti", en = "Haiti" }
+since = 1987-01-01
+
+[[day]]
+id = "national_independence_day"
+rule = "01-01"
+kind = "public"
+name = { fr = "Fête de l'Indépendance Nationale", en = "National Independence Day" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { fr = "Nouvel An", en = "New Year's Day" }
+
+[[day]]
+id = "ancestry_day"
+rule = "01-02"
+kind = "public"
+name = { fr = "Jour des Aïeux", ht = "Fèt Zansèt yo", en = "Ancestry Day" }
+
+[[day]]
+id = "carnival"
+rule = "easter -49"
+kind = "public"
+name = { fr = "Carnaval", ht = "Kanaval", en = "Carnival" }
+
+[[day]]
+id = "shrove_monday"
+rule = "easter -48"
+kind = "public"
+name = { fr = "Lundi Gras", ht = "Lendi Gras", en = "Shrove Monday" }
+
+[[day]]
+id = "fat_tuesday"
+rule = "easter -47"
+kind = "public"
+name = { fr = "Mardi Gras", ht = "Madi Gras", en = "Fat Tuesday" }
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { fr = "Vendredi Saint", ht = "Vandredi Sen", en = "Good Friday" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { fr = "Pâques", ht = "Pak", en = "Easter Sunday" }
+
+[[day]]
+id = "agriculture_and_labour_day"
+rule = "05-01"
+kind = "public"
+name = { fr = "Fête de l'Agriculture et du Travail", ht = "Jounen Agrikilti ak Travay", en = "Agriculture and Labour Day" }
+
+[[day]]
+id = "flag_day_and_university_day"
+rule = "05-18"
+kind = "public"
+name = { fr = "Fête du Drapeau et de l'Université", ht = "Jounen Drapo ak Inivèsite", en = "Flag Day and University Day" }
+
+[[day]]
+id = "corpus_christi"
+rule = "easter +60"
+kind = "public"
+name = { fr = "Fête-Dieu", ht = "Fèt Dye", en = "Corpus Christi" }
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { fr = "Assomption de Marie", ht = "Sipozisyon Mari", en = "Assumption Day" }
+
+[[day]]
+id = "death_of_dessalines"
+rule = "10-17"
+kind = "public"
+name = { fr = "Mort de Dessalines", ht = "Lanmò Desalin", en = "Death of Dessalines" }
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { fr = "La Toussaint", ht = "Jou tout Sen", en = "All Saints' Day" }
+
+[[day]]
+id = "day_of_the_dead"
+rule = "11-02"
+kind = "public"
+name = { fr = "Fête des Morts", ht = "Jou Mouri", en = "Day of the Dead" }
+
+[[day]]
+id = "armed_forces_day"
+rule = "11-18"
+kind = "public"
+name = { fr = "Jour des Forces Armées", en = "Armed Forces Day" }
+
+[[day]]
+id = "commemoration_of_the_battle_of_vertieres"
+rule = "11-18"
+kind = "public"
+name = { fr = "Commémoration de la Bataille de Vertières", en = "Commemoration of the Battle of Vertières" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { fr = "Noël", ht = "Nwèl", en = "Christmas Day" }
+
+[[day]]
+id = "ash_wednesday"
+rule = "easter -46"
+kind = "optional"
+name = { fr = "Mercredi des Cendres", ht = "Mèkredi Sann", en = "Ash Wednesday" }
+
+[[day]]
+id = "maundy_thursday"
+rule = "easter -3"
+kind = "optional"
+name = { fr = "Jeudi Saint", ht = "Jedi Sant", en = "Maundy Thursday" }
+
+[[day]]
+id = "ascension"
+rule = "easter +39"
+kind = "optional"
+name = { fr = "Ascension", ht = "Asansyon", en = "Ascension Day" }
+
+[[day]]
+id = "national_sovereignty_day"
+rule = "05-23"
+kind = "optional"
+name = { fr = "Fête de la Souveraineté Nationale", ht = "Jounen Nasyonal Souverènte", en = "National Sovereignty Day" }
+
+[[day]]
+id = "mothers_day"
+rule = "last sun in may"
+kind = "observance"
+name = { fr = "Fête des mères", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"
+
+[[day]]
+id = "feast_of_lady_of_perpetual_help_patroness_of"
+rule = "06-27"
+kind = "optional"
+name = { fr = "Fête de Notre-Dame du Perpétuel Secours, patronne d'Haiti", ht = "Fèt Manman Pèpetyèl Sekou, Patwòn Peyi Dayiti", en = "Feast of Lady of Perpetual Help, Patroness of Haiti" }
+
+[[day]]
+id = "birth_anniversary_of_jean_jacques_dessalines"
+rule = "09-20"
+kind = "optional"
+name = { fr = "Anniversaire de Naissance de Jean-Jacques Dessalines", ht = "Anivèsè Nesans Jean-Jacques Dessalines", en = "Birth Anniversary of Jean-Jacques Dessalines" }
+
+[[day]]
+id = "discovery_day"
+rule = "12-05"
+kind = "optional"
+name = { fr = "Jour de la Découverte", ht = "Jounen Dekouvèt", en = "Discovery Day" }

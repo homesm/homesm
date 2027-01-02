@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "arm_once_the_door_is_closed",
+  "name": "Arm the alarm once the door is closed",
+  "description": "When everyone has left, two paths at once: one waits for the front door to close, the other asks whether to arm the alarm anyway. The first one done stops the other, and the alarm is armed; half an hour is the longest either waits.",
+  "enabled": true,
+  "when": [
+    { "id": "left", "kind": "presence", "who": "everyone", "change": "leaves", "place": "p_home" }
+  ],
+  "then": [
+    {
+      "id": "door_or_answer",
+      "do": "parallel",
+      "continue_after": 1,
+      "others": "stop",
+      "branches": [
+        [
+          {
+            "id": "closed",
+            "do": "wait_until",
+            "expr": { "op": "eq", "args": [ { "value": { "device": "d_front_door", "part": "main", "capability": "contact", "value": "open" } }, { "bool": false } ] },
+            "timeout": "PT30M"
+          }
+        ],
+        [
+          {
+            "id": "ask",
+            "do": "notify",
+            "to": "everyone",
+            "title": [ { "text": "Front door" } ],
+            "message": [ { "text": "The front door is still open. Arm the alarm anyway?" } ],
+            "actions": [ { "label": "Arm now", "answer": "arm" } ],
+            "wait": "PT30M"
+          }
+        ]
+      ]
+    },
+    { "id": "arm", "do": "command", "target": { "device": "d_alarm", "part": "main" }, "capability": "alarm_panel", "command": "arm", "args": { "mode": { "option": "armed_away" } } }
+  ]
+}

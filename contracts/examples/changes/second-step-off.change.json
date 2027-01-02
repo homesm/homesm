@@ -1,0 +1,9 @@
+{
+  "id": "c_519",
+  "at": "2026-11-08T09:20:45.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "person.second_step_off",
+  "subject": { "kind": "person", "id": "u_bo", "name": "Bo" },
+  "undo": "not_possible"
+}

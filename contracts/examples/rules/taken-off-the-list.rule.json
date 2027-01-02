@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "taken_off_the_list",
+  "name": "Say what the kitchen panel takes off the shopping list",
+  "enabled": true,
+  "mode": { "kind": "queue", "max": 10 },
+  "when": [
+    {
+      "id": "removed",
+      "kind": "event",
+      "target": { "device": "d_shopping", "part": "main" },
+      "capability": "list",
+      "event": "item_removed",
+      "data": { "by": { "text": "pn_kitchen" } }
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": ["u_amy"],
+      "title": [ { "text": "Shopping" } ],
+      "message": [
+        { "expr": { "trigger": "item" } },
+        { "text": " was taken off the list on the kitchen panel." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "c_604",
+  "at": "2026-11-10T08:30:00.000Z",
+  "by": "u_amy",
+  "by_name": "Amy",
+  "what": "group.changed",
+  "subject": { "kind": "group", "id": "g_guests" },
+  "undo": "possible",
+  "before": {
+    "format": 1,
+    "preset": "guests",
+    "rights": { "home": "none", "protected_kinds": false, "home_network_only": true },
+    "role": "visitor"
+  },
+  "after": {
+    "format": 1,
+    "preset": "guests",
+    "rights": {
+      "home": "none",
+      "places": { "p_living_room": "control", "p_kitchen": "control" },
+      "protected_kinds": false,
+      "valid": { "weekly": [{ "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "from": "07:00", "to": "22:00" }] },
+      "home_network_only": true
+    },
+    "role": "visitor"
+  }
+}

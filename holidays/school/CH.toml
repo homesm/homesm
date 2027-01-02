@@ -1,0 +1,4502 @@
+# The school holidays of CH, for HomeSM (docs/contracts/holidays.md), built by
+# tools/holidays/school.mjs from the OpenHolidays API, 2025 to 2031. ODbL-1.0:
+# a database derived from OpenHolidays, kept apart from the country's public
+# holidays. Do not edit by hand: build it again.
+
+format = 1
+kind = "school_holidays"
+licence = "ODbL-1.0"
+country = "CH"
+updated = 2026-12-30
+languages = ["de", "fr", "it", "en"]
+source = "https://www.openholidaysapi.org/en/"
+notices = ["Contains data from the OpenHolidays API (https://www.openholidaysapi.org), made available under the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. This file is a database derived from it and is under the same licence; any rights in its contents are those of their makers."]
+ahead = 2032-01-04
+
+[[area]]
+id = "CH-AG"
+name = { de = "Aargau", fr = "Argovie", it = "Argovia", rm = "Argovia", en = "Aargau" }
+
+[[area]]
+id = "CH-AI"
+name = { de = "Appenzell Innerrhoden", fr = "Appenzell Rhodes-Intérieures", it = "Appenzello Interno", rm = "Appenzell Dadens", en = "Appenzell Innerrhoden" }
+
+[[area]]
+id = "CH-AI:ap"
+name = { de = "Appenzell", en = "Appenzell" }
+
+[[area]]
+id = "CH-AI:go"
+name = { de = "Gonten", en = "Gonten" }
+
+[[area]]
+id = "CH-AI:ob"
+name = { de = "Oberegg", en = "Oberegg" }
+
+[[area]]
+id = "CH-AI:sh"
+name = { de = "Schlatt-Haslen", en = "Schlatt-Haslen" }
+
+[[area]]
+id = "CH-AI:sr"
+name = { de = "Schwende-Rüte", en = "Schwende-Rüte" }
+
+[[area]]
+id = "CH-AR"
+name = { de = "Appenzell Ausserrhoden", fr = "Appenzell Rhodes-Extérieures", it = "Appenzello Esterno", rm = "Appenzell Dadora", en = "Appenzell Ausserrhoden" }
+
+[[area]]
+id = "CH-AR:vs"
+name = { de = "Volksschulen", fr = "Écoles primaires", it = "Scuole elementari", en = "Primary Schools" }
+group = true
+
+[[area]]
+id = "CH-BE"
+name = { de = "Bern", fr = "Berne", it = "Berna", rm = "Berna", en = "Bern" }
+
+[[area]]
+id = "CH-BE:eo"
+name = { fr = "Écoles obligatoires", de = "Obligatorische Schulen", it = "Scuole obbligatorie", en = "Compulsory schools" }
+group = true
+
+[[area]]
+id = "CH-BE:vs"
+name = { de = "Volksschulen", fr = "Écoles primaires", it = "Scuole elementari", en = "Primary Schools" }
+group = true
+
+[[area]]
+id = "CH-BL"
+name = { de = "Basel-Landschaft", fr = "Bâle-Campagne", it = "Basilea Campagna", rm = "Basilea-Champagna", en = "Basel-Landschaft" }
+
+[[area]]
+id = "CH-BS"
+name = { de = "Basel-Stadt", fr = "Bâle-Ville", it = "Basilea Città", rm = "Basilea-Citad", en = "Basel-Stadt" }
+
+[[area]]
+id = "CH-FR"
+name = { fr = "Fribourg", de = "Freiburg", it = "Friburgo", rm = "Friburg", en = "Fribourg" }
+
+[[area]]
+id = "CH-GE"
+name = { fr = "Genève", de = "Genf", it = "Ginevra", rm = "Genevra", en = "Geneva" }
+
+[[area]]
+id = "CH-GL"
+name = { de = "Glarus", fr = "Glaris", it = "Glarona", rm = "Glaruna", en = "Glarus" }
+
+[[area]]
+id = "CH-GR"
+name = { de = "Graubünden", it = "Grigioni", rm = "Grischun", fr = "Grisons", en = "Grisons" }
+
+[[area]]
+id = "CH-GR:vs"
+name = { de = "Volksschulen", fr = "Écoles primaires", it = "Scuole elementari", en = "Primary Schools" }
+group = true
+
+[[area]]
+id = "CH-JU"
+name = { fr = "Jura", de = "Jura", it = "Giura", rm = "Giura", en = "Jura" }
+
+[[area]]
+id = "CH-LU"
+name = { de = "Luzern", fr = "Lucerne", it = "Lucerna", rm = "Lucerna", en = "Lucerne" }
+
+[[area]]
+id = "CH-NE"
+name = { fr = "Neuchâtel", de = "Neuenburg", it = "Neuchâtel", rm = "Neuschatel", en = "Neuchâtel" }
+
+[[area]]
+id = "CH-NW"
+name = { de = "Nidwalden", fr = "Nidwald", it = "Nidvaldo", rm = "Sutsilvania", en = "Nidwalden" }
+
+[[area]]
+id = "CH-OW"
+name = { de = "Obwalden", fr = "Obwald", it = "Obvaldo", rm = "Sursilvania", en = "Obwalden" }
+
+[[area]]
+id = "CH-SG"
+name = { de = "St. Gallen", fr = "Saint-Gall", it = "San Gallo", rm = "Son Gagl", en = "St. Gallen" }
+
+[[area]]
+id = "CH-SH"
+name = { de = "Schaffhausen", fr = "Schaffhouse", it = "Sciaffusa", rm = "Schaffusa", en = "Schaffhausen" }
+
+[[area]]
+id = "CH-SO"
+name = { de = "Solothurn", fr = "Soleure", it = "Soletta", rm = "Soloturn", en = "Solothurn" }
+
+[[area]]
+id = "CH-SO:bs"
+name = { de = "Berufsfachschulen", fr = "Écoles professionnelles", it = "Scuole professionali", en = "Vocational Schools" }
+group = true
+
+[[area]]
+id = "CH-SO:ms"
+name = { de = "Mittelschulen", fr = "Collèges", it = "Scuole medie", en = "Secondary Schools" }
+group = true
+
+[[area]]
+id = "CH-SZ"
+name = { de = "Schwyz", fr = "Schwytz", it = "Svitto", rm = "Sviz", en = "Schwyz" }
+
+[[area]]
+id = "CH-TG"
+name = { de = "Thurgau", fr = "Thurgovie", it = "Turgovia", rm = "Turgovia", en = "Thurgau" }
+
+[[area]]
+id = "CH-TI"
+name = { it = "Ticino", de = "Tessin", fr = "Tessin", rm = "Tessin", en = "Ticino" }
+
+[[area]]
+id = "CH-UR"
+name = { de = "Uri", fr = "Uri", it = "Uri", rm = "Uri", en = "Uri" }
+
+[[area]]
+id = "CH-VD"
+name = { fr = "Vaud", de = "Waadt", it = "Vaud", rm = "Vad", en = "Vaud" }
+
+[[area]]
+id = "CH-VS"
+name = { fr = "Valais", de = "Wallis", it = "Vallese", rm = "Vallais", en = "Valais" }
+
+[[area]]
+id = "CH-ZG"
+name = { de = "Zug", fr = "Zoug", it = "Zugo", rm = "Zug", en = "Zug" }
+
+[[area]]
+id = "CH-ZH"
+name = { de = "Zürich", fr = "Zurich", it = "Zurigo", rm = "Turitg", en = "Zürich" }
+
+[[area]]
+id = "CH-ZH:bs"
+name = { de = "Berufsfachschulen", fr = "Écoles professionnelles", it = "Scuole professionali", en = "Vocational Schools" }
+group = true
+
+[[area]]
+id = "CH-ZH:ms"
+name = { de = "Mittelschulen", fr = "Collèges", it = "Scuole medie", en = "Secondary Schools" }
+group = true
+
+[[area]]
+id = "CH-ZH:vs"
+name = { de = "Volksschulen", fr = "Écoles primaires", it = "scuole elementari", en = "Primary Schools" }
+group = true
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-06
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-06
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-06
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Noël et Nouvel An", de = "Weihnachtsferien und Neujahr", it = "Vacanze di Natale e Capodanno", en = "Christmas and New Year holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-21
+until = 2025-01-05
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-22
+until = 2025-01-05
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-03
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-03
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-03
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-03
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-03
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-23
+until = 2025-01-04
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2024-12-24
+until = 2025-01-05
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2024-12-25
+until = 2025-01-06
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-01-25
+until = 2025-02-02
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-01-25
+until = 2025-02-02
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-01-25
+until = 2025-02-09
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-01
+until = 2025-02-09
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Februarwoche", fr = "Semaine de février", it = "Settimana di febbraio", en = "February week" }
+
+[[period]]
+from = 2025-02-01
+until = 2025-02-16
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2025-02-03
+until = 2025-02-14
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2025-02-15
+until = 2025-02-23
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-02
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-09
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-02
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-09
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-09
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-09
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-02-28
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2025-02-22
+until = 2025-03-09
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-02-24
+until = 2025-02-28
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Februarferien", it = "Vacanze di febbraio", en = "February holidays" }
+
+[[period]]
+from = 2025-02-24
+until = 2025-02-28
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Semaine de relâche hivernale", de = "Winterferien", it = "Pausa invernale", en = "Winter break" }
+
+[[period]]
+from = 2025-02-27
+until = 2025-03-09
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-03-01
+until = 2025-03-09
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-03-01
+until = 2025-03-16
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2025-03-01
+until = 2025-03-16
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2025-03-01
+until = 2025-03-09
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-03-01
+until = 2025-03-09
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-03-01
+until = 2025-03-09
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2025-03-18
+until = 2025-05-02
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2025-04-03
+until = 2025-04-20
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-03
+until = 2025-04-18
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-05
+until = 2025-04-20
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-05
+until = 2025-04-21
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-06
+until = 2025-04-20
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-07
+until = 2025-04-18
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-07
+until = 2025-04-18
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-07
+until = 2025-04-21
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-10
+until = 2025-04-18
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-12
+until = 2025-04-27
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-14
+until = 2025-04-25
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühlingsferien", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-04-27
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-04-21
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-02
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osternferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-04-21
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-05-04
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-18
+until = 2025-04-27
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-21
+until = 2025-05-03
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2025-04-21
+until = 2025-05-03
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2025-04-26
+until = 2025-05-11
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-04-26
+until = 2025-05-11
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2025-05-29
+until = 2025-06-01
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Auffahrtsferien", fr = "Vacances de l'Ascension", it = "Vacanze dell'Ascensione", en = "Ascension Day holidays" }
+
+[[period]]
+from = 2025-05-29
+until = 2025-05-30
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Auffahrtsbrücke", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2025-05-29
+until = 2025-05-30
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Ascension", de = "Auffahrtsferien", it = "Ascensione", en = "Ascension" }
+
+[[period]]
+from = 2025-05-29
+until = 2025-05-31
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2025-05-30
+until = 2025-05-30
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2025-05-30
+until = 2025-05-30
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2025-06-19
+until = 2025-08-20
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-06-19
+until = 2025-08-31
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-06-21
+until = 2025-08-17
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-10
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-10
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-17
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-17
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-10
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-06-28
+until = 2025-08-10
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-06-30
+until = 2025-08-15
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-04
+until = 2025-08-27
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-10
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-10
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-10
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-10
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2025-07-05
+until = 2025-08-17
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-06
+until = 2025-08-10
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-07
+until = 2025-08-08
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-07
+until = 2025-08-15
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-07
+until = 2025-08-08
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-07
+until = 2025-08-15
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-07-14
+until = 2025-08-16
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2025-07-21
+until = 2025-08-08
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2025-08-11
+until = 2025-08-11
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2025-08-25
+until = 2025-08-25
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2025-09-20
+until = 2025-10-12
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-19
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-12
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-12
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-19
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-12
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-12
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-12
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-09-27
+until = 2025-10-12
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-28
+until = 2025-10-19
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-29
+until = 2025-10-17
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-09-29
+until = 2025-10-10
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-26
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-04
+until = 2025-10-19
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-06
+until = 2025-10-17
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-06
+until = 2025-10-17
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-06
+until = 2025-10-27
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-06
+until = 2025-10-17
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-06
+until = 2025-10-18
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2025-10-06
+until = 2025-10-18
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-10-11
+until = 2025-10-26
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-11
+until = 2025-10-26
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-11
+until = 2025-10-26
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-16
+until = 2025-10-26
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-10-20
+until = 2025-10-24
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-11-01
+until = 2025-11-09
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2025-11-01
+until = 2025-11-09
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-06
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-04
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-20
+until = 2026-01-02
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-21
+until = 2026-01-04
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-03
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Noël et Nouvel An", de = "Weihnachtsferien und Neujahr", it = "Vacanze di Natale e Capodanno", en = "Christmas and New Year holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2025-12-22
+until = 2026-01-02
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-04
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-06
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-06
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-06
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2025-12-24
+until = 2026-01-06
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-01-24
+until = 2026-02-01
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2026-01-24
+until = 2026-02-08
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-01-24
+until = 2026-02-01
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-01-24
+until = 2026-02-01
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-01-31
+until = 2026-02-08
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Februarwoche", fr = "Semaine de février", it = "Settimana di febbraio", en = "February week" }
+
+[[period]]
+from = 2026-01-31
+until = 2026-02-15
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2026-02-02
+until = 2026-02-13
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2026-02-07
+until = 2026-02-22
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2026-02-07
+until = 2026-02-22
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-07
+until = 2026-02-22
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-12
+until = 2026-02-22
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-13
+until = 2026-02-22
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-03-01
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-02-22
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-02-22
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-02-22
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-02-22
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-14
+until = 2026-03-01
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2026-02-16
+until = 2026-02-20
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Semaine de relâche hivernale", de = "Winterferien", it = "Pausa invernale", en = "Winter break" }
+
+[[period]]
+from = 2026-02-21
+until = 2026-03-01
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-21
+until = 2026-03-01
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-21
+until = 2026-03-08
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-23
+until = 2026-02-27
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Februarferien", it = "Vacanze di febbraio", en = "February holidays" }
+
+[[period]]
+from = 2026-02-28
+until = 2026-03-08
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-02-28
+until = 2026-03-08
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Sport", fr = "Sport", it = "Sport", en = "Sport" }
+
+[[period]]
+from = 2026-03-28
+until = 2026-04-12
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-03-28
+until = 2026-04-12
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-17
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-17
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühlingsferien", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-17
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-12
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-06
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-06
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-12
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-17
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osternferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-03
+until = 2026-04-19
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-05
+until = 2026-04-19
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-06
+until = 2026-04-17
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-07
+until = 2026-04-17
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-11
+until = 2026-04-26
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-04-11
+until = 2026-04-26
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-20
+until = 2026-05-02
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2026-04-20
+until = 2026-05-02
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2026-04-25
+until = 2026-05-10
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-05-02
+until = 2026-05-17
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-05-02
+until = 2026-05-17
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-05-09
+until = 2026-05-17
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Frühling", fr = "Printemps", it = "Primavera", en = "Spring" }
+
+[[period]]
+from = 2026-05-14
+until = 2026-05-17
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Auffahrtsferien", fr = "Vacances de l'Ascension", it = "Vacanze dell'Ascensione", en = "Ascension Day holidays" }
+
+[[period]]
+from = 2026-05-14
+until = 2026-05-25
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Pfingsten", fr = "Pentecôte", it = "Pentecoste", en = "Pentecost" }
+
+[[period]]
+from = 2026-05-14
+until = 2026-05-16
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2026-05-14
+until = 2026-05-15
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Auffahrtsbrücke", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2026-05-14
+until = 2026-05-15
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Ascension", de = "Auffahrtsferien", it = "Ascensione", en = "Ascension" }
+
+[[period]]
+from = 2026-05-25
+until = 2026-05-25
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2026-05-25
+until = 2026-05-25
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2026-06-18
+until = 2026-08-30
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-16
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-09
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-09
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-19
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-09
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-06-27
+until = 2026-08-09
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-06-29
+until = 2026-08-16
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-01
+until = 2026-08-16
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-01
+until = 2026-08-16
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-09
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-26
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-09
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-09
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-09
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-09
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-09
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-04
+until = 2026-08-16
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-05
+until = 2026-08-09
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-06
+until = 2026-08-07
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-06
+until = 2026-08-14
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-06
+until = 2026-08-14
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-06
+until = 2026-08-07
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-07-11
+until = 2026-08-26
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Sommer", fr = "Été", it = "Estate", en = "Summer" }
+
+[[period]]
+from = 2026-07-13
+until = 2026-08-15
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2026-07-20
+until = 2026-08-07
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2026-08-17
+until = 2026-08-17
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2026-08-24
+until = 2026-08-24
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2026-09-19
+until = 2026-10-11
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-25
+until = 2026-10-11
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-11
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-18
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-11
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-11
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-11
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-28
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-18
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-09-26
+until = 2026-10-11
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-27
+until = 2026-10-18
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-28
+until = 2026-10-16
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-09-28
+until = 2026-10-09
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-18
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-18
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-18
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-18
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-25
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-18
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-03
+until = 2026-10-18
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-05
+until = 2026-10-16
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-05
+until = 2026-10-16
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-05
+until = 2026-10-17
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2026-10-05
+until = 2026-10-16
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-05
+until = 2026-10-17
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-10
+until = 2026-10-25
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-10
+until = 2026-10-25
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-10
+until = 2026-10-25
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-10
+until = 2026-10-25
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-10
+until = 2026-10-25
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-15
+until = 2026-10-25
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-19
+until = 2026-10-23
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-10-31
+until = 2026-11-08
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Herbst", fr = "Automne", it = "Autunno", en = "Autumn" }
+
+[[period]]
+from = 2026-10-31
+until = 2026-11-08
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-FR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-NE"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-NW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-TG"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-19
+until = 2027-01-03
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-20
+until = 2027-01-03
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-21
+until = 2027-01-01
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-21
+until = 2026-12-31
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2026-12-21
+until = 2027-01-01
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-21
+until = 2027-01-02
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-23
+until = 2027-01-05
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-06
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-10
+areas = ["CH-UR"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-06
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-08
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Noël et Nouvel An", de = "Weihnachtsferien und Neujahr", it = "Vacanze di Natale e Capodanno", en = "Christmas and New Year holidays" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-10
+areas = ["CH-VD"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-10
+areas = ["CH-VS"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-06
+areas = ["CH-OW"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-06
+areas = ["CH-TI"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-10
+areas = ["CH-GL"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-08
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2026-12-24
+until = 2027-01-03
+areas = ["CH-SH"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-25
+until = 2027-01-10
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2026-12-25
+until = 2027-01-06
+areas = ["CH-SZ"]
+kind = "school"
+name = { de = "Winter", fr = "Noël", it = "Inverno", en = "Christmas" }
+
+[[period]]
+from = 2026-12-25
+until = 2027-01-08
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2027-01-30
+until = 2027-02-07
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2027-01-30
+until = 2027-02-14
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2027-02-05
+until = 2027-02-14
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2027-02-06
+until = 2027-02-14
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Februarwoche", fr = "Semaine de février", it = "Settimana di febbraio", en = "February week" }
+
+[[period]]
+from = 2027-02-06
+until = 2027-02-21
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2027-02-06
+until = 2027-02-21
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2027-02-06
+until = 2027-02-21
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2027-02-08
+until = 2027-02-19
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2027-02-15
+until = 2027-02-19
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Semaine de relâche hivernale", de = "Winterferien", it = "Pausa invernale", en = "Winter break" }
+
+[[period]]
+from = 2027-02-15
+until = 2027-02-19
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Februarferien", it = "Vacanze di febbraio", en = "February holidays" }
+
+[[period]]
+from = 2027-03-20
+until = 2027-04-04
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-20
+until = 2027-04-04
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-26
+until = 2027-03-29
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2027-03-26
+until = 2027-03-29
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2027-03-26
+until = 2027-04-09
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osternferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2027-03-26
+until = 2027-04-09
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2027-03-26
+until = 2027-04-11
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-03-26
+until = 2027-04-09
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances de printemps", de = "Frühlingsferien", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-02
+until = 2027-04-23
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-10
+until = 2027-04-25
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-10
+until = 2027-04-25
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-11
+until = 2027-04-25
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-12
+until = 2027-04-23
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-12
+until = 2027-04-23
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-17
+until = 2027-05-02
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-26
+until = 2027-05-08
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2027-04-26
+until = 2027-05-08
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2027-05-06
+until = 2027-05-07
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Ascension", de = "Auffahrtsferien", it = "Ascensione", en = "Ascension" }
+
+[[period]]
+from = 2027-05-06
+until = 2027-05-07
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Auffahrtsbrücke", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2027-05-06
+until = 2027-05-08
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2027-05-06
+until = 2027-05-09
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Auffahrtsferien", fr = "Vacances de l'Ascension", it = "Vacanze dell'Ascensione", en = "Ascension Day holidays" }
+
+[[period]]
+from = 2027-05-07
+until = 2027-05-07
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2027-05-07
+until = 2027-05-07
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-08-15
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-08-15
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-08-15
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-08-15
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-08-15
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-03
+until = 2027-08-15
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-05
+until = 2027-08-25
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-05
+until = 2027-08-13
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-05
+until = 2027-08-13
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-10
+until = 2027-08-15
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-10
+until = 2027-08-15
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-11
+until = 2027-08-15
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-12
+until = 2027-08-13
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-12
+until = 2027-08-13
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-07-19
+until = 2027-08-21
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2027-07-19
+until = 2027-08-06
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2027-08-16
+until = 2027-08-16
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2027-09-25
+until = 2027-10-17
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-09-25
+until = 2027-10-10
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-02
+until = 2027-10-17
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-02
+until = 2027-10-24
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-02
+until = 2027-10-17
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-02
+until = 2027-10-17
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-02
+until = 2027-10-17
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-03
+until = 2027-10-24
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-03
+until = 2027-10-18
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-04
+until = 2027-10-15
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-04
+until = 2027-10-22
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-04
+until = 2027-10-15
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-09
+until = 2027-10-24
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-11
+until = 2027-10-22
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-11
+until = 2027-10-23
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2027-10-11
+until = 2027-10-23
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-11
+until = 2027-10-22
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-10-25
+until = 2027-10-29
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2027-12-18
+until = 2028-01-02
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-18
+until = 2028-01-02
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-18
+until = 2028-01-02
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-18
+until = 2028-01-02
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-19
+until = 2028-01-02
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-19
+until = 2028-01-03
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2027-12-20
+until = 2028-01-01
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-20
+until = 2027-12-31
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-23
+until = 2028-01-05
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-24
+until = 2028-01-07
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2027-12-24
+until = 2028-01-07
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Noël et Nouvel An", de = "Weihnachtsferien und Neujahr", it = "Vacanze di Natale e Capodanno", en = "Christmas and New Year holidays" }
+
+[[period]]
+from = 2027-12-24
+until = 2028-01-07
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Noël", de = "Weihnachtsferien", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-25
+until = 2028-01-09
+areas = ["CH-BE:vs"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2027-12-27
+until = 2028-01-07
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2027-12-27
+until = 2028-01-07
+areas = ["CH-BE:eo"]
+kind = "school"
+name = { fr = "Vacances d'hiver", de = "Winterferien", it = "Vacanze invernali", en = "Christmas" }
+
+[[period]]
+from = 2028-02-05
+until = 2028-02-20
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2028-02-07
+until = 2028-02-18
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2028-02-16
+until = 2028-03-12
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2028-02-19
+until = 2028-03-05
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2028-02-21
+until = 2028-02-25
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Semaine de relâche hivernale", de = "Winterferien", it = "Pausa invernale", en = "Winter break" }
+
+[[period]]
+from = 2028-02-21
+until = 2028-02-25
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Februarferien", it = "Vacanze di febbraio", en = "February holidays" }
+
+[[period]]
+from = 2028-02-26
+until = 2028-03-12
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2028-04-08
+until = 2028-04-23
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-08
+until = 2028-04-23
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-08
+until = 2028-04-23
+areas = ["CH-AI"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-09
+until = 2028-04-23
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-10
+until = 2028-04-21
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-10
+until = 2028-04-21
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-10
+until = 2028-04-21
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-13
+until = 2028-04-21
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osternferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2028-04-14
+until = 2028-04-28
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osterferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2028-04-14
+until = 2028-04-17
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2028-04-14
+until = 2028-04-17
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2028-04-14
+until = 2028-04-30
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-15
+until = 2028-04-30
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-04-17
+until = 2028-04-29
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2028-04-17
+until = 2028-04-29
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2028-05-25
+until = 2028-05-26
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Auffahrtsbrücke", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2028-05-25
+until = 2028-05-26
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Ascension", de = "Auffahrtsferien", it = "Ascensione", en = "Ascension" }
+
+[[period]]
+from = 2028-05-25
+until = 2028-05-28
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Auffahrtsferien", fr = "Vacances de l'Ascension", it = "Vacanze dell'Ascensione", en = "Ascension Day holidays" }
+
+[[period]]
+from = 2028-05-25
+until = 2028-05-27
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2028-06-26
+until = 2028-06-26
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2028-06-26
+until = 2028-06-26
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2028-07-01
+until = 2028-08-13
+areas = ["CH-AI:ap", "CH-AI:sh", "CH-AI:go", "CH-AI:sr"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-01
+until = 2028-08-13
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-01
+until = 2028-08-13
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-03
+until = 2028-08-18
+areas = ["CH-JU"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-03
+until = 2028-08-23
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-08
+until = 2028-08-13
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-08
+until = 2028-08-13
+areas = ["CH-AI:ob"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-08
+until = 2028-08-20
+areas = ["CH-LU"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-08
+until = 2028-08-20
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-09
+until = 2028-08-13
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-10
+until = 2028-08-11
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-10
+until = 2028-08-11
+areas = ["CH-AR:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-07-17
+until = 2028-08-19
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2028-07-24
+until = 2028-08-11
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2028-08-14
+until = 2028-08-14
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2028-09-30
+until = 2028-10-22
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-09-30
+until = 2028-10-15
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-09-30
+until = 2028-10-15
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-01
+until = 2028-10-22
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-02
+until = 2028-10-20
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-02
+until = 2028-10-13
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-07
+until = 2028-10-22
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-07
+until = 2028-10-22
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-09
+until = 2028-10-21
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2028-10-09
+until = 2028-10-21
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-10-23
+until = 2028-10-27
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2028-12-23
+until = 2029-01-07
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-12-23
+until = 2029-01-07
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-12-23
+until = 2029-01-07
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-12-23
+until = 2029-01-07
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2028-12-24
+until = 2029-01-07
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-12-25
+until = 2029-01-05
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-12-25
+until = 2029-01-06
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2028-12-25
+until = 2029-01-05
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Noël et Nouvel An", de = "Weihnachtsferien und Neujahr", it = "Vacanze di Natale e Capodanno", en = "Christmas and New Year holidays" }
+
+[[period]]
+from = 2028-12-27
+until = 2029-01-05
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2029-02-03
+until = 2029-02-18
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2029-02-05
+until = 2029-02-16
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2029-02-10
+until = 2029-02-25
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2029-02-10
+until = 2029-02-25
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2029-02-19
+until = 2029-02-23
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Februarferien", it = "Vacanze di febbraio", en = "February holidays" }
+
+[[period]]
+from = 2029-03-24
+until = 2029-04-08
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-03-24
+until = 2029-04-08
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-03-29
+until = 2029-04-06
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osternferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2029-03-30
+until = 2029-04-02
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2029-03-30
+until = 2029-04-02
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2029-04-04
+until = 2029-04-29
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-04-08
+until = 2029-04-22
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-04-09
+until = 2029-04-20
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-04-09
+until = 2029-04-20
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-04-23
+until = 2029-05-05
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2029-04-23
+until = 2029-05-05
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2029-05-10
+until = 2029-05-13
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Auffahrtsferien", fr = "Vacances de l'Ascension", it = "Vacanze dell'Ascensione", en = "Ascension Day holidays" }
+
+[[period]]
+from = 2029-05-10
+until = 2029-05-12
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2029-05-10
+until = 2029-05-11
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Auffahrtsbrücke", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2029-05-11
+until = 2029-05-11
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2029-05-11
+until = 2029-05-11
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2029-06-30
+until = 2029-08-12
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-06-30
+until = 2029-08-12
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-07-02
+until = 2029-08-22
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-07-07
+until = 2029-08-19
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-07-07
+until = 2029-08-12
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-07-08
+until = 2029-08-12
+areas = ["CH-SG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-07-09
+until = 2029-08-10
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-07-16
+until = 2029-08-18
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2029-07-23
+until = 2029-08-10
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2029-08-13
+until = 2029-08-13
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Schulbeginn", fr = "Rentrée scolaire", it = "Ritorno a scuola", en = "Start of the school year" }
+
+[[period]]
+from = 2029-09-29
+until = 2029-10-14
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-09-29
+until = 2029-10-14
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-09-29
+until = 2029-10-21
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-10-01
+until = 2029-10-12
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-10-01
+until = 2029-10-19
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-10-06
+until = 2029-10-21
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-10-06
+until = 2029-10-21
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-10-08
+until = 2029-10-20
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-10-08
+until = 2029-10-20
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2029-10-22
+until = 2029-10-26
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'automne", de = "Herbstferien", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2029-12-22
+until = 2030-01-06
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2029-12-22
+until = 2030-01-06
+areas = ["CH-GR:vs"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2029-12-22
+until = 2030-01-06
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2029-12-22
+until = 2030-01-06
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2029-12-24
+until = 2030-01-04
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2029-12-24
+until = 2030-01-04
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Noël et Nouvel An", de = "Weihnachtsferien und Neujahr", it = "Vacanze di Natale e Capodanno", en = "Christmas and New Year holidays" }
+
+[[period]]
+from = 2029-12-24
+until = 2030-01-04
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2029-12-24
+until = 2030-01-05
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2030-02-02
+until = 2030-02-17
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sportferien", fr = "Vacances sportives", it = "Vacanze sportive", en = "Sports holidays" }
+
+[[period]]
+from = 2030-02-04
+until = 2030-02-15
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2030-02-25
+until = 2030-03-01
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de février", de = "Februarferien", it = "Vacanze di febbraio", en = "February holidays" }
+
+[[period]]
+from = 2030-03-02
+until = 2030-03-17
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2030-03-02
+until = 2030-03-17
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2030-04-06
+until = 2030-04-18
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2030-04-08
+until = 2030-04-22
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2030-04-13
+until = 2030-04-28
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2030-04-13
+until = 2030-04-28
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2030-04-13
+until = 2030-04-28
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2030-04-18
+until = 2030-04-26
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances de Pâques", de = "Osternferien", it = "Vacanze di Pasqua", en = "Easter holidays" }
+
+[[period]]
+from = 2030-04-19
+until = 2030-04-22
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2030-04-19
+until = 2030-04-22
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2030-04-22
+until = 2030-05-04
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2030-04-22
+until = 2030-05-04
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2030-05-30
+until = 2030-06-02
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Auffahrtsferien", fr = "Vacances de l'Ascension", it = "Vacanze dell'Ascensione", en = "Ascension Day holidays" }
+
+[[period]]
+from = 2030-05-30
+until = 2030-05-31
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Pont de l'Ascension", de = "Auffahrtsbrücke", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2030-05-30
+until = 2030-06-01
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2030-05-31
+until = 2030-05-31
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2030-05-31
+until = 2030-05-31
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2030-06-29
+until = 2030-08-11
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-06-29
+until = 2030-08-11
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-07-01
+until = 2030-08-21
+areas = ["CH-GE"]
+kind = "school"
+name = { fr = "Vacances d'été", de = "Sommerferien", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-07-06
+until = 2030-08-18
+areas = ["CH-ZG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-07-06
+until = 2030-08-11
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-07-08
+until = 2030-08-09
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-07-15
+until = 2030-08-17
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2030-07-22
+until = 2030-08-09
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2030-09-28
+until = 2030-10-13
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2030-09-28
+until = 2030-10-20
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2030-09-28
+until = 2030-10-13
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2030-09-30
+until = 2030-10-11
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2030-09-30
+until = 2030-10-18
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2030-10-07
+until = 2030-10-19
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2030-10-07
+until = 2030-10-19
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2030-12-21
+until = 2031-01-05
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2030-12-21
+until = 2031-01-05
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2030-12-23
+until = 2031-01-05
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2030-12-23
+until = 2031-01-03
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2030-12-23
+until = 2031-01-03
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2031-02-03
+until = 2031-02-14
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Winterferien", fr = "Semaine de relâche hivernale", it = "Vacanze invernali", en = "Winter break" }
+
+[[period]]
+from = 2031-02-22
+until = 2031-03-09
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2031-02-22
+until = 2031-03-09
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Fasnachtsferien", fr = "Vacances de carnaval", it = "Vacanze di Carnevale", en = "Carnival holidays" }
+
+[[period]]
+from = 2031-04-05
+until = 2031-04-20
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2031-04-05
+until = 2031-04-20
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2031-04-07
+until = 2031-04-18
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2031-04-07
+until = 2031-04-18
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2031-04-11
+until = 2031-04-14
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2031-04-11
+until = 2031-04-14
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Ostern", fr = "Pâques", it = "Pasqua", en = "Easter" }
+
+[[period]]
+from = 2031-04-14
+until = 2031-04-26
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+estimated = true
+
+[[period]]
+from = 2031-04-14
+until = 2031-04-26
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Frühlingsferien", fr = "Vacances de printemps", it = "Vacanze di primavera", en = "Spring holidays" }
+
+[[period]]
+from = 2031-05-22
+until = 2031-05-24
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2031-05-23
+until = 2031-05-23
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2031-05-23
+until = 2031-05-23
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Auffahrtsbrücke", fr = "Pont de l'Ascension", it = "Ponte dell'Ascensione", en = "Ascension Bridge" }
+
+[[period]]
+from = 2031-06-28
+until = 2031-08-10
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2031-06-28
+until = 2031-08-10
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2031-07-05
+until = 2031-08-10
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2031-07-07
+until = 2031-08-08
+areas = ["CH-SO:bs", "CH-SO:ms"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2031-07-14
+until = 2031-08-16
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+estimated = true
+
+[[period]]
+from = 2031-07-21
+until = 2031-08-08
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Sommerferien", fr = "Vacances d'été", it = "Vacanze estive", en = "Summer holidays" }
+
+[[period]]
+from = 2031-09-27
+until = 2031-10-12
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2031-09-27
+until = 2031-10-19
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2031-09-27
+until = 2031-10-12
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2031-09-29
+until = 2031-10-10
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2031-10-06
+until = 2031-10-18
+areas = ["CH-ZH:vs"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+estimated = true
+
+[[period]]
+from = 2031-10-06
+until = 2031-10-18
+areas = ["CH-ZH:bs", "CH-ZH:ms"]
+kind = "school"
+name = { de = "Herbstferien", fr = "Vacances d'automne", it = "Vacanze d'autunno", en = "Autumn holidays" }
+
+[[period]]
+from = 2031-12-20
+until = 2032-01-04
+areas = ["CH-BS"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2031-12-20
+until = 2032-01-04
+areas = ["CH-BL"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }
+
+[[period]]
+from = 2031-12-22
+until = 2031-12-31
+areas = ["CH-AG"]
+kind = "school"
+name = { de = "Winterferien", fr = "Vacances d'hiver", it = "Vacanze invernali", en = "Winter holidays" }
+
+[[period]]
+from = 2031-12-22
+until = 2032-01-03
+areas = ["CH-ZH"]
+kind = "school"
+name = { de = "Weihnachtsferien", fr = "Vacances de Noël", it = "Vacanze di Natale", en = "Christmas holidays" }

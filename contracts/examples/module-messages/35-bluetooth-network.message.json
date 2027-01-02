@@ -1,0 +1,24 @@
+{
+  "jsonrpc": "2.0",
+  "method": "health.changed",
+  "params": {
+    "state": "degraded",
+    "detail": "The Bluetooth proxy Hall proxy (192.168.1.40): it did not answer in time.",
+    "networks": [
+      {
+        "id": "bluetooth",
+        "type": "bluetooth",
+        "title": "Bluetooth",
+        "state": "running",
+        "detail": "listening passively (BlueZ's advertisement monitor) on hci0",
+        "radios": [
+          { "id": "hci0", "title": "This machine's Bluetooth (hci0)", "state": "running", "detail": "listening passively" },
+          { "id": "hub", "title": "The SMHUB's own Bluetooth proxy", "state": "running", "detail": "raw advertisements, scanning passively" },
+          { "id": "px_a4c138565384", "title": "Hall proxy", "state": "failed", "detail": "it did not answer in time" }
+        ],
+        "devices": 4,
+        "setup": ["proxy", "add", "key"]
+      }
+    ]
+  }
+}

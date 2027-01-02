@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "method": "setup.updated",
+  "params": {
+    "flow_id": "f_9c1d",
+    "step": {
+      "kind": "done",
+      "title": "A different device answered",
+      "text": "“TRETAKT smart plug” joined instead.",
+      "device": "0x0c4314fffe9b2a61"
+    }
+  }
+}

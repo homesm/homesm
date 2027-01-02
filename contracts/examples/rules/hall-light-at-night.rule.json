@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "hall_light_at_night",
+  "name": "Hall light at night",
+  "description": "Turns the hall lights on when someone walks in after dark, and off when the hall has been empty for five minutes.",
+  "enabled": true,
+  "mode": { "kind": "restart" },
+  "when": [
+    {
+      "id": "motion",
+      "kind": "value_changes",
+      "value": { "device": "d_hall_motion", "part": "main", "capability": "occupancy", "value": "occupied" },
+      "to": { "bool": true }
+    }
+  ],
+  "if": {
+    "op": "and",
+    "args": [
+      {
+        "op": "lt",
+        "args": [
+          { "value": { "device": "d_hall_motion", "part": "main", "capability": "illuminance_measurement", "value": "illuminance" } },
+          { "number": 30, "unit": "lux" }
+        ]
+      },
+      { "op": "not", "args": [ { "fn": "sun_is_up" } ] }
+    ]
+  },
+  "then": [
+    {
+      "id": "on",
+      "do": "command",
+      "target": { "place": "p_hall", "kind": "light" },
+      "capability": "level",
+      "command": "set_level",
+      "args": { "level": { "number": 60, "unit": "percent" }, "transition": { "duration": "PT2S" } }
+    },
+    {
+      "id": "empty",
+      "do": "wait_until",
+      "expr": {
+        "op": "eq",
+        "args": [
+          { "value": { "device": "d_hall_motion", "part": "main", "capability": "occupancy", "value": "occupied" } },
+          { "bool": false }
+        ]
+      },
+      "for": "PT5M",
+      "timeout": "PT1H"
+    },
+    {
+      "id": "off",
+      "do": "command",
+      "target": { "place": "p_hall", "kind": "light" },
+      "capability": "onoff",
+      "command": "turn_off"
+    }
+  ]
+}

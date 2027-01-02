@@ -1,0 +1,13 @@
+/* People on the plan (plan/people.tsx): a sensor's field of view, faint,
+   and each person it follows as a dot that eases to where they are, with
+   a trail that fades. */
+.plan-field path { fill: var(--info); fill-opacity: 0.06; stroke: var(--info); stroke-opacity: 0.3; }
+.plan-field.is-edit path { fill-opacity: 0.12; stroke-opacity: 0.55; }
+.plan-facing { stroke: var(--info); stroke-linecap: round; opacity: 0.8; }
+.plan-trail { stroke: var(--info); stroke-linecap: round; }
+.plan-person { transition: transform 0.2s linear; }
+.plan-person-halo { fill: var(--info); opacity: 0.18; }
+.plan-person-dot { fill: var(--info); stroke: var(--surface); }
+@media (prefers-reduced-motion: reduce) {
+  .plan-person { transition: none; }
+}

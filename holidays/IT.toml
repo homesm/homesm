@@ -1,0 +1,1448 @@
+# The public holidays of Italy, for HomeSM (docs/contracts/holidays.md).
+# Converted from HomeSM's own tables of November 2026 (holidays.rs), with
+# the laws' dates: from 1977 to 2000 Republic Day was kept on the first Sunday
+# of June (law 54/1977), from 2001 on 2 June again (law 336/2000); National
+# Unity Day is kept on the first Sunday of November (law 54/1977); 17 March
+# 2011 was a holiday of that year (decree-law 5/2011).
+
+format = 1
+country = "IT"
+updated = 2026-12-30
+languages = ["it"]
+source = "https://it.wikipedia.org/wiki/Festività_in_Italia"
+notices = ["The areas and days added on 2026-12-30, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "IT"
+name = { en = "Italy", it = "Italia" }
+
+[[area]]
+id = "IT-AG"
+name = { it = "Agrigento", en = "Agrigento" }
+
+[[area]]
+id = "IT-AL"
+name = { it = "Alessandria", en = "Alessandria" }
+
+[[area]]
+id = "IT-AN"
+name = { it = "Ancona", en = "Ancona" }
+
+[[area]]
+id = "IT-AO"
+name = { it = "Aosta", en = "Aosta" }
+
+[[area]]
+id = "IT-AP"
+name = { it = "Ascoli Piceno", en = "Ascoli Piceno" }
+
+[[area]]
+id = "IT-AQ"
+name = { it = "Provincia dell’Aquila", en = "L’Aquila" }
+
+[[area]]
+id = "IT-AR"
+name = { it = "Arezzo", en = "Arezzo" }
+
+[[area]]
+id = "IT-AT"
+name = { it = "Asti", en = "Asti" }
+
+[[area]]
+id = "IT-AV"
+name = { it = "Avellino", en = "Avellino" }
+
+[[area]]
+id = "IT-BA"
+name = { it = "Bari", en = "Bari" }
+
+[[area]]
+id = "IT-BG"
+name = { it = "Bergamo", en = "Bergamo" }
+
+[[area]]
+id = "IT-BI"
+name = { it = "Biella", en = "Biella" }
+
+[[area]]
+id = "IT-BL"
+name = { it = "Belluno", en = "Belluno" }
+
+[[area]]
+id = "IT-BN"
+name = { it = "Benevento", en = "Benevento" }
+
+[[area]]
+id = "IT-BO"
+name = { it = "Bologna", en = "Bologna" }
+
+[[area]]
+id = "IT-BR"
+name = { it = "Brindisi", en = "Brindisi" }
+
+[[area]]
+id = "IT-BS"
+name = { it = "Brescia", en = "Brescia" }
+
+[[area]]
+id = "IT-BT"
+name = { it = "Barletta-Andria-Trani", en = "Barletta-Andria-Trani" }
+
+[[area]]
+id = "IT-BT:andria"
+name = { it = "Andria", en = "Andria" }
+
+[[area]]
+id = "IT-BT:barletta"
+name = { it = "Barletta", en = "Barletta" }
+
+[[area]]
+id = "IT-BT:trani"
+name = { it = "Trani", en = "Trani" }
+
+[[area]]
+id = "IT-BZ"
+name = { it = "Provincia autonoma di Bolzano", en = "South Tyrol" }
+
+[[area]]
+id = "IT-CA"
+name = { it = "Cagliari", en = "Cagliari" }
+
+[[area]]
+id = "IT-CB"
+name = { it = "Campobasso", en = "Campobasso" }
+
+[[area]]
+id = "IT-CE"
+name = { it = "Caserta", en = "Caserta" }
+
+[[area]]
+id = "IT-CH"
+name = { it = "Chieti", en = "Chieti" }
+
+[[area]]
+id = "IT-CL"
+name = { it = "Caltanissetta", en = "Caltanissetta" }
+
+[[area]]
+id = "IT-CN"
+name = { it = "Provincia di Cuneo", en = "Cuneo" }
+
+[[area]]
+id = "IT-CO"
+name = { it = "Como", en = "Como" }
+
+[[area]]
+id = "IT-CR"
+name = { it = "Cremona", en = "Cremona" }
+
+[[area]]
+id = "IT-CS"
+name = { it = "Cosenza", en = "Cosenza" }
+
+[[area]]
+id = "IT-CT"
+name = { it = "Catania", en = "Catania" }
+
+[[area]]
+id = "IT-CZ"
+name = { it = "Catanzaro", en = "Catanzaro" }
+
+[[area]]
+id = "IT-EN"
+name = { it = "Enna", en = "Enna" }
+
+[[area]]
+id = "IT-FC"
+name = { it = "Forlì-Cesena", en = "Forlì-Cesena" }
+
+[[area]]
+id = "IT-FC:cesena"
+name = { it = "Cesena", en = "Cesena" }
+
+[[area]]
+id = "IT-FC:forli"
+name = { it = "Forlì", en = "Forlì" }
+
+[[area]]
+id = "IT-FE"
+name = { it = "Ferrara", en = "Ferrara" }
+
+[[area]]
+id = "IT-FG"
+name = { it = "Foggia", en = "Foggia" }
+
+[[area]]
+id = "IT-FI"
+name = { it = "Firenze", en = "Florence" }
+
+[[area]]
+id = "IT-FM"
+name = { it = "Fermo", en = "Fermo" }
+
+[[area]]
+id = "IT-FR"
+name = { it = "Frosinone", en = "Frosinone" }
+
+[[area]]
+id = "IT-GE"
+name = { it = "Genova", en = "Genoa" }
+
+[[area]]
+id = "IT-GO"
+name = { it = "Gorizia", en = "Gorizia" }
+
+[[area]]
+id = "IT-GR"
+name = { it = "Grosseto", en = "Grosseto" }
+
+[[area]]
+id = "IT-IM"
+name = { it = "Imperia", en = "Imperia" }
+
+[[area]]
+id = "IT-IS"
+name = { it = "Isernia", en = "Isernia" }
+
+[[area]]
+id = "IT-KR"
+name = { it = "Crotone", en = "Crotone" }
+
+[[area]]
+id = "IT-LC"
+name = { it = "Lecco", en = "Lecco" }
+
+[[area]]
+id = "IT-LE"
+name = { it = "Lecce", en = "Lecce" }
+
+[[area]]
+id = "IT-LI"
+name = { it = "Livorno", en = "Livorno" }
+
+[[area]]
+id = "IT-LO"
+name = { it = "Lodi", en = "Lodi" }
+
+[[area]]
+id = "IT-LT"
+name = { it = "Latina", en = "Latina" }
+
+[[area]]
+id = "IT-LU"
+name = { it = "Lucca", en = "Lucca" }
+
+[[area]]
+id = "IT-MB"
+name = { it = "Monza e della Brianza", en = "Monza and Brianza" }
+
+[[area]]
+id = "IT-MC"
+name = { it = "Macerata", en = "Macerata" }
+
+[[area]]
+id = "IT-ME"
+name = { it = "Messina", en = "Messina" }
+
+[[area]]
+id = "IT-MI"
+name = { it = "Milano", en = "Milan" }
+
+[[area]]
+id = "IT-MN"
+name = { it = "Mantova", en = "Mantua" }
+
+[[area]]
+id = "IT-MO"
+name = { it = "Modena", en = "Modena" }
+
+[[area]]
+id = "IT-MS"
+name = { it = "Massa e Carrara", en = "Massa and Carrara" }
+
+[[area]]
+id = "IT-MT"
+name = { it = "Matera", en = "Matera" }
+
+[[area]]
+id = "IT-NA"
+name = { it = "Napoli", en = "Naples" }
+
+[[area]]
+id = "IT-NO"
+name = { it = "Novara", en = "Novara" }
+
+[[area]]
+id = "IT-NU"
+name = { it = "Nuoro", en = "Nuoro" }
+
+[[area]]
+id = "IT-OR"
+name = { it = "Oristano", en = "Oristano" }
+
+[[area]]
+id = "IT-PA"
+name = { it = "Palermo", en = "Palermo" }
+
+[[area]]
+id = "IT-PC"
+name = { it = "Piacenza", en = "Piacenza" }
+
+[[area]]
+id = "IT-PD"
+name = { it = "Padova", en = "Padua" }
+
+[[area]]
+id = "IT-PE"
+name = { it = "Pescara", en = "Pescara" }
+
+[[area]]
+id = "IT-PG"
+name = { it = "Perugia", en = "Perugia" }
+
+[[area]]
+id = "IT-PI"
+name = { it = "Pisa", en = "Pisa" }
+
+[[area]]
+id = "IT-PN"
+name = { it = "Pordenone", en = "Pordenone" }
+
+[[area]]
+id = "IT-PO"
+name = { it = "Prato", en = "Prato" }
+
+[[area]]
+id = "IT-PR"
+name = { it = "Parma", en = "Parma" }
+
+[[area]]
+id = "IT-PT"
+name = { it = "Pistoia", en = "Pistoia" }
+
+[[area]]
+id = "IT-PU"
+name = { it = "Pesaro e Urbino", en = "Pesaro and Urbino" }
+
+[[area]]
+id = "IT-PU:pesaro"
+name = { it = "Pesaro", en = "Pesaro" }
+
+[[area]]
+id = "IT-PU:urbino"
+name = { it = "Urbino", en = "Urbino" }
+
+[[area]]
+id = "IT-PV"
+name = { it = "Pavia", en = "Pavia" }
+
+[[area]]
+id = "IT-PZ"
+name = { it = "Potenza", en = "Potenza" }
+
+[[area]]
+id = "IT-RA"
+name = { it = "Ravenna", en = "Ravenna" }
+
+[[area]]
+id = "IT-RC"
+name = { it = "Reggio Calabria", en = "Reggio Calabria" }
+
+[[area]]
+id = "IT-RE"
+name = { it = "Reggio nell’Emilia", en = "Reggio Emilia" }
+
+[[area]]
+id = "IT-RG"
+name = { it = "Ragusa", en = "Ragusa" }
+
+[[area]]
+id = "IT-RI"
+name = { it = "Rieti", en = "Rieti" }
+
+[[area]]
+id = "IT-RM"
+name = { it = "Roma", en = "Rome" }
+
+[[area]]
+id = "IT-RN"
+name = { it = "Rimini", en = "Rimini" }
+
+[[area]]
+id = "IT-RO"
+name = { it = "Rovigo", en = "Rovigo" }
+
+[[area]]
+id = "IT-SA"
+name = { it = "Salerno", en = "Salerno" }
+
+[[area]]
+id = "IT-SI"
+name = { it = "Siena", en = "Siena" }
+
+[[area]]
+id = "IT-SO"
+name = { it = "Sondrio", en = "Sondrio" }
+
+[[area]]
+id = "IT-SP"
+name = { it = "Spezia", en = "La Spezia" }
+
+[[area]]
+id = "IT-SR"
+name = { it = "Siracusa", en = "Syracuse" }
+
+[[area]]
+id = "IT-SS"
+name = { it = "Sassari", en = "Sassari" }
+
+[[area]]
+id = "IT-SU"
+name = { it = "Sud Sardegna", en = "Sud Sardegna" }
+
+[[area]]
+id = "IT-SV"
+name = { it = "Savona", en = "Savona" }
+
+[[area]]
+id = "IT-TA"
+name = { it = "Taranto", en = "Taranto" }
+
+[[area]]
+id = "IT-TE"
+name = { it = "Teramo", en = "Teramo" }
+
+[[area]]
+id = "IT-TN"
+name = { it = "Provincia autonoma di Trento", en = "Trentino" }
+
+[[area]]
+id = "IT-TO"
+name = { it = "Torino", en = "Turin" }
+
+[[area]]
+id = "IT-TP"
+name = { it = "Trapani", en = "Trapani" }
+
+[[area]]
+id = "IT-TR"
+name = { it = "Terni", en = "Terni" }
+
+[[area]]
+id = "IT-TS"
+name = { it = "Trieste", en = "Trieste" }
+
+[[area]]
+id = "IT-TV"
+name = { it = "Treviso", en = "Treviso" }
+
+[[area]]
+id = "IT-UD"
+name = { it = "Udine", en = "Udine" }
+
+[[area]]
+id = "IT-VA"
+name = { it = "Varese", en = "Varese" }
+
+[[area]]
+id = "IT-VB"
+name = { it = "Verbano-Cusio-Ossola", en = "Verbano-Cusio-Ossola" }
+
+[[area]]
+id = "IT-VC"
+name = { it = "Vercelli", en = "Vercelli" }
+
+[[area]]
+id = "IT-VE"
+name = { it = "Venezia", en = "Venice" }
+
+[[area]]
+id = "IT-VI"
+name = { it = "Vicenza", en = "Vicenza" }
+
+[[area]]
+id = "IT-VR"
+name = { it = "Verona", en = "Verona" }
+
+[[area]]
+id = "IT-VT"
+name = { it = "Viterbo", en = "Viterbo" }
+
+[[area]]
+id = "IT-VV"
+name = { it = "Vibo Valentia", en = "Vibo Valentia" }
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { it = "Capodanno", en = "New Year’s Day" }
+
+[[day]]
+id = "epiphany"
+rule = "01-06"
+kind = "public"
+name = { it = "Epifania", en = "Epiphany" }
+
+[[day]]
+id = "easter_sunday"
+rule = "easter"
+kind = "public"
+name = { it = "Pasqua", en = "Easter Sunday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { it = "Lunedì dell’Angelo", en = "Easter Monday" }
+
+[[day]]
+id = "liberation_day"
+rule = "04-25"
+kind = "public"
+name = { it = "Festa della Liberazione", en = "Liberation Day" }
+
+[[day]]
+id = "labour_day"
+rule = "05-01"
+kind = "public"
+name = { it = "Festa del Lavoro", en = "Labour Day" }
+
+[[day]]
+id = "republic_day"
+rule = "06-02"
+kind = "public"
+name = { it = "Festa della Repubblica", en = "Republic Day" }
+since = 2001-01-01
+source = "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-20;336"
+
+[[day]]
+id = "republic_day_sunday"
+rule = "1st sun in jun"
+kind = "public"
+name = { it = "Festa della Repubblica", en = "Republic Day" }
+until = 2000-12-31
+source = "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1977-03-05;54"
+
+[[day]]
+id = "unity_day"
+rule = "1st sun in nov"
+kind = "public"
+name = { it = "Giorno dell'Unità nazionale e Giornata delle Forze armate", en = "National Unity and Armed Forces Day" }
+source = "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1977-03-05;54"
+
+[[day]]
+id = "unity_150"
+rule = "table"
+dates = { 2011 = "03-17" }
+kind = "public"
+name = { it = "Anniversario dell'Unità d'Italia", en = "150th anniversary of the Unification of Italy" }
+source = "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-02-22;5"
+
+[[day]]
+id = "assumption"
+rule = "08-15"
+kind = "public"
+name = { it = "Ferragosto", en = "Assumption Day" }
+
+[[day]]
+id = "st_francis"
+rule = "10-04"
+kind = "public"
+name = { it = "San Francesco d’Assisi", en = "St Francis of Assisi Day" }
+since = 2026-01-01
+
+[[day]]
+id = "all_saints"
+rule = "11-01"
+kind = "public"
+name = { it = "Ognissanti", en = "All Saints’ Day" }
+
+[[day]]
+id = "immaculate_conception"
+rule = "12-08"
+kind = "public"
+name = { it = "Immacolata Concezione", en = "Immaculate Conception" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { it = "Natale", en = "Christmas Day" }
+
+[[day]]
+id = "st_stephen"
+rule = "12-26"
+kind = "public"
+name = { it = "Santo Stefano", en = "St Stephen’s Day" }
+
+[[day]]
+id = "pr_saint_hilary_of_poitierss_day"
+rule = "01-13"
+kind = "public"
+areas = ["IT-PR"]
+name = { it = "Sant'Ilario di Poitiers", en = "Saint Hilary of Poitiers's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "lo_saint_bassianuss_day"
+rule = "01-19"
+kind = "public"
+areas = ["IT-LO"]
+name = { it = "San Bassiano", en = "Saint Bassianus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ce_saint_sebastians_day"
+rule = "01-20"
+kind = "public"
+areas = ["IT-CE"]
+name = { it = "San Sebastiano", en = "Saint Sebastian's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "no_saint_gaudentiuss_day"
+rule = "01-22"
+kind = "public"
+areas = ["IT-NO"]
+name = { it = "San Gaudenzio", en = "Saint Gaudentius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "mo_saint_geminianuss_day"
+rule = "01-31"
+kind = "public"
+areas = ["IT-MO"]
+name = { it = "San Geminiano", en = "Saint Geminianus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bz_fat_thursday"
+rule = "easter -52"
+kind = "public"
+part = { from = "12:00" }
+areas = ["IT-BZ"]
+name = { it = "Giovedì grasso", en = "Fat Thursday" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "fc_our_lady_of_the_fire"
+rule = "02-04"
+kind = "public"
+areas = ["IT-FC"]
+except = ["IT-FC:cesena"]
+name = { it = "Madonna del Fuoco", en = "Our Lady of the Fire" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ct_saint_agathas_day"
+rule = "02-05"
+kind = "public"
+areas = ["IT-CT"]
+name = { it = "Sant'Agata", en = "Saint Agatha's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bz_last_day_of_carnival"
+rule = "easter -47"
+kind = "public"
+part = { from = "12:00" }
+areas = ["IT-BZ"]
+name = { it = "Ultimo giorno di carnevale", en = "Last Day of Carnival" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "cs_our_lady_of_the_pilerio"
+rule = "02-12"
+kind = "public"
+areas = ["IT-CS"]
+name = { it = "Madonna del Pilerio", en = "Our Lady of the Pilerio" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "or_saint_archelauss_day"
+rule = "02-13"
+kind = "public"
+areas = ["IT-OR"]
+name = { it = "Sant'Archelao", en = "Saint Archelaus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "av_saint_modestinuss_day"
+rule = "02-14"
+kind = "public"
+areas = ["IT-AV"]
+name = { it = "San Modestino", en = "Saint Modestinus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "tr_saint_valentines_day"
+rule = "02-14"
+kind = "public"
+areas = ["IT-TR"]
+name = { it = "San Valentino", en = "Saint Valentine's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bs_saints_faustinus_and_jovitas_day"
+rule = "02-15"
+kind = "public"
+areas = ["IT-BS"]
+name = { it = "Santi Faustino e Giovita", en = "Saints Faustinus and Jovita's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ag_saint_gerlands_day"
+rule = "02-25"
+kind = "public"
+areas = ["IT-AG"]
+name = { it = "San Gerlando", en = "Saint Gerland's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "vv_saint_leolucas_day"
+rule = "03-01"
+kind = "public"
+areas = ["IT-VV"]
+name = { it = "San Leoluca", en = "Saint Leoluca's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "go_saints_hilary_and_tatians_day"
+rule = "03-16"
+kind = "public"
+areas = ["IT-GO"]
+name = { it = "Santi Ilario e Taziano", en = "Saints Hilary and Tatian's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "mn_saint_anselm_of_baggios_day"
+rule = "03-18"
+kind = "public"
+areas = ["IT-MN"]
+name = { it = "Sant'Anselmo da Baggio", en = "Saint Anselm of Baggio's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "sv_our_lady_of_mercy"
+rule = "03-18"
+kind = "public"
+areas = ["IT-SV"]
+name = { it = "Nostra Signora della Misericordia", en = "Our Lady of Mercy" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "sp_saint_josephs_day"
+rule = "03-19"
+kind = "public"
+areas = ["IT-SP"]
+name = { it = "San Giuseppe", en = "Saint Joseph's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "fg_our_lady_of_the_seven_veils"
+rule = "03-22"
+kind = "public"
+areas = ["IT-FG"]
+name = { it = "Madonna dei Sette Veli", en = "Our Lady of the Seven Veils" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bz_good_friday"
+rule = "easter -2"
+kind = "public"
+part = { from = "12:00" }
+areas = ["IT-BZ"]
+name = { it = "Venerdì santo", en = "Good Friday" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "rg_saint_georges_day"
+rule = "04-23"
+kind = "public"
+areas = ["IT-RG"]
+name = { it = "San Giorgio Martire", en = "Saint George's Day" }
+since = 2001-01-01
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "saint_georges_day"
+rule = "04-23"
+kind = "public"
+areas = ["IT-CB", "IT-FE", "IT-RC"]
+name = { it = "San Giorgio", en = "Saint George's Day" }
+since = 2001-01-01
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "tv_saint_liberals_day"
+rule = "04-27"
+kind = "public"
+areas = ["IT-TV"]
+name = { it = "San Liberale", en = "Saint Liberal's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bt_saint_nicholas_the_pilgrims_day"
+rule = "05-03"
+kind = "public"
+areas = ["IT-BT"]
+except = ["IT-BT:andria", "IT-BT:barletta"]
+name = { it = "San Nicola Pellegrino", en = "Saint Nicholas the Pilgrim's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "an_saint_cyriacuss_day"
+rule = "05-04"
+kind = "public"
+areas = ["IT-AN"]
+name = { it = "San Ciriaco", en = "Saint Cyriacus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "at_saint_secundus_of_astis_day"
+rule = "05-08; if tue then none; if sun,mon,wed,thu,fri,sat then previous tue"
+kind = "public"
+areas = ["IT-AT"]
+name = { it = "San Secondo di Asti", en = "Saint Secundus of Asti's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "saint_victor_the_moors_day"
+rule = "05-08"
+kind = "public"
+areas = ["IT-VA", "IT-VB"]
+name = { it = "San Vittore il Moro", en = "Saint Victor the Moor's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ta_saint_catalds_day"
+rule = "05-10"
+kind = "public"
+areas = ["IT-TA"]
+name = { it = "San Cataldo", en = "Saint Catald's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ch_saint_justin_of_chietis_day"
+rule = "05-11"
+kind = "public"
+areas = ["IT-CH"]
+name = { it = "San Giustino di Chieti", en = "Saint Justin of Chieti's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "su_saint_pontians_day"
+rule = "thu >= 05-12"
+kind = "public"
+areas = ["IT-SU"]
+name = { it = "San Ponziano", en = "Saint Pontian's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bz_whit_monday"
+rule = "easter +50"
+dates = { 2031 = false, 2036 = false }
+kind = "public"
+areas = ["IT-BZ"]
+name = { it = "Lunedì di Pentecoste", en = "Pentecost Monday" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "is_saint_peter_celestines_day"
+rule = "05-19"
+kind = "public"
+areas = ["IT-IS"]
+name = { it = "San Pietro Celestino", en = "Saint Peter Celestine's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "vr_saint_zenos_day"
+rule = "05-21"
+kind = "public"
+areas = ["IT-VR"]
+name = { it = "San Zeno", en = "Saint Zeno's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "li_saint_julias_day"
+rule = "05-22"
+kind = "public"
+areas = ["IT-LI"]
+name = { it = "Santa Giulia", en = "Saint Julia's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pz_saint_gerard_of_potenzas_day"
+rule = "05-30"
+kind = "public"
+areas = ["IT-PZ"]
+name = { it = "San Gerardo di Potenza", en = "Saint Gerard of Potenza's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pu_saint_crescentinuss_day"
+rule = "06-01"
+kind = "public"
+areas = ["IT-PU"]
+except = ["IT-PU:pesaro"]
+name = { it = "San Crescentino", en = "Saint Crescentinus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "me_our_lady_of_the_letter"
+rule = "06-03"
+kind = "public"
+areas = ["IT-ME"]
+name = { it = "Madonna della Lettera", en = "Our Lady of the Letter" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "aq_saint_maximus_of_aveias_day"
+rule = "06-10"
+kind = "public"
+areas = ["IT-AQ"]
+name = { it = "San Massimo d'Aveia", en = "Saint Maximus of Aveia's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pd_saint_anthony_of_paduas_day"
+rule = "06-13"
+kind = "public"
+areas = ["IT-PD"]
+name = { it = "Sant'Antonio di Padova", en = "Saint Anthony of Padua's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pi_saint_ranieris_day"
+rule = "06-17"
+kind = "public"
+areas = ["IT-PI"]
+name = { it = "San Ranieri", en = "Saint Ranieri's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "so_saints_gervasius_and_protasiuss_day"
+rule = "06-19"
+kind = "public"
+areas = ["IT-SO"]
+name = { it = "San Gervasio e San Protasio", en = "Saints Gervasius and Protasius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "fr_saint_silveriuss_day"
+rule = "06-20"
+kind = "public"
+areas = ["IT-FR"]
+name = { it = "San Silverio", en = "Saint Silverius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "saint_johns_day"
+rule = "06-24"
+kind = "public"
+areas = ["IT-FC", "IT-FI", "IT-GE", "IT-MB", "IT-TO"]
+except = ["IT-FC:forli"]
+name = { it = "San Giovanni Battista", en = "Saint John's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "tn_saint_vigiliuss_day"
+rule = "06-26"
+kind = "public"
+areas = ["IT-TN"]
+name = { it = "San Vigilio", en = "Saint Vigilius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "rm_saints_peter_and_pauls_day"
+rule = "06-29"
+kind = "public"
+areas = ["IT-RM"]
+name = { it = "Santi Pietro e Paolo", en = "Saints Peter and Paul's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "en_visitation_of_mary_day"
+rule = "07-02"
+kind = "public"
+areas = ["IT-EN"]
+name = { it = "Madonna della Visitazione", en = "Visitation of Mary Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "mt_our_lady_of_the_bruna"
+rule = "07-02"
+kind = "public"
+areas = ["IT-MT"]
+name = { it = "Madonna della Bruna", en = "Our Lady of the Bruna" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pc_saint_antoninus_of_piacenzas_day"
+rule = "07-04"
+kind = "public"
+areas = ["IT-PC"]
+name = { it = "Sant'Antonino di Piacenza", en = "Saint Antoninus of Piacenza's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "lt_saint_maria_gorettis_day"
+rule = "07-06"
+kind = "public"
+areas = ["IT-LT"]
+name = { it = "Santa Maria Goretti", en = "Saint Maria Goretti's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "lu_saint_paulinus_of_luccas_day"
+rule = "07-12"
+kind = "public"
+areas = ["IT-LU"]
+name = { it = "San Paolino di Lucca", en = "Saint Paulinus of Lucca's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ud_saints_hermagoras_and_fortunatuss_day"
+rule = "07-12"
+kind = "public"
+areas = ["IT-UD"]
+name = { it = "Santi Ermacora e Fortunato", en = "Saints Hermagoras and Fortunatus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pa_saint_rosalias_day"
+rule = "07-15"
+kind = "public"
+areas = ["IT-PA"]
+name = { it = "Santa Rosalia", en = "Saint Rosalia's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "cz_saint_vitalians_day"
+rule = "07-16"
+kind = "public"
+areas = ["IT-CZ"]
+name = { it = "San Vitaliano", en = "Saint Vitalian's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ra_saint_apollinariss_day"
+rule = "07-23"
+kind = "public"
+areas = ["IT-RA"]
+name = { it = "Sant'Apollinare", en = "Saint Apollinaris's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pt_saint_jamess_day"
+rule = "07-25"
+kind = "public"
+areas = ["IT-PT"]
+name = { it = "San Jacopo", en = "Saint James's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "vc_saint_eusebius_of_vercellis_day"
+rule = "08-01"
+kind = "public"
+areas = ["IT-VC"]
+name = { it = "Sant'Eusebio di Vercelli", en = "Saint Eusebius of Vercelli's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ap_saint_emidiuss_day"
+rule = "08-05"
+kind = "public"
+areas = ["IT-AP"]
+name = { it = "Sant'Emidio", en = "Saint Emidius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "nu_our_lady_of_the_snows"
+rule = "08-05"
+kind = "public"
+areas = ["IT-NU"]
+name = { it = "Nostra Signora della Neve", en = "Our Lady of the Snows" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ar_saint_donatus_of_arezzos_day"
+rule = "08-07"
+kind = "public"
+areas = ["IT-AR"]
+name = { it = "San Donato d'Arezzo", en = "Saint Donatus of Arezzo's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "tp_saint_albert_of_trapanis_day"
+rule = "08-07"
+kind = "public"
+areas = ["IT-TP"]
+name = { it = "Sant'Alberto degli Abati", en = "Saint Albert of Trapani's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "gr_saint_lawrences_day"
+rule = "08-10"
+kind = "public"
+areas = ["IT-GR"]
+name = { it = "San Lorenzo", en = "Saint Lawrence's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pg_saint_clare_of_assisis_day"
+rule = "08-11"
+kind = "public"
+areas = ["IT-PG"]
+name = { it = "Santa Chiara d'Assisi", en = "Saint Clare of Assisi's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "fm_assumption"
+rule = "08-16"
+kind = "public"
+areas = ["IT-FM"]
+name = { it = "Maria Santissima Assunta", en = "Assumption Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bn_saint_bartholomews_day"
+rule = "08-24"
+kind = "public"
+areas = ["IT-BN"]
+name = { it = "San Bartolomeo apostolo", en = "Saint Bartholomew's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bg_saint_alexander_of_bergamos_day"
+rule = "08-26"
+kind = "public"
+areas = ["IT-BG"]
+name = { it = "Sant'Alessandro di Bergamo", en = "Saint Alexander of Bergamo's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "le_saint_orontiuss_day"
+rule = "08-26"
+kind = "public"
+areas = ["IT-LE"]
+name = { it = "Sant'Oronzo", en = "Saint Orontius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "rg_saint_johns_day"
+rule = "08-29"
+kind = "public"
+areas = ["IT-RG"]
+name = { it = "San Giovanni Battista", en = "Saint John's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "co_saint_abbondiuss_day"
+rule = "08-31"
+kind = "public"
+areas = ["IT-CO"]
+name = { it = "Sant'Abbondio", en = "Saint Abbondius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "mc_saint_julian_the_hospitallers_day"
+rule = "08-31"
+kind = "public"
+areas = ["IT-MC"]
+name = { it = "San Giuliano l'ospitaliere", en = "Saint Julian the Hospitaller's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "vt_saint_rose_of_viterbos_day"
+rule = "09-04"
+kind = "public"
+areas = ["IT-VT"]
+name = { it = "Santa Rosa da Viterbo", en = "Saint Rose of Viterbo's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "br_saint_theodore_of_amasea_and_saint_lawren"
+rule = "1st sun in sep"
+kind = "public"
+areas = ["IT-BR"]
+name = { it = "San Teodoro d'Amasea e San Lorenzo da Brindisi", en = "Saint Theodore of Amasea and Saint Lawrence of Brindisi's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ao_saint_grats_day"
+rule = "09-07"
+kind = "public"
+areas = ["IT-AO"]
+name = { it = "San Grato", en = "Saint Grat's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pn_our_lady_of_graces"
+rule = "09-08"
+kind = "public"
+areas = ["IT-PN"]
+name = { it = "Madonna delle Grazie", en = "Our Lady of Graces" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "vi_our_lady_of_monte_berico"
+rule = "09-08"
+kind = "public"
+areas = ["IT-VI"]
+name = { it = "Madonna di Monte Berico", en = "Our Lady of Monte Berico" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bt_saint_richard_of_andrias_day"
+rule = "3rd sun in sep"
+kind = "public"
+areas = ["IT-BT"]
+except = ["IT-BT:barletta", "IT-BT:trani"]
+name = { it = "San Riccardo di Andria", en = "Saint Richard of Andria's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "na_saint_januariuss_day"
+rule = "09-19"
+kind = "public"
+areas = ["IT-NA"]
+name = { it = "San Gennaro", en = "Saint Januarius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "sa_saint_matthews_day"
+rule = "09-21"
+kind = "public"
+areas = ["IT-SA"]
+name = { it = "San Matteo Evangelista", en = "Saint Matthew's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pu_saint_terentius_of_pesaros_day"
+rule = "09-24"
+kind = "public"
+areas = ["IT-PU"]
+except = ["IT-PU:urbino"]
+name = { it = "San Terenzio di Pesaro", en = "Saint Terentius of Pesaro's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "saint_michael_the_archangels_day"
+rule = "09-29"
+kind = "public"
+areas = ["IT-CL", "IT-CN"]
+name = { it = "San Michele Arcangelo", en = "Saint Michael the Archangel's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bo_saint_petroniuss_day"
+rule = "10-04"
+kind = "public"
+areas = ["IT-BO"]
+name = { it = "San Petronio", en = "Saint Petronius's Day" }
+until = 2025-12-31
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "saint_francis_of_assisis_day"
+rule = "10-04"
+kind = "public"
+areas = ["IT-MS", "IT-PG"]
+name = { it = "San Francesco d'Assisi", en = "Saint Francis of Assisi's Day" }
+until = 2025-12-31
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "kr_saint_dionysiuss_day"
+rule = "10-09"
+kind = "public"
+areas = ["IT-KR"]
+name = { it = "San Dionigi", en = "Saint Dionysius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pe_saint_cetteuss_day"
+rule = "10-10"
+kind = "public"
+areas = ["IT-PE"]
+name = { it = "San Cetteo", en = "Saint Cetteus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "rn_saint_gaudentiuss_day"
+rule = "10-14"
+kind = "public"
+areas = ["IT-RN"]
+name = { it = "San Gaudenzio", en = "Saint Gaudentius's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ca_saint_saturninus_of_cagliaris_day"
+rule = "10-30"
+kind = "public"
+areas = ["IT-CA"]
+name = { it = "San Saturnino di Cagliari", en = "Saint Saturninus of Cagliari's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ts_saint_justuss_day"
+rule = "11-03; if sun then none"
+kind = "public"
+areas = ["IT-TS"]
+name = { it = "San Giusto", en = "Saint Justus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "al_saint_baudolinos_day"
+rule = "11-10"
+kind = "public"
+areas = ["IT-AL"]
+name = { it = "San Baudolino", en = "Saint Baudolino's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bl_saint_martins_day"
+rule = "11-11"
+kind = "public"
+areas = ["IT-BL"]
+name = { it = "San Martino", en = "Saint Martin's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "cr_saint_homobonuss_day"
+rule = "11-13"
+kind = "public"
+areas = ["IT-CR"]
+name = { it = "Sant'Omobono", en = "Saint Homobonus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ve_our_lady_of_health"
+rule = "11-21"
+kind = "public"
+areas = ["IT-VE"]
+name = { it = "Madonna della Salute", en = "Our Lady of Health" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "re_saint_prosper_of_reggios_day"
+rule = "11-24"
+kind = "public"
+areas = ["IT-RE"]
+name = { it = "San Prospero Vescovo", en = "Saint Prosper of Reggio's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "im_saint_leonard_of_porto_maurizios_day"
+rule = "11-26"
+kind = "public"
+areas = ["IT-IM"]
+name = { it = "San Leonardo da Porto Maurizio", en = "Saint Leonard of Porto Maurizio's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ro_saint_bellinuss_day"
+rule = "11-26"
+kind = "public"
+areas = ["IT-RO"]
+name = { it = "San Bellino", en = "Saint Bellinus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "si_saint_ansanuss_day"
+rule = "12-01"
+kind = "public"
+areas = ["IT-SI"]
+name = { it = "Sant'Ansano", en = "Saint Ansanus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "ri_saint_barbaras_day"
+rule = "12-04"
+kind = "public"
+areas = ["IT-RI"]
+name = { it = "Santa Barbara", en = "Saint Barbara's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "saint_nicholass_day"
+rule = "12-06"
+kind = "public"
+areas = ["IT-BA", "IT-LC", "IT-SS"]
+name = { it = "San Nicola", en = "Saint Nicholas's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "mi_saint_ambroses_day"
+rule = "12-07"
+kind = "public"
+areas = ["IT-MI"]
+name = { it = "Sant'Ambrogio", en = "Saint Ambrose's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "pv_saint_syruss_day"
+rule = "12-09"
+kind = "public"
+areas = ["IT-PV"]
+name = { it = "San Siro", en = "Saint Syrus's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "sr_saint_lucys_day"
+rule = "12-13"
+kind = "public"
+areas = ["IT-SR"]
+name = { it = "Santa Lucia", en = "Saint Lucy's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "te_saint_berardos_day"
+rule = "12-19"
+kind = "public"
+areas = ["IT-TE"]
+name = { it = "San Berardo da Pagliara", en = "Saint Berardo's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bz_christmas_eve"
+rule = "12-24"
+kind = "public"
+part = { from = "12:00" }
+areas = ["IT-BZ"]
+name = { it = "Vigilia di Natale", en = "Christmas Eve" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bt_saint_rogers_day"
+rule = "12-30"
+kind = "public"
+areas = ["IT-BT"]
+except = ["IT-BT:andria", "IT-BT:trani"]
+name = { it = "San Ruggero", en = "Saint Roger's Day" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "bz_last_day_of_the_year"
+rule = "12-31"
+kind = "public"
+part = { from = "12:00" }
+areas = ["IT-BZ"]
+name = { it = "Ultimo giorno dell'anno", en = "Last Day of the Year" }
+source = "https://web.archive.org/web/20260121223715/https://www.edizionieuropee.it/LAW/HTML/103/bz2_01_100.html"
+
+[[day]]
+id = "fathers_day"
+rule = "03-19"
+kind = "observance"
+name = { it = "Festa del papà", en = "Father's Day" }
+source = "https://en.wikipedia.org/wiki/Father%27s_Day"
+
+[[day]]
+id = "mothers_day"
+rule = "2nd sun in may"
+kind = "observance"
+name = { it = "Festa della mamma", en = "Mother's Day" }
+source = "https://en.wikipedia.org/wiki/Mother%27s_Day"

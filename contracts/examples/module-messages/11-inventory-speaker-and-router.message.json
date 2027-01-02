@@ -1,0 +1,51 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "cursor": { "session": "4c19ad", "seq": 0 },
+    "devices": [
+      {
+        "device": "sonos_48a6b8c3d2e1",
+        "identifiers": [
+          { "scheme": "mac", "value": "48:a6:b8:c3:d2:e1" },
+          { "scheme": "vendor", "value": "upnp:uuid:RINCON_48A6B8C3D2E101400" }
+        ],
+        "maker": "Sonos",
+        "model": "Sonos One",
+        "model_id": "S18",
+        "versions": { "software": "16.3", "hardware": "1.20.1.6-2" },
+        "kind": "speaker",
+        "suggested_room": "Kitchen",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "Kitchen",
+            "capabilities": [
+              { "capability": "media_playback", "features": ["play_url"], "values": ["title", "artist", "album", "art"] },
+              { "capability": "volume", "values": ["muted"] }
+            ]
+          }
+        ]
+      },
+      {
+        "device": "upnp_75802409bccb40e7a19c7f9a2e1c0b33",
+        "identifiers": [ { "scheme": "vendor", "value": "upnp:uuid:75802409-bccb-40e7-a19c-7f9a2e1c0b33" } ],
+        "maker": "AVM Berlin",
+        "model": "FRITZ!Box 7590",
+        "kind": "router",
+        "availability": "online",
+        "parts": [
+          {
+            "part": "main",
+            "label": "FRITZ!Box 7590",
+            "capabilities": [
+              { "capability": "internet_connection", "values": ["external_address"] },
+              { "capability": "data_rate" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

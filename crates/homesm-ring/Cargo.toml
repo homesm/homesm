@@ -1,0 +1,31 @@
+[package]
+name = "homesm-ring"
+description = "HomeSM: the Ring module (Ring doorbells and cameras: still pictures, lights, sirens, batteries; the Ring Alarm and its sensors)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+homesm-base.workspace = true
+homesm-protocol.workspace = true
+homesm-modkit = { workspace = true, features = ["https", "pictures"] }
+homesm-oauth.workspace = true
+serde.workspace = true
+# Objects keep their order: set-up forms show their fields in the order written.
+# Only in HomeSM's own program: the shared crates leave the choice to programs that link them.
+serde_json = { workspace = true, features = ["preserve_order"] }
+tokio.workspace = true
+tracing.workspace = true
+futures-util.workspace = true
+# The Ring Alarm's real-time connection.
+tokio-tungstenite.workspace = true
+bytes.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt", "macros", "test-util"] }
+homesm-oauth = { workspace = true, features = ["testing"] }
+
+[lints]
+workspace = true

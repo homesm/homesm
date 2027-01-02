@@ -1,0 +1,61 @@
+/* The Calendar tab's month: dots, then bars, then titles as it grows. */
+.cal-month { container-type: inline-size; display: grid; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden; }
+.cal-month-row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.cal-month:has(.cal-wn) .cal-month-row { grid-template-columns: 2em repeat(7, minmax(0, 1fr)); }
+.cal-month-wd { padding: var(--s-2) var(--s-1); text-align: center; font-size: var(--fs-xs); font-weight: var(--fw-semibold); text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-2); }
+.cal-wn { padding: var(--s-1); font-size: var(--fs-xs); color: var(--text-3); text-align: center; }
+.cal-cell { min-block-size: 56px; padding: 3px; border-block-start: 1px solid var(--border); border-inline-start: 1px solid var(--border); background: var(--cal-day, transparent); cursor: pointer; display: grid; align-content: start; gap: 2px; }
+.cal-cell:hover { background: color-mix(in srgb, var(--accent) 5%, var(--surface)); }
+.cal-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cal-cell.is-other { background: var(--surface-2); color: var(--text-3); }
+/* Today stands out; a holiday is tinted, a school holiday too, its name beside the date from a computer's width. */
+.cal-cell.is-today { background: color-mix(in srgb, var(--accent) 7%, var(--surface)); box-shadow: inset 0 0 0 2px var(--accent); }
+.cal-cell.is-today .cal-cell-date { display: inline-grid; place-items: center; min-inline-size: 1.7em; block-size: 1.7em; background: var(--accent); color: var(--text-on-accent); border-radius: var(--r-full); padding: 0 5px; justify-self: start; font-weight: var(--fw-bold); }
+.cal-cell.is-public_holiday { --cal-day: color-mix(in srgb, var(--cal-amber) 9%, var(--surface)); }
+.cal-cell.is-school_holiday, .cal-cell.is-vacation { --cal-day: color-mix(in srgb, var(--cal-teal) 6%, var(--surface)); }
+.cal-cell-date { font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+.cal-cell .cal-daytype { display: none; }
+.cal-cell:has(> .cal-cell-clash) { position: relative; }
+.cal-cell-clash { position: absolute; inset-block-start: 4px; inset-inline-end: 4px; color: var(--warn-text); }
+.cal-cell-items { display: flex; flex-wrap: wrap; gap: 3px; }
+.cal-mitem { inline-size: 9px; block-size: 9px; border-radius: 50%; background: var(--cal-stripe); }
+.cal-mitem-text, .cal-mitem > .cal-sign { display: none; }
+/* On a phone an item with an icon shows the icon where another has its dot. */
+.cal-mitem-icon { display: none; }
+.cal-mitem.has-icon:not(.is-span) { inline-size: auto; block-size: auto; background: none; }
+.cal-mitem.has-icon:not(.is-span) .cal-mitem-icon { display: inline; font-size: 13px; line-height: 1; }
+.cal-more { display: none; }
+/* An item of several days: a line across them, then a bar, then a bar with its title where it starts in the week. */
+.cal-mitem.is-span { flex: 0 0 calc(100% + 5px); block-size: 3px; margin-inline: -3px -2px; border-radius: 0; }
+.cal-mitem.is-gap { visibility: hidden; }
+@container (min-width: 480px) {
+  .cal-cell { min-block-size: 72px; }
+  .cal-cell-items { display: grid; }
+  .cal-mitem, .cal-mitem.has-icon:not(.is-span) { inline-size: auto; block-size: 6px; border-radius: 3px; background: var(--cal-stripe); }
+  .cal-mitem.has-icon:not(.is-span) .cal-mitem-icon { display: none; }
+  .cal-mitem.is-span { inline-size: auto; block-size: 6px; border-radius: 0; }
+}
+@container (min-width: 760px) {
+  .cal-cell { min-block-size: 96px; }
+  .cal-cell .cal-daytype, .cal-more { display: inline; }
+  /* Each chip says its clash now: the sign by the date gives way. */
+  .cal-cell-clash { display: none; }
+  .cal-mitem, .cal-mitem.has-icon:not(.is-span) { block-size: auto; padding: 1px 5px; background: color-mix(in srgb, var(--cal-c, var(--cal-slate)) var(--cal-tint), var(--surface)); border-inline-start: 3px solid; border-image: var(--cal-stripe) 1; border-radius: 0; color: var(--cal-ink); font-size: var(--fs-xs); font-weight: var(--fw-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+  .cal-mitem:hover { background: color-mix(in srgb, var(--cal-c, var(--cal-slate)) calc(var(--cal-tint) + 8%), var(--surface)); }
+  .cal-mitem.is-holiday { background: color-mix(in srgb, var(--cal-amber) 14%, var(--surface)); color: var(--text); }
+  .cal-mitem-text { display: inline; }
+  /* A list sign stays after the title, which is cut first. */
+  .cal-mitem:has(> .cal-sign) { display: flex; align-items: center; }
+  .cal-mitem:has(> .cal-sign) .cal-mitem-text { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; }
+  .cal-mitem > .cal-sign { display: inline-block; flex: none; }
+  .cal-mitem.is-span { block-size: auto; border-inline-start: 0; border-image: none; text-overflow: clip; }
+  .cal-mitem.is-start:not(.is-before) { margin-inline-start: 0; border-inline-start: 3px solid; border-image: var(--cal-stripe) 1; }
+  .cal-mitem.is-end { margin-inline-end: 0; }
+  .cal-mitem.is-before .cal-mitem-text::before { content: '‹ '; }
+  .cal-mitem.is-after { display: flex; }
+  .cal-mitem.is-after .cal-mitem-text { flex: 1; overflow: hidden; }
+  .cal-mitem.is-after::after { content: '›'; }
+  /* The title runs on over the bar's following days of the week (`--cal-days`, its days from here), and is cut where the bar ends. */
+  .cal-mitem.is-start:not(.is-end, .is-after, :has(> .cal-sign)) { position: relative; z-index: 1; overflow: visible; }
+  .cal-mitem.is-start:not(.is-end, .is-after, :has(> .cal-sign)) .cal-mitem-text { display: block; inline-size: max-content; max-inline-size: calc(var(--cal-days) * 100% - 5px); overflow: hidden; text-overflow: ellipsis; }
+}

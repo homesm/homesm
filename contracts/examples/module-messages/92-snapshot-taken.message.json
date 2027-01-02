@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "method": "operation.updated",
+  "params": {
+    "op": "op_p4c7w2e9xa",
+    "state": "confirmed",
+    "evidence": "The camera took a picture of 182 KiB; it is kept for 10 minutes.",
+    "result": { "picture": "http://127.0.0.1:41873/p/q3vk7m2x9c4h8n1t6w5z0b3f7j2r9d4s.jpg" },
+    "at": 1783346402310
+  }
+}

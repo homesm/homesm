@@ -1,0 +1,266 @@
+# The holidays of Tuvalu, for HomeSM (docs/contracts/holidays.md).
+#
+# Seeded from python-holidays 0.112.dev20261230035700 (notices below) by tools/holidays/seed.sh:
+# the days its public interface gives, written as rules, the same as it gives
+# from 2000 to 2050. Whoever corrects a day here with its official source
+# takes this paragraph out: the seeding then leaves the file alone.
+#
+# The sources it cites:
+# - https://en.wikipedia.org/wiki/Public_holidays_in_Tuvalu
+# - https://web.archive.org/web/20250310164727/https://www.timeanddate.com/holidays/tuvalu/
+# - https://web.archive.org/web/20250429073846/https://www.paclii.org/cgi-bin/sinodisp/tv/legis/num_act/pha1990243/pha1990243.html
+# - https://archive.org/details/tuvalu-public-holidays-act-revised-2008
+# - https://archive.org/details/tuvalu-public-holidays-amendment-act-2018
+# - https://archive.org/details/tuvalu-public-holidays-amendment-act-2020
+# - https://archive.org/details/tuvalu-public-holidays-act-revised-2022
+# - https://www.iso.org/obp/ui/#iso:code:3166:TV
+# - https://web.archive.org/web/20140915180104/http://www.tuvalu-news.tv/archives/2007/01/island_special_public_holidays.html
+
+format = 1
+country = "TV"
+updated = 2026-12-30
+languages = ["tvl", "en"]
+source = "https://web.archive.org/web/20250429073846/https://www.paclii.org/cgi-bin/sinodisp/tv/legis/num_act/pha1990243/pha1990243.html"
+notices = ["The days, their names and the years they hold are taken from python-holidays 0.112.dev20261230035700 (https://github.com/vacanza/holidays). Copyright (c) Vacanza Team and individual contributors (see CONTRIBUTORS file), dr-prodigy <dr.prodigy.github@gmail.com> (c) 2017-2023, ryanss <ryanssdev@icloud.com> (c) 2014-2017. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. (MIT License)", "Names of regions are taken from Unicode CLDR 48 (https://cldr.unicode.org). Copyright © 2004-2025 Unicode, Inc. Unicode License V3 (https://www.unicode.org/license.txt): permission is granted, free of charge, to any person obtaining a copy of the data files to deal in them without restriction, provided that this copyright and permission notice appear with all copies. THE DATA FILES ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND."]
+
+[[area]]
+id = "TV"
+name = { en = "Tuvalu" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-FUN"
+name = { en = "Funafuti", tvl = "Funafuti" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-NIT"
+name = { en = "Niutao", tvl = "Niutao" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-NKF"
+name = { en = "Nukufetau", tvl = "Nukufetau" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-NKL"
+name = { en = "Nukulaelae", tvl = "Nukulaelae" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-NMA"
+name = { en = "Nanumea", tvl = "Nanumea" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-NMG"
+name = { en = "Nanumanga", tvl = "Nanumaga" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-NUI"
+name = { en = "Nui", tvl = "Nui" }
+since = 1990-01-01
+
+[[area]]
+id = "TV-VAI"
+name = { en = "Vaitupu", tvl = "Vaitupu" }
+since = 1990-01-01
+
+[[day]]
+id = "new_year"
+rule = "01-01"
+kind = "public"
+name = { tvl = "Tausaga Fou", en = "New Year's Day" }
+
+[[day]]
+id = "nma_golden_jubilee"
+rule = "01-08"
+kind = "public"
+areas = ["TV-NMA"]
+name = { tvl = "Te Po o Tefolaha", en = "Golden Jubilee" }
+
+[[day]]
+id = "nma_big_day"
+rule = "02-03"
+kind = "public"
+areas = ["TV-NMA"]
+name = { tvl = "Po Lahi", en = "Big Day" }
+
+[[day]]
+id = "nkf_nukufetau_day"
+rule = "02-11"
+kind = "public"
+areas = ["TV-NKF"]
+name = { tvl = "Te Aso O Tutasi", en = "Nukufetau Day" }
+
+[[day]]
+id = "nui_day_of_the_flood"
+rule = "02-16"
+kind = "public"
+areas = ["TV-NUI"]
+name = { tvl = "Bogin te Ieka", en = "Day of the Flood" }
+
+[[day]]
+id = "commonwealth_day"
+rule = "2nd mon in mar"
+kind = "public"
+name = { tvl = "Aso Atefenua", en = "Commonwealth Day" }
+until = 2020-12-31
+
+[[day]]
+id = "good_friday"
+rule = "easter -2"
+kind = "public"
+name = { tvl = "Aso toe tu", en = "Good Friday" }
+
+[[day]]
+id = "easter_monday"
+rule = "easter +1"
+kind = "public"
+name = { tvl = "Toe Tu aso gafua", en = "Easter Monday" }
+
+[[day]]
+id = "nmg_nanumaga_day"
+rule = "04-15"
+kind = "public"
+areas = ["TV-NMG"]
+name = { tvl = "Aho o te Fakavae", en = "Nanumaga Day" }
+
+[[day]]
+id = "fun_the_day_of_the_bombing"
+rule = "04-23"
+kind = "public"
+areas = ["TV-FUN"]
+name = { tvl = "Te Aso o te Paula", en = "The Day of the Bombing" }
+
+[[day]]
+id = "gospel_day"
+rule = "mon >= 05-09"
+kind = "public"
+name = { tvl = "Te Aso o te Tala Lei", en = "Gospel Day" }
+
+[[day]]
+id = "kings_birthday"
+rule = "2nd sat in jun"
+kind = "public"
+name = { tvl = "Asofanau Tupu", en = "King's Birthday" }
+since = 2023-01-01
+
+[[day]]
+id = "queens_birthday"
+rule = "2nd sat in jun"
+kind = "public"
+name = { tvl = "Asofanau Fafine", en = "Queen's Birthday" }
+until = 2022-12-31
+
+[[day]]
+id = "national_childrens_day_2"
+rule = "1st mon in aug"
+kind = "public"
+name = { tvl = "Aso Tamaliki", en = "National Children's Day" }
+until = 2018-12-31
+
+[[day]]
+id = "national_youth_day"
+rule = "1st mon in aug"
+kind = "public"
+name = { tvl = "Aso tupulaga", en = "National Youth Day" }
+since = 2019-01-01
+
+[[day]]
+id = "nit_niutao_day"
+rule = "09-17"
+kind = "public"
+areas = ["TV-NIT"]
+name = { tvl = "Te Aso o te Setema", en = "Niutao Day" }
+
+[[day]]
+id = "tuvalu_day"
+rule = "10-01"
+kind = "public"
+name = { tvl = "Tutokotasi", en = "Tuvalu Day" }
+
+[[day]]
+id = "tuvalu_day_2"
+rule = "10-02"
+kind = "public"
+name = { tvl = "Tutokotasi", en = "Tuvalu Day" }
+
+[[day]]
+id = "tuvalu_day_observed"
+rule = "10-04; if sun,thu,fri,sat then none; if wed then -1"
+kind = "public"
+name = { tvl = "Tutokotasi (fakamatakuga)", en = "Tuvalu Day (observed)" }
+
+[[day]]
+id = "national_childrens_day"
+rule = "mon >= 10-09"
+kind = "public"
+name = { tvl = "Aso Tamaliki", en = "National Children's Day" }
+since = 2019-01-01
+
+[[day]]
+id = "fun_cyclone_day"
+rule = "10-21"
+kind = "public"
+areas = ["TV-FUN"]
+name = { tvl = "Aso o te matagi", en = "Cyclone Day" }
+
+[[day]]
+id = "heir_to_the_thrones_birthday"
+rule = "2nd mon in nov"
+kind = "public"
+name = { tvl = "Aso fanau o te sui ote Tupu", en = "Heir to the Throne's Birthday" }
+until = 2022-12-31
+
+[[day]]
+id = "vai_happy_day"
+rule = "11-25"
+kind = "public"
+areas = ["TV-VAI"]
+name = { tvl = "Te Aso Fiafia", en = "Happy Day" }
+
+[[day]]
+id = "christmas"
+rule = "12-25"
+kind = "public"
+name = { tvl = "Kilisimasi", en = "Christmas Day" }
+
+[[day]]
+id = "boxing_day"
+rule = "12-26"
+kind = "public"
+name = { tvl = "Aso Faipele", en = "Boxing Day" }
+
+[[day]]
+id = "christmas_day_observed"
+rule = "12-27; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { tvl = "Kilisimasi (fakamatakuga)", en = "Christmas Day (observed)" }
+
+[[day]]
+id = "boxing_day_observed"
+rule = "12-28; if sun,wed,thu,fri,sat then none"
+kind = "public"
+name = { tvl = "Aso Faipele (fakamatakuga)", en = "Boxing Day (observed)" }
+
+[[day]]
+id = "new_years_day_observed"
+rule = "01-02; if tue,wed,thu,fri,sat then none; if sun then +1"
+kind = "public"
+name = { tvl = "Tausaga Fou (fakamatakuga)", en = "New Year's Day (observed)" }
+
+[[day]]
+id = "nkl_gospel_day"
+rule = "05-10; if mon then none"
+kind = "public"
+areas = ["TV-NKL"]
+name = { tvl = "Te Aso o te Tala Lei", en = "Gospel Day" }
+
+[[day]]
+id = "tuvalu_day_observed_2"
+rule = "10-03; if sun,tue,wed,thu,fri,sat then none"
+kind = "public"
+name = { tvl = "Tutokotasi (fakamatakuga)", en = "Tuvalu Day (observed)" }

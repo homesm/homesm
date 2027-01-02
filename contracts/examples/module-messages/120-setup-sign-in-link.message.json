@@ -1,0 +1,23 @@
+{
+  "jsonrpc": "2.0",
+  "id": 12,
+  "result": {
+    "flow_id": "f_7c2e",
+    "step": {
+      "kind": "form",
+      "title": "Sign in with Spotify",
+      "text": "Open Spotify's sign-in page, sign in and choose Agree. Spotify then sends you to a page of HomeSM's that shows a code: copy it, or the page's whole address, and paste it here.",
+      "form": {
+        "type": "object",
+        "required": ["answer"],
+        "properties": {
+          "answer": { "type": "string", "title": "The code or the page's address", "minLength": 1, "maxLength": 2048 }
+        }
+      },
+      "link": {
+        "url": "https://accounts.spotify.com/authorize?response_type=code&client_id=0f1e2d3c4b5a69788796a5b4c3d2e1f0&redirect_uri=https%3A%2F%2Fhome-sm.com%2Fsigned-in%2F&scope=user-read-playback-state+user-modify-playback-state&state=Qm9vdHN0cmFwU3RhdGU1Njc4&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM&code_challenge_method=S256",
+        "text": "Open Spotify's sign-in page"
+      }
+    }
+  }
+}

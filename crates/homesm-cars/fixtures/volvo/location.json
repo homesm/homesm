@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "operationId": "a1b2c3d4-0000-4000-8000-000000000001",
+  "data": {
+    "type": "Feature",
+    "properties": {"timestamp": "2026-11-11T09:55:12.000Z", "heading": "90"},
+    "geometry": {"type": "Point", "coordinates": [11.97456, 57.70887, 0.0]}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "type": "rule",
+  "id": "what_to_buy_before_the_store",
+  "name": "What to buy, half an hour before the store",
+  "enabled": true,
+  "when": [
+    {
+      "id": "soon",
+      "kind": "calendar",
+      "moment": "starts",
+      "offset": "-PT30M",
+      "calendars": ["d_family"],
+      "words": { "match": "any", "words": ["store", "shop"] }
+    }
+  ],
+  "then": [
+    {
+      "id": "tell",
+      "do": "notify",
+      "to": ["u_ben"],
+      "message": [
+        { "expr": { "trigger": "event_title" } },
+        { "text": ": " },
+        { "expr": { "fn": "list_items", "args": [{ "trigger": "event_lists" }] } }
+      ]
+    }
+  ]
+}
